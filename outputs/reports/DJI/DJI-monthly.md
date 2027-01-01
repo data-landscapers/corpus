@@ -1,14 +1,14 @@
 ---
-title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Djibouti — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: DJI
-ledger_rows: 52
+ledger_rows: 51
 not_held: 9
-record: e2dead611c1a
+record: 8cc82af13e33
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -62,15 +62,35 @@ Djibouti's state news agency reported that betting on 1xBit persists despite the
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">African Forum of Official Journals (FAJO)</p>
+<p class="monthly-story__name">IGAD regional digital-integration instruments</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Djibouti veut doter l'Afrique d'un réseau permanent des journaux officiels](https://www.adi.dj/article/139127)** — Agence djiboutienne d'information (ADI), 21 November 2026
+**[Corne de l’Afrique : l’IGAD veut faire tomber ses frontières numériques](https://www.adi.dj/article/139181)** — Agence Djiboutienne d’Information, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Djibouti will host the second African Forum of Official Gazettes on 16 and 17 December 2026, the national news agency reported on 21 November. Organisers plan a cooperation charter, a Djibouti Declaration and a permanent secretariat. The forum is to discuss common publication standards and interoperability between national gazette platforms.
+IGAD ministers meeting in Djibouti closed a World Bank-financed regional digital integration project with four instruments. They cover spectrum management, licensing and infrastructure sharing, alignment of cybersecurity laws and a regional information-sharing centre. A roadmap runs from 2027 to 2029, and each state must still write the reforms into national law.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AfCFTA implementation roadmap</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Djibouti lance sa feuille de route pour tirer profit du libre-échange africain](https://adi.dj/article/139201)** — Agence Djiboutienne d’Information, 14 December 2026
+
+Djibouti launched a roadmap for the African Continental Free Trade Area, reported in December 2026. Digitising customs is one of its three priorities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Forum of Official Journals (FAJO)</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -106,34 +126,6 @@ Djibouti's Council of Ministers approved a 2027 budget of FDJ 433.8 million for 
 
 </div>
 
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">IGAD regional digital-integration instruments</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Corne de l’Afrique : l’IGAD veut faire tomber ses frontières numériques](https://www.adi.dj/article/139181)** — Agence Djiboutienne d’Information, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
-
-IGAD ministers meeting in Djibouti closed a World Bank-financed regional digital integration project with four instruments. They cover spectrum management, licensing and infrastructure sharing, alignment of cybersecurity laws and a regional information-sharing centre. A roadmap runs from 2027 to 2029, and each state must still write the reforms into national law.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AfCFTA implementation roadmap</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Djibouti lance sa feuille de route pour tirer profit du libre-échange africain](https://adi.dj/article/139201)** — Agence Djiboutienne d’Information, 14 December 2026
-
-Djibouti launched a roadmap for the African Continental Free Trade Area, reported in December 2026. Digitising customs is one of its three priorities.
-
-</div>
-
-</div>
-
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -154,8 +146,6 @@ Djibouti's Council of Ministers approved a 2027 budget of FDJ 258.8 million for 
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
 <a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#new-investments">New investments</a>
 </nav>
 
 ### Domestic budget appropriations and expenditure
@@ -188,44 +178,6 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
-### New investments
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public finance reform support project (AREFIP, French Development Agency)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Signature d'une convention de financement de 5 millions d'euros entre la République de Djibouti et l'Agence Française de Développement pour l'appui à la réforme des finances publiques — Djiblive — Agence & Média](https://news.djiblive.dj/fr/articles/signature-dune-convention-de-financement-de-5-millions-deuros-entre-la-republique-de-djibouti-et-lag)** — Djiblive, 21 November 2026
-
-Djiblive reported that Djibouti and the French Development Agency signed a EUR 5 million financing agreement on 21 November 2026. It funds a four-year public finance reform project.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EU Global Gateway green and digital trade action for the Horn of Africa</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EU, Ethiopia, Djibouti, Somalia and TradeMark Africa launch four-year Global Gateway partnership](https://trademarkafrica.com/eu-commits-e20-million-to-green-and-digital-trade-across-ethiopia-djibouti-and-somalia/)** — TradeMark Africa, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
-
-On 23 November 2026 the European Union signed a EUR 20 million trade programme with Ethiopia, Djibouti and Somalia. TradeMark Africa will run it over four years, covering digital trade and transport systems and greener freight. It builds on a EUR 32 million EU corridor programme between Djibouti and Ethiopia.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[EU commits €20 million to green and digital trade across Ethiopia, Djibouti and Somalia](https://borkena.com/eu-commits-e20-million-to-green-and-digital-trade-across-ethiopia-djibouti-and-somalia/)** — Borkena, 25 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
-
-The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year Global Gateway programme with Ethiopia, Djibouti, Somalia and TradeMark Africa. It covers digital and green trade and transport systems. It extends the existing €32 million Djibouti–Ethiopia corridor programme.
-
-</div>
-
-</div>
-
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -240,13 +192,13 @@ The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Internet users (DataReportal)</p>
+<p class="monthly-story__name">Djibouti Telecom fibre-to-the-home subscribers</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Digital 2027: Djibouti](https://datareportal.com/reports/digital-2027-djibouti)** — DataReportal (Simon Kemp), 5 November 2026
+**[Rapport annuel 2025](https://banque-centrale.dj/wp-content/uploads/2026/12/RA-a-publier.pdf)** — Banque Centrale de Djibouti, 1 December 2026
 
-DataReportal published its Digital 2027 report for Djibouti on 5 November 2026. It counts 786,000 internet users at the end of 2026, a penetration of 65.3 per cent. It also counts 649,000 mobile connections, equal to 53.9 per cent of the population, and 266,000 social media identities.
+E-money accounts reached 639,605 in 2025, up 60%, and the manual cheque clearing house closed on 31 December.
 
 </div>
 
@@ -254,13 +206,13 @@ DataReportal published its Digital 2027 report for Djibouti on 5 November 2026. 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Djibouti Digital Foundation and EARDIP domestic fibre rollout</p>
+<p class="monthly-story__name">Djibouti Telecom mobile subscribers</p>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
-**[Djibouti étend la fibre optique pour connecter administrations, écoles et hôpitaux](https://www.wearetech.africa/fr/fils/actualites/tech/djibouti-etend-la-fibre-optique-pour-connecter-administrations-ecoles-et-hopitaux)** — wearetech.africa, 24 November 2026
+**[Rapport annuel 2025](https://banque-centrale.dj/wp-content/uploads/2026/12/RA-a-publier.pdf)** — Banque Centrale de Djibouti, 1 December 2026
 
-Djibouti plans to connect 104 more public sites to fibre by December 2026, among them Peltier hospital, schools and administrative buildings, after a 33-site pilot. The work falls under the IDA-funded US$10m Djibouti Digital Foundations project.
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -297,20 +249,6 @@ Summarised under [Regional collaboration](#regional-collaboration).
 </div>
 
 ### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Emergency Telecommunications Plan (NETP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[70 % d’internautes, 350 km de fibre, 95 % de couverture mobile : Djibouti met ses chiffres sur la table à l'UIT](https://www.adi.dj/article/139096)** — Agence Djiboutienne d'Information (ADI), 12 November 2026
-
-Djibouti's communications and telecoms minister, Mohamed Abdoulkader Moussa, spoke at the ITU Plenipotentiary Conference in Doha on 11 November 2026. He said nearly 70% of the population is online and mobile coverage is close to 95%. He said about 350 kilometres of fibre are being deployed northwards under the EARDIP project. He called for developing countries to take part in digital governance decisions.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -372,20 +310,6 @@ Djibouti's gendarmerie said it seized 2,150 child sexual abuse videos from a sus
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Electronic single window for trade</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Douanes : Le guichet unique électronique de Djibouti prend corps](https://www.adi.dj/public/article/139148)** — Agence Djiboutienne d’Information (ADI), 27 November 2026
-
-Djibouti's customs administration and its partners are to review the consultation report for the planned electronic single window, ADI reported on 27 November 2026. The partners include the Ministry of Commerce, the AfCFTA Secretariat and Korea's CUPIA. CUPIA has worked in Ethiopia, Tanzania and Ghana and carries much of the technical delivery.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">DPCS and Ethio-Djibouti Railway system link</p>
 
 <div class="bulletin-item" markdown="1">
@@ -416,13 +340,77 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Mobile-money collection of Djibouti–Ethiopia corridor road-use fees</p>
+<p class="monthly-story__name">Active electronic-money accounts</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Rapport annuel 2025](https://banque-centrale.dj/wp-content/uploads/2026/12/RA-a-publier.pdf)** — Banque Centrale de Djibouti, 1 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
-**[Corridor Djibouti-Ethiopie : paiement mobile et numéro vert pour les usagers](https://web.archive.org/web/20261114122234/https://www.adi.dj/article/139102)** — Agence Djiboutienne d'Information (ADI), 13 November 2026
+**[Mobile money à Djibouti : 1 million de comptes, 180 000 actifs](https://doingbuzz.com/djibouti-mobile-money-fintech-forum/)** — DoingBuzz, 24 December 2026
 
-Djibouti Ports Corridor Road (DPCR SA) announced on 13 November 2026 that Mobile Money is the only accepted payment for road-use fees on the Djibouti-Ethiopia corridor. Cash is refused at collection points. It also opened a 24-hour multilingual hotline on 5151. The hotline is run from the call centre of La Poste de Djibouti.
+Djibouti had just over one million electronic money accounts in 2025, but only about 180,000 were active. The figures were given at a fintech forum held from 20 to 22 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank circular 2025-01 on virtual-asset service providers</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Rapport annuel 2025](https://banque-centrale.dj/wp-content/uploads/2026/12/RA-a-publier.pdf)** — Banque Centrale de Djibouti, 1 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National instant retail payment system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Rapport annuel 2025](https://banque-centrale.dj/wp-content/uploads/2026/12/RA-a-publier.pdf)** — Banque Centrale de Djibouti, 1 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">REPSS, the COMESA regional payment and settlement system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Rapport annuel 2025](https://banque-centrale.dj/wp-content/uploads/2026/12/RA-a-publier.pdf)** — Banque Centrale de Djibouti, 1 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SYRAD real-time settlement and clearing system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Rapport annuel 2025](https://banque-centrale.dj/wp-content/uploads/2026/12/RA-a-publier.pdf)** — Banque Centrale de Djibouti, 1 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -437,6 +425,20 @@ Djibouti Ports Corridor Road (DPCR SA) announced on 13 November 2026 that Mobile
 **[UnionPay International Partners with East Africa Bank to Launch First Locally Issued Cards in Djibouti](https://techafricanews.com/2026/12/01/unionpay-international-partners-with-east-africa-bank-to-launch-first-locally-issued-cards-in-djibouti/)** — Tech Africa News, 1 December 2026
 
 UnionPay International and East Africa Bank launched the first locally issued UnionPay cards in Djibouti, reported on 1 December 2026. The cards are a virtual prepaid card and a physical debit card. They are aimed at trade and remittances linked to China along the Belt and Road corridor.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">WAAFI mobile wallet</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Rapport annuel 2025](https://banque-centrale.dj/wp-content/uploads/2026/12/RA-a-publier.pdf)** — Banque Centrale de Djibouti, 1 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -468,11 +470,11 @@ Djibouti opened its third FinTech Forum on 20 December 2026, with three days of 
 
 </div>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Mobile money à Djibouti : 1 million de comptes, 180 000 actifs](https://doingbuzz.com/djibouti-mobile-money-fintech-forum/)** — DoingBuzz, 24 December 2026
 
-Djibouti had just over one million electronic money accounts in 2025, but only about 180,000 were active. The figures were given at a fintech forum held from 20 to 22 December 2026.
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
@@ -492,21 +494,35 @@ Djibouti's MERAS and Ethiopia's SantimPay opened an assembly line for payment te
 
 </div>
 
+### Registries
+
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Active electronic-money accounts</p>
+<p class="monthly-story__name">Modern credit registry (Centrale des risques bancaires)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
-**[Mobile money à Djibouti : 1 million de comptes, 180 000 actifs](https://doingbuzz.com/djibouti-mobile-money-fintech-forum/)** — DoingBuzz, 24 December 2026
+**[Rapport annuel 2025](https://banque-centrale.dj/wp-content/uploads/2026/12/RA-a-publier.pdf)** — Banque Centrale de Djibouti, 1 December 2026
 
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Movable collateral registry (Registre des sûretés mobilières)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Rapport annuel 2025](https://banque-centrale.dj/wp-content/uploads/2026/12/RA-a-publier.pdf)** — Banque Centrale de Djibouti, 1 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
 </div>
-
-### Registries
 
 <div class="monthly-story" markdown="1">
 
@@ -536,21 +552,21 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
-### Sectoral management information systems
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Gender-based violence information management system (GBVIMS)</p>
+<p class="monthly-story__name">Sovereign Carbon Registry (Registre souverain du carbone)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Le chef de l’Etat préside les travaux de la 15e séance du Conseil des ministres](https://www.adi.dj/public/article/139144)** — Agence Djiboutienne d’Information (ADI), 25 November 2026
+**[Registre souverain du carbone : Djibouti confirme son ambition de devenir une référence en matière de gouvernance climatique](https://www.lanation.dj/registre-souverain-du-carbone-djibouti-confirme-son-ambition-de-devenir-une-reference-en-matiere-de-gouvernance-climatique/)** — La Nation, 31 December 2026
 
-Djibouti's Council of Ministers heard that gender-based violence cases recorded by GBVIMS rose 25% to 971 in 2025. It reviewed the 2027 budget at FDJ 188 billion, and a minister reported on the ITU Plenipotentiary Conference.
+AmSpec verification of first half 2026 asks for better data traceability and justification of some sea distances.
+
+</div>
 
 </div>
 
-</div>
+### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
 
@@ -581,34 +597,6 @@ Djibouti's Council of Ministers took up 2027 budgets for public bodies at its la
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Court of Accounts information-system modernisation (PAIC-GEP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AMI - Djibouti - Assistance technique a la transformation et a la modernisation des systemes de gouvernance, de controle et de management de la cour des comptes - PAIC-GEP](https://www.afdb.org/en/documents/ami-djibouti-assistance-technique-transformation-98145)** — African Development Bank Group, 2 November 2026
-
-The African Development Bank issued a call for expressions of interest on 2 November 2026 from firms to advise Djibouti's Cour des Comptes. The work covers internal control and risk management, and the digitisation and modernisation of its control processes and information systems. It falls under the PAIC-GEP project.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Memorandum with ASAN Service on public-service digitisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Administration numérique : Djibouti mise sur l’expérience de l’Azerbaïdjan](https://www.wearetech.africa/fr/fils/actualites/tech/administration-numerique-djibouti-mise-sur-l-experience-de-l-azerbaidjan)** — wearetech.africa, 9 November 2026
-
-Djibouti's Ministry of Labour signed an MoU with Azerbaijan's ASAN Service in Baku on 5 November 2026 on sharing expertise in digitalising public services on ASAN's one-stop-centre model. It follows a September 2025 study visit and an October 2025 inventory in which Djibouti listed 503 administrative procedures. Of these, 83 were prioritised for first-phase digitalisation.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -932,8 +920,6 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
 <a href="#china-activities">China activities</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#gulfuae-activities">Gulf/UAE activities</a>
 </nav>
 
 ### China activities
@@ -947,22 +933,6 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[Le RPP et le Parti Communiste Chinois (PCC) veulent donner un cadre formel à leurs relations](https://adi.dj/article/139199)** — Agence Djiboutienne d'Information (ADI), 14 December 2026
 
 Djibouti's ruling party and the Chinese Communist Party said they plan a memorandum of understanding to formalise their relations. Djibouti's prime minister cited interest in Chinese experience of governance and cadre training.
-
-</div>
-
-</div>
-
-### Gulf/UAE activities
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data-centre partnership with Qatar</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Développement des centres de données : ce que le Qatar peut apporter à Djibouti](https://www.agenceecofin.com/actualites-numerique/1711-143485-developpement-des-centres-de-donnees-ce-que-le-qatar-peut-apporter-a-djibouti)** — Agence Ecofin, 17 November 2026
-
-Djibouti's telecoms minister discussed a data-centre partnership with Qatar's ICT minister in Doha on 13 November 2026. No modalities were stated. The World Bank's September 2026 diagnostic found Djibouti's two main data centres close to full use.
 
 </div>
 
