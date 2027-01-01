@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: MUS
-ledger_rows: 80
+ledger_rows: 82
 not_held: 6
-record: ae156f5c40a4
+record: f4cb49199114
 ---
 
 # News, Nov – Dec 2026
@@ -390,6 +390,14 @@ Cloud Innovation says it has sued over AFRINIC's appointment of a chief executiv
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Africa's internet registry is due a new chief executive on 1 January, with a court appeal pending](https://www.panafricanewsmedia.com/news/africa-s-internet-registry-is-due-a-new-chief-executive-on-1-january-w-459d07/)** — Pan African News Media, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Silber due 1 January 2027; Number Resource Society says appointment unlawful while appeal is pending.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -747,6 +755,14 @@ Mauritius's National Cybersecurity Committee and CERT-MU have urged organisation
 **[CIM Financial Services victime d’un incident de cybersécurité – Des données de clients compromises](https://www.lemauricien.com/actualites/societe/cim-financial-services-victime-dun-incident-de-cybersecurite-des-donnees-de-clients-compromises/726681/)** — Le Mauricien, 26 December 2026
 
 CIM Financial Services in Mauritius disclosed in December 2026 that client data was extracted. It came from a system run by a technology provider. The company says the incident is contained; it gave no client numbers.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cim Finance: Cybersecurity Incident, frequently asked questions](https://www.cimfinance.mu/en/news/item/cybersecurity-incident/)** — Cim Finance, 29 December 2026
+
+Cim Finance says client names, ID and passport numbers were extracted from a provider system on 21-22 December.
 
 </div>
 
@@ -1204,6 +1220,20 @@ A consultant argues that AI can make compliance look rigorous without improving 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kevin, Mauritius Telecom AI voice agent</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Personnalités 2026 (Technologies de l’information et de la Communication) : Veemal Gungadin : le maillon fort](https://lexpress.mu/s/veemal-gungadin-le-maillon-fort-566321)** — L'Express (Maurice), 30 December 2026
+
+L'Express names Mauritius Telecom's CEO an ICT figure of 2026: MAAC cable, cloud tie-ups and a Creole AI voice agent.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -1411,6 +1441,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Services publics numériques : L'application KOREK! accessible sans forfait Internet ni crédit dès le 15 décembre](https://lexpress.mu/s/lapplication-korek-accessible-sans-forfait-internet-ni-credit-des-le-15-decembre-565728)** — L’Express, 11 December 2026
 
 Mauritius's KOREK! government app will work without mobile data or phone credit on all three operators from 15 December 2026. This comes before the digital driving licence takes effect on 1 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Citizen support and reporting channels</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«Citizen Support Unit» : Vers une obligation de résultats dans le traitement des doléances](https://lexpress.mu/s/vers-une-obligation-de-resultats-dans-le-traitement-des-doleances-566356)** — L'Express (Maurice), 31 December 2026
+
+2027 plan adds AI, geolocation and multilingual features to the complaints portal, with monthly performance reviews.
 
 </div>
 
