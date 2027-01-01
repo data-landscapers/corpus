@@ -1,14 +1,14 @@
 ---
-title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Namibia — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: NAM
-ledger_rows: 66
+ledger_rows: 42
 not_held: 8
-record: 8a27f4dcb113
+record: ed34a1556ba1
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -25,8 +25,6 @@ record: 8a27f4dcb113
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#inclusion">Inclusion</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
 
@@ -41,20 +39,6 @@ record: 8a27f4dcb113
 </nav>
 
 ### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Broadband Policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cabinet Briefs](https://neweralive.na/cabinet-briefs-15/)** — New Era, 4 November 2026
-
-Namibia's Cabinet announced on 3 November 2026 that it had approved a revised National Broadband Policy and delayed the e-ID card launch. The ICT ministry is to tackle gaps in access, usage, affordability and skills. The e-ID launch, set for September 2026, now awaits regulations under a 2024 Act.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -74,20 +58,6 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Communications regulator's regulatory sandbox framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CRAN develops regulatory framework for AI, satellite internet and blockchain](https://thebrief.com.na/2026/11/cran-develops-regulatory-framework-for-ai-satellite-internet-and-blockchain/)** — The Brief (Namibia), 12 November 2026
-
-Namibia's Communications Regulatory Authority is developing a regulatory sandbox, The Brief reported on 12 November 2026. It would let operators, start-ups, universities and government projects test AI, satellite broadband, direct-to-cell, drones, blockchain and digital-identity services under set conditions. A steering committee would recommend changes to regulation; the framework is still at stakeholder consultation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Data Protection Bill</p>
 
 <div class="bulletin-item" markdown="1">
@@ -101,20 +71,6 @@ Namibia's ICT Minister, Emma Theofelus, said in a report of 2 December 2026 that
 </div>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Chair of the Regional Centre for Mapping of Resources for Development Governing Council</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibia calls for greater use of geospatial technology](https://neweralive.na/namibia-calls-for-greater-use-of-geospatial-technology/)** — New Era, 18 November 2026
-
-Namibia's agriculture minister Inge Zaamwani called for wider use of geospatial technology and AI. She spoke at the 14th Conference of Ministers of the Regional Centre for Mapping of Resources for Development in Swakopmund.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -199,34 +155,6 @@ Namibia's Appropriation Amendment Act, 2026, signed by President Netumbo Nandi-N
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Karasberg West towers at Noordoewer and Hakkiesdoorn</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibia plans two telecommunications towers in //Kharas region to improve rural connectivity](https://techreviewafrica.com/news/8366/namibia-plans-two-telecommunications-towers-in-kharas-region-to-improve-rural-connectivity)** — Tech Review Africa, 17 November 2026
-
-Namibia's ICT ministry plans two telecommunications towers, at Noordoewer and Hakkiesdoorn, in the 2026/27 financial year. This was announced at a //Kharas stakeholder engagement, reported on 17 November 2026. Participants also called for an assessment of the Rural ICT Centres in Tses and Aroab.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PowerCom open-access fibre-to-the-home network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PowerCom seeks N$375m to roll out fibre network to 75,000 homes](https://thebrief.com.na/2026/11/powercom-seeks-n375m-to-roll-out-fibre-network-to-75000-homes/)** — The Brief, 17 November 2026
-
-PowerCom's chief executive told a GIPF investment symposium in Windhoek on 12 November 2026 that the company seeks N$375 million over three years. The open-access fibre network would pass 75,000 homes. It targets about 28,300 connections by year three, starting with a N$3.08 million pilot of 654 homes.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -454,48 +382,6 @@ Summarised under [Connectivity](#connectivity).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Detected vulnerabilities and cyber events</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibian cybersecurity risks remain elevated – NAM-CSIRT](https://neweralive.na/namibian-cybersecurity-risks-remain-elevated-nam-csirt/)** — New Era, 6 November 2026
-
-Namibia's NAM-CSIRT, housed at the regulator CRAN, recorded 506,143 vulnerabilities and 163,053 cyber events in July to September 2026, according to its newsletter reported on 6 November 2026. Vulnerabilities fell about 1.5% from 513,921 in the second quarter. Events rose 0.93% from 161,547. Exposed Open CWMP services were the most detected, at 320,664.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fraud and cybersecurity summit</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersecurity summit to focus on rising digital fraud](https://neweralive.na/cybersecurity-summit-to-focus-on-rising-digital-fraud/)** — New Era, 24 November 2026
-
-Namibia's bankers' association and central bank opened a fraud and cybersecurity summit in Windhoek on 24 November 2026. The central bank put payment fraud losses at N$32.45 million in the first half of 2026. Banks recorded 32,399 fraud incidents in the first quarter of 2026, up from 3,766 the quarter before.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Banking fraud losses</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bank of Namibia: N$50.3 million lost to fraud](https://www.namibian.com.na/bank-of-namibia-n50-3-million-lost-to-fraud/)** — The Namibian, 25 November 2026
-
-The Bank of Namibia says N$50.3 million was reported lost to fraud from January to October 2026, down from over N$65 million a year earlier. A TransUnion survey found 65% of Namibians had been targeted.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National cyber drill</p>
 
 <div class="bulletin-item" markdown="1">
@@ -579,8 +465,6 @@ A data breach on 24 December at South African booking platform NightsBridge coul
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
@@ -589,48 +473,6 @@ A data breach on 24 December at South African booking platform NightsBridge coul
 </nav>
 
 ### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs cooperation and mutual assistance agreement with Russia</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibia, Russia to share customs data to improve trade](https://neweralive.na/namibia-russia-to-share-customs-data-to-improve-trade/)** — New Era, 9 November 2026
-
-The Namibia Revenue Agency signed a customs data agreement with Russia in Moscow, as reported on 9 November 2026. The two sides are to exchange customs information and trade statistics, treated as confidential. Implementation awaits the completion of both countries' procedures.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">BIPA-NAMFISA regulatory cooperation and information-sharing memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[BIPA, NAMFISA sign MoU](https://observer24.com.na/bipa-namfisa-sign-mou/)** — Windhoek Observer, 18 November 2026
-
-Namibia's business registrar BIPA and the financial regulator NAMFISA signed an MoU on cooperation and information sharing, reported on 18 November 2026. It covers exchange of data, including beneficial ownership information, overseen by a Joint Working Committee. The two will explore real-time data exchange between their systems.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Single Window for trade</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Port of Walvis Bay operating below container terminal capacity](https://observer24.com.na/port-of-walvis-bay-operating-below-container-terminal-capacity/)** — Windhoek Observer, 30 November 2026
-
-Namibia's works and transport minister told parliament that Walvis Bay's container terminal has spare capacity. Missed calls were not due to congestion, the minister said. The first National Single Window tender drew no bids on 14 September 2026 and has been relaunched.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -674,101 +516,7 @@ Namibia's revenue agency is introducing electronic air cargo manifests in its cu
 
 </div>
 
-### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National electronic identity card</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Cabinet Briefs](https://neweralive.na/cabinet-briefs-15/)** — New Era, 4 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Payment system fraud losses</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibia Financial Stability Report, October 2026](https://www.bon.com.na/getattachment/aa471267-d19f-4c4c-903a-5e099e890307/.aspx)** — Bank of Namibia and Namibia Financial Institutions Supervisory Authority, 2 November 2026
-
-Payment fraud reached N$32.45 million in the first half of 2026, up 18.9% on a year earlier. EFT fraud rose 47.3% to N$21.87 million. Card and e-money losses fell.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibians lose N$32.45 million to payment fraud](https://www.namibian.com.na/namibians-lose-n32-45-million-to-payment-fraud/)** — The Namibian, 15 November 2026
-
-Payment fraud cost Namibians N$32.45 million in the first half of 2026, up 18.9% from N$27.29 million a year earlier, according to the Bank of Namibia's Financial Stability Report. Electronic fund transfer fraud accounted for N$21.87 million, or 67.4%, and was up 47.3% year on year. The report links it to phishing and vishing.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cash assistance to refugees through mobile money</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibia preferred haven for refugees, asylum seekers… as Osire Refugee Camp population influx hits nearly 7 000](https://neweralive.na/namibia-preferred-haven-for-refugees-asylum-seekers-as-osire-refugee-camp-population-influx-hits-nearly-7-000/)** — New Era, 13 November 2026
-
-A government verification from April to May 2026 counted 6,873 refugees and asylum seekers at Namibia's Osire camp. Internet connections reach about 40% of residents there, and grid electricity about 60% of homes. Officials want farming at the camp to expand as food aid has tightened.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Value settled by Namibian banks through SADC-RTGS</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibian banks handle 25% of SADC payments](https://www.namibian.com.na/namibian-banks-handle-25-of-sadc-payments/)** — The Namibian, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
-
-Namibian banks settled R708 billion through the SADC regional payment system in 2025, 25% of its R2.8 trillion total. The figures come from the Bank of Namibia's 2025 annual report. All Namibian participants moved to ISO 20022 messaging in November 2025. In December 2025 Namibia ranked second by value at R76.33 billion, behind South Africa.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Anti-Scam Command Centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[You’ve Been Scammed. Can Namibia Stop the Money in Time?](https://sekotech.com.na/2026/11/25/youve-been-scammed-can-namibia-stop-the-money-in-time/)** — SekoTech, 25 November 2026
-
-Namibian banks began piloting an Anti-Scam Command Centre on 9 November 2026. It traces and stops scam payments. In the first half of 2026, recoveries were N$34 per N$100 lost to EFT fraud. On card fraud they were N$80 per N$100.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government-to-person payments on the instant payment platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[“Cybersecurity Is No Longer Merely An Information Technology Concern,” Says Shafudah | Business Pulse 360°](https://businesspulse360.com/article/cybersecurity-is-no-longer-merely-an-information-technology-concern-shafuda-says)** — Business Pulse 360, 25 November 2026
-
-Namibia's Ministry of Finance told the Namibia Fraud & Cybersecurity Summit on 24 November 2026 that government-to-person payments through the Instant Payment System rose from about 1 million in July 2026 to 26 million in October. It gave 10 million for August and 25 million for September, without stating the unit. It put financial inclusion at about 86% in 2025.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -779,6 +527,28 @@ Namibia's Ministry of Finance told the Namibia Fraud & Cybersecurity Summit on 2
 **[MTC Integrated Annual Report 2026](https://www.mtc.com.na/uploads/downloads/annual_reports/MTCIntegratedAnnualReport2026.pdf)** — Mobile Telecommunications Limited (MTC), 3 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Directive on cross-border low-value EFTs within the Common Monetary Area (PSDIR-10)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amendment of the definitions in the Directive in respect of the execution of low-value cross-border electronic funds transfers within the Common Monetary Area](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation-oversight-and-supervision/designation-notices/notice-amendmenttodirective1of2025.pdf)** — South African Reserve Bank, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+SARB notice: CMA low-value item limit revised from R5m to R100,000, effective on gazetting 4 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[National Payment System Act: Amendment of the definitions in Directive No. 1 of 2025 (Government Gazette 55841, General Notice 8251)](https://www.gov.za/sites/default/files/gcis_document/202612/55841gon8251.pdf)** — Government Gazette (South Africa), 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Gazette 55841 cuts the CMA low-value cross-border EFT limit from R5 million to R100,000.
 
 </div>
 
@@ -829,20 +599,6 @@ Namibia's health ministry assessed the DIGIT-HCM campaign workflow, with GIS tra
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NDP6 online monitoring and evaluation dashboard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Online Monitoring Dashboard Ready, NPC Tells Prime Minister](https://www.caprivivision.com/online-monitoring-dashboard-ready-npc-tells-prime-minister/)** — Caprivi Vision, 14 November 2026
-
-Namibia's National Planning Commission told Prime Minister Elijah Ngurare on 13 November 2026 that its online dashboard for NDP6 projects is complete but not yet live. Built with the University of Namibia, it will let the public track projects and compare capital spending with budgets. Slow progress reports from ministries and agencies are holding it back.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -939,28 +695,10 @@ Swakopmund launched a municipal camera network with number plate reading at the 
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
-<a href="#ai">AI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
-
-### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Ayre Index of AI readiness</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibia Could Gain US$219 Million from AI, but Youth Face Readiness Challenges - Namibia Daily News](https://namibiadailynews.info/namibia-could-gain-us219-million-from-ai-but-youth-face-readiness-challenges/)** — Namibia Daily News, 10 November 2026
-
-The Ayre Think Tank's 2026 Commonwealth Youth AI Readiness Index ranks Namibia 36th of 56 countries, with 42.7 out of 100, Namibia Daily News reported on 10 November 2026. The index estimates AI could add US$219m to GDP over ten years in a moderate scenario. It records youth unemployment of 47% and electricity access of 59.3%.
-
-</div>
-
-</div>
 
 ### ICT Industry
 
@@ -1002,101 +740,15 @@ Namibia's communications regulator, CRAN, awarded its 2026 Tech Challenge to an 
 
 </div>
 
-## Inclusion
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
-<a href="#access-to-services">Access to services</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-divides">Digital divides</a>
-</nav>
-
-### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Refugees and asylum seekers, verified count</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Namibia preferred haven for refugees, asylum seekers… as Osire Refugee Camp population influx hits nearly 7 000](https://neweralive.na/namibia-preferred-haven-for-refugees-asylum-seekers-as-osire-refugee-camp-population-influx-hits-nearly-7-000/)** — New Era, 13 November 2026
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Rural ICT Centres at Tses and Aroab</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Namibia plans two telecommunications towers in //Kharas region to improve rural connectivity](https://techreviewafrica.com/news/8366/namibia-plans-two-telecommunications-towers-in-kharas-region-to-improve-rural-connectivity)** — Tech Review Africa, 17 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-### Digital divides
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MSME technology adoption survey</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MSMEs are Connected, but the Digital Divide Remains](https://www.thevillager.com.na/national/2026/msmes-are-connected-but-the-digital-divide-remains/)** — The Villager (Namibia), 22 November 2026
-
-A national survey by Konrad-Adenauer-Stiftung and Survey Warehouse interviewed 688 Namibian micro, small and medium businesses. It found that 86% use smartphones, 21% use accounting software and 18% use cloud storage. The cost of equipment and software was the leading barrier for 56% of respondents, and about 24% said they use some form of AI.
-
-</div>
-
-</div>
-
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#national-statistics">National statistics</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
 
-### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Global SDG indicators reported</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ngurare demands data accountability as country launches SDG portal](https://neweralive.na/ngurare-demands-data-accountability-as-country-launches-sdg-portal/)** — New Era, 19 November 2026
-
-The Namibia Statistics Agency launched its SDG Indicator Framework Report and an online SDG portal on 18 November 2026, opened by Prime Minister Elijah Ngurare. He asked government bodies to publish their data on the portal. The agency said 176 of 248 global indicators were reported in 2025, a reporting rate up from 66% to 71%.
-
-</div>
-
-</div>
-
 ### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics agency SDG portal</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Ngurare demands data accountability as country launches SDG portal](https://neweralive.na/ngurare-demands-data-accountability-as-country-launches-sdg-portal/)** — New Era, 19 November 2026
-
-Summarised under [National statistics](#national-statistics).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1113,20 +765,6 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 </div>
 
 ### Geospatial data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AgriWatch regional monitoring dashboard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SASSCAL Hosts AgriWatch Prototype Verification Workshop in Windhoek](https://www.linkedin.com/posts/southern-african-science-service-centre-for-climate-change-and-adaptive-land-management-sasscal_sasscal-agriwatch-climateservices-activity-7531335654312595456-Ak-G)** — SASSCAL, 25 November 2026
-
-SASSCAL held a workshop in Windhoek on 25 November 2026 for about 60 participants to test its AgriWatch prototype. The online service uses satellite data on rainfall, vegetation and temperature to monitor crops and rangeland, down to individual farms.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

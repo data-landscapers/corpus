@@ -1,12 +1,12 @@
 ---
 title: Namibia: status report
-compiled: 2026-12-31
+compiled: 2027-01-01
 place: NAM
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 6
-sources_cited: 275
+sources_cited: 276
 sections_written: 39
 not_established: 2
 acquire_lines: 45
@@ -49,9 +49,9 @@ Namibia has [no comprehensive data protection legislation and no data protection
 ### Regional collaboration
 <!-- gov.regional -->
 
-[Since 2023 the national ID has been accepted as a travel document for crossing into Botswana under a bilateral agreement](https://www.veridos.com/en/about/press-media/simplified-border-controls-namibia-and-botswana-lead-the-way/). [Citizens move between the two countries without a passport](https://www.veridos.com/en/about/press-media/simplified-border-controls-namibia-and-botswana-lead-the-way/). [Namibia recorded 26,684 crossings on identity cards in its 2024/25 reporting period](https://sekotech.com.na/2026/12/04/four-sadc-countries-rank-among-africas-top-six-for-digital-government/). [The figure is the home affairs ministry's, as reported in December 2026](https://sekotech.com.na/2026/12/04/four-sadc-countries-rank-among-africas-top-six-for-digital-government/).
+[Since 2023 the national ID has been accepted as a travel document for crossing into Botswana under a bilateral agreement](https://www.veridos.com/en/about/press-media/simplified-border-controls-namibia-and-botswana-lead-the-way/). [Namibia recorded 26,684 crossings on identity cards in its 2024/25 reporting period](https://sekotech.com.na/2026/12/04/four-sadc-countries-rank-among-africas-top-six-for-digital-government/). [The figure is the home affairs ministry's, as reported in December 2026](https://sekotech.com.na/2026/12/04/four-sadc-countries-rank-among-africas-top-six-for-digital-government/).
 
-[In March 2026 Namclear, the national clearing house, signed an agreement with PayInc to connect Namibia to TCIB, the SADC regional instant cross-border payment scheme](https://technews.com.na/2026/03/31/namibia-plugged-into-sadc-digital-payments-system-through-namclear-payinc-deal/). [A central bank directive of 31 March 2025 told payment providers to start moving low-value transfers within the Common Monetary Area to the scheme](https://www.bon.com.na/CMSTemplates/Bon/Files/bon.com.na/1b/1b0b2668-5468-400b-8285-c2e3fc386a03.pdf). [The directive makes the scheme mandatory for low-value transfers within the Common Monetary Area from 1 April 2027](https://www.bon.com.na/CMSTemplates/Bon/Files/bon.com.na/1b/1b0b2668-5468-400b-8285-c2e3fc386a03.pdf). [Customs data has passed to South Africa's revenue service since customs-to-customs connectivity went live in February 2021](https://www.thesouthafrican.com/lifestyle/customs-connectivity-namibia-south-africa/). [In November 2026 the revenue agency signed an agreement with Russia to exchange customs data on the value, classification and origin of goods](https://neweralive.na/namibia-russia-to-share-customs-data-to-improve-trade/). [Its implementation depends on both countries completing the necessary procedures](https://neweralive.na/namibia-russia-to-share-customs-data-to-improve-trade/).
+[In March 2026 Namclear, the national clearing house, signed an agreement with PayInc to connect Namibia to TCIB, the SADC regional instant cross-border payment scheme](https://technews.com.na/2026/03/31/namibia-plugged-into-sadc-digital-payments-system-through-namclear-payinc-deal/). [A central bank directive of 31 March 2025 told payment providers to start moving low-value transfers within the Common Monetary Area to the scheme, mandatory for them from 1 April 2027](https://www.bon.com.na/CMSTemplates/Bon/Files/bon.com.na/1b/1b0b2668-5468-400b-8285-c2e3fc386a03.pdf). [On 4 December 2026 the South African Reserve Bank said the area's central bank governors had agreed to cut the limit for these transfers from R5 million to R100,000](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation-oversight-and-supervision/designation-notices/notice-amendmenttodirective1of2025.pdf). [Customs data has passed to South Africa's revenue service since customs-to-customs connectivity went live in February 2021](https://www.thesouthafrican.com/lifestyle/customs-connectivity-namibia-south-africa/). [In November 2026 the revenue agency signed an agreement with Russia to exchange customs data on the value, classification and origin of goods](https://neweralive.na/namibia-russia-to-share-customs-data-to-improve-trade/). [Its implementation depends on both countries completing the necessary procedures](https://neweralive.na/namibia-russia-to-share-customs-data-to-improve-trade/).
 
 [Regional integration is one of Namibia's ten most improved governance measures in the 2026 IIAG](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-na_EN.pdf). [It rose 13.8 points over 2016-2025 to 65.0 out of 100, 7th of 54](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-na_EN.pdf). [Namibia ranks 6th of 54 African states for overall governance, on 64.8](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-na_EN.pdf) (2025). [That score fell 1.1 points over 2016-2025](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-na_EN.pdf).
 
