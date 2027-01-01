@@ -173,16 +173,19 @@ Click a row to see the full record and its sources. The Charts button opens a ma
 
 ## Sector systems
 
-Public services run on information systems: software that counts cases and pupils, keeps records, orders medicines, registers exam candidates, manages staff and pays claims and grants. This table lists them by name, one row per system in each country. It says what each does, whether it is in use, and who is behind it. It covers health and education. Other sectors will follow, each once all 54 countries are done.
+Public services run on information systems: software that counts cases and pupils, keeps records, orders medicines, registers exam candidates, issues identity cards, manages staff and pays claims and grants. This table lists them by name, one row per system in each country. It says what each does, whether it is in use, and who is behind it. It covers health, education, and identity and civil registration. Other sectors will follow, each once all 54 countries are done.
 
-It covers national systems, and others that a public programme relies on across several sites. The software of a single hospital, school or university is left out. So are birth and death registration, vaccination registries, blood banks, telemedicine, learning platforms and online teaching.
+It covers national systems, and others that a public programme relies on across several sites. The software of a single hospital, school or university is left out. So are vaccination registries, blood banks, telemedicine, learning platforms and online teaching, tax numbers, criminal records, business licences and land registers.
 
-**What a system does.** `function` says it in terms both sectors share, such as workforce or supplies, so they can be compared. `system_type` says it in the sector's own terms. Some types are easily confused:
+**What a system does.** `function` says it in terms all sectors share, such as workforce or supplies, so they can be compared. `system_type` says it in the sector's own terms. Some types are easily confused:
 
 - **Routine health statistics** are the totals each facility reports. **Patient records** follow one person.
 - **Disease programme case management** also follows named patients, but for one programme, such as HIV or tuberculosis.
 - **Hospital administration** runs a hospital's beds, bills and stock. A system that also holds patient records is listed under both only if other facilities can open them.
 - **Learner and school records** are a register of pupils or an attendance tool standing alone. Inside an EMIS these get no row of their own.
+- **National ID** is a system that enrols people and issues a number or card. It is also a **population register** only if sources show that it includes children and is updated from births and deaths as routine.
+- **Authentication and digital ID** is a way for other bodies to check who someone is: an online check, a shared login, a mobile ID or a wallet. A chip card called a "digital ID" is listed as national ID.
+- **Biometric matching** is listed only where a separate system serves several registers. Most ID, passport and voter systems match fingerprints themselves, and `data_held` says so.
 
 **Many systems called an EMIS are only a yearly school census.** We list a system as an education management information system only if sources show two things, whatever its name:
 
@@ -195,7 +198,7 @@ A system that fails is listed by what it does, usually as an **annual education 
 
 **Who is behind it.** The owner has the stated right to the system, and the manager runs it day to day. The supplier provides the software, the implementer installs it and trains staff, and the funder pays. We fill each only where a source says so. A ministry that uses a system is not assumed to own it. The product is the software underneath: many systems with local names are built on the same one, such as DHIS2.
 
-**A blank means we found no source, not "no".** A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a service is. State funding is probably undercounted, because donors tend to publish what they pay for. Who can reach a patient's record has been collected for health only.
+**A blank means we found no source, not "no".** A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a service is. State funding is probably undercounted, because donors tend to publish what they pay for. Who can reach a patient's record has been collected for health only, and the number of people registered for identity only.
 
 Confidence says how well the row is supported. High needs two independent sources, one of them from 2024 or later. Low means one source, or only the supplier's word.
 

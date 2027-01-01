@@ -353,9 +353,10 @@ FUNDERS = [
     ("Gates Foundation", r"Gates Foundation"),
     ("Gavi", r"^Gavi"),
     ("European Union", r"European Union|^ECHO$"),
-    ("UN agencies", r"UNICEF|UNFPA|UNDP|^WHO$|World Health Organization|United Nations|^UN "),
+    ("UN agencies", r"UNHCR|UN Refugee|Organi[sz]ation for Migration|^IOM$|UNICEF|UNFPA|UNDP|^WHO$|World Health Organization|United Nations|^UN "),
     ("Other governments", r"Enabel|KOICA|Korea|Japan|JICA|GIZ|BMZ|Sida|Belgium|Netherlands|Canada|^UK |Swiss|AECID|"
-                          r"fran[cç]aise de d|Expertise France|TaiwanICDF|Exim Bank of India"),
+                          r"Germany|German |Ireland|Norway|Denmark|Government of France|French Development|Portugal|Camões|Italian|Hungarian|"
+                          r"United Kingdom|Brussels|Switzerland|Government of Pakistan|Emirates|fran[cç]aise de d|Expertise France|TaiwanICDF|Exim Bank of India"),
     ("Global Partnership for Education", r"Global Partnership for Education|^GPE"),
     ("The country’s own state", r"^Government of |Ministry|Department of Health|National Health Insurance|Social Health "
                                 r"Authority|^CNAS$|^PADS$|National Trust Fund"),
@@ -384,7 +385,7 @@ def dhis2(src, seen, fair, LEVEL):
     bars(s, 0.6, 2.5, 12.1, min(0.5, 4.0 / len(every)), [(t, [len(jobs[t]), len(pil[t] - jobs[t])]) for t in every], [RED, SHADES[1]], 3.6, 14)
 
 
-SECTORS = [("health", "Health", RED), ("education", "Education", BLUE)]
+SECTORS = [("health", "Health", RED), ("education", "Education", BLUE), ("identity", "Identity", AMBER)]
 
 
 def sectors():
@@ -400,31 +401,30 @@ def sectors():
     def n(f, k): return len(held[f, k])
     order = sorted(kinds, key=lambda f: (-sum(n(f, k) for k, _, _ in SECTORS), f))
     both = [f for f in order if len(kinds[f]) == len(SECTORS)]
-    (h, _, _), (e, _, _) = SECTORS[:2]
-    gap = max(both, key=lambda f: abs(n(f, h) - n(f, e)))
+    def ends(f): return max(SECTORS, key=lambda x: n(f, x[0])), min(SECTORS, key=lambda x: n(f, x[0]))
+    gap = max(both, key=lambda f: n(f, ends(f)[0][0]) - n(f, ends(f)[1][0]))
+    (h, hl, _), (e, el, _) = ends(gap)
     frame(s, "What each sector has running",
-          f"The widest difference is in {low(gap)}: in use or rolling out in {n(gap, h)} countries for health and {n(gap, e)} for education.",
+          f"The widest difference is in {low(gap)}: in use or rolling out in {n(gap, h)} countries for {low(hl)} and {n(gap, e)} for {low(el)}.",
           f"Public systems recorded to {TODAY.day} {TODAY:%B %Y}. A gap means no source was found, not that there is no system. "
-          "Administration is running hospitals, or an education management information system. Registers are official lists of sites or qualifications. "
-          "Service delivery is work of the sector’s own, such as laboratory tests or examinations.", src)
+          "No bar: not a type we record for that sector. Administration is running hospitals, or an EMIS. Registers are official lists: of sites, of qualifications, of births and deaths. "
+          "Service delivery is work of the sector’s own, such as laboratory tests, examinations or passports.", src)
     legend(s, 0.6, 1.85, [(lbl, c) for _, lbl, c in SECTORS])
     head(s, 11.7, 1.9, "Countries", 1.1)
     y, x, rh = 2.3, 3.6, 4.2 / len(order)
     bh = rh * 0.8 / len(SECTORS)
     for i, f in enumerate(order):
         text(s, 0.6, y + i * rh, x - 0.72, rh, f, 14, align=RIGHT, anchor=MID)
-        for j, (k, lbl, c) in enumerate(SECTORS):
-            yy = y + i * rh + rh * 0.1 + j * bh
-            if k not in kinds[f]:
-                text(s, x, yy, 3.5, bh, f"{lbl}: not a type we record", 10, color=FAINT, anchor=MID)
-                continue
+        mine = [z for z in SECTORS if z[0] in kinds[f]]   # a sector with no such type gets no bar
+        for j, (k, lbl, c) in enumerate(mine):
+            yy = y + i * rh + (rh - bh * len(mine)) / 2 + j * bh
             w = 8.3 * n(f, k) / 54
             if w: box(s, x, yy, w, bh, c, line=PAPER)
-            text(s, x + w + 0.08, yy, 0.6, bh, str(n(f, k)), 11, color=INK2, bold=True, anchor=MID)
+            text(s, x + w + 0.08, yy, 0.6, bh, str(n(f, k)), 9, color=INK2, bold=True, anchor=MID)
     for key, _, _ in SECTORS:
         rows = [r for r in every if r["sector"] == key]
         N, by_country = len(rows), collections.Counter(r["country"] for r in rows)
-        {"health": health, "education": education}[key](src)
+        {"health": health, "education": education, "identity": identity}[key](src)
 
 
 def health(src):
@@ -482,6 +482,52 @@ def education(src):
     head(s, 11.7, 2.03, "Systems", 1.1)
     bars(s, 0.6, 2.5, 12.1, 0.9, [(k, [holds[k]]) for k in order], [RED], 3.0, 16)
     systems(src, seen, 2, "education")
+
+
+def identity(src):
+    seen = f"Public identity systems recorded to {TODAY.day} {TODAY:%B %Y}."
+    RUN = ("In use", "Rolling out")
+    def runs(k, *types): return any(r["country"] == k and r["status"] in RUN and set(types) & set(vals(r, "system_type")) for r in rows)
+    def place(k):
+        if not runs(k, "National ID", "Population register"): return 2
+        return 0 if runs(k, "Authentication and digital ID") else 1
+    GROUPS = [("A national ID, and a running checking service", "0F3D66"), ("A national ID, but no checking service found", SKY),
+              ("No national ID system found running", "A8A79E")]
+    at = {k: place(k) for k in by_country}
+    n = collections.Counter(at.values())
+    s = slide()
+    frame(s, "Where others can check a person’s identity",
+          f"{n[0] + n[1]} of {len(by_country)} countries have a national ID system in use or rolling out. In {n[0]}, banks, agencies or websites can check identity through a running service.",
+          f"{seen} A checking service is an online or offline identity check, a shared login, a mobile ID or an ID wallet. "
+          "A gap means no source was found, not that there is no system.", src)
+    africa(s, lambda k: GROUPS[at[k]][1] if k in at else None, 0.6, 1.85, 4.6)
+    y = 1.95
+    for i, (lbl, c) in enumerate(GROUPS):
+        names = ", ".join(sorted(NAME[k] for k in at if at[k] == i))
+        if not names: continue
+        swatch(s, 6.0, y + 0.05, c, 0.22)
+        text(s, 6.4, y, 5.6, 0.32, lbl, 15, bold=True)
+        text(s, 11.9, y, 0.8, 0.32, str(n[i]), 15, bold=True, align=RIGHT)
+        lines = -(-len(names) // 82)
+        text(s, 6.4, y + 0.32, 5.9, 0.2 * lines + 0.1, names, 12, color=INK2)
+        y += 0.62 + 0.2 * lines
+
+    # the companies behind them
+    s = slide()
+    live = [r for r in rows if r["status"] in RUN]
+    where, jobs = collections.defaultdict(set), collections.Counter()
+    for r in live:
+        # Thales bought Gemalto in 2019; IOM is no company
+        for v in {"Thales (with Gemalto)" if v in ("Thales", "Gemalto") else v for v in vals(r, "supplier")} - {"International Organization for Migration"}: where[v].add(r["country"]); jobs[v] += 1
+    top = sorted((v for v in where if len(where[v]) >= 2), key=lambda v: (-len(where[v]), -jobs[v], v.lower()))[:14]
+    known = sum(bool(r["supplier"]) for r in live)
+    frame(s, "The companies behind identity systems",
+          f"{top[0]} supplies systems in use or rolling out in {len(where[top[0]])} countries, more than any other company we found.",
+          f"{seen} Companies found in two or more countries. A source names the supplier for {known} of {len(live)} systems in use or rolling out. "
+          "A company counts where a source says it built or supplied the system, or a part of it.", src)
+    head(s, 11.7, 1.93, "Countries", 1.1)
+    bars(s, 0.6, 2.4, 12.1, min(0.5, 4.1 / len(top)), [(v, [len(where[v])]) for v in top], [RED], 4.2, 14)
+    systems(src, seen, 2, "identity")
 
 
 def systems(src, seen, fewest, sector):
@@ -568,7 +614,7 @@ def systems(src, seen, fewest, sector):
     order = sorted(sysn, key=lambda g: (g == "Other", -sysn[g], g))
     own = "The country’s own state"
     frame(s, f"Who has paid for {sector} systems",
-          f"{order[0]} money is behind {sysn[order[0]]} of the {len(paid)} systems whose funder is known. "
+          f"{order[0]}{'’' if order[0].endswith('s') else ''} money is behind {sysn[order[0]]} of the {len(paid)} systems whose funder is known. "
           f"The country’s own state is named for {sysn[own]}.",
           f"{seen} Systems in use or rolling out. No funder was found for {len(live) - len(paid)} of {len(live)}. Donors tend to publish what they pay for, "
           "so state money is probably undercounted. A system with several funders counts for each; some of the funding has ended.", src)

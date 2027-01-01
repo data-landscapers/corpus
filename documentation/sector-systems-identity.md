@@ -3,7 +3,7 @@ type: design-note
 reader: cc
 title: sector-systems-identity.md — the system types for identity and civil registration
 last_reviewed: 2027-01-01
-status: agreed by Bill 1 January 2027 for all 54 countries; collected apart, joins the one table when complete
+status: 726 rows in all 54 countries, in the one published table since 1 January 2027
 ---
 
 # Sector systems: identity and civil registration types
@@ -90,3 +90,9 @@ Distinct countries and names in the `systems.csv` files of 13 maturity studies, 
 Biometric matching is left out: nearly all the names matched were ID cards. No study has asked about the last four, so they need web searching in every country. The evidence store holds 6,587 records filed under `dpi.id`; by title or summary about 186 mention passports, 161 borders, 38 visas and permits, 38 driving licences and 62 vehicle registration.
 
 **The nightly reader needs a different feed.** ID records are filed under `dpi.id`, not `dpi.mis`: of 985 that mention national ID, 12 carry `dpi.mis`. `system-pieces.py --sector identity` takes every `dpi.id` record, and any other whose title or summary is about the sector: 8,170 on 1 January 2027, US$1.61 of Haiku.
+
+## What was found
+
+Collected and read a second time on 1 January 2027: 726 systems, 558 in use or rolling out. In use or rolling out: passports in all 54 countries, national ID in 52 (not Burundi or DR Congo), civil registration in 47, a service by which others can check identity in 34, a population register in 18. Biometric matching has two rows, both South African: elsewhere matching sits inside another system. Supplier is named for 208 of the 558, funder for 96.
+
+Second readers most often removed a manager or owner inferred from a launch or a law, a contract year given as a start year, and a publication date given as latest evidence. A next sector’s brief should name all three. Agents must work in their own folders: several overwrote each other’s scripts in a shared one.

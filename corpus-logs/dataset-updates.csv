@@ -1,4 +1,5 @@
 dataset,date,record,action,details,sources,summary
+sector-systems,2027-01-01,ALL,import,"identity: 726 rows, 54 countries, collected and second-read under documentation/sector-systems-identity.md",,Identity added: 726 identity and civil registration systems in 54 countries.
 sector-systems,2027-01-01,AGO-002,modify,Housekeeping 332: service_level Community,https://saudigitus.org/estabelecida-a-interoperabilidade-entre-a-plataforma-lins-e-dhis2-em-angola/,Service level added.
 sector-systems,2027-01-01,AGO-003,modify,Housekeeping 332: service_level Community,https://saudigitus.org/estabelecida-a-interoperabilidade-entre-a-plataforma-lins-e-dhis2-em-angola/,Service level added.
 sector-systems,2027-01-01,AGO-005,modify,Housekeeping 332: service_level Clinic|Hospital; update_frequency Monthly or more often; data_held Clinical records; record_level Named individuals,https://doi.org/10.1186/s12911-025-03270-7,"Service level, how often it is updated, data held and record level added."

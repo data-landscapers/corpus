@@ -510,7 +510,7 @@ def build_metadata() -> None:
         feedback=feedback("Datasets — metadata", canonical),
         h1="Metadata", title="Datasets — metadata",
         description="What each column in the Data Landscapers datasets means: data centres, "
-                    "institution hosting, cyber incidents, internet shutdowns, the AfCFTA digital trade protocol, health and education information systems, non-state finance, national budgets and the catalogue.",
+                    "institution hosting, cyber incidents, internet shutdowns, the AfCFTA digital trade protocol, health, education and identity information systems, non-state finance, national budgets and the catalogue.",
         canonical=canonical, base=SITE_BASE, main=MAIN_SITE, body_class="",
         chrome=chrome("datasets", depth=2), foot=foot(depth=2),
         styles=styles(2, "methodology.css"), ga=ga(),

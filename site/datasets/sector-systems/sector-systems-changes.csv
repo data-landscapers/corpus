@@ -1,4 +1,734 @@
 ﻿date,system_id,system_name,change,summary,sources
+2027-01-01,ALL,All records,Imported,Identity added: 726 identity and civil registration systems in 54 countries.,
+2027-01-01,AGO-002,SIS-C (national community health information system),Updated,Service level added.,https://saudigitus.org/estabelecida-a-interoperabilidade-entre-a-plataforma-lins-e-dhis2-em-angola/
+2027-01-01,AGO-003,SIS-C HIV (community HIV information system),Updated,Service level added.,https://saudigitus.org/estabelecida-a-interoperabilidade-entre-a-plataforma-lins-e-dhis2-em-angola/
+2027-01-01,AGO-005,Tuberculosis electronic medical record (Luanda),Updated,"Service level, how often it is updated, data held and record level added.",https://doi.org/10.1186/s12911-025-03270-7
+2027-01-01,AGO-007,SIGRH (health human resources information and management system),Updated,Data held and record level added.,https://angoemprego.com/minsa-digitaliza-informacoes-de-funcionarios-confira-seus-dados-online/
+2027-01-01,AGO-008,IOTA (Issue Order Transfer Application),Updated,Data held added.,https://angop.ao/noticias/saude/angola-reafirma-compromisso-com-a-inovacao-digital-no-sistema-de-saude/
+2027-01-01,AGO-011,Teramed hospital management and appointment booking system,Updated,Service level added.,https://bugo.news/hospital-geral-luanda-cajueiros-marcacao-consultas-internet/
+2027-01-01,AGO-012,National health system platform with clinical history repository,Updated,Data held and record level added.,https://c2a.portais.gov.ao/uploads/agenda_governoao27_9a217cc03a.pdf
+2027-01-01,AGO-004,DHIS2 malaria case-based tracker,Updated,Data held added.,https://mentor-initiative.org/the-importance-of-malaria-surveillance-to-maintain-low-transmission-in-angola/
+2027-01-01,AGO-009,ARMED digital licensing platform,Updated,Data held added.,https://360mozambique.com/development/angola-bets-on-digitalisation-to-strengthen-pharmaceutical-regulation/
+2027-01-01,BDI-001,SNIS,Updated,"Service level, how often it is updated, data held and record level added.",https://minisante.gov.bi/wp-content/uploads/plan_strategique/Guide%20d'analyse%20et%20de%20revue%20des%20donn%D0%92es.pdf|https://extranet.who.int/countryplanningcycles/sites/default/files/public_file_rep/BDI_Burundi_National-plan-development-digital-health_2020-2024.pdf
+2027-01-01,BDI-002,SIDAInfo,Updated,Data held and record level added.,https://www.openfn.org/spotlight/automating-national-hiv-health-information-exchange-in-burundi
+2027-01-01,BDI-003,IBIPIMO,Updated,Data held and record level added.,https://www.openfn.org/spotlight/automating-national-hiv-health-information-exchange-in-burundi
+2027-01-01,BDI-004,eLMIS Medexis,Updated,Data held added.,https://www.wearetech.africa/en/fils-uk/news/tech/burundi-advances-health-digitalization-with-broader-elmis-medexis-rollout
+2027-01-01,BDI-005,OpenClinic,Updated,"Service level, data held and record level added.",https://afro.who.int/sites/default/files/2026-03/Rapport%20Annuel%202025%20OMS%20Burundi.pdf|https://extranet.who.int/countryplanningcycles/sites/default/files/public_file_rep/BDI_Burundi_National-plan-development-digital-health_2020-2024.pdf
+2027-01-01,BDI-006,Quick Soft,Updated,"Service level, data held and record level added.",https://afro.who.int/sites/default/files/2026-03/Rapport%20Annuel%202025%20OMS%20Burundi.pdf
+2027-01-01,BDI-008,OpenRBF,Updated,Data held added.,https://documents1.worldbank.org/curated/en/099050923073520082/pdf/P17512808c1cbf01009a830d30eb4cb8732.pdf
+2027-01-01,BDI-009,Système d'Information de la MFP,Updated,Data held and record level added.,https://www.iwacu-burundi.org/mauvaise-piece-a-la-mfp/
+2027-01-01,BDI-015,Pharmacovigilance reporting by ODK,Updated,Service level and data held added.,https://afro.who.int/fr/countries/burundi/news/notification-des-evenements-indesirables-des-medicaments-et-des-vaccins-au-burundi-le-pays-avance
+2027-01-01,BDI-018,"Sage Ligne 100, CAMEBU",Updated,Data held added.,https://extranet.who.int/countryplanningcycles/sites/default/files/public_file_rep/BDI_Burundi_National-plan-development-digital-health_2020-2024.pdf
+2027-01-01,BDI-019,CHANEL,Updated,Data held added.,https://extranet.who.int/countryplanningcycles/sites/default/files/public_file_rep/BDI_Burundi_National-plan-development-digital-health_2020-2024.pdf
+2027-01-01,BDI-020,Kira Mama,Updated,"Service level, data held and record level added.",https://documents1.worldbank.org/curated/en/099050923073520082/pdf/P17512808c1cbf01009a830d30eb4cb8732.pdf
+2027-01-01,BDI-021,Gestion des intrants de l'iCCM,Updated,Service level and data held added.,https://documents1.worldbank.org/curated/en/099050923073520082/pdf/P17512808c1cbf01009a830d30eb4cb8732.pdf
+2027-01-01,BDI-022,Connecting with Sarah,Updated,Service level added.,https://documents1.worldbank.org/curated/en/099050923073520082/pdf/P17512808c1cbf01009a830d30eb4cb8732.pdf
+2027-01-01,BDI-023,"M-Health, World Vision",Updated,Service level added.,https://documents1.worldbank.org/curated/en/099050923073520082/pdf/P17512808c1cbf01009a830d30eb4cb8732.pdf
+2027-01-01,BDI-024,OPEN CARE NET,Updated,"Service level, data held and record level added.",https://memisa.be/fr/au-burundi-la-digitalisation-rapproche-les-patients-et-les-structures-de-sante/
+2027-01-01,BDI-025,E-Heza,Updated,"Service level, data held and record level added.",https://tipglobalhealth.org/expanding-maternal-health-equity-in-burundi/
+2027-01-01,BDI-011,Carte sanitaire dynamique,Updated,Data held added.,https://www.undp.org/fr/burundi/actualites/le-pnud-appuie-au-renforcement-de-la-gestion-des-donnees-de-sante-avec-la-nouvelle-carte-dynamique
+2027-01-01,BEN-001,Système National d'Information et de Gestion Sanitaires (SNIGS),Updated,"Service level, how often it is updated and data held added.",https://s3-eu-west-1.amazonaws.com/front-office-resources/production/uploads/publication/attachment/46e5f76a-5f8f-4780-9d32-d51df5c239c2/02be6fdb-3d72-4984-adba-f696163051fd.pdf
+2027-01-01,BEN-002,Plateforme de surveillance SIMR (DHIS2),Updated,Service level added.,https://www.afro.who.int/sites/default/files/2026-05/Rapport%20annuel%202025%20OMS%20B%C3%A9nin.pdf
+2027-01-01,BEN-003,eSIGL,Updated,Data held added.,http://ghscs.com/wp-content/uploads/2024/11/Poster-04-Driving-Local-Digital-Solutions-for-Health-Commodity-Management-Benin-eSIGL.pdf
+2027-01-01,BEN-004,SIIL (OpenLMIS),Updated,Service level and data held added.,https://media.path.org/documents/Benin_PMIDCHI_French.pdf
+2027-01-01,BEN-005,AlafiaComm,Updated,"Service level, data held and record level added.",https://commcare.dimagi.com/blog/benin-alafiacomm-community-health/|https://www.clintonhealthaccess.org/report/digitizing-health-campaigns/
+2027-01-01,BEN-006,Système d'Information Hospitalier (SIH),Updated,"Service level, data held and record level added.",https://www.agenceecofin.com/actualites-numerique/1711-143501-soigner-plus-vite-sauver-davantage-le-pari-numerique-dans-la-sante-au-benin
+2027-01-01,BEN-009,iHRIS,Updated,Data held added.,https://www.enabel.be/app/uploads/2026/09/CSC-BEN22005-10044_-SIGRHS_Final.pdf
+2027-01-01,BEN-010,Système d'Information et de Gestion des Ressources Humaines en Santé (SIGRHS),Updated,Data held and record level added.,https://www.enabel.be/app/uploads/2026/09/CSC-BEN22005-10044_-SIGRHS_Final.pdf
+2027-01-01,BEN-012,LabBook,Updated,Data held added.,https://devv4.fondation-merieux.org/sur-le-terrain/nos-projets/resaolab/
+2027-01-01,BEN-013,Géoregistre des formations sanitaires (IASO),Updated,Data held added.,https://www.openiaso.com/fr/moderniser-carte-sanitaire-benin-impact-georegistre/
+2027-01-01,BEN-008,Système d'information de l'assurance maladie ARCH,Updated,Data held added.,https://doi.org/10.3917/afco1.279.0039
+2027-01-01,BFA-001,Endos-BF,Updated,"Service level, how often it is updated and data held added.",https://www.wakatsera.com/wp-content/uploads/2024/11/lannuaire-statistique-2023-1.pdf
+2027-01-01,BFA-002,Registre électronique de consultation (REC),Updated,"Service level, how often it is updated, data held and record level added.",https://www.tdh.org/en/projects/ieda|https://academic.oup.com/oodh/article/doi/10.1093/oodh/oqae013/7676529
+2027-01-01,BFA-003,eSanteCom,Updated,Service level added.,https://doi.org/10.21203/rs.3.rs-11089757/v1
+2027-01-01,BFA-004,PGA (Plateforme de Gestion des ASBC),Updated,Data held and record level added.,https://pga-plateforme.com/pages/a-propos.html
+2027-01-01,BFA-005,LogRH,Updated,Data held added.,https://www.ictworks.org/wp-content/uploads/2021/09/HRH-Assessment_Final-Report-2021.pdf
+2027-01-01,BFA-006,NetSIGL 2.0,Updated,Data held added.,https://thinkwell.global/wp-content/uploads/2025/06/Strengthening-Routine-Use-of-NetSIGL-in-Primary-Health-Care-Facilities.pdf
+2027-01-01,BFA-007,NetSIGL-SMT,Updated,Data held added.,https://ghsupplychain.org/news/revolutionizing-logistics-information-management-burkina-faso-sigl-and-netsigl-smt
+2027-01-01,BFA-009,E-Gratuité,Updated,Data held added.,https://resade.org/wp-content/uploads/2026/01/Cahier_Synthese-utilisation-outils-EDM.pdf
+2027-01-01,BFA-010,Facture Individuelle de Soins (FIS),Updated,Data held added.,https://academic.oup.com/oodh/article/doi/10.1093/oodh/oqae013/7676529
+2027-01-01,BFA-011,E-flux financier,Updated,Service level added.,https://academic.oup.com/oodh/article/doi/10.1093/oodh/oqae013/7676529
+2027-01-01,BFA-012,OpenClinic GA (hospitals),Updated,"Service level, data held and record level added.",https://doi.org/10.3233/shti260468|https://netafrique.net/digitalisation-de-la-gestion-des-hopitaux-au-burkina-des-administrateurs-en-formation-dans-la-region-du-nazinon/
+2027-01-01,BFA-013,Tracker TB/VIH,Updated,Record level added.,https://implementome.org/en/projectdetails/4783b0fc86be4d17ae2195b12c67fe09
+2027-01-01,BFA-014,ESOPE,Updated,"Service level, how often it is updated, data held and record level added.",https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0125588
+2027-01-01,BFA-017,STELAB,Updated,Data held added.,https://implementome.org/en/projectdetails/6587b9559b404319965807d3dc906355
+2027-01-01,BFA-018,LabBook,Updated,Service level and data held added.,https://www.merieuxfoundationusa.org/sixteen-biomedical-analysis-laboratories-in-burkina-faso-acquire-labbook-software/
+2027-01-01,BFA-020,Med Safety,Updated,Data held added.,https://link.springer.com/article/10.1007/s40267-024-01078-5
+2027-01-01,BFA-019,ANRP regulatory information system (iRIMS),Updated,Data held added.,https://irims.africa/en/implementations/burkina-faso-anrp
+2027-01-01,BFA-021,Liste maîtresse des formations sanitaires (MFL),Updated,Data held added.,https://implementome.org/fr/projectdetails/7ff535fbb8f64e31a69e8a208c5777af
+2027-01-01,BWA-001,"DHIS2, Ministry of Health",Updated,"Service level, data held and record level added.",https://pmc.ncbi.nlm.nih.gov/articles/PMC8965668/|https://www.afro.who.int/sites/default/files/2026-05/WHO%20Botswana%20Biennial%20Report%202024-2025_web.pdf
+2027-01-01,BWA-002,Integrated Patient Management System (IPMS),Updated,"Service level, data held and record level added.",https://pmc.ncbi.nlm.nih.gov/articles/PMC8379582/|https://noyam.org/wp-content/uploads/2023/04/EHASS20234416.pdf
+2027-01-01,BWA-003,Patient Information Management System (PIMS),Updated,"Service level, data held and record level added.",https://www.ciheb.org/media/som/microsites/ciheb/data-resources/docs/CBS-SOP_Data-Collection_v1.0_2021.10.01.pdf
+2027-01-01,BWA-004,"Botswana EMR, Ministry of Health",Updated,Data held and record level added.,https://documents1.worldbank.org/curated/en/099541410302526068/pdf/IDU-b74a99ca-88c5-43e8-aba0-34a34d67e29f.pdf
+2027-01-01,BWA-005,"Hospital Electronic Health Record, Ministry of Health",Updated,"Service level, data held and record level added.",https://www.botswanaspeaks.gov.bw/media/COMMITTEE%20OF%20SUPPPLY%20SPEECHES/HEALTH-Committee%20of%20Supply%20Speech%20-%20FINAL%2004-03-2026%20Vol%20I.pdf
+2027-01-01,BWA-006,e-Pulse,Updated,Data held added.,https://dailynews.gov.bw/news-detail/70223
+2027-01-01,BWA-007,"Warehouse management system, Central Medical Stores",Updated,Data held added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC8379582/
+2027-01-01,BWA-011,"iHRIS, Ministry of Health",Updated,Data held added.,https://pharosglobalhealth.com/wp-content/uploads/2024/04/Pharos-Botswana-Report_Revised_v2.pdf
+2027-01-01,BWA-012,"Digital community health information system, DHIS2 Tracker",Updated,Service level added.,https://nurturing-care.org/files/botswana2.pdf
+2027-01-01,BWA-013,"OpenMRS tuberculosis records, Ministry of Health",Updated,"Service level, data held and record level added.",https://pmc.ncbi.nlm.nih.gov/articles/PMC8379582/
+2027-01-01,BWA-014,"National Data Warehouse, Ministry of Health",Updated,Data held and record level added.,https://www.ciheb.org/media/som/microsites/ciheb/data-resources/docs/CBS-SOP_Data-Collection_v1.0_2021.10.01.pdf
+2027-01-01,BWA-015,National Health Intelligence Centre,Updated,Service level added.,https://www.botswanaspeaks.gov.bw/media/COMMITTEE%20OF%20SUPPPLY%20SPEECHES/HEALTH-Committee%20of%20Supply%20Speech%20-%20FINAL%2004-03-2026%20Vol%20I.pdf
+2027-01-01,BWA-010,"Health Facility Registry, Ministry of Health",Updated,Data held added.,https://www.botswanaspeaks.gov.bw/media/COMMITTEE%20OF%20SUPPPLY%20SPEECHES/HEALTH-Committee%20of%20Supply%20Speech%20-%20FINAL%2004-03-2026%20Vol%20I.pdf
+2027-01-01,CAF-001,SNIS,Updated,"Service level, how often it is updated, data held and record level added.",https://hispwca.org/hispwca/?p=1483|https://www.countdown2030.org/wp-content/uploads/2026/09/Central-Africa-Republic.pdf|https://fr.linkedin.com/posts/institut-pasteur-bangui_dhis2-surveillance%C3%A9pid%C3%A9miologique-sant%C3%A9publique-activity-7516515814112534528-nGYz
+2027-01-01,CAF-002,OpenLMIS,Updated,Data held added.,https://sante-rca.org/dossier-special-mpa-sante-emploi-suite/
+2027-01-01,CAF-003,e-SENI,Updated,"Service level, data held and record level added.",https://hisprwanda.org/hisp-emr-digitizing-hospital-care-in-the-central-african-republic/
+2027-01-01,CAF-004,AVADAR One Health,Updated,Service level added.,https://documents1.worldbank.org/curated/en/099122325164516725/pdf/BOSIB-1d9c739c-ed31-4406-9dd0-06b8cf26a5f3.pdf
+2027-01-01,CAF-005,Voyage Santé+,Updated,Record level added.,https://www.appbrain.com/app/voyage-sant%C3%A9/com.duretechnologies.voyagesante
+2027-01-01,CAF-006,Portail du Financement Basé sur la Performance,Updated,Data held added.,https://fbprca.org/
+2027-01-01,CIV-002,Dossier Patient Informatisé (DPI),Updated,"Service level, data held and record level added.",https://disd.ci/deploiement-reussi-du-dossier-patient-informatise-a-lhg-de-ferkessedougou-une-etape-cruciale-vers-la-digitalisation-des-soins/
+2027-01-01,CIV-003,Système d'Information Hospitalier (SIH),Updated,Data held and record level added.,https://pagds.ci/les-choses-a-savoir-sur-le-systeme-dinformation-hospitalier/
+2027-01-01,CIV-004,OpenELIS,Updated,Data held and record level added.,https://itech-civ.org/wp-content/uploads/2025/01/ITECH-CIV_Health-Information-System.pdf
+2027-01-01,CIV-005,SIGDEP-3,Updated,Data held and record level added.,https://itech-civ.org/wp-content/uploads/2025/01/ITECH-CIV_Health-Information-System.pdf
+2027-01-01,CIV-006,Pediatric Case Management Tool,Updated,"How often it is updated, data held and record level added.",https://itech-civ.org/en/current-projects/project-labquasi-2/project-his/
+2027-01-01,CIV-007,Plateforme Electronique de Suivi du Patient (PESP),Updated,Record level added.,https://www.state.gov/wp-content/uploads/2022/09/CDI-COP22-SDS.pdf
+2027-01-01,CIV-008,mSupply,Updated,How often it is updated and data held added.,https://community.dhis2.org/t/leveraging-dhis2-data-to-create-ai-driven-health-facility-forecasts-in-cote-d-ivoire/58136|https://www.villagereach.org/wp-content/uploads/2026/08/ISG-2026_Integration-Report_Final_Kenya-SC4CHW-Case-Study-1.pdf
+2027-01-01,CIV-010,SIGPS,Updated,Data held and record level added.,https://www.aip.ci/cote-divoire-aip-la-drh-mise-sur-le-sigps-pour-ameliorer-la-gestion-des-ressources-humaines-de-la-sante/
+2027-01-01,CIV-012,Med Safety App,Updated,Data held added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC9383683/
+2027-01-01,CIV-014,SORMAS,Updated,Data held added.,https://publichealth.jmir.org/2024/1/e56275
+2027-01-01,CIV-015,mHealth.ci,Updated,Service level added.,https://www.mhealth-africa.org/en/actualites/la-cote-divoire-deploie-mhealth-one-la-version-de-mhealth-integrant-lintelligence-artificielle/
+2027-01-01,CIV-017,MIRKA Lite,Updated,"Service level, data held and record level added.",https://www.aip.ci/cote-divoire-aip-la-cnam-annonce-une-phase-experimentale-du-numero-cmu-comme-identifiant-unique-de-sante-de-chaque-patient-a-partir-de-janvier-2027/
+2027-01-01,CIV-018,CMU enrolment database,Updated,Data held and record level added.,https://documents1.worldbank.org/curated/en/099070925155035575/pdf/BOSIB-b46efbd4-e6f3-407d-8e57-15f99a719692.pdf
+2027-01-01,CMR-001,DHIS2 Cameroun,Updated,"How often it is updated, data held and record level added.",https://doi.org/10.21203/rs.3.rs-11014186/v1|https://extranet.who.int/cpcd/sites/default/files/public_file_repository/cmr_cameroon_digital-health-strategy_2020-2024.pdf
+2027-01-01,CMR-002,DHIS2 Tracker (patient follow-up),Updated,Record level added.,https://minsante.cm/site/sites/default/files/NDHSP%202026-2030%20En.pdf
+2027-01-01,CMR-003,openIMIS (CSU),Updated,Data held added.,https://minsante.cm/site/sites/default/files/NDHSP%202026-2030%20En.pdf
+2027-01-01,CMR-004,Cameroon Health Coverage (CHC),Updated,Data held and record level added.,https://msh.org/story/18-months-of-universal-health-coverage-in-cameroon-transforming-lives-and-health-care/
+2027-01-01,CMR-005,Dossier Médical Électronique (Bahmni),Updated,Data held and record level added.,https://extranet.who.int/cpcd/sites/default/files/public_file_repository/cmr_cameroon_digital-health-strategy_2020-2024.pdf
+2027-01-01,CMR-007,DAMA,Updated,"Service level, data held and record level added.",https://www.minsante.cm/site/?q=fr%2Fcontent%2Fpartenariat-public-priv%C3%A9-un-projet-de-financement-pour-la-signature-du-m%C3%A9morandum-dentente
+2027-01-01,CMR-013,SIGLe,Updated,Data held added.,https://www.minsante.cm/site/?q=en%2Fnode%2F4160
+2027-01-01,CMR-014,OpenLMIS Cameroun,Updated,Data held added.,https://www.y-note.cm/project/openlmis-cameroun-chaine-approvisionnement-medicaments/
+2027-01-01,CMR-015,SAGE ERP (CENAME and regional health funds),Updated,Data held added.,https://onsp.minsante.cm/publications/plan-strategique-chaine-approvisionnement-2022-2026/telecharger
+2027-01-01,CMR-016,OSP-SIDA,Updated,Data held added.,https://extranet.who.int/cpcd/sites/default/files/public_file_repository/cmr_cameroon_digital-health-strategy_2020-2024.pdf
+2027-01-01,CMR-017,VINDATA,Updated,Data held added.,https://extranet.who.int/cpcd/sites/default/files/public_file_repository/cmr_cameroon_digital-health-strategy_2020-2024.pdf
+2027-01-01,CMR-018,BLIS,Updated,Data held added.,https://extranet.who.int/cpcd/sites/default/files/public_file_repository/cmr_cameroon_digital-health-strategy_2020-2024.pdf
+2027-01-01,CMR-020,VLSM,Updated,Data held added.,https://aslm.org/wp-content/uploads/2022/12/RFP-ASLM-CARES-VLIS-12-22-22-Cameroon.pdf?x20099=
+2027-01-01,CMR-021,Carte Sanitaire (Health Map Cameroon),Updated,Data held added.,https://www.openiaso.com/building-cameroon-health-facility-registry-lessons-learned-about-data-interoperability/
+2027-01-01,CMR-022,Master Facility List (MFL),Updated,Data held added.,https://www.openiaso.com/building-cameroon-health-facility-registry-lessons-learned-about-data-interoperability/
+2027-01-01,CMR-023,Community Health Worker Master List (CHWML),Updated,Data held and record level added.,https://www.clintonhealthaccess.org/wp-content/uploads/2026/07/CHAI-Cameroon-RFP-CHWML-Platform.pdf
+2027-01-01,CMR-024,CURY hospital information system,Updated,"Service level, data held and record level added.",https://pmc.ncbi.nlm.nih.gov/articles/PMC8792422/
+2027-01-01,CMR-025,MediBoard (Yaoundé Central Hospital),Updated,"Service level, data held and record level added.",https://pmc.ncbi.nlm.nih.gov/articles/PMC10620639/
+2027-01-01,CMR-026,SIAMED,Updated,Data held added.,https://www.afro.who.int/sites/default/files/2017-06/Cameroun-profil-pharmaceutique-28juin2011-fr.pdf
+2027-01-01,COD-001,"DHIS2 (SNIS), Ministry of Public Health",Updated,"Service level, how often it is updated, data held and record level added.",https://community.dhis2.org/t/improving-dhis2-interoperability-performance-in-drc-a-case-study/47518|https://imaworldhealth.org/sites/default/files/2025-04/Harnessing_Data_for_Decision_Making.pdf|https://www.mediacongo.net/dpics/filesmanager/jobaof/2025/04-avril/03/path_250414_01_01.pdf
+2027-01-01,COD-003,e-SIMR (DHIS2 surveillance),Updated,"Service level, how often it is updated, data held and record level added.",https://www.rti.org/sites/default/files/documents/2024-07/Implementing_Real-Time_Disease_Stolka.pdf
+2027-01-01,COD-006,SORMAS,Updated,"Service level, data held and record level added.",https://doi.org/10.3389/fpubh.2025.1669745
+2027-01-01,COD-008,"Go.Data, Ministry of Health",Updated,Record level added.,https://iris.who.int/server/api/core/bitstreams/be4a5cce-8ce8-4180-a899-d6d2df6adab3/content
+2027-01-01,COD-009,iHRIS,Updated,Data held added.,https://www.intrahealth.org/sites/default/files/attachment-files/DRC_iHRIS_brief.pdf
+2027-01-01,COD-010,USIMAMIZI,Updated,Data held added.,https://openjicareport.jica.go.jp/pdf/1000051521.pdf
+2027-01-01,COD-011,InfoMED RDC,Updated,Data held added.,https://infomedrdc.org/
+2027-01-01,COD-012,Logimev,Updated,Data held added.,https://bankable.africa/en/actualites/2111-4050-sante-la-cnss-engage-1-5-million-pour-digitaliser-la-gestion-de-ses-centres
+2027-01-01,COD-013,"E-Pharma, Fonds de Promotion de la Santé",Updated,Data held added.,https://www.echo.cd/rdc-le-fonds-de-promotion-de-la-sante-organise-une-formation-sur-l-application-e-pharma-pour-ameliorer-la-gestion-des-medicaments__2319
+2027-01-01,COD-015,"VigiFlow, Centre National de Pharmacovigilance",Updated,Data held and record level added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC6637826/
+2027-01-01,COD-017,ACOREP medicine registration platform,Updated,Data held added.,https://www.mediacongo.net/dpics/filesmanager/jobaof/2025/07-juillet/03/sanru_250714_09.pdf
+2027-01-01,COD-021,SIGIL,Updated,Data held added.,https://www.mediacongo.net/dpics/filesmanager/jobaof/2025/04-avril/03/path_250414_01_01.pdf
+2027-01-01,COD-022,"TIER.Net, PNLS",Updated,Data held and record level added.,https://www.healthdata.org/sites/default/files/files/Projects/Global_Fund_PCE/DRC_PCE_Annual_Country_Report_final_2021_English.pdf
+2027-01-01,COD-023,CERHIS,Updated,"Service level, data held and record level added.",https://ucoopia.org/ressources/presentation-du-logiciel-cerhis/
+2027-01-01,COD-025,"Système d'Information Hospitalier (SIH), ANICNS",Updated,Data held and record level added.,https://acp.cd/science-sante-environnement/kinshasa-le-centre-hospitalier-universitaire-renaissance-beneficie-dun-lot-dequipements-numeriques/
+2027-01-01,COD-028,"OpenMRS, Ministry of Health",Updated,Data held added.,https://www.citizen.org/wp-content/uploads/DRC-MOU_FL-2026-00025.pdf
+2027-01-01,COD-029,NiveoCare,Updated,Data held added.,https://www.citizen.org/wp-content/uploads/DRC-MOU_FL-2026-00025.pdf
+2027-01-01,COD-030,"openIMIS, Kivu mutuelles",Updated,Data held and record level added.,https://openimis.org/democratic-republic-congo-health-insurance
+2027-01-01,COD-031,Application SSC (IASO),Updated,"Service level, how often it is updated and data held added.",https://www.openiaso.com/fr/digitalisation-supervision-sites-de-soins-communautaires-en-rdc/
+2027-01-01,COD-032,"Carte sanitaire (IASO, Canevas annuel)",Updated,How often it is updated and data held added.,https://www.openiaso.com/identification-of-health-facilities-drc/
+2027-01-01,COD-033,MAYELE,Updated,Data held added.,https://anicns.gouv.cd/restapi/uploads/documents/feuille_de_route_sante_numerique_rdc_final_may_2022.pdf
+2027-01-01,COG-001,"DHIS2, Ministry of Health and Population",Updated,"How often it is updated, data held and record level added.",https://sante.gouv.cg/wp-content/uploads/2024/09/PLAN-NATIONAL-DE-DEVELOPPEMENT-SANITAIRE-DU-CONGO-2023-2026_VERSION-OFFICIELLE.pdf
+2027-01-01,COG-002,e-SIGL,Updated,Data held added.,https://sante.gouv.cg/congo-le-ministere-de-la-sante-et-de-la-population-renforce-la-fiabilite-des-donnees-sur-la-gestion-des-produits-de-sante-a-travers-une-evaluation-nationale-du-systeme-msupply/
+2027-01-01,COG-003,"SAGE, CAMEPS",Updated,Data held added.,https://sante.gouv.cg/wp-content/uploads/2024/09/PLAN-NATIONAL-DE-DEVELOPPEMENT-SANITAIRE-DU-CONGO-2023-2026_VERSION-OFFICIELLE.pdf
+2027-01-01,COG-004,Système d'Information Communautaire (SIC),Updated,Service level added.,https://sante.gouv.cg/talangai-lancement-de-la-formation-des-relais-communautaires-sur-lutilisation-de-lapplication-du-systeme-dinformation-communautaire-sic/
+2027-01-01,COG-006,EWARS,Updated,How often it is updated added.,https://sante.gouv.cg/wp-content/uploads/2024/09/PLAN-NATIONAL-DE-DEVELOPPEMENT-SANITAIRE-DU-CONGO-2023-2026_VERSION-OFFICIELLE.pdf
+2027-01-01,COG-008,DHIS2 Tracker VIH et TB,Updated,Data held added.,http://www.pnlt.cg/sites/default/files/2026-01/PSN%20PNLT%202023-2027.pdf
+2027-01-01,COG-009,CAMU information system,Updated,Data held and record level added.,https://www.akieni.com/camu
+2027-01-01,COG-010,Registre national électronique des professionnels de santé,Updated,Data held and record level added.,https://centrafrique.news/sante-2030-le-congo-arme-son-capital-humain/
+2027-01-01,COM-001,SNIS,Updated,How often it is updated added.,https://dhis2.org/climate/country-profiles/comoros/
+2027-01-01,COM-002,eLMIS,Updated,How often it is updated and data held added.,https://dhis2.org/supply-chain-management-dhis2-open-msupply-comoros/
+2027-01-01,COM-003,openIMIS AMG,Updated,Data held added.,https://openimis.org/blog/advancing-universal-health-coverage-comoros-openimis
+2027-01-01,COM-004,Système d'information des ressources humaines en santé,Updated,Data held added.,https://afro.who.int/sites/default/files/2026-05/OMS%20Comores%20_%20Rapport%20annuel%20des%20r%C3%A9sultats%202025%20%20PUBLICATION.pdf
+2027-01-01,COM-005,Système de géolocalisation des cas suspects de MEV et MAPI,Updated,Data held and record level added.,https://afro.who.int/sites/default/files/2025-07/Rapport%20annuel%20_%20OMS%20Comores%20_%20PUBLICATION%2010%2007%202025.pdf
+2027-01-01,COM-007,DVD-MT,Updated,How often it is updated added.,https://hisprwanda.org/strengthening-vaccination-data-use-culture-integration-of-dvd-mt-into-dhis2-comoros/
+2027-01-01,COM-008,Système d'information hospitalier du CHU El Maarouf,Updated,Data held added.,https://documents1.worldbank.org/curated/en/099021126145079905/pdf/BOSIB-8e4cbd55-b2b4-45ae-9168-b3d861fbcb4b.pdf
+2027-01-01,CPV-001,"DHIS2, Ministry of Health",Updated,Data held and record level added.,https://backend-ugpe.gov.cv/wp-content/uploads/2023/05/ToR-TA-FOR-THE-UPGRADE-OF-THE-HEALTH-INFORMATION.pdf
+2027-01-01,CPV-002,Sistema de Informação em Saúde (SIS),Updated,"Service level, data held and record level added.",https://backend-ugpe.gov.cv/wp-content/uploads/2023/05/ToR-TA-FOR-THE-UPGRADE-OF-THE-HEALTH-INFORMATION.pdf
+2027-01-01,CPV-003,Medicine One,Updated,"Service level, data held and record level added.",https://backend-ugpe.gov.cv/wp-content/uploads/2023/05/ToR-TA-FOR-THE-UPGRADE-OF-THE-HEALTH-INFORMATION.pdf
+2027-01-01,CPV-004,INPS online credentials and pharmacy claims system,Updated,Data held added.,https://www.issa.int/gp/285764
+2027-01-01,CPV-005,SIMFAR,Updated,Data held added.,https://eris.cv/index.php/noticias/1048-eris-apresenta-simfar-e-reforca-monitorizacao-do-mercado-farmaceutico-em-cabo-verde
+2027-01-01,CPV-006,Uma Só Saúde laboratory information platform,Updated,Data held added.,https://ugpe.gov.cv/uploads/TDR_OP_3_28_04_2026_vf_1_f29bd63f85.pdf
+2027-01-01,CPV-007,GAF medicine stock software (Primavera),Updated,Data held added.,https://extranet.who.int/cpcd/sites/default/files/public_file_repository/CPV_Cape-Verde_National-Strategic-Plan-TB_2022-2026.pdf
+2027-01-01,CPV-008,EMPROFAC warehouse management system,Updated,Data held added.,https://www.mf.gov.cv/documents/89288/208073/01_EMPROFAC_2024_Anuncio_do_Concurso.pdf
+2027-01-01,DJI-003,SIGL (Open mSupply),Updated,"Service level, data held and record level added.",https://sante.gouv.dj/article/181|http://www.human-village.org/spip.php?article2014=
+2027-01-01,DJI-004,HIV/TB Tracker,Updated,Record level added.,https://sante.gouv.dj/article/164
+2027-01-01,DJI-007,MyAfia,Updated,Data held and record level added.,https://cnss.dj/projet-esante/
+2027-01-01,DJI-010,"Dossier médical informatisé, Maternité Dar El Hanan",Updated,Data held and record level added.,https://ghsindex.org/ahs/justifications/djibouti-score-justification-summary/
+2027-01-01,DZA-001,Dossier médical électronique (DME),Updated,Data held and record level added.,https://www.echoroukonline.com/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%b5%d8%ad%d8%a9-%d8%aa%d8%b9%d8%aa%d9%85%d8%af-%d8%a7%d9%84%d9%85%d9%84%d9%81-%d8%a7%d9%84%d8%b7%d8%a8%d9%8a-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1
+2027-01-01,DZA-002,Logiciel Patient,Updated,Record level added.,https://dspace.univ-mila.dz/jspui/bitstream/123456789/1787/1/690-Texte%20de%20l%27article-2080-1-10-20220611.pdf
+2027-01-01,DZA-003,DEMDZ,Updated,"Service level, data held and record level added.",https://dspace.univ-mila.dz/jspui/bitstream/123456789/1787/1/690-Texte%20de%20l%27article-2080-1-10-20220611.pdf
+2027-01-01,DZA-004,Système Chifa,Updated,Data held and record level added.,https://cnas.dz/fr/chifa/|https://news.radioalgerie.dz/fr/node/65152
+2027-01-01,DZA-006,Plateforme de déclaration des maladies à déclaration obligatoire,Updated,Data held added.,https://nabd.com/s/169299207-950b30/%D9%85%D9%86%D8%B5%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D9%84%D8%AA%D8%A8%D9%84%D9%8A%D8%BA-%D8%B9%D9%86-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D8%A7%D8%B6-%D8%A7%D9%84%D8%AE%D8%A7%D8%B6%D8%B9%D8%A9-%D9%84%D9%84%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD-%D8%A7%D9%84%D8%A5%D8%AC%D8%A8%D8%A7%D8%B1%D9%8A
+2027-01-01,DZA-007,Réseau des registres du cancer (CanReg5),Updated,Data held added.,https://esseha.dz/formation-de-haut-niveau-a-alger-sur-la-digitalisation-des-registres-du-cancer-avec-la-plateforme-canreg5/
+2027-01-01,DZA-008,"Go.Data, camps de réfugiés sahraouis",Updated,Data held and record level added.,https://www.afro.who.int/sites/default/files/2023-05/RAPPORT%20BIENNAL%20V.Finale%2029.03.2023.pdf
+2027-01-01,DZA-009,Plateforme de commandes et de suivi des stocks de la PCH,Updated,Service level and data held added.,https://www.jeune-independant.net/etablissements-publics-de-sante-cap-sur-la-numerisation/
+2027-01-01,DZA-010,Système national de veille et d'alerte pour l'approvisionnement en produits pharmaceutiques,Updated,Data held added.,https://news.radioalgerie.dz/fr/node/58973
+2027-01-01,DZA-013,"VigiFlow, Centre national de pharmacovigilance et de matériovigilance",Updated,Data held added.,https://cnpm.org.dz/wp-content/uploads/2025/03/French-e-Reporting-manual.pdf
+2027-01-01,DZA-015,Plateforme des ressources humaines de la santé,Updated,Data held added.,https://www.tdmsanteinov.dz/transformation-numerique-lalgerie-passe-au-dossier-medical-electronique/
+2027-01-01,EGY-001,DHIS2 (Ministry of Health and Population),Updated,"Service level, data held and record level added.",https://www.unicef.org/digitalimpact/stories/egypt-deploys-dhis2-emergency-and-humanitarian-response
+2027-01-01,EGY-002,National Electronic Disease Surveillance System (NEDSS),Updated,Service level added.,https://en.ecss.com.eg/3205/
+2027-01-01,EGY-004,Egypt Healthcare Authority Health Information System (HIS),Updated,"Service level, data held and record level added.",https://www.vetogate.com/5767812|https://www.almasryalyoum.com/news/details/4321204
+2027-01-01,EGY-005,Egypt Healthcare Authority Laboratory Information System (LIS),Updated,Data held added.,https://www.almasryalyoum.com/news/details/4321204
+2027-01-01,EGY-007,Universal Health Insurance Digital System,Updated,"Service level, data held and record level added.",https://www.youm7.com/story/2025/6/15/%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B5%D8%AD%D9%89-%D8%A7%D9%84%D8%B4%D8%A7%D9%85%D9%84-%D9%85%D9%8A%D9%83%D9%86%D8%A9-70-%D9%85%D9%86-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D9%85%D9%89-%D9%81%D8%B1%D9%8A%D8%AF-%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA/7020717
+2027-01-01,EGY-008,National Network for Treatment at State Expense,Updated,"Service level, data held and record level added.",https://www.youm7.com/story/2025/6/30/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%B9%D8%AF%D8%AF-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B7%D8%A9-%D8%A8%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D8%AC-%D8%B9%D9%84%D9%89/7038503
+2027-01-01,EGY-009,Nephro Egypt,Updated,Record level added.,https://cairoict.com/news/health-minister-at-cairo-ict-new-health-data-law-faster-treatment-decisions
+2027-01-01,EGY-010,MANPOWER electronic workforce system,Updated,Service level and data held added.,https://www.elmuashir.com/38268/40-%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7-%D9%885-%D8%A2%D9%84%D8%A7%D9%81-%D9%85%D9%86%D8%B4%D8%A3%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%A5%D9%86%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D8%AE%D9%84%D8%A7%D9%84-20252026
+2027-01-01,EGY-012,MedIQ,Updated,Data held added.,https://dailynewsegypt.com/2025/10/07/egypts-upa-launches-new-version-of-mediq-medical-procurement-system/
+2027-01-01,EGY-013,Subsidised infant formula dispensing system,Updated,Service level and data held added.,https://www.dostor.org/4712963
+2027-01-01,EGY-014,Egypt Pharmaceutical Track and Trace System (EPTTS),Updated,Data held added.,https://edaegypt.gov.eg/en/media-center/news/eda-chairman-launches-the-first-phase-of-the-pharmaceutical-track-and-trace-system-at-giza-ambulance-pharmacy/
+2027-01-01,EGY-015,EDA electronic registration system (eCTD),Updated,Data held added.,https://www.extedo.com/blog/egyptian-drug-authority-moves-forward-with-digital-transformation-phase-ii-with-extedo
+2027-01-01,EGY-016,"VigiFlow, Egyptian Pharmacovigilance Centre",Updated,Data held added.,https://edaegypt.gov.eg/media/tf1mrut0/guidelinegvp-v3-2026-en.pdf
+2027-01-01,EGY-018,Raedat Refiat community health management information system,Updated,Service level added.,https://www.humanitarianlibrary.org/sites/default/files/2021/07/MCSP-EOP-Report-Combined-update.pdf
+2027-01-01,ERI-001,"DHIS2, Ministry of Health",Updated,"Service level, how often it is updated and data held added.",https://www.afro.who.int/sites/default/files/2023-02/WHO%20Annual%20Report%20-%202022.pdf|https://extranet.who.int/cpcd/sites/default/files/public_file_repository/ERI_Eritrea_Health%20Sector%20Strategic%20and%20Development%20Plan%20(HSSDP%20III)_2022-2026.pdf
+2027-01-01,ERI-002,"eLMIS, Pharmacy Services Division",Updated,Service level and data held added.,https://medical-access.org/case-study-ta-eritrea|https://extranet.who.int/cpcd/sites/default/files/public_file_repository/ERI_Eritrea_Health%20Sector%20Strategic%20and%20Development%20Plan%20(HSSDP%20III)_2022-2026.pdf
+2027-01-01,ERI-003,"Stock Control System, PHARMECOR",Updated,Data held added.,https://extranet.who.int/cpcd/sites/default/files/public_file_repository/ERI_Eritrea_Health%20Sector%20Strategic%20and%20Development%20Plan%20(HSSDP%20III)_2022-2026.pdf
+2027-01-01,ERI-004,e-SMT,Updated,Data held added.,https://untalent.org/jobs/consultant-for-e-smt-reactivation-training-and-temperature-monitoring-study-asmara-eritrea-21working-days-remote-office-based
+2027-01-01,ERI-005,"Medical Products Registration System, NMFA",Updated,Data held added.,https://www.linkedin.com/posts/siraktesfamariam_what-a-year-this-year-the-product-evaluation-activity-7014919110660632576-lrRn
+2027-01-01,ERI-006,"Electronic Medical Record system, Ministry of Health",Updated,Service level and data held added.,https://extranet.who.int/cpcd/sites/default/files/public_file_repository/ERI_Eritrea_Health%20Sector%20Strategic%20and%20Development%20Plan%20(HSSDP%20III)_2022-2026.pdf
+2027-01-01,ERI-007,"Health workforce management information system, Ministry of Health",Updated,Data held added.,https://extranet.who.int/cpcd/sites/default/files/public_file_repository/ERI_Eritrea_Health%20Sector%20Strategic%20and%20Development%20Plan%20(HSSDP%20III)_2022-2026.pdf
+2027-01-01,ETH-001,DHIS2 (national HMIS),Updated,"How often it is updated, data held and record level added.",https://dhis2.org/climate/country-profiles/ethiopia/|https://journals.plos.org/digitalhealth/article/file?id=10.1371%2Fjournal.pdig.0000863&type=printable
+2027-01-01,ETH-002,eCHIS,Updated,Service level and record level added.,https://cerhb.gov.et/digital-health-systems/|https://pmc.ncbi.nlm.nih.gov/articles/PMC11666084/
+2027-01-01,ETH-003,National multi-tenant EMR,Updated,Data held added.,https://www.citizen.org/wp-content/uploads/2026-0004QN-Ethiopia-Health-12.23.2025.pdf
+2027-01-01,ETH-004,SmartCare EMR (EMR-ART),Updated,Data held added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC11666084/
+2027-01-01,ETH-005,Bahmni EMR,Updated,Service level and data held added.,https://www.mdpi.com/2227-9032/14/15/2379
+2027-01-01,ETH-006,DR-TB Tracker,Updated,Record level added.,https://publications.jsi.org/JSIInternet/Inc/Common/_download_pub.cfm?id=24863&lid=3
+2027-01-01,ETH-007,Unified Data System (UDS),Updated,Service level and record level added.,https://www.ghspjournal.org/content/14/1/e2400353
+2027-01-01,ETH-008,HIV Case-Based Surveillance system,Updated,Data held and record level added.,https://www.prepwatch.org/wp-content/uploads/2024/06/Ethiopia-Strategic-Direction-Summary-2023.pdf
+2027-01-01,ETH-011,Dagu,Updated,Data held added.,https://www.citizen.org/wp-content/uploads/2026-0004QN-Ethiopia-Health-12.23.2025.pdf
+2027-01-01,ETH-012,mBrana,Updated,Data held added.,https://publications.jsi.org/JSIInternet/Inc/Common/_download_pub.cfm?id=24863&lid=3
+2027-01-01,ETH-015,eRIS,Updated,Data held added.,https://www.efda.gov.et/e-service/
+2027-01-01,ETH-016,VigiFlow,Updated,Data held added.,https://www.efda.gov.et/wp-content/uploads/2025/09/FHRSDIP-2023-2026-final-September-2023-June-24-FB.pdf
+2027-01-01,ETH-017,Master Facility Registry (MFR),Updated,Data held added.,https://data-explorer.oecd.org/vis?lc=en&df[ds]=DcdDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD&dq=9PRIV1601.ETH.1000.._T._T.C.Q._T..&pd=2023%2C2023&to[TIME_PERIOD]=false
+2027-01-01,ETH-018,iHRIS,Updated,Data held added.,https://dhpi.moh.gov.et/project/99fd3aee-a882-4668-81f2-c25bce355801
+2027-01-01,ETH-023,CBHI information system,Updated,Data held added.,https://m4health.pro/project/digitalisation-of-health-insurance-services-in-ethiopia/
+2027-01-01,GAB-001,eGabon-SIS,Updated,"Service level, data held and record level added.",https://gabonmediatime.com/egabon-sis-la-digitalisation-effective-a-lhopital-de-la-cooperation-sino-gabonaise/|https://www.gabonreview.com/egabon-sis-vers-un-hopital-sans-papier/
+2027-01-01,GAB-002,DHIS2 national,Updated,Data held added.,https://hisprwanda.org/gabon-hisp-renforce-le-systeme-dinformation-sanitaire-pour-une-meilleure-prise-de-decision/
+2027-01-01,GAB-003,"DHIS2 eTracker, maladies non transmissibles",Updated,Data held and record level added.,https://afro.who.int/sites/default/files/2026-09/Mbolo_Sante_S1_2026.pdf
+2027-01-01,GAB-004,SANTIA,Updated,Data held and record level added.,https://www.mcd.org/news/strengthening-collaboration-improve-hiv-care-gabon
+2027-01-01,GAB-005,Système d'information de la CNAMGS,Updated,Data held and record level added.,https://gabonclic.info/cnamgs-cap-sur-la-e-sante-adieu-le-papier-les-longues-files-dattente/|https://aninf.ga/digitalisation-des-services-de-la-cnamgs-lexpertise-de-laninf-sollicitee/
+2027-01-01,GAB-006,"SAGE X3, Office Pharmaceutique National",Updated,Data held added.,https://www.opn-gabon.com/apropos
+2027-01-01,GAB-007,Digitalisation de l'approvisionnement des structures sanitaires (OPN),Updated,Data held added.,https://leradar.ga/gabon-medicaments-l-opn-veut-batir.html
+2027-01-01,GAB-008,iqLIS,Updated,Data held added.,https://iqls.net/implementation-of-a-laboratory-information-system-iqlis-in-gabon/
+2027-01-01,GAB-009,"iHRIS, Ministère de la Santé",Updated,Data held added.,https://sante.gouv.ga/presentation-du-logiciel-de-gestion-des-ressources-humaines/
+2027-01-01,GAB-010,"Base des ressources humaines, DCRH",Updated,Data held added.,https://extranet.who.int/cpcd/sites/default/files/public_file_repository/gab_gabon_schema-directeur-strategique-systeme-d-information-de-sante_2017-2022.pdf
+2027-01-01,GAB-014,"Medicare, CNSS",Updated,"Service level, data held and record level added.",https://extranet.who.int/cpcd/sites/default/files/public_file_repository/gab_gabon_schema-directeur-strategique-systeme-d-information-de-sante_2017-2022.pdf
+2027-01-01,GAB-017,e-SMIR,Updated,Data held added.,https://extranet.who.int/cpcd/sites/default/files/public_file_repository/GAB_Gabon_Plan-national-de-d%C3%A9veloppement-sanitaire_2024-2028.pdf
+2027-01-01,GHA-001,LHIMS,Updated,"Service level, data held and record level added.",https://journals.plos.org/digitalhealth/article/file?id=10.1371%2Fjournal.pdig.0000863&type=printable|https://www.graphic.com.gh/news/general-news/health-ministry-rolls-out-new-digital-system-to-fix-hospital-service-disruptions.html
+2027-01-01,GHA-002,GHIMS,Updated,"Service level, data held and record level added.",https://www.myjoyonline.com/health-minister-directs-integration-of-dhims-and-ghims-to-unify-health-data-systems/|https://www.graphic.com.gh/news/general-news/health-ministry-rolls-out-new-digital-system-to-fix-hospital-service-disruptions.html
+2027-01-01,GHA-003,DHIMS2,Updated,"How often it is updated, data held and record level added.",https://www.moh.gov.gh/wp-content/uploads/2025/01/GHANA-HSMTDP-MTR-REPORT_FINAL_SIGNED.pdf|https://web.archive.org/web/20250317233523/https://mhealth.amegroups.org/article/view/133615/html
+2027-01-01,GHA-004,eTracker,Updated,Service level and record level added.,https://web.archive.org/web/20250317233523/https://mhealth.amegroups.org/article/view/133615/html
+2027-01-01,GHA-006,SORMAS,Updated,"Service level, data held and record level added.",https://www.bmz-digital.global/wp-content/uploads/2024/10/GHANA-Health-Data-Ecosystem-Mapping-DIPC.pdf|https://www.exemplars.health/emerging-topics/epidemic-preparedness-and-response/digital-health-tools/supplemental/cross-country-implementation-and-expansion-of-sormas-key-lessons|https://www.sormas.org/country-details/ghana
+2027-01-01,GHA-007,GhiLMIS,Updated,Data held added.,https://publichealth.jhu.edu/sites/default/files/2026-10/DigitalHealthExemplars-Ghana-September2026-1.pdf
+2027-01-01,GHA-008,CLAIM-it,Updated,Data held added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC9534449/
+2027-01-01,GHA-009,G-FIRMS,Updated,Data held added.,https://fdaghana.gov.gh/wp-content/uploads/2026/07/FDA-2025-Annual-Report.pdf
+2027-01-01,GHA-010,Safety Watch,Updated,Data held added.,https://fdaghana.gov.gh/wp-content/uploads/2025/07/FDA-Annual-Report_2024.pdf
+2027-01-01,GHA-011,HRIMS,Updated,"Service level, data held and record level added.",https://gna.org.gh/2026/09/ghs-trains-hr-officers-on-upgraded-management-system/|https://www.moh.gov.gh/wp-content/uploads/2024/03/HISSP_2022-2025_FINALVERSION-1.pdf
+2027-01-01,GHA-012,iHRIS Ghana,Updated,Data held and record level added.,http://www.capacityplus.org/ihris-champions-in-ghana-share-success-with-using-health-workforce-data.html
+2027-01-01,GHA-014,LIS for Ghana (SchuyLab),Updated,Data held and record level added.,https://gna.org.gh/2021/02/noguchi-virology-lab-gets-information-system-to-expand-covid-19-testing-capacity/
+2027-01-01,GIN-001,DHIS2 National,Updated,"Service level, how often it is updated, data held and record level added.",https://guineenews.org/2022/10/27/crs-soutient-le-ministere-de-la-sante-dans-la-formation-des-nouveaux-irs-dps-et-directeurs-des-hopitaux-des-regions-de-conakry-et-de-boke-sur-lutilisation-de-la-plateforme-dhis2/|https://guineenews.org/2022/09/22/le-ministere-de-la-sante-modernise-la-gestion-des-donnees-sanitaires-grace-a-lappui-conjoint-de-lunion-europeenne-lallemagne-et-la-france/
+2027-01-01,GIN-002,DHIS2 Surveillance,Updated,"How often it is updated, data held and record level added.",https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2021.761196/full|https://gh.bmj.com/content/7/5/e009240
+2027-01-01,GIN-003,eSIGL,Updated,Data held added.,https://p4h.world/app/uploads/2024/09/Strategie-Nationale-Sante-Numerique_2021-2025_Guinee.x73677.pdf
+2027-01-01,GIN-005,LabBook Guinea,Updated,Data held and record level added.,https://www.fondation-merieux.org/sur-le-terrain/nos-projets/labogui/
+2027-01-01,GIN-006,iHRIS Guinea,Updated,Data held added.,https://portail.sante.gov.gn/faq-portail-sante/
+2027-01-01,GIN-007,"TIER.Net, MSF-supported HIV sites in Conakry",Updated,Data held and record level added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC11961888/
+2027-01-01,GIN-008,Kendeya,Updated,"Service level, data held and record level added.",https://integratehealth.org/integrate-health-government-of-guinea-and-gavi-the-vaccine-alliance-launch-phase-ii-of-community-health-program-in-kankan-region/
+2027-01-01,GIN-009,Visa Medical,Updated,"Service level, data held and record level added.",https://guineenews.org/2026/08/13/financer-la-digitalisation-des-hopitaux-sans-endetter-letat-le-pari-reussi-dune-healthtech-guineenne-devenue-panafricaine/
+2027-01-01,GIN-010,Carte sanitaire,Updated,Data held added.,https://carte-sanitaire-guinee.openhexa.io/
+2027-01-01,GIN-011,VigiFlow Guinea,Updated,Data held added.,https://clinregs.niaid.nih.gov/sites/default/files/documents/guinea/G-PV-GIN_2023_GoogleTranslate.pdf
+2027-01-01,GIN-012,KAYIDI,Updated,Data held added.,https://sante.gov.gn/communique/
+2027-01-01,GMB-001,"DHIS2, Ministry of Health",Updated,"How often it is updated, data held and record level added.",https://pmc.ncbi.nlm.nih.gov/articles/PMC12991595/
+2027-01-01,GMB-002,TB e-Tracker,Updated,Data held and record level added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC12991595/
+2027-01-01,GMB-003,Electronic case-based surveillance system,Updated,Data held added.,https://documents1.worldbank.org/curated/en/099122125174512230/pdf/P173287-dfd8a242-b7e7-4f4f-a5ae-77c0a301d699.pdf
+2027-01-01,GMB-004,eLMIS (OpenLMIS),Updated,Data held added.,https://openlmis.org/optimizing-medication-distribution-in-the-gambia-with-openlmis/
+2027-01-01,GMB-005,Vaccine Visibility System,Updated,Data held added.,https://moh.gov.gm/wp-content/uploads/2026/05/FINAL-NATIONAL-HEALTH-POLICY_28-FEB-2024.pdf
+2027-01-01,GMB-006,"mSupply, Central Medical Stores",Updated,Data held added.,https://openlmis.org/optimizing-medication-distribution-in-the-gambia-with-openlmis/
+2027-01-01,GMB-007,"CHANNEL, Regional Medical Stores",Updated,Service level and data held added.,https://faolex.fao.org/docs/pdf/gam233083.pdf|https://openlmis.org/optimizing-medication-distribution-in-the-gambia-with-openlmis/
+2027-01-01,GMB-008,Electronic National Health Insurance System (eNHIS),Updated,Data held added.,https://openimis.atlassian.net/wiki/spaces/OP/pages/3876749313/The+Gambia+National+Health+Insurance
+2027-01-01,GMB-009,Electronic Human Resource Management Information System (eHRMIS),Updated,Data held and record level added.,https://softengi.com/news/softengi-announces-the-implementation-of-hrmis-in-the-republic-of-the-gambia/
+2027-01-01,GMB-010,Africa Laboratory Information System (ALIS),Updated,Data held and record level added.,http://lims.moh.gm/i/ALIS_USER_GUIDE.pdf
+2027-01-01,GMB-011,OpenClinic,Updated,Data held and record level added.,https://documents1.worldbank.org/curated/en/099122125174512230/pdf/P173287-dfd8a242-b7e7-4f4f-a5ae-77c0a301d699.pdf
+2027-01-01,GMB-012,MRC Unit EMRS at Edward Francis Small Teaching Hospital,Updated,"Service level, data held and record level added.",https://thepoint.gm/africa/gambia/national-news/efsth-launches-emr-system|https://www.lshtm.ac.uk/research/units/mrc-gambia/news/373251/clinical-service-department-launches-new-electronic-medical-records-system
+2027-01-01,GMB-013,Agastha at Bundung Maternal and Child Health Hospital,Updated,"Service level, data held and record level added.",https://web.archive.org/web/20220122041508/https://igh.gm/blogs/news/bundung-maternal-child-health-hospital-agastha-implementation
+2027-01-01,GMB-014,Smart Paper Technology for maternal and newborn health,Updated,"Service level, data held and record level added.",https://pmc.ncbi.nlm.nih.gov/articles/PMC13693910/|https://journals.lww.com/pidj/fulltext/2025/02001/toward_an_electronic_pregnancy_registry_in_the.30.aspx
+2027-01-01,GMB-015,MedSafety App,Updated,Data held added.,https://standard.gm/gambia-unveils-medsafety-app-to-combat-fake-drugs/
+2027-01-01,GMB-016,DIAMIND Government (medicines track and trace),Updated,Data held added.,https://antaresvisiongroup.com/antares-vision-group-signs-strategic-agreement-withthe-medicines-control-agency-mca-of-the-gambia/
+2027-01-01,GNB-001,"DHIS2, INASA",Updated,"Service level, how often it is updated and record level added.",http://vida.org.pt/wp-content/uploads/2019/02/Apresentacao_JulioVieira-INASA.pdf|https://dhis2.org/climate/country-profiles/guinea-bissau/
+2027-01-01,GNB-003,AVGroup Pharmaceutical Traceability Hub,Updated,Data held added.,https://antaresvisiongroup.com/pressrelease/guinea-bissau-and-antares-vision-group-expand-collaboration-to-advance-pharmaceutical-traceability-and-digital-health/
+2027-01-01,GNB-004,"MACS warehouse management system, CECOME",Updated,Data held added.,https://www.theglobalfund.org/media/15330/oig_gf-oig-24-021_report_en.pdf
+2027-01-01,GNB-005,"e-LMIS, Ministry of Public Health",Updated,Data held added.,https://www.linkedin.com/posts/undp-guinea-bissau-798678206_a-step-toward-modernizing-logistics-data-activity-7462882082504069120-kR55
+2027-01-01,GNB-006,"HIV patient database, national HIV programme",Updated,Data held and record level added.,https://www.theglobalfund.org/media/15330/oig_gf-oig-24-021_report_en.pdf
+2027-01-01,GNQ-001,"DHIS2, Ministry of Health",Updated,"Service level, data held and record level added.",https://www.undp.org/es/equatorial-guinea/noticias/lanzamiento-de-la-herramienta-digital-en-el-sistema-sanitario-de-guinea-ecuatorial
+2027-01-01,GNQ-002,"DHIS2, Bioko Island Malaria Elimination Project",Updated,Data held added.,https://dhis2.org/equatorial-guinea-malaria-lmis/
+2027-01-01,GNQ-003,"Greencube, Hospital Nuevo INSESO",Updated,"Service level, data held and record level added.",https://vanningroup.com/case-studies/hospital-nuevo-inseso-bata-equatorial-guinea
+2027-01-01,GNQ-004,Base de datos de recursos humanos del Sector Salud,Updated,Data held and record level added.,https://guineasalud.org/la-dn-del-snis-de-guinea-ecuatorial-finaliza-la-formacion-para-el-testeo-de-la-herramienta-de-creacion-de-la-base-de-datos-de-rr-hh-del-minsabs/
+2027-01-01,KEN-001,KHIS,Updated,Data held and record level added.,https://transformhealthcoalition.org/wp-content/uploads/2025/02/Analysing-and-Enhancing-Digital-Health-Standards-in-Kenya.pdf
+2027-01-01,KEN-002,KenyaEMR,Updated,Data held and record level added.,https://www.idinsight.org/wp-content/uploads/2024/10/Financial-Non-Financial-Information-Flow-Kenya-Health-Sector.pdf
+2027-01-01,KEN-003,Taifa Care HMIS,Updated,Data held added.,https://www.citizen.org/wp-content/uploads/2026-0007QN-Kenya-Health-12.4.2025.pdf
+2027-01-01,KEN-004,Integrated Healthcare Information Technology System (IHITS),Updated,Data held and record level added.,https://www.the-star.co.ke/news/2026-08-18-sha-paid-sh500m-for-digital-health-technology-in-two-years
+2027-01-01,KEN-005,SHA Provider Portal,Updated,Data held added.,https://www.tnx.africa/health%20&%20science/article/2001559472/duale-summons-governors-ahead-of-hospital-hmis-rollout-deadline
+2027-01-01,KEN-007,Afya.KE,Updated,"Service level, data held and record level added.",https://nation.africa/kenya/counties/muranga/murang-a-county-sues-state-over-patient-hospital-system-shutdown-5634854
+2027-01-01,KEN-008,eCHIS,Updated,Service level and how often it is updated added.,https://nphi.go.ke/sites/default/files/6.%20Digital%20Public%20Health%20e-Surveillance%20Architecture%20and%20Roadmap_2026%20(1).pdf
+2027-01-01,KEN-009,KEMSA iLMIS,Updated,Data held added.,https://www.the-star.co.ke/news/realtime/2024-12-19-how-adoption-of-i-lmis-at-kemsa-is-improving-medical-supplies
+2027-01-01,KEN-010,National Logistics Management System (NLMIS),Updated,Data held added.,https://www.citizen.org/wp-content/uploads/2026-0007QN-Kenya-Health-12.4.2025.pdf
+2027-01-01,KEN-011,mDharura,Updated,Service level added.,https://gh.bmj.com/content/8/12/e013736
+2027-01-01,KEN-012,All Disease Outbreak Module (ADaM),Updated,Data held added.,https://icap.columbia.edu/news-events/with-innovative-tools-icap-enables-evidence-based-decision-making-across-kenyas-health-systems/
+2027-01-01,KEN-013,NPHIIS,Updated,Data held added.,https://www.intellisoftkenya.com/nphis/
+2027-01-01,KEN-014,TIBU,Updated,Data held and record level added.,https://nltp.co.ke/wp-content/uploads/2026/07/Integrated-Guidelines-for-TB-and-Other-Lung-Health-Diseases.pdf|https://www.idinsight.org/wp-content/uploads/2024/10/Financial-Non-Financial-Information-Flow-Kenya-Health-Sector.pdf
+2027-01-01,KEN-015,Kenya Health Worker Registry,Updated,Data held and record level added.,https://hwr.dha.go.ke/health-registry
+2027-01-01,KEN-016,iHRIS Kenya,Updated,Data held added.,https://www.linkedin.com/posts/kenya-health-human-resource-advisory-council_ihris-hrh-humanresourceforhealth-activity-7430134310780719104-dUJk
+2027-01-01,KEN-017,KMHFR,Updated,Data held added.,https://www.idinsight.org/wp-content/uploads/2024/10/Financial-Non-Financial-Information-Flow-Kenya-Health-Sector.pdf
+2027-01-01,KEN-018,Kenya National Health Facility Registry (KNHFR),Updated,Data held added.,https://nhfr.dha.go.ke/about
+2027-01-01,KEN-020,National Laboratory Information Management System (NLIMS),Updated,Data held and record level added.,https://health.go.ke/node/2518
+2027-01-01,KEN-021,PRIMS,Updated,Data held added.,https://web.pharmacyboardkenya.org/procedure-medicines-evaluation-and-registration/
+2027-01-01,KEN-022,PvERS,Updated,Data held and record level added.,https://web.pharmacyboardkenya.org/wp-content/uploads/2026/09/PPB-PV-Newsletter-2025.pdf
+2027-01-01,KEN-023,National Authentication and Traceability System (NATS),Updated,Data held added.,https://www.businessdailyafrica.com/bd/corporate/health/court-halts-new-digital-pharma-tracking-rules-over-fee-row-11243866
+2027-01-01,LBR-001,HMIS/DHIS2,Updated,"How often it is updated, data held and record level added.",https://publications.jsi.org/JSIInternet/Inc/Common/_download_pub.cfm?id=24571&lid=3|https://moh.gov.lr/wp-content/uploads/Ministry-of-Health-Annual-Report.pdf
+2027-01-01,LBR-002,Liberia HIV DHIS-2 Tracker,Updated,Record level added.,https://dhis2.org/liberia-hiv-tracker/
+2027-01-01,LBR-003,TB e-Tracker,Updated,Data held added.,https://liberiahrjobs.com/job/invitation-to-tender-for-a-qualified-and-experienced-it-service-provider-that-will-development-and-deployment-of-a-national-hiv-tb-e-tracker-in-dhis2-case-based-tracker/
+2027-01-01,LBR-004,National electronic medical record,Updated,"Service level, data held and record level added.",https://healthpolicy-watch.news/wp-content/uploads/2025/12/US-Liberia-MOU-2025.pdf
+2027-01-01,LBR-005,"OpenMRS EMR, Careysburg and Barnesville health centres",Updated,"Service level, data held and record level added.",https://liberia.unfpa.org/sites/default/files/vacancies/RFQ%20Template%20-%20Complex%20Services%2C%20Hiring%20of%20an%20ICT%20Firm%20to%20Develop%20Application.pdf
+2027-01-01,LBR-006,PIH EMR,Updated,"Service level, data held and record level added.",https://www.pih.org/article/pih-rolls-out-electronic-medical-records-jj-dossen-hospital-liberia
+2027-01-01,LBR-007,JFK Medical Center e-Hospital,Updated,Service level and record level added.,https://adroitinfosystems.com/hospital-management-system-africa|https://thenewsnewspaperonline.com/jfk-launches-e-hospital-platform-today/
+2027-01-01,LBR-008,Electronic Patient Care Report,Updated,Data held and record level added.,https://moh.gov.lr/news/2026/moh-completes-ems-digital-training-to-upgrade-emergency-health-data-management/
+2027-01-01,LBR-009,eCBIS,Updated,"Service level, data held and record level added.",https://lastmilehealth.org/2023/10/24/last-mile-health-and-ministry-of-health-pilot-electronic-community-based-information-system/|https://liberiahrjobs.com/job/request-for-proposal/
+2027-01-01,LBR-010,mSupply,Updated,Service level and data held added.,https://www.linkedin.com/posts/the-msupply-foundation_liberia-globalhealth-supplychain-activity-7511117312687734786-Yjfs|https://www.linkedin.com/posts/aaron-k-aggrey-047a7948_digitalsupplychain-inventorymanagementsystem-activity-7313773989133250562-fBm5
+2027-01-01,LBR-011,Liberia eLMIS,Updated,Data held added.,https://liberiaelmis.org/
+2027-01-01,LBR-013,eIDSR,Updated,How often it is updated and data held added.,https://www.odess.io/en/initiative/electronic-integrated-disease-surveillance-and-response-eidsr/
+2027-01-01,LBR-015,iHRIS,Updated,Data held added.,https://moh.gov.lr/wp-content/uploads/National-Operational-Plan-2024.pdf
+2027-01-01,LBR-020,National Health Facility Registry,Updated,Data held added.,https://moh.gov.lr/wp-content/uploads/Ministry-of-Health-Annual-Report.pdf
+2027-01-01,LBY-001,"DHIS2, Ministry of Health",Updated,Data held added.,https://moh.gov.ly/pages/centers-offices/health-info-center
+2027-01-01,LBY-002,EWARN,Updated,How often it is updated added.,https://applications.emro.who.int/docs/9789292742584-eng.pdf?ua=1
+2027-01-01,LBY-004,Muharib platform,Updated,Data held and record level added.,https://alwasat.ly/news/libya/523343
+2027-01-01,LBY-005,National System for the Dispensing and Monitoring of Insulin,Updated,Record level added.,https://almenassa.ly/2026/05/01/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%a7%d9%84%d9%85%d9%86%d8%b8%d9%88%d9%85%d8%a9-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a9-%d9%84%d9%85%d8%b1%d8%b6%d9%89-%d8%a7%d9%84%d8%b3/
+2027-01-01,LBY-006,Sehati,Updated,Data held and record level added.,https://hdr7.gia.gov.ly/ch3.html
+2027-01-01,LBY-007,Health Number System,Updated,Record level added.,https://lana.gov.ly/post.php?id=294285&lang=ar
+2027-01-01,LBY-008,Unified Electronic Health File System,Updated,"Service level, data held and record level added.",https://libyaherald.com/2022/05/trail-run-of-the-unified-electronic-health-file-system-inaugurated/
+2027-01-01,LBY-009,Sustainable Medical Supply Platform,Updated,Data held added.,https://libyaherald.com/2026/08/medical-supply-organisation-launches-pilot-sustainable-medical-supply-platform-to-transform-to-an-integrated-national-digital-system
+2027-01-01,LBY-010,Ministry of Health medicine movement tracking system,Updated,Data held added.,https://ar.libyaobserver.ly/article/34348
+2027-01-01,LBY-012,PharmaGate,Updated,Data held added.,https://libyaherald.com/2026/08/ministry-of-health-developing-its-pharmagate-system-to-regulate-register-pharmaceutical-companies
+2027-01-01,LBY-013,Ministry of Health electronic human resources system,Updated,Data held added.,https://www.eanlibya.com/%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D9%88%D8%B1%D8%B4%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1%D8%A7%D8%AA%D8%A9-%D9%84%D8%AA%D9%81%D8%B9%D9%8A%D9%84-%D9%85%D9%86%D8%B8%D9%88%D9%85/
+2027-01-01,LSO-001,DHIS2 (national health management information system),Updated,"How often it is updated, data held and record level added.",https://pmc.ncbi.nlm.nih.gov/articles/PMC11932418/|https://openknowledge.worldbank.org/server/api/core/bitstreams/cef30410-108d-4f8a-a725-2842e5baaf84/content
+2027-01-01,LSO-002,eRegister,Updated,Data held and record level added.,https://cquin.icap.columbia.edu/wp-content/uploads/2025/11/CQUIN-9th-Annual-Meeting_Lesotho-Country-updates-FINAL.pdf|https://openknowledge.worldbank.org/server/api/core/bitstreams/cef30410-108d-4f8a-a725-2842e5baaf84/content
+2027-01-01,LSO-003,DISA laboratory information system,Updated,Data held and record level added.,https://openknowledge.worldbank.org/server/api/core/bitstreams/cef30410-108d-4f8a-a725-2842e5baaf84/content
+2027-01-01,LSO-005,Lesotho electronic logistics management information system (eLMIS),Updated,Data held added.,https://www.linkedin.com/posts/data-fi-project_healthinformationsystems-lesotho-digitaltransformation-activity-7498356109947215872-CxmU
+2027-01-01,LSO-007,Integrated Human Resource Information System (iHRIS),Updated,Data held added.,https://extranet.who.int/countryplanningcycles/sites/default/files/public_file_rep/LSO_Lesotho_National-Health-Strategic-Plan_2019-2023.pdf
+2027-01-01,LSO-008,Geo-referenced Community Health Worker Master List,Updated,Service level and data held added.,https://www.unicef.org/lesotho/stories/strengthening-systems-saving-lives
+2027-01-01,LSO-009,Bophelo Ka Mosebeletsi (BKM),Updated,Service level added.,https://lesotho.un.org/en/273495-government-japan-collaboration-government-lesotho-and-unicef-unveil-groundbreaking-community
+2027-01-01,LSO-010,ComBaCaL app,Updated,Service level and data held added.,https://www.solidarmed.ch/en/news/digital-healthcare-close-home
+2027-01-01,LSO-011,Partners In Health OpenMRS,Updated,Data held added.,https://openknowledge.worldbank.org/server/api/core/bitstreams/cef30410-108d-4f8a-a725-2842e5baaf84/content
+2027-01-01,LSO-012,CommCare ART patient tracking,Updated,Record level added.,https://icap.columbia.edu/wp-content/uploads/Lesotho-SI-_II-EOPE-Report_5-5-2025.pdf
+2027-01-01,LSO-015,"Master facility list, Ministry of Health",Updated,Data held added.,https://icap.columbia.edu/cpt_projects/strengthening-strategic-information-activities-in-the-kingdom-of-lesotho/
+2027-01-01,MAR-001,SMI/PF,Updated,"Service level, data held and record level added.",https://documents1.worldbank.org/curated/en/998811657067132849/pdf/Morocco-Health-Sector-Support-Project.pdf
+2027-01-01,MAR-004,NADIS,Updated,Data held and record level added.,https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Moroco_National-Strategic-Plan-HIV_2020-2023.pdf
+2027-01-01,MAR-005,DataToCare,Updated,Data held added.,https://extranet.who.int/cpcd/sites/default/files/public_file_repository/MAR_Moroco_National-Strategic-Plan-HIV_2020-2023.pdf
+2027-01-01,MAR-007,Laboratory Information System (COVID-19),Updated,Data held added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC8414562/
+2027-01-01,MAR-008,HOSIX,Updated,"Service level, data held and record level added.",https://al3omk.com/1115428.html|https://www.marchespublics.gov.ma/bdc/entreprise/consultation/show/52009
+2027-01-01,MAR-009,ENOVA,Updated,Service level added.,https://al3omk.com/1115428.html
+2027-01-01,MAR-010,DEDALUS,Updated,Service level and data held added.,https://al3omk.com/1115428.html
+2027-01-01,MAR-011,BILMED,Updated,Service level and data held added.,https://al3omk.com/1115428.html
+2027-01-01,MAR-012,Green Cube (CHU Ibn Sina),Updated,Service level added.,https://www.maroc-hebdo.com/article/la-reforme-du-secteur-de-la-sante-tarde-a-voir-le-jour
+2027-01-01,MAR-013,Dossier médical partagé (DMP),Updated,Data held and record level added.,https://telquel.ma/2026/11/17/sante-numerique-une-meme-donnee-deux-usages_2018589|https://medias24.com/2024/11/18/systeme-national-de-sante-intelligent/
+2027-01-01,MAR-014,Feuille de soins électronique (FSE),Updated,Data held added.,https://www.fnh.ma/article/actualite-economique/remboursements-tracabilite-fraude-feuille-soins-electronique-maroc-assurance-maladie
+2027-01-01,MAR-015,AMO Tadamon,Updated,Data held and record level added.,https://medias24.com/2023/08/04/la-plateforme-amo-tadamon-sera-reliee-a-la-base-des-donnees-des-hopitaux-et-de-la-cnss/
+2027-01-01,MAR-016,TARKHISS,Updated,Data held added.,https://ammps.gov.ma/tarkhiss
+2027-01-01,MAR-017,VigiFlow (base nationale de pharmacovigilance),Updated,Data held added.,https://www.capm-sante.ma/uploads/documents/BPPV.pdf
+2027-01-01,MAR-018,VigiMobile et VigiUp,Updated,Data held added.,https://www.ammps.gov.ma/communiques-presse/lammps-lance-vigimobile-et-vigiup-et-renforce-le-dispositif-national-des-vigilances-sanitaires-au-service-de-la-securite-des-patients
+2027-01-01,MAR-019,Plateforme de l'Observatoire national du médicament,Updated,Data held added.,https://aujourdhui.ma/societe/digitalisation-de-lobservatoire-des-medicaments-le-maroc-passe-a-loffensive-contre-les-ruptures-de-stock
+2027-01-01,MAR-020,Plateforme logistique nationale unifiée (WMS/TMS),Updated,Data held added.,https://www.lavieeco.com/au-royaume/medicaments-le-maroc-accelere-ses-reformes-pour-securiser-lapprovisionnement-national/
+2027-01-01,MAR-021,Carte sanitaire,Updated,Data held added.,https://link.springer.com/article/10.1186/s13104-025-07578-5
+2027-01-01,MAR-022,SIRHA,Updated,Data held added.,https://www.wadifa-info.com/fr/guide-site-portal-sante-gov-ma
+2027-01-01,MDG-001,"DHIS2, Ministry of Public Health",Updated,How often it is updated and data held added.,https://www.msanp.gov.mg/upload/documents/Strat%C3%A9gie_Nationale_en_Sant%C3%A9_Digitale_2023_2027_Sign%C3%A9e.pdf
+2027-01-01,MDG-002,SEIE (Surveillance Épidémiologique Intégrée et Électronique),Updated,Service level and how often it is updated added.,https://www.msanp.gov.mg/upload/documents/Strat%C3%A9gie_Nationale_en_Sant%C3%A9_Digitale_2023_2027_Sign%C3%A9e.pdf|https://www.ccomptes.mg/uploads/AUDIT-DU-PROJET-PPSB1773949197.pdf
+2027-01-01,MDG-003,"CommCare, community health",Updated,"Service level, how often it is updated and record level added.",https://www.msanp.gov.mg/upload/documents/Strat%C3%A9gie_Nationale_en_Sant%C3%A9_Digitale_2023_2027_Sign%C3%A9e.pdf|https://msh.org/story/mobile-app-technology-improves-health-delivery-in-rural-madagascar/
+2027-01-01,MDG-004,UTGL GAS,Updated,Data held added.,https://r4d.org/wp-content/uploads/SoW_French-English-Supply-Chain-Advisory-Cons_Claire-Knox.pdf
+2027-01-01,MDG-006,Malagasy Channel,Updated,Data held added.,https://www.ghsupplychain.org/news/strengthening-local-capacity-use-logistics-management-information-systems-lmis
+2027-01-01,MDG-008,"LabBook, RESAMAD laboratory network",Updated,Data held and record level added.,https://www.odess.io/en/initiative/mise-en-place-de-labbook-a-madagascar-dans-le-cadre-du-reseau-de-laboratoires-resamad-217/
+2027-01-01,MDG-009,VigiFlow,Updated,Data held added.,https://who-umc.org/media/1083/madagascar.pdf
+2027-01-01,MDG-010,AMM-RIMS,Updated,Data held added.,http://www.amm.mg/SE.html
+2027-01-01,MDG-011,mTOMADY digital health insurance,Updated,Data held and record level added.,https://www.mtomady.com/insurancecard
+2027-01-01,MDG-012,"Hospital digitalisation platform, Ministry of Public Health",Updated,"Service level, data held and record level added.",https://www.agenceecofin.com/actualites-numerique/2306-129432-numerisation-des-hopitaux-madagascar-face-au-defi-des-competences
+2027-01-01,MDG-013,GIPAR,Updated,Service level added.,https://www.msanp.gov.mg/upload/documents/PSRSIS_2023-2027.pdf
+2027-01-01,MDG-014,DHIS2 Ressources,Updated,Data held added.,https://www.msanp.gov.mg/upload/documents/PSRSIS_2023-2027.pdf
+2027-01-01,MLI-001,Système National d'Information Sanitaire et Social (DHIS2),Updated,"Service level, how often it is updated, data held and record level added.",https://dhis2.org/mali-integrated-logistics/|https://cirano.qc.ca/files/publications/2023s-08.pdf|https://www.measureevaluation.org/resources/publications/wp-19-228/at_download/document
+2027-01-01,MLI-002,Système de surveillance et d'alerte épidémiologique,Updated,How often it is updated added.,https://mesamalaria.org/wp-content/uploads/2025/04/MALI-Malaria-Profile-PMI-FY-2024.pdf
+2027-01-01,MLI-005,Muso Community Health Toolkit,Updated,Service level added.,https://www.musohealth.org/post/towards-an-integrated-and-efficient-health-information-ecosystem
+2027-01-01,MLI-006,OpenClinic GA,Updated,"Service level, data held and record level added.",https://www.sante.gov.ml/index.php?Itemid=105&catid=10&id=109%3Adigitalisation-de-la-sante-lantim-presente-openclinic-devant-le-comite-charge-de-la-digitalisation-de-ladministration&option=com_content&view=article|https://sante.gov.ml/images/documentation/PSNSN_ML.pdf
+2027-01-01,MLI-007,Cinz@n,Updated,"Service level, data held and record level added.",https://doi.org/10.4314/rasp.v6i2.11|https://sante.gov.ml/images/documentation/PSNSN_ML.pdf
+2027-01-01,MLI-008,HMS,Updated,Service level added.,https://sante.gov.ml/images/documentation/PSNSN_ML.pdf
+2027-01-01,MLI-009,Data Santé,Updated,"Service level, data held and record level added.",https://www.ekoenergy.org/wp-content/uploads/Climate-leaflet-Mali-2020-Sante-Sud-french.pdf
+2027-01-01,MLI-010,OSPSANTE,Updated,Data held added.,https://dhis2.org/mali-integrated-logistics/
+2027-01-01,MLI-011,MEDEXIS eLMIS,Updated,Data held added.,https://dhis2.org/mali-integrated-logistics/
+2027-01-01,MLI-012,Channel,Updated,Data held added.,https://sante.gov.ml/images/documentation/PSNSN_ML.pdf
+2027-01-01,MLI-014,Pro-E-Med,Updated,Data held added.,https://sante.gov.ml/images/documentation/PSNSN_ML.pdf
+2027-01-01,MLI-015,SI-GRH (iHRIS),Updated,Data held added.,https://sante.gov.ml/images/documentation/PSNSN_ML.pdf
+2027-01-01,MLI-017,AMO Anywhere,Updated,Data held added.,https://malijet.com/a_la_une_du_mali/286606-canam--formation-des-prestataires-sur-l%E2%80%99utilisation-de-l%E2%80%99applica.html
+2027-01-01,MLI-018,Portail FBR,Updated,Data held added.,https://sante.gov.ml/images/documentation/PSNSN_ML.pdf
+2027-01-01,MLI-021,Référentiel national des établissements de soins,Updated,Data held added.,https://sante.gov.ml/images/documentation/PSNSN_ML.pdf
+2027-01-01,MLI-022,Répertoire Malien des Professionnels de Santé,Updated,Data held and record level added.,https://sante.gov.ml/images/documentation/PSNSN_ML.pdf
+2027-01-01,MOZ-001,SIS-MA,Updated,"How often it is updated, data held and record level added.",https://www.theglobalfund.org/media/11422/publication_tb-ict-technology_report_en.pdf|https://tbassessment.stoptb.org/Mozambique.html
+2027-01-01,MOZ-002,SIS-RME,Updated,"Service level, data held and record level added.",https://www.citizen.org/wp-content/uploads/2026-0008QN-Mozambique-Health-12.15.2025.pdf|https://csaude.org.mz/2025/07/29/ministry-of-health-and-c-saude-partner-towards-the-development-of-an-integrated-health-information-system-in-mozambique/
+2027-01-01,MOZ-003,SESP,Updated,Data held and record level added.,https://csaude.org.mz/2025/10/29/connecting-health-information-systems-improving-hiv-care/
+2027-01-01,MOZ-005,DisaLab,Updated,Data held added.,https://www.citizen.org/wp-content/uploads/2026-0008QN-Mozambique-Health-12.15.2025.pdf
+2027-01-01,MOZ-007,eVIDR,Updated,Data held added.,https://www.citizen.org/wp-content/uploads/2026-0008QN-Mozambique-Health-12.15.2025.pdf
+2027-01-01,MOZ-008,iMISS,Updated,"How often it is updated, data held and record level added.",https://pmc.ncbi.nlm.nih.gov/articles/PMC11720678/
+2027-01-01,MOZ-009,PAAD,Updated,Data held added.,https://www.gavi.org/vaccineswork/how-ai-helping-mozambique-boost-vaccine-decision-making
+2027-01-01,MOZ-010,upSCALE,Updated,Service level added.,https://d-portal.iatistandard.org/ctrack.html#view=act&aid=GB-CHC-1099776-2U-MZ
+2027-01-01,MOZ-011,Infomóvel,Updated,Service level and record level added.,https://commcare.dimagi.com/blog/infomovel-commcare-hiv-tb-patient-tracking/
+2027-01-01,MOZ-013,Electronic Child Registry,Updated,Data held and record level added.,https://community.dhis2.org/t/transforming-child-health-with-dhis2-in-mozambique/64593
+2027-01-01,MOZ-014,nSIMAM,Updated,Data held added.,https://www.linkedin.com/posts/ant%C3%B3nio-langa-80440939_healthsupplychain-digitalhealth-lmis-activity-7508096911632142336-ZFLS
+2027-01-01,MOZ-015,SIGLUS,Updated,Service level and data held added.,https://openlmis.org/implementation_region/mozambique/|https://espen.afro.who.int/sites/default/files/content/document/Slide_Deck_Day_2.pdf
+2027-01-01,MOZ-016,SELV,Updated,Data held added.,https://openlmis.org/implementation_region/mozambique/
+2027-01-01,MOZ-017,MACS WMS,Updated,Data held added.,https://openlmis.org/implementation_region/mozambique/
+2027-01-01,MOZ-018,Ferramenta Central,Updated,Data held added.,https://openlmis.org/implementation_region/mozambique/
+2027-01-01,MOZ-019,Master Facility List,Updated,Data held added.,https://ohie.org/impact-stories/master-facility-list-experiences-and-lessons-from-mozambique/
+2027-01-01,MOZ-020,SIS-H,Updated,Service level added.,https://www.jembi.org/post/mozambique-first-digital-hospital-health-information-system
+2027-01-01,MOZ-022,ViGiMobile,Updated,Data held added.,https://sapo.pt/artigo/mocambique-quer-reforcar-notificacoes-de-reacoes-adversas-a-medicamentos-e-vacinas-6aa2851fd98f4c2b517be1b1
+2027-01-01,MOZ-024,eSIP-Saúde,Updated,Data held and record level added.,https://www.ictworks.org/wp-content/uploads/2021/09/HRH-Assessment_Final-Report-2021.pdf|https://pmc.ncbi.nlm.nih.gov/articles/PMC5097348/
+2027-01-01,MOZ-025,Health extension of eSNGRHE,Updated,Data held added.,https://www.citizen.org/wp-content/uploads/2026-0008QN-Mozambique-Health-12.15.2025.pdf
+2027-01-01,MOZ-026,SIS-TB,Updated,Data held and record level added.,https://tbassessment.stoptb.org/Mozambique.html|https://www.theglobalfund.org/media/11422/publication_tb-ict-technology_report_en.pdf
+2027-01-01,MOZ-027,GxAlert,Updated,Data held added.,https://tbassessment.stoptb.org/Mozambique.html
+2027-01-01,MRT-001,SNIS,Updated,"How often it is updated, data held and record level added.",https://www.feddai.com/files/suite_contenu/pdf/4-16_1709049750_plan_national_de_d%C3%A9veloppement_sanitaire__pnds)_2022_2030_vol_2.pdf|https://www.feddai.com/files/suite_contenu/pdf/4-16_1716904513_annuaire_des_statistiques_sanitaires_mauritanie_2023.pdf
+2027-01-01,MRT-003,E-CNAM,Updated,Data held added.,https://www.issa.int/gp/285681
+2027-01-01,MRT-004,SIGRH,Updated,"Service level, data held and record level added.",https://open.enabel.be/en/news/sigrh-la-mauritanie-se-dote-d-un-outil-national-pour-gerer-ses-11-000-agents-de-sante
+2027-01-01,MRT-005,Plateforme nationale de gestion des stocks de médicaments essentiels,Updated,"Service level, how often it is updated and data held added.",https://open.enabel.be/en/news/mauritanie-avancee-majeure-dans-la-gestion-des-stocks-de-medicaments
+2027-01-01,MRT-006,PNEM,Updated,Data held added.,https://www.ami.mr/archives/270093
+2027-01-01,MRT-008,"Système de numérisation du dossier médical et de gestion hospitalière, Centre Hospitalier National",Updated,Service level and data held added.,https://www.chn.mr/index.php/actualite/test-sous-menu/439-avec-la-participation-du-ministere-de-la-transformation-numerique-inauguration-du-systeme-de-numerisation-du-dossier-medical-au-centre-hospitalier-national
+2027-01-01,MRT-009,"Dossier médical électronique, Centre National de Cardiologie",Updated,"Service level, data held and record level added.",https://www.mdpi.com/2076-3417/16/24/12472
+2027-01-01,MRT-010,DIGISANTE-MR dossier médical électronique,Updated,Data held added.,https://fr.linkedin.com/posts/msmauritanie_le-minist%C3%A8re-de-la-sant%C3%A9-a-lanc%C3%A9-ce-mardi-activity-7460039027266695168-wmEG
+2027-01-01,MRT-011,AIM Health Plus community health app,Updated,Service level added.,https://www.wvi.org/sites/default/files/2022-11/2021%20Digital%20Health%20Factsheet%20-%20AIM%20Health%20Plus%20-%20Mauritania.pdf
+2027-01-01,MUS-001,National e-Health system,Updated,"Service level, data held and record level added.",https://lexpress.mu/s/e-health-des-millions-depenses-des-failles-de-securite-et-un-deploiement-qui-seternise-566110|https://defimedia.info/dossier-medical-numerique-e-health-plus-de-150000-patients-deja-enregistres
+2027-01-01,MUS-002,National Laboratory Information Management System (NLIMS),Updated,Data held added.,https://digitalhealthfordevelopment.undp.org/upload/documents/Roadmap_for_Digital_Health_Transformation_in_Mauritius.pdf
+2027-01-01,MUS-003,"DHIS2, Ministry of Health and Wellness",Updated,"Service level, data held and record level added.",https://mof.govmu.org/Documents/2026/Annual%20Report%20on%20Performance%20for%20Ministries%20and%20Department/18-1%20Health/Final%20MOHW%20Annual%20Report%20on%20Performance%20FY%202024-2025%2030.10.25.pdf|https://dhis2.org/fr/integration-des-donnees-dhis2-avec-vigiflow-pour-le-signalement-des-cas-daefi-a-maurice/|https://newsmoris.com/mauritius-public-health-authorities-implement-new-digital-tools/
+2027-01-01,MUS-004,VigiFlow,Updated,Data held added.,https://dhis2.org/fr/integration-des-donnees-dhis2-avec-vigiflow-pour-le-signalement-des-cas-daefi-a-maurice/
+2027-01-01,MUS-005,"Electronic Inventory Management System (EIMS), Ministry of Health and Wellness",Updated,Data held added.,https://www.maurice-info.mu/wp-content/uploads/2023/03/634290543-AuditReportMauritius2021-22-1.pdf
+2027-01-01,MWI-001,DHIS2 (Health Management Information System),Updated,Service level and record level added.,https://health.gov.mw/storage/resources/Annual%20Report%202023-24%20FY_FINAL_06122024docx%201.pdf
+2027-01-01,MWI-003,MaHIS,Updated,"Service level, data held and record level added.",https://mwnation.com/digital-health-records-system-in-pilot-phase/|https://health.gov.mw/storage/resources/Annual%20Report%202023-24%20FY_FINAL_06122024docx%201.pdf
+2027-01-01,MWI-004,Electronic Medical Records System (EMRS),Updated,Data held and record level added.,https://pedaids.org/resource/health-information-systems-malawi/|https://extranet.who.int/countryplanningcycles/sites/default/files/public_file_rep/MWI_Malawi_Digital-Health-Strategy_2020-2025.pdf
+2027-01-01,MWI-005,DREAM,Updated,Data held and record level added.,https://extranet.who.int/countryplanningcycles/sites/default/files/public_file_rep/MWI_Malawi_Digital-Health-Strategy_2020-2025.pdf
+2027-01-01,MWI-006,openSRP electronic register,Updated,Service level and record level added.,https://health.bmz.de/stories/linking-rural-health-centres-up-with-malawis-digital-health-architecture/
+2027-01-01,MWI-007,One Health Surveillance Platform (OHSP),Updated,"How often it is updated, data held and record level added.",https://publichealth.jmir.org/2026/1/e72029/PDF|https://dhis2.org/malawi-logistics-integration/|https://www.bmz-digital.global/wp-content/uploads/2024/10/MALAWI-Health-Data-Ecosystem-Mapping-DIPC.pdf
+2027-01-01,MWI-009,TB Electronic Medical Record (TB-EMR),Updated,Data held and record level added.,https://light.lstmed.ac.uk/sites/default/files/content/centre_page/attachments/EIDM%20ToT%20policy%20brief%20MALAWI.pdf
+2027-01-01,MWI-011,ScanForm,Updated,Record level added.,https://www.medrxiv.org/content/10.64898/2026.01.08.26343708v1
+2027-01-01,MWI-012,Malawi Laboratory Information Management System (LIMS),Updated,Service level and data held added.,https://bookstack.hismalawi.org/books/lims-overview-and-governance/page/5-scope/export/pdf|https://pedaids.org/resource/health-information-systems-malawi/
+2027-01-01,MWI-014,OpenLMIS,Updated,Data held added.,https://www.theglobalfund.org/media/13744/oig_gf-oig-24-007_report_en.pdf
+2027-01-01,MWI-015,eHIN,Updated,Data held added.,https://www.undp.org/sites/g/files/zskgke326/files/2026-02/undp_idt4m_supported_digital_systems_portfolio_v7_2701026.pdf
+2027-01-01,MWI-016,cStock,Updated,Service level and data held added.,https://dimagi.com/malawi-ministry-of-health-cstock-supply-chain-management-application/?wtime=%7Bseek_to_second_number%7D
+2027-01-01,MWI-017,CMST enterprise resource planning system,Updated,Data held added.,https://www.theglobalfund.org/media/13744/oig_gf-oig-24-007_report_en.pdf
+2027-01-01,MWI-018,iHRIS,Updated,Service level and data held added.,https://health.gov.mw/storage/resources/Annual%20Report%202023-24%20FY_FINAL_06122024docx%201.pdf|https://implementome.org/en/projectdetails/3f5a954a-765e-491b-9eda-ddf388f8ea75
+2027-01-01,MWI-019,Master Health Facility Registry (MHFR),Updated,Data held added.,https://extranet.who.int/countryplanningcycles/sites/default/files/public_file_rep/MWI_Malawi_Digital-Health-Strategy_2020-2025.pdf
+2027-01-01,MWI-020,iCHIS,Updated,"Service level, data held and record level added.",https://www.unima.ac.mw/news/single-post/ichis-transforming-community-health-service-delivery-through-innovation-21-06-2026|https://www.bmz-digital.global/wp-content/uploads/2024/10/MALAWI-Health-Data-Ecosystem-Mapping-DIPC.pdf
+2027-01-01,MWI-021,openIMIS for CHAM service level agreements,Updated,Data held added.,https://openimis.atlassian.net/wiki/spaces/OP/pages/3889889281/Malawi+Implementation+Details
+2027-01-01,MWI-022,Medsafe-360,Updated,Data held added.,https://www.pmra.mw/category/all-news/
+2027-01-01,MWI-023,VigiFlow (national database),Updated,Data held added.,https://afro.who.int/countries/malawi/news/malawi-introduce-vigimobile-aefi-reporting-tool
+2027-01-01,MWI-025,PMRA eRecords and Document Management System,Updated,Data held added.,https://rohiplatforms.com/project/pmra-erecords
+2027-01-01,MWI-026,Malawi electronic Medication Management System (eMMS),Updated,Service level and data held added.,https://commonwealthpharmacy.org/digitising-medicines-transforming-care-a-case-study-from-malawi/
+2027-01-01,NAM-001,DHIS2 national,Updated,"How often it is updated, data held and record level added.",https://sajim.co.za/index.php/sajim/article/view/2060/3547
+2027-01-01,NAM-002,Integrated Health Care Information Management System (IHCIMS),Updated,"Service level, data held and record level added.",https://journal-isi.org/index.php/isi/article/download/1185/612
+2027-01-01,NAM-004,PTracker,Updated,Data held and record level added.,https://informaticshub.ucsf.edu/node/116
+2027-01-01,NAM-005,Quantum ePMS,Updated,Data held and record level added.,https://informaticshub.ucsf.edu/node/116|https://journal-isi.org/index.php/isi/article/download/1185/612
+2027-01-01,NAM-006,National Master Patient Index,Updated,Record level added.,https://informaticshub.ucsf.edu/node/116
+2027-01-01,NAM-008,e-TB Manager,Updated,Record level added.,https://www.policyvault.africa/wp-content/uploads/policy/NAM72.pdf
+2027-01-01,NAM-009,ETR.Net,Updated,Data held and record level added.,https://www.policyvault.africa/wp-content/uploads/policy/NAM72.pdf
+2027-01-01,NAM-011,Digital Community System (DCS),Updated,Record level added.,https://neweralive.na/health-prepares-for-digital-system-rollout/
+2027-01-01,NAM-012,Integrated Human Resources Information System (iHRIS),Updated,Data held added.,https://www.opendevelopment.co/latest/patients-not-paperwork-namibia-launches-human-resources-digital-management-platform
+2027-01-01,NAM-013,MEDITECH Expanse laboratory information system,Updated,Data held and record level added.,https://journal-isi.org/index.php/isi/article/download/1185/612
+2027-01-01,NAM-014,Pharmaceutical Management Information Dashboard,Updated,Data held and record level added.,https://journal-isi.org/index.php/isi/article/download/1185/612
+2027-01-01,NAM-015,Electronic Dispensing Tool (EDT),Updated,Record level added.,https://journal-isi.org/index.php/isi/article/download/1185/612
+2027-01-01,NAM-016,Facility Electronic Stock Card (FESC),Updated,Data held added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC6370351/
+2027-01-01,NAM-017,SYSPRO at central and regional medical stores,Updated,Data held added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC6370351/
+2027-01-01,NAM-020,PSEMAS claims administration system,Updated,Data held and record level added.,https://mof.gov.na/medical-aid
+2027-01-01,NER-001,DHIS2 Niger,Updated,"Service level, how often it is updated and data held added.",https://snis.ne/download/plan-strategique-snis-2023-2026/|https://pnin.ins.ne/wp-content/uploads/2025/06/SYSTEME-DINFORMATION-ET-STATISTIQUES-MINISTERE-DE-LA-SANTE-PUBLIQUE.pdf
+2027-01-01,NER-002,STELab,Updated,Data held added.,https://www.gavi.org/vaccineswork/how-familiar-data-management-tool-brand-new-vaccine-helped-niger-beat-meningitis-outbreak
+2027-01-01,NER-003,eCHIS Niger,Updated,Service level and record level added.,https://commcare.dimagi.com/blog/echis-one-year-in/|https://www.openfn.org/spotlight/connecting-nigers-health-information-systems-with-datafi
+2027-01-01,NER-004,Système d’Information Hospitalier (OpenClinic GA),Updated,"Service level, data held and record level added.",https://open.enabel.be/en/news/la-digitalisation-des-hopitaux-ameliore-les-soins-au-niger
+2027-01-01,NER-005,"openIMIS, Assurance Maladie Départementale",Updated,Data held and record level added.,https://openimis.atlassian.net/wiki/spaces/OP/pages/3186589712/Niger|https://open.enabel.be/en/news/niger-une-innovation-digitale-pour-mieux-gerer-l-assurance-maladie-departementale
+2027-01-01,NER-006,"Open mSupply, national eLMIS",Updated,Service level and data held added.,https://www.linkedin.com/posts/the-msupply-foundation_openmsupply-digitalhealth-supplychain-activity-7448468758119088128-ibb7
+2027-01-01,NER-007,"SIRH, Direction des Ressources Humaines",Updated,Data held and record level added.,https://snis.ne/download/plan-strategique-snis-2023-2026/
+2027-01-01,NER-008,SIGRH santé,Updated,Data held added.,https://nigeropportunites.com/annonces/conseiller-pour-la-gestion-du-systeme-integre-d-information-et-de-gestion-des-ressources-humaines-du-secteur-de-la-sante-sirh-sigrh-fpr8-et-de-la-plateforme-nationale-de-certification-dos-leap-global-09184c/
+2027-01-01,NER-009,Carte sanitaire du Niger,Updated,How often it is updated and data held added.,https://snis.ne/download/plan-strategique-snis-2023-2026/
+2027-01-01,NGA-001,National Health Management Information System,Updated,"Service level, how often it is updated, data held and record level added.",https://fmohconnect.gov.ng/wp-content/uploads/2023/09/NHMIS-Annual-Report-2021-Designed.pdf|https://dhis2.org/nigeria-vaccine-logistics/
+2027-01-01,NGA-002,National Malaria Data Repository,Updated,"How often it is updated, data held and record level added.",https://resolvetosavelives.org/wp-content/uploads/2026/03/A-System-in-Transition_Nigeria-Country-Report_FINAL.pdf
+2027-01-01,NGA-005,NPHCDA PHC Dashboard,Updated,Data held added.,https://doi.org/10.21955/gatesopenres.1117283.1
+2027-01-01,NGA-006,SORMAS,Updated,How often it is updated and data held added.,https://ngfrepository.org.ng:8443/jspui/bitstream/123456789/7389/1/Nigeria%20Country%20Health%20System%20and%20Services%20Profile%202025.pdf
+2027-01-01,NGA-009,Nigerian MPCDSR e-Platform,Updated,Service level and data held added.,https://resolvetosavelives.org/wp-content/uploads/2026/03/A-System-in-Transition_Nigeria-Country-Report_FINAL.pdf
+2027-01-01,NGA-010,National Data Repository,Updated,"How often it is updated, data held and record level added.",https://resolvetosavelives.org/wp-content/uploads/2026/03/A-System-in-Transition_Nigeria-Country-Report_FINAL.pdf
+2027-01-01,NGA-011,NigeriaMRS,Updated,Data held and record level added.,https://resolvetosavelives.org/wp-content/uploads/2026/03/A-System-in-Transition_Nigeria-Country-Report_FINAL.pdf
+2027-01-01,NGA-012,LAMISPlus,Updated,Data held and record level added.,https://resolvetosavelives.org/wp-content/uploads/2026/03/A-System-in-Transition_Nigeria-Country-Report_FINAL.pdf
+2027-01-01,NGA-013,ViVA EMR,Updated,Data held and record level added.,https://resolvetosavelives.org/wp-content/uploads/2026/03/A-System-in-Transition_Nigeria-Country-Report_FINAL.pdf
+2027-01-01,NGA-014,"Talamus EMR, Lagos State Primary Health Care Board",Updated,"Service level, data held and record level added.",https://lagosministryofhealth.org/lagos-drives-digital-revolution-in-primary-healthcare/
+2027-01-01,NGA-015,Lagos Smart Health Information Platform,Updated,"Service level, data held and record level added.",https://digitalhealthplatforms.ng/|https://www.vanguardngr.com/2026/12/lagos-deploys-ai-digital-health-records-to-track-disease-and-workplace-hazards/
+2027-01-01,NGA-016,"Local Electronic Medical Records, Ojodu LCDA",Updated,"Service level, data held and record level added.",https://lagosministryofhealth.org/lagos-drives-digital-revolution-in-primary-healthcare/
+2027-01-01,NGA-017,Hybrid Digital Health Information System,Updated,"Service level, data held and record level added.",https://www.thisdaylive.com/2026/12/09/solar-powered-digital-health-system-transforms-patient-record-management-in-50-health-centre-in-ondo/
+2027-01-01,NGA-018,"Electronic medical records, Kaduna State Primary Health Care Board",Updated,Data held and record level added.,https://tracereporters.com/2026/07/23/kaduna-introduces-electronic-medical-records-across-phcs/
+2027-01-01,NGA-019,"Electronic medical records, Kwara State Hospitals Management Board",Updated,Data held and record level added.,https://von.gov.ng/kwara-governor-approves-digital-medical-records-for-public-hospitals/
+2027-01-01,NGA-020,Electronic Community Health Information System,Updated,Record level added.,https://www.linkedin.com/posts/niger-state-primary-health-care-development-agency-nsphcda-659b1932a_nsphcda-begins-rollout-for-redesigned-community-based-activity-7519701412042293248-3YEj
+2027-01-01,NGA-021,"e-TB Manager, National Tuberculosis and Leprosy Control Programme",Updated,Data held added.,https://resolvetosavelives.org/wp-content/uploads/2026/03/A-System-in-Transition_Nigeria-Country-Report_FINAL.pdf
+2027-01-01,NGA-022,"CommCare, National Tuberculosis and Leprosy Control Programme",Updated,Data held added.,https://resolvetosavelives.org/wp-content/uploads/2026/03/A-System-in-Transition_Nigeria-Country-Report_FINAL.pdf
+2027-01-01,NGA-023,Mobile Application for TB Screening,Updated,Data held added.,https://resolvetosavelives.org/wp-content/uploads/2026/03/A-System-in-Transition_Nigeria-Country-Report_FINAL.pdf
+2027-01-01,NGA-024,National HIV Laboratory Information Management System,Updated,Data held added.,https://limsnigeria.ng/impact/
+2027-01-01,NGA-025,NCDC Laboratory Information Management System,Updated,Data held added.,https://resolvetosavelives.org/wp-content/uploads/2026/03/A-System-in-Transition_Nigeria-Country-Report_FINAL.pdf
+2027-01-01,NGA-027,NAPAMS,Updated,Data held added.,https://nafdac.gov.ng/media-parley-and-speech-modernisation-and-foundation-laying-of-nafdac-regulatory-systems-2018-date-reflections-on-2025/
+2027-01-01,NGA-031,"VigiFlow, NAFDAC",Updated,Data held and record level added.,https://nafdac.gov.ng/wp-content/uploads/Files/Resources/Reports/NAFDAC_Annual_Report/NAFDAC-ANNUAL-REPORT-2024.pdf
+2027-01-01,NGA-032,NHIA e-Claims system,Updated,Data held added.,https://www.linkedin.com/posts/nhia-nigeria_health-insurance-enrollment-soars-as-maternity-activity-7483453691463729152-shsI
+2027-01-01,NGA-033,Health Claims Exchange,Updated,Data held added.,https://www.digitalhealth.gov.ng/_files/ugd/83cfc4_4e435ffb27084421b62605872634624b.pdf
+2027-01-01,NGA-034,"Clinify E-Claims, Niger State Contributory Health Agency",Updated,Data held added.,https://www.linkedin.com/posts/nicarehealth_nicare-trains-staff-on-clinify-e-claims-system-activity-7450239963347968001-mvFy
+2027-01-01,NGA-035,PLASCHEMA automated platform,Updated,Data held added.,https://sourcenews24.com.ng/plaschema-launches-automated-health-management-system-to-accelerate-universal-health-coverage-in-plateau-state/
+2027-01-01,NGA-036,Bayelsa Health Insurance Scheme ICT system,Updated,Data held added.,https://guardian.ng/specials/the-guardian-special-focus-on-5-best-performing-state-social-health-insurance-authorities-in-nigeria-driving-affordable-and-universal-healthcare-1/
+2027-01-01,NGA-037,National Health Workforce Registry,Updated,Data held and record level added.,https://afro.who.int/sites/default/files/2026-05/2025%20Annual%20Report.pdf
+2027-01-01,NGA-038,State Health Workforce Registries,Updated,Data held and record level added.,https://banyanglobal.com/story/leveraging-the-power-of-human-resource-information-systems-to-enhance-nigerias-health-workforce/
+2027-01-01,NGA-039,Nigeria Health Logistics Management Information System,Updated,Data held added.,https://ngfrepository.org.ng:8443/jspui/bitstream/123456789/7389/1/Nigeria%20Country%20Health%20System%20and%20Services%20Profile%202025.pdf
+2027-01-01,NGA-040,LoMIS,Updated,Data held added.,https://techcabal.com/2026/11/12/ehealth-africa-using-tech-to-close-gaps/
+2027-01-01,NGA-041,Nigeria Health Facility Registry,Updated,Data held added.,https://fmohconnect.gov.ng/wp-content/uploads/2025/09/NHMIS-June-2025-Bulletin-1.pdf
+2027-01-01,RWA-001,Rwanda Health Management Information System (R-HMIS),Updated,Service level and how often it is updated added.,https://www.moh.gov.rw/fileadmin/user_upload/Moh/New_publication/Guidelines_and_protocols/Procedures___Manuals/Rwanda_Data_Quality_Assessment_Version_2019.pdf
+2027-01-01,RWA-002,"OpenMRS, Ministry of Health",Updated,"Service level, data held and record level added.",https://web.archive.org/web/20251118215506/https://ciichin.org/wp-content/uploads/2025/01/Rwanda-Health-Information-System-Ecosystem-RHIE-Achievement-over-last-Three-years-Full-Report.pdf
+2027-01-01,RWA-003,eBuzima,Updated,"Service level, data held and record level added.",https://resolvetosavelives.org/strategies-in-action/how-rwanda-is-delivering-better-health-outcomes-with-digital-tools/|https://resolvetosavelives.org/where-we-work/rwanda/
+2027-01-01,RWA-004,Community Electronic Medical Record (cEMR),Updated,Service level and record level added.,https://www.unicef.org/rwanda/stories/piles-registers-digital-care-community-health-workers-rwanda-adopt-digital-health-rec
+2027-01-01,RWA-005,"eFiche, SFH Rwanda health posts",Updated,"Service level, data held and record level added.",https://www.theglobalfund.org/media/qldaqizm/thematic_rwanda-digitizing-rural-health-facilities_report_en.pdf
+2027-01-01,RWA-006,"OpenClinic GA, Ministry of Health",Updated,"Service level, data held and record level added.",https://web.archive.org/web/20251118215506/https://ciichin.org/wp-content/uploads/2025/01/Rwanda-Health-Information-System-Ecosystem-RHIE-Achievement-over-last-Three-years-Full-Report.pdf|https://pmc.ncbi.nlm.nih.gov/articles/PMC13894129/
+2027-01-01,RWA-007,"Integrated Health Management Information System, King Faisal Hospital",Updated,Data held and record level added.,https://institute.global/insights/public-services/how-rwanda-is-using-data-to-deliver-better-health-care
+2027-01-01,RWA-008,eIDSR,Updated,How often it is updated added.,https://iris.who.int/server/api/core/bitstreams/79c4de1a-9c81-4548-9ddb-48501b828deb/content
+2027-01-01,RWA-009,IMPURUZA,Updated,Service level added.,https://rbc.gov.rw/SPPROHRWANDA/pandemic-fund-board-visits-rwandas-national-health-intelligence-center-to-witness-digital-surveillance-innovations/
+2027-01-01,RWA-010,DHIS2 Tracker for HIV case-based surveillance,Updated,Data held and record level added.,https://www.cdc.gov/global-health/countries/rwanda.html
+2027-01-01,RWA-011,DHIS2 Tracker for TB,Updated,Data held and record level added.,https://hisprwanda.org/smart-pillboxes-transforming-tb-treatment-in-rwanda/
+2027-01-01,RWA-012,eLMIS,Updated,Data held added.,https://rms.rw/assets/files/1770798276_Customer_satisfaction_survey_2025-FINAL_REPORT.pdf
+2027-01-01,RWA-013,"SAP ERP, Rwanda Medical Supply",Updated,Data held added.,https://rms.rw/assets/files/1770798276_Customer_satisfaction_survey_2025-FINAL_REPORT.pdf
+2027-01-01,RWA-014,"iRIMS, Rwanda FDA",Updated,Data held added.,https://www.rwandafda.gov.rw/fileadmin/user_upload/RwandaFDA/Reports/Rwanda_FDA_Annual_Report_2025-2026__1_.pdf
+2027-01-01,RWA-015,Kwivuza,Updated,Service level and data held added.,https://arxiv.org/html/2510.21851v2|https://www.researchsquare.com/article/rs-11896468/v1.pdf
+2027-01-01,RWA-016,Mutuelle Membership Management System (3MS),Updated,Data held added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC12110552/
+2027-01-01,RWA-018,"LabWare, National Reference Laboratory",Updated,Data held added.,https://web.archive.org/web/20251118215506/https://ciichin.org/wp-content/uploads/2025/01/Rwanda-Health-Information-System-Ecosystem-RHIE-Achievement-over-last-Three-years-Full-Report.pdf
+2027-01-01,RWA-019,VLSMS,Updated,Data held added.,https://web.archive.org/web/20251118215506/https://ciichin.org/wp-content/uploads/2025/01/Rwanda-Health-Information-System-Ecosystem-RHIE-Achievement-over-last-Three-years-Full-Report.pdf
+2027-01-01,RWA-021,Health Workforce Management System (HWMS),Updated,Data held and record level added.,https://ivas.rw/|https://hems.moh.gov.rw/
+2027-01-01,RWA-022,"iHRIS, Ministry of Health",Updated,Service level and data held added.,https://extranet.who.int/cpcd/sites/default/files/public_file_repository/rwa_rwanda_digital-health-strategy_2018-2023.pdf
+2027-01-01,RWA-023,Clinical Staff Application Management System (CSAM),Updated,Data held added.,https://web.archive.org/web/20251118215506/https://ciichin.org/wp-content/uploads/2025/01/Rwanda-Health-Information-System-Ecosystem-RHIE-Achievement-over-last-Three-years-Full-Report.pdf
+2027-01-01,RWA-024,RapidSMS,Updated,Service level and record level added.,https://web.archive.org/web/20251118215506/https://ciichin.org/wp-content/uploads/2025/01/Rwanda-Health-Information-System-Ecosystem-RHIE-Achievement-over-last-Three-years-Full-Report.pdf
+2027-01-01,RWA-025,Rwanda Master Health Facility Registry,Updated,Data held added.,https://web.archive.org/web/20251118215506/https://ciichin.org/wp-content/uploads/2025/01/Rwanda-Health-Information-System-Ecosystem-RHIE-Achievement-over-last-Three-years-Full-Report.pdf
+2027-01-01,RWA-027,Integrated Refugee Health Information System (iRHIS),Updated,Record level added.,https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee
+2027-01-01,SDN-001,Health Management Information System (DHIS2),Updated,Data held and record level added.,https://community.dhis2.org/t/digitalization-of-last-mile-lmis-data-in-sudan-with-dhis2-round-one/56345
+2027-01-01,SDN-003,NMSF Enterprise Resource Planning system and eLMIS,Updated,Data held added.,https://citizen-sd.com/2026/08/federal-health-minister-attends-launch-of-second-elmis-workshop-to-advance-digital-transformation-in-nmsf/
+2027-01-01,SDN-004,"ePMIS, National Medical Supplies Fund",Updated,Data held added.,https://nmsf.gov.sd/news/954
+2027-01-01,SDN-006,NHIF computerised claims system,Updated,Data held added.,https://almadarsdpress.net/?p=18862
+2027-01-01,SDN-007,NHIF Health Centre Management System,Updated,Data held and record level added.,https://almadarsdpress.net/?p=18862
+2027-01-01,SDN-008,NHIF drug supply system,Updated,Data held added.,https://almadarsdpress.net/?p=18862
+2027-01-01,SDN-009,"Health Human Resources Management System, Federal Ministry of Health",Updated,Data held added.,https://services.fmoh.gov.sd/doctors/
+2027-01-01,SDN-010,Tier.Net,Updated,Record level added.,https://applications.emro.who.int/docs/9789290229681-eng.pdf
+2027-01-01,SDN-011,Hospital Management System (HMS),Updated,"Service level, data held and record level added.",https://almajdnews.com/archives/40550
+2027-01-01,SEN-001,"DHIS2, Ministry of Health",Updated,"Service level, data held and record level added.",https://community.dhis2.org/t/harmoniser-la-collecte-de-donnees-pour-une-meilleure-riposte-contre-la-covid-19-au-senegal/42145
+2027-01-01,SEN-002,Dossier Patient Informatisé (DPI),Updated,"Service level, data held and record level added.",https://lesoleil.sn/actualites/sante/digitalisation-des-services-de-sante-une-amelioration-de-la-tracabilite-des-soins-notee-au-senegal/|https://aps.sn/digitalisation-du-systeme-de-sante-le-gouvernement-engage-six-projets-phares/
+2027-01-01,SEN-003,"OpenClinic GA, Sokone health centre",Updated,"Service level, data held and record level added.",https://documents1.worldbank.org/curated/en/099011725203524300/pdf/P1750751fd0a19001a1ee121a19fb870cd.pdf
+2027-01-01,SEN-006,"ERP Sage X3, SEN-PNA",Updated,Service level and data held added.,https://www.ghsupplychain.org/sites/default/files/2024-03/Senegal%20Francophone%20Snapshot_fr.pdf|https://africaresourcecentre.org/wp-content/uploads/2026/05/2025-Country-Report-Senegal-Final-with-cover.pdf
+2027-01-01,SEN-007,"iHRIS, Ministry of Health",Updated,Data held added.,https://www.afro.who.int/sites/default/files/2024-05/978920313922-fre.pdf
+2027-01-01,SEN-008,MIRSAS,Updated,Data held added.,https://www.osiris.sn/Digitalisation-du-dossier-patient.html
+2027-01-01,SEN-009,"SENCAS, HIV case notification",Updated,Data held and record level added.,https://divisionsidaist.gouv.sn/lancement-de-la-formation-des-acteurs-des-anciens-sites-de-prise-en-charge-oeuvre-du-projet-de-surveillance-des-cas-de-vih-a-travers-la-plateforme-tracker-notification
+2027-01-01,SEN-010,m-santécom,Updated,Service level added.,https://afriqueitnews.com/editorial/au-senegal-le-ministere-de-la-sante-va-former-600-agents-pour-digitaliser-la-sante/
+2027-01-01,SEN-013,"Plateforme d'homologation, ARP",Updated,Data held added.,https://aps.sn/homologation-des-medicaments-larp-fait-le-pari-de-la-dematerialisation-des-procedures/
+2027-01-01,SEN-014,SIGICMU,Updated,Data held and record level added.,https://openjicareport.jica.go.jp/pdf/1000056969.pdf|https://www.findevgateway.org/sites/default/files/news/2025-12/Communique%CC%81_Le%20Se%CC%81ne%CC%81gal%20acce%CC%81le%CC%80re%20la%20digitalisation%20de%20son%20syste%CC%80me%20d%E2%80%99assurance%20sante%CC%81%20pour%20garantir%20une%20couverture%20universelle%20.pdf
+2027-01-01,SEN-016,Annuaire des établissements de santé (Carte sanitaire),Updated,Data held added.,https://www.esante.sn/la-cssdos-sante-digitale/carte-sanitaire
+2027-01-01,SLE-001,National health management information system (DHIS2),Updated,"How often it is updated, data held and record level added.",https://www.healthdatacollaborative.org/fileadmin/uploads/hdc/Documents/Working_Groups/RHIS/B._Country-specific_documentation__case_studies__best_practices_/Community_HIS_country_case_studies/Case_studies/CS_CHIS_Sierra_Leone_web.pdf
+2027-01-01,SLE-002,Electronic Integrated Disease Surveillance and Response (eIDSR),Updated,How often it is updated and data held added.,https://www.afenet-journal.net/content/series/8/2/5/full/
+2027-01-01,SLE-004,National eLMIS (mSupply),Updated,Service level and data held added.,https://mohs.gov.sl/download/68/digital-health/18150/sierral-leone-digital-health-roadmap-2024-2026-2.pdf|https://www.projectlastmile.com/resource/expanding-an-integrated-digital-last-mile-delivery-model/
+2027-01-01,SLE-005,Electronic Stock Management Tool (eSMT),Updated,Data held added.,https://mohs.gov.sl/download/68/digital-health/18150/sierral-leone-digital-health-roadmap-2024-2026-2.pdf
+2027-01-01,SLE-006,iHRIS,Updated,Data held and record level added.,https://mohs.gov.sl/download/68/digital-health/18150/sierral-leone-digital-health-roadmap-2024-2026-2.pdf
+2027-01-01,SLE-007,SLNMC Digital Regulatory Platform,Updated,Data held and record level added.,https://a-zsl.com/ahpc-launches-digital-platform-to-strengthen-healthcare-regulation/
+2027-01-01,SLE-008,AHPC digital regulatory platform,Updated,Data held and record level added.,https://a-zsl.com/ahpc-launches-digital-platform-to-strengthen-healthcare-regulation/
+2027-01-01,SLE-009,PReSTrack,Updated,Data held and record level added.,https://mohs.gov.sl/prestrack-will-revolutionize-maternal-health-in-sierra-leone-dr-austin-demby/
+2027-01-01,SLE-010,National electronic medical record system,Updated,Data held added.,https://thecalabashnewspaper.com/archives/67182
+2027-01-01,SLE-011,PIH EMR,Updated,"Service level, data held and record level added.",https://openmrs.atlassian.net/wiki/spaces/docs/pages/947060773/PIH+EMR+Maternal+Center+of+Excellence+Case+Study
+2027-01-01,SLE-012,Connaught Hospital EMR (Smart Systems),Updated,"Service level, data held and record level added.",https://mohs.gov.sl/emr-system-to-improve-health-care-delivery-in-sierra-leone/
+2027-01-01,SLE-014,Health Connect EMR,Updated,Service level and data held added.,https://mohs.gov.sl/download/68/digital-health/18150/sierral-leone-digital-health-roadmap-2024-2026-2.pdf
+2027-01-01,SLE-015,Elysium EMR,Updated,Data held and record level added.,https://mohs.gov.sl/download/68/digital-health/18150/sierral-leone-digital-health-roadmap-2024-2026-2.pdf
+2027-01-01,SLE-016,Facility Management Information System (FMIS),Updated,Service level added.,https://mohs.gov.sl/download/68/digital-health/18150/sierral-leone-digital-health-roadmap-2024-2026-2.pdf
+2027-01-01,SLE-017,Salone EMR,Updated,Data held and record level added.,https://mohs.gov.sl/download/68/digital-health/18150/sierral-leone-digital-health-roadmap-2024-2026-2.pdf
+2027-01-01,SLE-018,Open eLIMS,Updated,Data held added.,https://amref.org/wp-content/uploads/2023/02/ICT-Consultant-revised.pdf
+2027-01-01,SLE-019,VigiFlow,Updated,Data held and record level added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC12975695/
+2027-01-01,SLE-020,Pharmacy Board digital regulatory system,Updated,Data held and record level added.,https://owlpress-sl.com/dsti-pharmacy-board-sign-mou-advance-digital-pharmaceutical-regulation/
+2027-01-01,SOM-001,DHIS2 national HMIS,Updated,"How often it is updated, data held and record level added.",https://applications.emro.who.int/docs/9789292742188-eng.pdf
+2027-01-01,SOM-002,e-IDSR,Updated,"Service level, how often it is updated, data held and record level added.",https://community.dhis2.org/t/strengthening-disease-surveillance-in-somalia-with-eidsr/68511|https://us-somalia.com/health/digital-health/|https://moh.gov.so/so/wp-content/uploads/2023/12/Quarterly-Healtrh-Statistics-Bulletin.-final_signed.pdf
+2027-01-01,SOM-003,EWARN,Updated,How often it is updated and record level added.,https://applications.emro.who.int/docs/9789292742188-eng.pdf
+2027-01-01,SOM-004,DHIS2 logistics management information system,Updated,How often it is updated and data held added.,https://applications.emro.who.int/docs/9789292742188-eng.pdf
+2027-01-01,SOM-006,Last Mile Supply Monitoring,Updated,Data held added.,https://documents1.worldbank.org/curated/en/099052026160536678/pdf/BOSIB-3c863d95-2582-40fb-a2aa-c0e85bd3ef08.pdf
+2027-01-01,SOM-007,Digitised OTP/SAM register,Updated,Data held and record level added.,https://documents1.worldbank.org/curated/en/099052026160536678/pdf/BOSIB-3c863d95-2582-40fb-a2aa-c0e85bd3ef08.pdf
+2027-01-01,SOM-008,UNICEF nutrition reporting system,Updated,How often it is updated and record level added.,https://applications.emro.who.int/docs/9789292742188-eng.pdf
+2027-01-01,SOM-009,RAAD,Updated,"Service level, data held and record level added.",https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1851686/full
+2027-01-01,SOM-010,CaafimaadPlus Data Digitalization System,Updated,How often it is updated added.,https://caafimaad-plus.org/partnering-for-a-data-driven-somali-health-system/
+2027-01-01,SOM-011,"Pharmaceutical Information Management System, CaafimaadPlus",Updated,How often it is updated and data held added.,https://caafimaad-plus.org/partnering-for-a-data-driven-somali-health-system/
+2027-01-01,SOM-012,"Pharmacy Stock Management, ICRC",Updated,Data held added.,https://dhis2.org/icrc-psm-system-somalia/
+2027-01-01,SOM-013,Banadir Warehouse Inventory Management System,Updated,Data held added.,https://www.linkedin.com/posts/psi-som_a-major-step-toward-strengthening-public-activity-7460254921997762560-5_oq
+2027-01-01,SOM-014,Marwo Caafimaad DHIS2 app,Updated,Service level added.,https://www.linkedin.com/posts/psi-som_community-health-data-goes-national-in-somalia-activity-7487788180381900801-04-P
+2027-01-01,SOM-015,E-Heza,Updated,Service level added.,https://tipglobalhealth.org/rebuilding-trust-in-somalias-health-system/
+2027-01-01,SOM-016,DHIS2 HIV Tracker,Updated,Record level added.,https://moh.gov.so/so/wp-content/uploads/2023/12/Quarterly-Healtrh-Statistics-Bulletin.-final_signed.pdf
+2027-01-01,SOM-017,Master Health Facility List,Updated,Data held added.,https://www.emro.who.int/somalia/news/somalia-launches-its-first-unified-national-registry-of-health-facilities.html
+2027-01-01,SOM-018,NMRA Regulatory Information Management System,Updated,Data held added.,https://nmra.gov.so/somalia-strengthens-medicines-and-health-products-regulation-nmra-website-and-rims-now-live/
+2027-01-01,SOM-019,eHR health workforce registration,Updated,Data held and record level added.,https://ehr.so/
+2027-01-01,SOM-020,Nyss,Updated,Service level added.,https://applications.emro.who.int/docs/9789292742188-eng.pdf#annex1
+2027-01-01,SOM-021,"e-TB Manager, TB programme",Updated,How often it is updated added.,https://applications.emro.who.int/docs/9789292742188-eng.pdf
+2027-01-01,SOM-022,Somaliland Health Information System,Updated,"Service level, data held and record level added.",https://www.icdf.org.tw/wSite/ct?ctNode=31533&mp=2&xItem=68951|https://somaliland.tw/somaliland-taiwan-strengthen-healthcare-cooperation/
+2027-01-01,SSD-001,DHIS2 national HMIS,Updated,"How often it is updated, data held and record level added.",https://documents1.worldbank.org/curated/en/399871623734227498/txt/Routine-Health-Information-Systems.txt
+2027-01-01,SSD-002,EWARS,Updated,How often it is updated and data held added.,https://www.afro.who.int/countries/south-sudan/news/who-strengthens-surveillance-alert-and-response-using-innovative-electronic-system-south-sudan|https://afro.who.int/sites/default/files/2026-11/South%20Sudan%20IDSR%20Weekly%20Bulletin%20Week%2044%2C%2026%20October-1%20November%202026%20.pdf
+2027-01-01,SSD-005,HERMES,Updated,Data held added.,https://www.afro.who.int/sites/default/files/2026-02/WHO%20South_Sudan_Annual_Report_2025_DigitalLow_v6_1_compressed.pdf
+2027-01-01,SSD-006,ART E-register,Updated,"Service level, data held and record level added.",https://icap.columbia.edu/tools_resources/electronic-art-registration-in-south-sudan-pioneering-a-case-based-electronic-system-for-data-driven-hiv-care/
+2027-01-01,SSD-008,South Sudan EMR (SSEMR),Updated,Data held and record level added.,https://www.intellisoftkenya.com/bringing-hiv-care-closer-to-you/
+2027-01-01,SSD-009,Integrated Refugee Health Information System,Updated,Record level added.,https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee
+2027-01-01,SSD-010,Health Service Functionality dashboard,Updated,Data held added.,https://afro.who.int/sites/default/files/2024-06/WHO%20South%20Sudan%202023%20Annual%20Report.pdf
+2027-01-01,SSD-011,National electronic Laboratory Information Management System,Updated,Data held added.,https://afro.who.int/sites/default/files/2024-06/WHO%20South%20Sudan%202023%20Annual%20Report.pdf
+2027-01-01,SSD-013,Human Resources for Health Information System,Updated,Data held added.,https://afro.who.int/sites/default/files/2025-12/South%20Sudan%20Annual%20health%20sector%20performance%20report_(2024_25)%20(1).pdf
+2027-01-01,SSD-014,HSTP biometric incentive payment system,Updated,Data held and record level added.,https://documents1.worldbank.org/curated/en/099081925055033836/pdf/P181385-31c255fc-69d1-4cc6-88c2-e37e28acd22f.pdf
+2027-01-01,SSD-015,"eCHIS, Boma Health Initiative",Updated,Service level added.,https://community.dhis2.org/t/improving-bhi-care-delivery-via-dhis2/71854
+2027-01-01,STP-001,Sistema de Informação da Saúde (SIS),Updated,Data held and record level added.,https://minsaude.st/sis/
+2027-01-01,STP-002,mSupply,Updated,Service level and data held added.,https://www.linkedin.com/feed/update/urn:li:activity:7312756011029684225|https://saotomeandprincipe.unfpa.org/pt/news/unfpa-melhora-compet%C3%AAncias-na-gest%C3%A3o-de-produtos-de-sa%C3%BAde-reprodutiva-e-planeamento-familiar
+2027-01-01,STP-004,"HAM management software, Hospital Central Dr. Ayres de Menezes",Updated,Service level and data held added.,https://minsaude.st/hospital-ham-ja-tem-software-de-gestao-criado-de-base-pelos-nossos-profissionais-informaticos-para-os-servicos-de/
+2027-01-01,SWZ-001,Client Management Information System,Updated,"Service level, data held and record level added.",https://www.linkedin.com/posts/hmis-eswatini_cmis-healthcare-eswatini-activity-7529499932853137408-249e|https://www.acceleratehss.org/wp-content/uploads/2023/11/Accelerating-the-Achievement-of-Health-Equity-Goals-through-a-One-Record-per-Citizen-Electronic-Medical-Record-System-in-Eswatini.pdf
+2027-01-01,SWZ-002,eLMIS,Updated,Data held added.,https://eswatinipositivenews.online/eswatini-turns-to-digital-health-systems-to-improve-healthcare-delivery/
+2027-01-01,SWZ-003,Central Medical Stores ERP,Updated,Data held added.,https://unjobs.org/vacancies/1793403441782
+2027-01-01,SWZ-004,Disa*Lab Laboratory Information System,Updated,Data held added.,https://eswatinipositivenews.online/eswatini-links-250-health-facilities-through-digital-system/
+2027-01-01,SWZ-006,National Health Intelligence Platform,Updated,Data held added.,https://eswatinipositivenews.online/new-health-platform-to-help-govt-anticipate-medicine-stockouts/
+2027-01-01,SWZ-007,Immediate Disease Notification System,Updated,Data held added.,https://www.ccm.org.sz/strategic-plans/docs/NATIONAL_STRATEGIC_PLAN_FOR_MALARIAS_2024_2028.pdf
+2027-01-01,SWZ-008,Malaria Surveillance Database System,Updated,Data held added.,https://www.ccm.org.sz/strategic-plans/docs/NATIONAL_STRATEGIC_PLAN_FOR_MALARIAS_2024_2028.pdf
+2027-01-01,SWZ-009,Community-Based Health Information System,Updated,Service level added.,https://unjobs.org/vacancies/1793403441782
+2027-01-01,SWZ-010,Human Resource Information System,Updated,Data held added.,https://eswatinipositivenews.online/eswatini-links-250-health-facilities-through-digital-system/
+2027-01-01,SWZ-011,Master Facility List,Updated,Data held added.,https://cquin.icap.columbia.edu/wp-content/uploads/2026/12/B19.-Building-a-National-Health-Information-Exchange-on-Open-Standards-Eswatini.pdf
+2027-01-01,SWZ-012,VigiFlow Eswatini,Updated,Data held and record level added.,https://media.tghn.org/medialibrary/2023/04/Eswatini_PV_policy_-_June_2021.pdf
+2027-01-01,SWZ-013,"Drug-resistant TB database, Shiselweni",Updated,Data held added.,https://link.springer.com/article/10.1186/s12913-024-11151-4
+2027-01-01,SYC-001,Electronic Health Information System (eHIS),Updated,"Service level, data held and record level added.",https://www.seychellesnewsagency.com/public/articles/18825/Digitisation+of+Seychelles'+public+health+system+nearly+complete|https://www.nation.sc/articles/2818/contract-sets-the-ball-rolling-for-national-digital-health-database
+2027-01-01,SYC-002,Clinical laboratory results dispatch system,Updated,Data held added.,https://www.health.gov.sc/wp-content/uploads/Annual-Health-Sector-Performance-Report-2023.pdf#page=17
+2027-01-01,SYC-006,Central Medical Stores management system,Updated,Data held added.,https://www.nation.sc/archive/237082/new-computerised-system-to-better-manage-medicine-stocks
+2027-01-01,TCD-001,"DHIS2, Ministry of Public Health and Prevention",Updated,"How often it is updated, data held and record level added.",https://www.inseed.td/index.php/component/jdownloads/send/44-annuaire-statistiques-de-sante/564-annuaire-des-statistiques-sanitaires-2023-tchad|https://dhis2.org/fr/chad-hmis-transition/
+2027-01-01,TCD-003,DHIS 2 - Trackers (VIH et TB),Updated,Data held and record level added.,https://www.afro.who.int/sites/default/files/2026-05/Rapport%20des%20Resultats%20Biennal%202024%20-%202025_VFINALE.pdf
+2027-01-01,TCD-004,SIGL Tchad,Updated,Data held added.,https://sigltchad.org/
+2027-01-01,TCD-005,"Open mSupply, EPI",Updated,Data held added.,https://www.linkedin.com/feed/update/urn:li:activity:7475242210133839872
+2027-01-01,TCD-006,iHRIS Tchad,Updated,Data held added.,https://traceinfos.com/tchad-cloture-de-latelier-national-sur-lharmonisation-des-primes-et-loperationnalisation-dihris/
+2027-01-01,TCD-008,Registre du cancer (CanReg5),Updated,Data held and record level added.,https://www.afro.who.int/sites/default/files/2024-08/Rapport%20Biennal%20WHO%20Chad%202022-2023%20.pdf
+2027-01-01,TCD-009,"Application d'immatriculation, CNAS",Updated,Data held and record level added.,https://file.guidamvisio.gouv.td/1776074794157-2026-D%C3%83%C2%A9veloppement%20interne%20du%20module%20Odoo%20pour%20la%20gestion%20des%20assur%C3%83%C2%A9s%20et%20des%20feuilles%20de%20soin.pdf|https://file.guidamvisio.gouv.td/1776074636443-2025-CDC_SI_CNAS_VF.pdf
+2027-01-01,TCD-010,"Dossier Médical Électronique, MSPP",Updated,Data held and record level added.,https://hisprwanda.org/le-tchad-accelere-sa-transformation-numerique-du-systeme-de-sante/
+2027-01-01,TCD-011,Visa Medical,Updated,Data held and record level added.,https://guineenews.org/2026/08/13/financer-la-digitalisation-des-hopitaux-sans-endetter-letat-le-pari-reussi-dune-healthtech-guineenne-devenue-panafricaine/
+2027-01-01,TGO-002,SanteComTogo,Updated,Service level and record level added.,https://medic.org/stories/how-santecomtogo-is-transforming-community-health-insights-from-the-field/
+2027-01-01,TGO-004,SIAMU-INAM,Updated,Data held and record level added.,https://www.republicoftogo.com/toutes-les-rubriques/sante/lancement-de-la-carte-a-puce-amu
+2027-01-01,TGO-005,"Système d'information hospitalier, YULCOM",Updated,Data held and record level added.,https://www.republiquetogolaise.tg/sante/0512-10048-sante-des-hopitaux-bientot-equipes-de-systemes-digitaux-d-information-et-de-suivi-des-patients
+2027-01-01,TGO-006,"Electronic health record, Ministry of Health",Updated,Data held and record level added.,https://documents1.worldbank.org/curated/en/099010826100581635/pdf/BOSIB-d027e46d-cef1-4596-b8c9-b647398e3408.pdf
+2027-01-01,TGO-007,"eLMIS, DPML",Updated,Data held added.,https://documents1.worldbank.org/curated/en/099010826100581635/pdf/BOSIB-d027e46d-cef1-4596-b8c9-b647398e3408.pdf
+2027-01-01,TGO-008,CAMEG information system,Updated,Data held added.,https://documents1.worldbank.org/curated/en/099060825094518801/pdf/P501226-fc82fff1-fbf3-403e-9403-ac341de33385.pdf
+2027-01-01,TGO-009,"iHRIS, Ministry of Health",Updated,Data held and record level added.,https://fr.linkedin.com/posts/dawkinskamara_digitalhealth-humanresourcesforhealth-activity-7347290792861835264-vfis
+2027-01-01,TUN-001,Système d'information hospitalier (SIH),Updated,"Service level, data held and record level added.",https://tunisia.un.org/fr/download/159284/267554|https://www.lapresse.tn/2025/02/21/forum-realites-sur-la-sante-numerique-3500-nouvelles-recrues-et-95-de-dossiers-medicaux-numerises/|https://ae.linkedin.com/posts/cimstunisie_%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%8A%D8%A4%D9%83%D8%AF-%D8%B9%D9%84%D9%89-%D8%A3%D9%87%D9%85%D9%8A%D8%A9-%D8%AA%D8%B3%D8%B1%D9%8A%D8%B9-%D9%88%D8%AA%D9%8A%D8%B1%D8%A9-activity-7244611910908731393-6HrH
+2027-01-01,TUN-003,e-pharmacie,Updated,Data held added.,https://letemps.news/2026/06/14/numerisation-du-systeme-de-sante-le-chantier-saccelere-mais-plusieurs-defis-persistent/
+2027-01-01,TUN-004,Pharmalink,Updated,Data held added.,https://www.lapresse.tn/2026/01/29/pharmalink-la-plateforme-qui-digitalise-les-commandes-de-medicaments-en-temps-reel/
+2027-01-01,TUN-007,SORMAS,Updated,Data held added.,https://www.sormas.org/country-details/tunisia
+2027-01-01,TUN-008,CNAM electronic data exchange (Labess),Updated,"Service level, data held and record level added.",https://www.lapresse.tn/2026/01/10/digitalisation-des-services-de-la-cnam-vers-zero-papier-dci-la-fin-de-2027/
+2027-01-01,TUN-009,ANMPS regulatory portal (eCTD),Updated,Data held added.,https://www.lapresse.tn/2025/01/23/secteur-pharmaceutique-en-tunisie-un-nouveau-systeme-de-regulation-numerique/
+2027-01-01,TUN-010,Sahetna.tn,Updated,Data held and record level added.,https://www.lapresse.tn/2026/06/22/dossier-medical-electronique-ce-qui-va-changer-pour-les-tunisiens/
+2027-01-01,TZA-001,DHIS2 HMIS,Updated,"How often it is updated, data held and record level added.",https://www.moh.go.tz/storage/app/uploads/public/698/4e8/b7b/6984e8b7b067c606076637.pdf
+2027-01-01,TZA-002,ZHMIS,Updated,Service level and record level added.,https://zibi.co.tz/5979-2/
+2027-01-01,TZA-003,GoTHOMIS,Updated,"Service level, data held and record level added.",https://www.nao.go.tz/uploads/Annual_General_Report_for_Audit_of_Information_Systems_FY_2024-25.pdf|https://ihi.or.tz/media/List_and_report/MTR_Data_Management_-_REPORT_iGUVS7W.pdf
+2027-01-01,TZA-004,Afya eHMS,Updated,"Service level, data held and record level added.",https://ihi.or.tz/media/List_and_report/MTR_Data_Management_-_REPORT_iGUVS7W.pdf
+2027-01-01,TZA-005,Jeeva,Updated,"Service level, data held and record level added.",https://www.nao.go.tz/uploads/Annual_General_Report_for_Audit_of_Information_Systems_FY_2024-25.pdf|https://www.mloganzila.or.tz/departments/information-technology-telephone
+2027-01-01,TZA-006,"iHMIS, Benjamin Mkapa Hospital",Updated,"Service level, data held and record level added.",https://www.nao.go.tz/uploads/Annual_General_Report_for_Audit_of_Information_Systems_FY_2024-25.pdf
+2027-01-01,TZA-007,CTC2,Updated,Record level added.,https://www.biometricupdate.com/202612/tanzania-expands-fingerprint-identification-for-hiv-care-to-3271-facilities
+2027-01-01,TZA-008,DHIS2-ETL,Updated,Record level added.,https://ntlp.go.tz/site/assets/files/1079/monitoring_and_evaluation_framework-min.pdf
+2027-01-01,TZA-009,e-IDSR,Updated,How often it is updated added.,https://www.moh.go.tz/storage/app/uploads/public/674/eb7/b97/674eb7b978fb5670908624.pdf
+2027-01-01,TZA-011,HRHIS,Updated,Data held and record level added.,https://www.moh.go.tz/storage/app/uploads/public/661/fe3/71d/661fe371de96f490413146.pdf
+2027-01-01,TZA-013,THPRS,Updated,Data held added.,https://www.nao.go.tz/uploads/Performance_Audit_Report_on_Cost-Effectiveness_of_Internally_Developed_Government_ICT_Systems.pdf
+2027-01-01,TZA-014,"iHRIS, Zanzibar Ministry of Health",Updated,Data held added.,https://media.path.org/documents/MM-brief-Tanzania.pdf
+2027-01-01,TZA-015,eLMIS,Updated,How often it is updated and data held added.,https://www.thecitizen.co.tz/tanzania/supplement/how-msd-kilimanjaro-is-transforming-storage-and-distribution-10699804|https://www.moh.go.tz/storage/app/uploads/public/661/fe3/71d/661fe371de96f490413146.pdf
+2027-01-01,TZA-016,"Epicor 10, Medical Stores Department",Updated,Data held added.,https://msd.go.tz/en/media-center/news/our-it-systems-are-now-interconnected/
+2027-01-01,TZA-017,VIMS,Updated,How often it is updated and data held added.,https://www.moh.go.tz/storage/app/uploads/public/698/4e8/b7b/6984e8b7b067c606076637.pdf|https://www.bmz-digital.global/wp-content/uploads/2024/10/TANZANIA-Health-Data-Ecosystem-Mapping-DIPC.pdf
+2027-01-01,TZA-018,"mSupply, Zanzibar",Updated,Data held added.,https://zibi.co.tz/5979-2/
+2027-01-01,TZA-020,Health Facility Registry,Updated,Data held added.,https://www.moh.go.tz/en/services/18
+2027-01-01,TZA-024,National LIS,Updated,Data held added.,https://dhis2.udsm.ac.tz/innovation/icarelis/
+2027-01-01,TZA-025,Electronic Sample Referral System,Updated,Data held added.,https://aslm.org/wp-content/uploads/2025/03/1742375483-resource_file-Results-utilisation-using-Dashboard-and-Data-for-Actions-Tanzania.pdf
+2027-01-01,TZA-026,ZanLIS,Updated,Data held added.,https://namestarlit.com/w/zanlis/
+2027-01-01,TZA-027,RIMS,Updated,Data held added.,https://www.tmda.go.tz/uploads/publications/en1770014026-20%20Years%20Report%20LR.pdf
+2027-01-01,TZA-028,NHIF online claims system,Updated,Data held added.,https://www.issa.int/gp/240042
+2027-01-01,TZA-029,CHF IMIS,Updated,Data held and record level added.,https://openimis.org/tanzania-mainland-health-insurance
+2027-01-01,TZA-030,"openIMIS, Zanzibar Health Services Fund",Updated,Data held and record level added.,https://zibi.co.tz/5979-2/
+2027-01-01,TZA-031,Unified Community System,Updated,Service level added.,https://www.ihi.or.tz/media/List_and_report/MTR_ME_and_ICT_-_REPORT_vtdHAR3.pdf
+2027-01-01,TZA-032,Jamii ni Afya,Updated,Service level added.,https://zibi.co.tz/5979-2/
+2027-01-01,TZA-033,ZanEMR,Updated,Service level and data held added.,https://clinicaltrials.gov/study/NCT07940907
+2027-01-01,TZA-034,SHAMS-EMR,Updated,Data held and record level added.,https://www.itu.int/net4/wsis/stocktaking/Prizes/Prizes/Details/17390039195507501
+2027-01-01,TZA-035,NSK-EMR,Updated,Data held and record level added.,https://www.itu.int/net4/wsis/stocktaking/Prizes/Prizes/Details/17390039195507501
+2027-01-01,TZA-036,iRHIS,Updated,Record level added.,https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee
+2027-01-01,UGA-001,eHMIS/DHIS2,Updated,"How often it is updated, data held and record level added.",https://pmc.ncbi.nlm.nih.gov/articles/PMC12870114/|https://dhis2.org/hisp-uganda-interview-2024/
+2027-01-01,UGA-003,HMIS e-register,Updated,Service level added.,https://uniph.go.ug/wp-content/uploads/2026/04/Uganda-CRVS-quartely-report-January-March-2026-1.pdf
+2027-01-01,UGA-004,mTrac,Updated,"How often it is updated, data held and record level added.",https://themtrac.org/|https://thedocs.worldbank.org/en/doc/0273f33ab6ee48c5d842108b9b55c789-0140022025/related/National-Health-Compacts-Uganda.pdf
+2027-01-01,UGA-006,eCHIS,Updated,"Service level, data held and record level added.",https://library.health.go.ug/sites/default/files/resources/Health%20Sector%20Digitization%20Bulletin.pdf|https://kawa.ac.ug/kawa-supports-community-health-systems-through-sbcc-iec-materials-and-digital-health-initiatives/
+2027-01-01,UGA-007,UgandaEMR,Updated,"Service level, data held and record level added.",https://openmrs.org/ugandaemr-o3-success-story/
+2027-01-01,UGA-008,eAFYA,Updated,Data held and record level added.,https://uniph.go.ug/wp-content/uploads/2026/04/Uganda-CRVS-quartely-report-January-March-2026-1.pdf
+2027-01-01,UGA-009,ClinicMaster,Updated,Data held and record level added.,https://muwrp.org/wp-content/uploads/2026/07/MUWRP-Capacity-Statement-Summary-.pdf
+2027-01-01,UGA-010,NMS+,Updated,Service level and data held added.,https://library.health.go.ug/sites/default/files/resources/Annual%20Pharmaceutical%20services%20Performance%20Report%20FY23-24.pdf|https://nms.go.ug/nms-enterprise-resource-planning/
+2027-01-01,UGA-011,JMS Integrated Ordering System,Updated,Data held added.,https://library.health.go.ug/sites/default/files/resources/Annual%20Pharmaceutical%20services%20Performance%20Report%20FY23-24.pdf
+2027-01-01,UGA-012,eLMIS,Updated,Data held added.,https://library.health.go.ug/sites/default/files/resources/Annual%20Pharmaceutical%20services%20Performance%20Report%20FY23-24.pdf
+2027-01-01,UGA-013,Rx Solution,Updated,Data held added.,https://news.mak.ac.ug/2019/11/mak-launches-rxsolution-to-take-health-services-to-the-top/
+2027-01-01,UGA-014,Weekly Stock Status System,Updated,How often it is updated and data held added.,https://news.mak.ac.ug/wp-content/uploads/2025/04/Makerere-SPH-METS-2024-Annual-Report.pdf
+2027-01-01,UGA-015,ALIS,Updated,Service level added.,https://www.cphl.go.ug/web/ugandas-health-laboratory-and-diagnostic-sector-surges-forward
+2027-01-01,UGA-016,LabXpert,Updated,Data held and record level added.,https://doi.org/10.37432/jieph-confpro6-00011
+2027-01-01,UGA-017,National Laboratory Data Repository,Updated,Data held added.,https://aphl.org/our-publications/stories/lab-matters-magazine/article/summer-2026/uganda-ministry-of-health-launches-national-laboratory-data-repository
+2027-01-01,UGA-018,iHRIS,Updated,Data held added.,https://hris5.health.go.ug/
+2027-01-01,UGA-019,National Health Facility Registry,Updated,Data held added.,https://nhfr.health.go.ug/
+2027-01-01,UGA-020,iRIMS,Updated,Data held added.,https://www.nda.or.ug/wp-content/uploads/2026/06/Final-NDA-Strategic-Plan-IV-2025-2030.pdf
+2027-01-01,UGA-022,Pharmacovigilance Monitoring System,Updated,Data held added.,https://pvims.nda.or.ug/
+2027-01-01,UGA-023,VigiFlow,Updated,Data held added.,https://www.nda.or.ug/directorate-of-product-safety/
+2027-01-01,UGA-024,TB eCBSS,Updated,Data held added.,https://health.go.ug/download/ntlp-uganda-annual-report-2023-2024?download=1
+2027-01-01,UGA-025,DREAMS Tracker,Updated,Record level added.,https://news.mak.ac.ug/2026/04/mak-transitions-100-million-digital-health-systems-assets-to-health-ministry/
+2027-01-01,UGA-026,Results-Based Financing digital system,Updated,Data held added.,https://library.health.go.ug/sites/default/files/resources/AHSPR%202018_19%20FY%20Final%20copy.pdf
+2027-01-01,ZAF-001,Health Patient Registration System,Updated,Service level and record level added.,https://www.health.gov.za/wp-content/uploads/2025/11/NDoH-2024-25-Annual-Report-_-19-September-2025.pdf
+2027-01-01,ZAF-002,Electronic Medical Record for Primary Health Care,Updated,"Service level, data held and record level added.",https://pmg.org.za/committee-question/39398/
+2027-01-01,ZAF-003,WebDHIS,Updated,"Service level, how often it is updated, data held and record level added.",https://www.health.gov.za/wp-content/uploads/2026/07/Advert-NDOH-09-2026-27.pdf|https://knowledgehub.health.gov.za/system/files/elibdownloads/2023-04/District%252520Health%252520Management%252520Information%252520System%252520Policy_2011.pdf|https://static.pmg.org.za/NDOH_2025-26_Annual_Report.pdf
+2027-01-01,ZAF-005,EDRWeb,Updated,Data held and record level added.,https://www.wamtechsystems.co.za/projects/edrweb/
+2027-01-01,ZAF-006,Stock Visibility System,Updated,"Service level, how often it is updated and data held added.",https://pmg.org.za/question_replies/69/
+2027-01-01,ZAF-007,RxSolution,Updated,"Service level, how often it is updated and data held added.",https://www.parliament.gov.za/storage/app/media/Docs/exe_rq_na/01pv5mf2eqhjcspdbrdzaklhaxvkxtp3us.pdf|https://pmg.org.za/question_replies/69/
+2027-01-01,ZAF-008,National Surveillance Centre,Updated,How often it is updated and data held added.,https://knowledgehub.health.gov.za/system/files/2023-06/Amanda_NSC%20and%20Monitoring%20Medicine%20Availability%20Presentation_v0.1_23May2023.pdf|https://www.parliament.gov.za/storage/app/media/Docs/exe_rq_na/01pv5mf2eqhjcspdbrdzaklhaxvkxtp3us.pdf
+2027-01-01,ZAF-009,SyNCH,Updated,Record level added.,https://www.odess.io/en/initiative/synchronised-national-communication-in-health-synch/
+2027-01-01,ZAF-010,Health Management System 2,Updated,"Service level, data held and record level added.",https://pmg.org.za/committee-question/39398/|https://pmg.org.za/committee-question/31734/
+2027-01-01,ZAF-011,Gauteng Health Information System,Updated,Service level and data held added.,https://www.citizen.co.za/news/south-africa/gauteng-health-digitises-patient-records-at-23-hospitals/
+2027-01-01,ZAF-012,Gauteng e-Digitisation System,Updated,"Service level, data held and record level added.",https://www.citizen.co.za/news/south-africa/gauteng-health-digitises-patient-records-at-23-hospitals/
+2027-01-01,ZAF-013,KwaZulu-Natal eHealth System,Updated,"Service level, data held and record level added.",https://pmg.org.za/committee-question/39398/|https://pmg.org.za/committee-meeting/40947/
+2027-01-01,ZAF-014,Clinicom,Updated,Service level added.,https://pmg.org.za/committee-question/39398/
+2027-01-01,ZAF-015,Primary Health Care Information System,Updated,Service level added.,https://pmg.org.za/committee-question/39398/
+2027-01-01,ZAF-016,Electronic Continuity of Care Record,Updated,"Service level, data held and record level added.",https://www.wcpp.gov.za/?q=node%2F13489|https://pmg.org.za/committee-question/31734/
+2027-01-01,ZAF-017,Western Cape Provincial Health Data Centre,Updated,Record level added.,https://www.wcpp.gov.za/?q=node%2F13489
+2027-01-01,ZAF-019,PREHMIS,Updated,Service level added.,https://pmg.org.za/committee-question/31734/
+2027-01-01,ZAF-020,"Meditech, Free State Department of Health",Updated,Service level added.,https://pmg.org.za/committee-question/31734/
+2027-01-01,ZAF-023,Hospital Emergency Centre Tracking Information System,Updated,Record level added.,https://www.wcpp.gov.za/?q=node%2F13489
+2027-01-01,ZAF-024,"TrakCare Lab, National Health Laboratory Service",Updated,Data held added.,https://www.wcpp.gov.za/?q=node%2F13489
+2027-01-01,ZAF-026,National Order Entry and Specimen Tracking,Updated,Service level and data held added.,https://www.sanews.gov.za/south-africa/nhls-takes-pilot-modernised-electronic-lab-testing-gauteng
+2027-01-01,ZAF-027,Notifiable Medical Conditions Surveillance System,Updated,"How often it is updated, data held and record level added.",https://www.nicd.ac.za/wp-content/uploads/2025/08/SOP-NMC-REPORTING-_July2025.pdf|https://pmc.ncbi.nlm.nih.gov/articles/PMC7612950/
+2027-01-01,ZAF-028,DATCOV,Updated,Service level and data held added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC7612950/
+2027-01-01,ZAF-030,Human Resources for Health Information System,Updated,Data held and record level added.,https://dhis2.org/south-africa-hr-integration/|https://static.pmg.org.za/NDOH_2025-26_Annual_Report.pdf
+2027-01-01,ZAF-032,Master Health Facility List,Updated,Data held added.,https://www.health.gov.za/wp-content/uploads/2025/11/NDoH-2024-25-Annual-Report-_-19-September-2025.pdf
+2027-01-01,ZAF-033,"VigiFlow, South African Health Products Regulatory Authority",Updated,Data held added.,https://www.sahpra.org.za/wp-content/uploads/2025/10/PV-FRW-03_v1-National-Vigilance-Framework.pdf
+2027-01-01,ZAF-034,SAHPRA Engagement Portal,Updated,Data held added.,https://www.sahpra.org.za/document/implementation-of-the-regulatory-information-management-system-status-updates-on-the-sahpra-engagement-portal/
+2027-01-01,ZAF-035,CompEasy,Updated,Data held added.,https://www.labour.gov.za/Media-Desk/Media-Statements/Pages/Compensation-Fund-introduces-a--new-system-in-an-effort-to-improve-service-delivery-.aspx
+2027-01-01,ZAF-036,WBPHCOT CommCare applications,Updated,Service level and record level added.,https://commcare.dimagi.com/blog/ndoh-national-scale-mhealth/
+2027-01-01,ZAF-037,AitaHealth,Updated,Service level and record level added.,https://mezzanineware.com/aitahealth-4-years-and-1-million-individuals-registered/
+2027-01-01,ZMB-001,SmartCare Pro,Updated,Data held and record level added.,https://smartcarezambia.io/wp-content/uploads/2025/03/Smart-CarePro-Program-Managers-Presentation-final_kpp_mkm_2.pdf
+2027-01-01,ZMB-002,SmartCare Plus,Updated,Data held and record level added.,https://smartcarezambia.io/smartcare-disa-integration-is-now-live/|https://smartcarezambia.io/wp-content/uploads/2025/03/Smart-CarePro-Program-Managers-Presentation-final_kpp_mkm_2.pdf
+2027-01-01,ZMB-003,SmartCare for TB,Updated,Data held and record level added.,https://tbassessment.stoptb.org/zambia.html
+2027-01-01,ZMB-004,Zambia HMIS,Updated,"How often it is updated, data held and record level added.",https://www.ovid.com/journals/hpop/fulltext/10.1093/heapol/czad077~identifying-barriers-to-the-production-and-use-of-routine
+2027-01-01,ZMB-007,eLMIS,Updated,Service level and data held added.,https://zambia.knowledgehub.health/attachments/download/40/Digital-Health-strategy-final.pdf|https://johnsnowhealth.com/zambias-ministry-of-health-taking-charge-of-technical-support-and-oversight-of-ehealth-systems-the-sustainability-of-the-electronic-logistics-management-information-system-elmis/
+2027-01-01,ZMB-008,Logistimo,Updated,Data held added.,https://www.gavi.org/sites/default/files/about/governance/audit/Programme-audit-report-Zambia-April-2024.pdf
+2027-01-01,ZMB-009,eNHIMA,Updated,Data held and record level added.,https://acazambia.org/wp-content/uploads/2023/10/Parastatal_Report_2020_2.pdf|https://zambia24.com/2024/08/04/nhima-simplifies-digital-healthcare/
+2027-01-01,ZMB-010,NHIMA integrated MIS (openIMIS),Updated,Data held and record level added.,https://www.ilo.org/resource/article/zambia-strengthens-access-healthcare-through-digital-innovation
+2027-01-01,ZMB-011,Community Health Information Platform,Updated,Service level added.,https://www.path.org/our-impact/articles/from-paper-to-digital-reinventing-zambias-community-health-care-efficiency/
+2027-01-01,ZMB-012,DISA,Updated,Data held added.,https://www.theglobalfund.org/media/w4gdfjob/publication_zambia-digital-health_casestudy_en.pdf
+2027-01-01,ZMB-013,eLabs,Updated,Data held added.,https://healthgap.org/wp-content/uploads/2026/10/Final-Draft-MOU-Zambia.docx.pdf
+2027-01-01,ZMB-014,Zambia Health Facility Registry,Updated,Data held added.,https://zhfr.moh.gov.zm/facilities
+2027-01-01,ZMB-015,Health Workforce Registry,Updated,Data held and record level added.,https://hwr.moh.gov.zm/workforce
+2027-01-01,ZMB-016,iHRIS,Updated,Data held added.,https://zambia.knowledgehub.health/attachments/download/40/Digital-Health-strategy-final.pdf
+2027-01-01,ZMB-017,"HRIS, HPCZ and GNC",Updated,Data held and record level added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC6332838/
+2027-01-01,ZMB-018,IRIMS,Updated,Data held added.,https://www.zamra.co.zm/2024/04/09/zamra-shares-knowledge-on-use-of-online-system-with-medicines-control-authority-of-zimbabwe-mcaz/
+2027-01-01,ZMB-020,ZEPRS,Updated,"Service level, data held and record level added.",https://en.wikipedia.org/wiki/ZEPRS
+2027-01-01,ZMB-022,WHXpert,Updated,Data held added.,https://healthgap.org/wp-content/uploads/2026/10/Final-Draft-MOU-Zambia.docx.pdf
+2027-01-01,ZWE-001,Impilo,Updated,Data held and record level added.,https://www.heraldonline.co.zw/impilo-deployed-to-1-200-public-health-centres/|https://www.theglobalfund.org/media/qksld2tg/publication_zimbabwe-digital-health_casestudy_en.pdf
+2027-01-01,ZWE-002,National Health Information System (DHIS2),Updated,"How often it is updated, data held and record level added.",https://mesamalaria.org/wp-content/uploads/2025/04/ZIMZABWE-Malaria-Profile-PMI-FY-2024.pdf
+2027-01-01,ZWE-003,Weekly Disease Surveillance System,Updated,How often it is updated added.,https://www.sparkblue.org/system/file/mmYAFB4c6GNOQyeovUkuK7h-H_V7B34bK7Ig_sUWszU/1791057600/2020-08/Final%20UNDP%20Zimbabwe%20Brief-Global%20Fund%20HMIS%20Support_May2020.pdf
+2027-01-01,ZWE-004,Malaria case-based surveillance,Updated,Data held added.,https://mesamalaria.org/wp-content/uploads/2025/04/ZIMZABWE-Malaria-Profile-PMI-FY-2024.pdf
+2027-01-01,ZWE-005,Electronic Patient Management System,Updated,Data held and record level added.,https://www.sparkblue.org/system/file/mmYAFB4c6GNOQyeovUkuK7h-H_V7B34bK7Ig_sUWszU/1791057600/2020-08/Final%20UNDP%20Zimbabwe%20Brief-Global%20Fund%20HMIS%20Support_May2020.pdf
+2027-01-01,ZWE-007,Electronic Logistics Management Information System,Updated,Data held added.,http://www.businessdaily.co.zw/index-id-National-zk-50210.html
+2027-01-01,ZWE-009,Laboratory Information Management System,Updated,Data held added.,https://www.zimbabwesituation.com/news/govt-takes-diagnostics-closer-to-rural-communities/
+2027-01-01,ZWE-010,Zimbabwe Drug Information System,Updated,Data held added.,https://portal.mcaz.co.zw/wp-content/uploads/2026/11/MCAZ-Annual-Report-2025-Final.pdf
+2027-01-01,ZWE-011,VigiFlow,Updated,Data held added.,https://portal.mcaz.co.zw/wp-content/uploads/2026/11/MCAZ-Annual-Report-2025-Final.pdf
+2027-01-01,ZWE-012,MCAZ electronic pharmacovigilance system,Updated,Data held and record level added.,https://portal.mcaz.co.zw/wp-content/uploads/2025/07/PVM-04-Rev-1_October-2024-External-e-PV-User-Manual.pdf
+2027-01-01,ZWE-013,Human Resource Information System,Updated,Data held added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC10719632/
+2027-01-01,ZWE-014,Community Health Information System,Updated,Service level added.,https://doi.org/10.36368/jcsh.v2i1.1177
+2027-01-01,ZWE-015,OMDIP,Updated,Record level added.,https://pmc.ncbi.nlm.nih.gov/articles/PMC12908665/
 2027-01-01,EGY-031,"Trainee Information System (SIS), Egyptian Health Council",Retired,"Trainee Information System (SIS) removed: it was listed under both health and education, and stays under health.",
 2027-01-01,ALL,All records,Updated,"Health and education joined in one table. Function, sector and update columns added.",
 2027-01-01,STP-006,Sistema Integrado de Gestão Escolar (SIGE),Updated,Sistema Integrado de Gestão Escolar (SIGE): start year added.,https://www.telanon.info/sociedade/2016/07/01/22182/ministerio-da-educacao-lancou-sige/
