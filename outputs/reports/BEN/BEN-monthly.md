@@ -3,9 +3,9 @@ title: Benin — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: BEN
-ledger_rows: 62
+ledger_rows: 65
 not_held: 4
-record: 60693a064f57
+record: b71517a64392
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -286,6 +286,14 @@ Benin signed the United Nations Convention against Cybercrime on 28 December 202
 
 <div class="bulletin-item" markdown="1">
 
+**[Rapport annuel de vulnérabilités et d’incidents 2026](https://www.asin.bj/doc/168/download)** — Agence des Systèmes d’Information et du Numérique (ASIN), 1 December 2026
+
+ASIN annual report on 2025: 456 vulnerabilities, 977 leaked passwords and 23 incidents in Benin.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Numérique au Bénin en 2026 : une année portée par l’accélération de la transformation digitale](https://lanation.bj/actualites/numerique-au-benin-en-2026-une-annee-portee-par-lacceleration-de-la-transformation-digitale)** — La Nation, 31 December 2026
 
 La Nation reviews Benin's digital year in 2026. It covers work on a digital strategy to 2031, artificial intelligence, cybersecurity and the move of public services online.
@@ -310,9 +318,31 @@ La Nation reviews Benin's digital year in 2026. It covers work on a digital stra
 
 <div class="bulletin-item" markdown="1">
 
+**[Budget du citoyen, loi de finances, gestion 2027](https://budgetbenin.bj/wp-content/uploads/2026/12/Budget-citoyen-LFI-2027.pdf)** — Ministère de l'Économie et des Finances, chargé du Budget et de la Fonction publique (Bénin), 1 December 2026
+
+Citizens' guide to Benin's 2027 finance law: FCFA 4,757.029bn in resources and charges, up 14.7%.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Personal data protection: APDP seeks 1.08 billion FCFA budget for 2027 and requests additional funding](https://beninwebtv.bj/en/personal-data-protection-apdp-seeks-1-08-billion-fcfa-budget-for-2027-and-requests-additional-funding/)** — Bénin Web TV, 1 December 2026
 
 Benin's draft finance bill for 2027 allocates 1,077,277,000 CFA francs to the Personal Data Protection Authority (APDP), 45.9% above its revised 2026 budget. Its president presented the request to the National Assembly's Budget Committee in Porto-Novo on 30 November 2026. He put the authority's needs at 1,862,348,000 FCFA and asked deputies to support an additional 785,071,000 FCFA.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital ministry budget allocation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Budget du citoyen, loi de finances, gestion 2027](https://budgetbenin.bj/wp-content/uploads/2026/12/Budget-citoyen-LFI-2027.pdf)** — Ministère de l'Économie et des Finances, chargé du Budget et de la Fonction publique (Bénin), 1 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
 
 </div>
 
@@ -477,6 +507,8 @@ La Poste du Bénin plans to build a data centre, according to a report of 17 Dec
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
@@ -493,6 +525,22 @@ La Poste du Bénin plans to build a data centre, according to a report of 17 Dec
 **[Dématérialisation du transport routier : le Bénin généralise la lettre de voiture électronique](https://lanation.bj/messages/dematerialisation-du-transport-routier-le-benin-generalise-la-lettre-de-voiture-electronique)** — La Nation, 15 December 2026
 
 Benin extended the electronic waybill to all national and international road freight concerned from 14 December 2026. A transport ministry adviser, Didier Yayi, said the change modernises an existing requirement. The next task is linking it with neighbouring countries' systems.
+
+</div>
+
+</div>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity data correction service (ANIP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : les corrections de données à l’ANIP prennent du retard](https://beninwebtv.bj/benin-anip-retards-correction-donnees-identification-decembre-2026/)** — Bénin Web TV, 30 December 2026
+
+Backlog tied partly to harmonising parents' forenames on birth records; agency update due by 31 January 2027.
 
 </div>
 
@@ -653,6 +701,20 @@ Benin's budget ministry began updating MPRO-Finance, its platform for cash advan
 **[Bénin: le gouvernement annonce la digitalisation de l’approvisionnement en carburant des administrations publiques dès 2027](https://beninwebtv.bj/benin-le-gouvernement-annonce-la-digitalisation-de-lapprovisionnement-en-carburant-des-administrations-publiques-des-2027/)** — Bénin Web TV, 24 December 2026
 
 Benin plans to digitise fuel procurement for public administrations from 2027 to track spending more closely. The minister delegate for the budget announced it at a budget seminar.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">etudiants.bj single portal for university enrolment and allowances</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : la plateforme etudiants.bj centralisera désormais les demandes d’allocations universitaires dès 2026-2027](https://beninwebtv.bj/benin-la-plateforme-etudiants-bj-centralisera-desormais-les-demandes-dallocations-universitaires-des-2026-2027/)** — Bénin Web TV, 31 December 2026
+
+Allowance applications move to one portal with enrolment from 2026-2027; procedure and timetable not yet published.
 
 </div>
 
