@@ -1,14 +1,14 @@
 ---
-title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Cameroon — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: CMR
-ledger_rows: 78
+ledger_rows: 59
 not_held: 4
-record: 4c5437939b7c
+record: 2ece51a648eb
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -33,8 +33,6 @@ record: 4c5437939b7c
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
-<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
@@ -46,73 +44,11 @@ record: 4c5437939b7c
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
-### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Agenda for Accelerating the Digital Transformation of the Financial Sector</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Finance numérique: Un moteur pour l’inclusion financière](https://www.cameroon-tribune.cm/article.html/82982/fr.html/finance-numerique-un-moteur-pour-linclusion-financiere)** — Cameroon Tribune, 27 November 2026
-
-Cameroon's Finance Minister opened the first digital finance fair, Safinum 2026, in Yaounde on 26 November 2026. The three-day event is run by the national economic and financial committee. Its theme is promoting fintech to speed financial inclusion. Cameroon had about 31 million mobile money accounts at the end of 2024.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Funding Shortfalls Delay Cameroon’s CFA21.2 Billion Digital Finance Transformation Program](https://www.businessincameroon.com/finance/2711-17286-funding-shortfalls-delay-cameroon-s-cfa21-2-billion-digital-finance-transformation-program)** — Business in Cameroon, 27 November 2026
-
-Cameroon's Finance Minister Louis Paul Motaze said on 26 November 2026 that the CFA21.245 billion programme to digitalise the financial sector is behind schedule. Most of its 36 activities had not begun by the end of 2025. He attributed this partly to insufficient funding and to governance bodies not being set up. He spoke at the opening of the SAFINUM digital finance exhibition in Yaounde.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Telecoms regulator's Strategic Performance Plan 2026-2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[STRATEGIC PERFORMANCE PLAN 2026–2030: A NEW ERA FOR DIGITAL REGULATION IN CAMEROON](https://art.cm/en/article/strategic-performance-plan-2026%E2%80%932030-new-era-digital-regulation-cameroon)** — Telecommunications Regulatory Board (TRB), Cameroon, 27 November 2026
-
-Cameroon's telecoms regulator adopted its 2026-2030 Strategic Performance Plan at its 71st extraordinary board session on 27 November 2026. The plan succeeds the 2022-2025 plan and follows a decree of 29 December 2025 on strategic planning in public institutions. It stresses reliable data production, data sharing with government and digitalised operations.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[TRB Refines Its Strategic Vision for the 2026–2030 Period](https://art.cm/en/article/trb-refines-its-strategic-vision-2026%E2%80%932030-period)** — Telecommunications Regulatory Board (TRB), Cameroon, 27 November 2026
-
-Cameroon's Telecommunications Regulatory Board held a working session on 26 November 2026 in Mbankomo to review its 2026-2030 Strategic Performance Plan. The plan succeeds the 2022-2025 Strategic Development Plan. It follows the alignment framework of the Ministry of Economy, Planning and Regional Development.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Télécoms : l'ART adopte un plan de 420,6 milliards de FCFA pour renforcer la régulation du secteur d'ici 2030](https://www.investiraucameroun.com/telecom/3011-24206-telecoms-l-art-adopte-un-plan-de-420-6-milliards-de-fcfa-pour-renforcer-la-regulation-du-secteur-d-ici-2030)** — Investir au Cameroun, 30 November 2026
-
-Cameroon's telecoms regulator ART adopted a 2026-2030 strategic performance plan on 27 November 2026. The plan is budgeted at CFAF 420.6 billion. It targets 85% national broadband coverage by 2030 and quality monitoring in 25 cities. It succeeds the 2022-2025 plan. The regulator's published information gives no breakdown of spending or funding sources.
-
-</div>
-
-</div>
-
 ### Legislation and regulation
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Fintech reporting of foreign-trade payments to customs (2027 finance law, article 13)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Les fintechs devront communiquer chaque mois aux Douanes camerounaises les données financières liées au commerce extérieur](https://www.digitalbusiness.africa/les-fintechs-devront-communiquer-chaque-mois-aux-douanes-camerounaises-les-donnees-financieres-liees-au-commerce-exterieur/)** — Digital Business Africa, 30 November 2026
-
-Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would oblige fintechs to send customs data on foreign-trade payments. The data would be due by the 15th of each month. Fintechs would also have to demand customs documents for import and export settlements. The stated aims are to fight customs fraud, money laundering and terrorist financing. The bill has not been enacted.
-
-</div>
+<p class="monthly-story__name">Customs declarations by cross-border e-commerce platforms (2027 finance law, article 10)</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -143,44 +79,6 @@ Cameroon's draft 2027 finance law proposed a 1% stamp duty on cash payments of F
 **[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
 
 Cameroon enacted its 2027 finance law on 24 December 2026, balancing the state budget at FCFA 9,732.2 billion. The law creates a bank account file at the tax directorate. It also requires digital payment and money transfer operators to send Customs monthly data on clients' foreign-trade payments.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs declarations by cross-border e-commerce platforms (2027 finance law, article 10)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Budget 2027 au Cameroun : Le numérique doté d’une enveloppe supérieure à celle de 2026 - Digital Business Africa](https://www.digitalbusiness.africa/budget-2027-au-cameroun-le-numerique-dote-dune-enveloppe-superieure-a-celle-de-2026/)** — Digital Business Africa, 10 December 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -241,6 +139,44 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Télécoms au Cameroun : la hausse du droit d'accises vise 20 milliards FCFA en 2027, mais à quel prix ?](https://ecofinances.net/2026/12/05/telecoms-au-cameroun-la-hausse-du-droit-daccises-a-5-vise-20-milliards-fcfa-en-2027-mais-a-quel-prix/)** — Eco Finances, 5 December 2026
 
 Cameroon's draft 2027 finance law would raise the excise duty on electronic communications services from 2% to 3.5% of pre-tax turnover. The government expects about FCFA 20 billion from it in 2027.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Budget 2027 au Cameroun : Le numérique doté d’une enveloppe supérieure à celle de 2026 - Digital Business Africa](https://www.digitalbusiness.africa/budget-2027-au-cameroun-le-numerique-dote-dune-enveloppe-superieure-a-celle-de-2026/)** — Digital Business Africa, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fintech reporting of foreign-trade payments to customs (2027 finance law, article 13)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Projet de loi portant loi de finances de la République du Cameroun pour l'exercice 2027](https://www.dgb.cm/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-2027-PRC-Final-version-francais_OK.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 3 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -464,34 +400,6 @@ Ten African states are founding members of the World Artificial Intelligence Coo
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Regulator quality-of-service monitoring platforms</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Agence de Régulation des Télécommunications, Communiqué n° 0000166/ART/DG du 10 novembre 2026 (contrôle pluridisciplinaire des opérateurs CAMTEL, MTN Cameroon et Orange Cameroun)](https://art.cm/sites/default/files/documents/COMMUNIQUE%20ART%2010%20NOV%202026.pdf)** — Agence de Régulation des Télécommunications (ART), Cameroun, 10 November 2026
-
-Cameroon's regulator ART reported on 10 November 2026 on its quality-of-service control of 13 July to 10 August 2026. It found 93 breaches of licence obligations: 41 for CAMTEL, valued at FCFA 8.2 billion, 29 for Orange Cameroun at FCFA 5.8 billion and 23 for MTN Cameroon at FCFA 4.6 billion. Each operator received a 15-day formal notice. An audit of CAMTEL's national fibre network found significant degradation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MTN Cameroon quality-of-service roadmap agreed with the regulator at Kribi</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FOLLOW-UP ON THE IMPLEMENTATION OF MTN CAMEROON’S ROADMAP : ART ASSESSES PROGRESS AND REAFFIRMS ITS QUALITY OF SERVICE REQUIREMENTS](https://www.art.cm/en/article/follow-implementation-mtn-cameroon%E2%80%99s-roadmap-art-assesses-progress-and-reaffirms-its-quality)** — Agence de régulation des télécommunications (ART) Cameroun, 12 November 2026
-
-Cameroon's telecoms regulator ART and MTN Cameroon held a follow-up session in Yaoundé on 12 November 2026 on the quality-of-service roadmap agreed in Kribi. About 85% of the agreed actions were reported implemented. MTN said its 2026 investment plan was 78.6% executed, about CFAF 12.7 billion. It acknowledged that service remains below the desired level.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Seat on the ICAO Public Key Directory Board</p>
 
 <div class="bulletin-item" markdown="1">
@@ -674,51 +582,13 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Rural broadband procurement under the digital transformation project</p>
+<p class="monthly-story__name">NuRAN Wireless rural towers</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Accès aux services numériques: Au tour de Campo Beach](https://www.cameroon-tribune.cm/articles/12210/fr/acces-aux-services-numeriques-au-tour-de-campo-beach)** — Cameroon Tribune, 16 November 2026
+**[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
-The posts and telecoms minister inspected a PATNUC connectivity site at Campo Beach, in the South region, on 13 November 2026. It is one of nine in the Océan department. The rural connectivity programme plans sites in 362 under-served localities.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Orange Cameroon commissions rural connectivity sites in Campo-Beach under PATNUC project](https://techreviewafrica.com/news/8365/orange-cameroon-commissions-rural-connectivity-sites-in-campo-beach-under-patnuc-project)** — Tech Review Africa, 17 November 2026
-
-Orange Cameroon commissioned rural connectivity sites in Campo-Beach on 13 November 2026. They belong to a programme to cover 120 underserved areas with 2G, 3G and 4G, under the World Bank-supported PATNUC project. Forty sites have been commissioned so far, and all 120 are due to operate by March 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Inclusion numérique: Ekpwassong I et Bisso’o connectés au réseau MTN](https://expressioneconomique.com/conjoncture/inclusion-numerique-ekpwassong-i-et-bissoo-connectes-au-reseau-mtn)** — Expression Economique, 23 November 2026
-
-MTN Cameroon connected Ekpwassong I and Bisso'o to 2G, 3G and 4G on 9 and 11 November 2026. The work falls under the World Bank-financed PATNUC, in which MTN is building 182 of 362 rural sites. More than 30 of its sites were reported operational by 23 November 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cameroon Urges Banks, Fintechs to Expand Digital Lending Beyond Mobile Payments](https://www.businessincameroon.com/public-management/2611-17282-cameroon-urges-banks-fintechs-to-expand-digital-lending-beyond-mobile-payments)** — Business in Cameroon, 26 November 2026
-
-Finance Minister Louis Paul Motaze urged banks, microfinance institutions and fintechs to offer digital savings, credit and insurance at the opening of SAFINUM 2026 in Yaounde on 26 November. The national economic and financial committee counted 2.7 billion mobile money transactions in 2025. Surveyed users numbered over 80% for payments, about 46% for savings and 36% for credit. The government targets affordable services for 65% of adults by 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fibre backbone Phase IV</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Camtel Unveils CFA148 Billion Fiber Network Project, With Funding Details Still Unclear](https://www.businessincameroon.com/telecom/1711-17202-camtel-unveils-cfa148-billion-fiber-network-project-with-funding-details-still-unclear)** — Business in Cameroon, 17 November 2026
-
-Camtel announced on 16 November 2026 the launch of BB4, the three-year fourth phase of Cameroon's national fibre backbone, costed at CFA148bn including taxes. It said financing is available but did not say how. A March 2026 decree authorised a China Eximbank loan of about CFA108.4bn, which leaves about CFA39.6bn unexplained. Camtel's dispute with the regulator is covered in the network quality entry.
+NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G upgrades raised pilot-site revenue by up to 40%. On 27 November 2026 the AFRIGREEN Debt Impact Fund committee approved a senior secured facility of up to EUR 10 million. It is for solar and storage at sites in Cote d'Ivoire used by MTN. Signing is targeted for January 2027.
 
 </div>
 
@@ -727,14 +597,6 @@ Camtel announced on 16 November 2026 the launch of BB4, the three-year fourth ph
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Tax directorate network and satellite backup links (PMSI-DGI)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Netzwerkinfrastruktur und Backupverbindung | Ausschreibungsmeldung | Kamerun | Telekommunikations-, Navigationstechnik](https://www.gtai.de/de/trade/kamerun/ausschreibungen-projekte/netzwerkinfrastruktur-und-backupverbindung-1951644)** — Germany Trade & Invest (GTAI), 17 November 2026
-
-Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender under Cameroon's tax-administration information-system programme was cancelled. The tender covered LAN and SD-WAN equipment and satellite links for the tax directorate's data centres and branches. No bid met the minimum requirements for either lot.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -749,48 +611,6 @@ Cameroon's finance ministry has invited shortlisted firms to bid on networks for
 **[Fiscalité : le Cameroun veut sécuriser la collecte des impôts grâce aux liaisons satellitaires](https://www.investiraucameroun.com/fiscalite/0812-24243-fiscalite-le-cameroun-veut-securiser-la-collecte-des-impots-grace-aux-liaisons-satellitaires)** — Investir au Cameroun, 8 December 2026
 
 Cameroon's finance ministry has retendered backup satellite links and local network upgrades for the tax directorate, after an unsuccessful procedure in November 2026. A loan from the German development bank KfW funds the work. Bids from shortlisted firms are due on 7 January 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CAMTEL backup telecom links for banks (APECCAM agreement)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Coupures Internet : CAMTEL propose une solution de secours aux banques camerounaises](https://www.agenceecofin.com/actualites-numerique/3011-143914-coupures-internet-camtel-propose-une-solution-de-secours-aux-banques-camerounaises)** — Agence Ecofin, 30 November 2026
-
-CAMTEL and the credit-institutions association APECCAM signed a five-year framework agreement in Douala on 27 November 2026. It provides redundant backup telecom links, dedicated support in Yaoundé and Douala, and discounted access to the Zamengoe data centre. Five pilot banks are testing it.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile penetration and subscriptions</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Télécoms : l'ART adopte un plan de 420,6 milliards de FCFA pour renforcer la régulation du secteur d'ici 2030](https://www.investiraucameroun.com/telecom/3011-24206-telecoms-l-art-adopte-un-plan-de-420-6-milliards-de-fcfa-pour-renforcer-la-regulation-du-secteur-d-ici-2030)** — Investir au Cameroun, 30 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NuRAN Wireless rural towers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
-
-NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G upgrades raised pilot-site revenue by up to 40%. On 27 November 2026 the AFRIGREEN Debt Impact Fund committee approved a senior secured facility of up to EUR 10 million. It is for solar and storage at sites in Cote d'Ivoire used by MTN. Signing is targeted for January 2027.
 
 </div>
 
@@ -814,37 +634,7 @@ The connectivity provider emnify reported degraded service on Orange's network i
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Douala artificial-intelligence data centre and power plant</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MISSOLE | : LES ÉTATS UNIS S’ENGAGENT AUX CÔTÉS DU PORT AUTONOME DE DOUALA POUR BÂTIR UN DATA CENTER DE DERNIÈRE GÉNÉRATION](https://lavoixdelacite.com/2026/11/07/missole-les-etats-unis-sengagent-aux-cotes-du-port-autonome-de-douala-pour-batir-un-data-center-de-derniere-generation/)** — La Voix de la Cité, 7 November 2026
-
-The Port Autonome de Douala plans a two-hectare modular data centre, built for AI and with its own power plant, at its Dibamba industrial-port zone. It was shown to US chargé d'affaires John G. Robinson on a visit reported on 7 November 2026. The port says the site would keep hosted data under Cameroonian sovereignty. It names no builder, financier or timeline.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’américain Cybastion inspecte le site de son futur data center à Douala](https://actucameroun.com/2026/11/23/lamericain-cybastion-inspecte-le-site-de-son-futur-data-center-a-douala/)** — Actu Cameroun, 23 November 2026
-
-A delegation of the US firm Cybastion visited its planned data-centre site near Douala on 5 November 2026. The project, announced in August 2026, is put at USD 75 million with its own power plant. Its financing, power capacity and timetable had not been published by 23 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Tax directorate primary and backup data-centre equipment</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ausrüstung für Rechenzentren | Ausschreibungsmeldung | Kamerun | IKT](https://www.gtai.de/de/trade/kamerun/ausschreibungen-projekte/ausruestung-fuer-rechenzentren-1951646)** — Germany Trade & Invest (GTAI), 17 November 2026
-
-Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender for data-centre equipment for Cameroon's tax directorate was cancelled. The scope included network and security equipment, servers, storage and backup infrastructure. No bid met the minimum requirements. It belongs to the same programme as the cancelled network and backup-link tender.
-
-</div>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -912,50 +702,6 @@ DDoSecrets published 175.54 GB on 16 December 2026 that it describes as data fro
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National health interoperability platform (OpenHIM and OpenFn)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Santé numérique : le Cameroun accélère l’interconnexion de ses systèmes d’information sanitaires](https://scores2000.info/2026/11/sante-numerique-le-cameroun-accelere-l-interconnexion-de-ses-systemes-d-information-sanitaires.html)** — Scores2000, 3 November 2026
-
-Health IT stakeholders met in Kribi from 27 to 31 October 2026 on Cameroon's national health interoperability platform. A server hosted at CAMTEL runs the OpenHIM and OpenFn exchange tools. The workshop pre-validated a revised framework and worked on accreditation for health software.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Joint digital customs declaration system with Nigeria and Benin</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Customs pilots joint digital system to boost West African trade](https://guardian.ng/business-services/nigeria-customs-pilots-joint-digital-system-to-boost-west-african-trade/)** — The Guardian Nigeria, 14 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Nigeria Customs said on 14 November 2026 that it is piloting a joint digital customs system with Benin and Cameroon. A declaration cleared in Nigeria becomes the receiving country's manifest, with AI translation between English and French. The ECOWAS Commission pledged support for a joint border post at Seme-Krake.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria’s Non-Oil Export Expansion Push and Economic Benefits of Cameroon, Benin Republic Smart Border Management Pact](https://guardian.ng/opinion/nigerias-non-oil-export-expansion-push-and-economic-benefits-of-cameroon-benin-republic-smart-border-management-pact)** — The Guardian Nigeria, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
-
-An opinion article in The Guardian Nigeria discusses the customs cooperation pact that Nigeria, Cameroon and Benin signed on 9 December 2026. The author argues that better data exchange and faster clearance could lower the cost of cross-border trade.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Customs plans one-stop border post with Cameroon in Q1 2027](https://www.vanguardngr.com/2026/12/customs-plans-one-stop-border-post-with-cameroon-in-q1-2027/)** — Vanguard, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Nigeria Customs says it aims to open a one-stop border post with Cameroon in the first quarter of 2027. Work to integrate the two customs systems is under way.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Imported-vehicle control and identification programme (CIVIC)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1008,19 +754,19 @@ Nigeria's customs chief announced that Nigeria, Benin and Cameroon would sign a 
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" markdown="1">
+<div class="bulletin-item" markdown="1">
 
 **[Nigeria’s Non-Oil Export Expansion Push and Economic Benefits of Cameroon, Benin Republic Smart Border Management Pact](https://guardian.ng/opinion/nigerias-non-oil-export-expansion-push-and-economic-benefits-of-cameroon-benin-republic-smart-border-management-pact)** — The Guardian Nigeria, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
-Summarised under [Data Exchange](#data-exchange).
+An opinion article in The Guardian Nigeria discusses the customs cooperation pact that Nigeria, Cameroon and Benin signed on 9 December 2026. The author argues that better data exchange and faster clearance could lower the cost of cross-border trade.
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" markdown="1">
+<div class="bulletin-item" markdown="1">
 
 **[Customs plans one-stop border post with Cameroon in Q1 2027](https://www.vanguardngr.com/2026/12/customs-plans-one-stop-border-post-with-cameroon-in-q1-2027/)** — Vanguard, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Summarised under [Data Exchange](#data-exchange).
+Nigeria Customs says it aims to open a one-stop border post with Cameroon in the first quarter of 2027. Work to integrate the two customs systems is under way.
 
 </div>
 
@@ -1040,35 +786,29 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
-### Digital Payments and Fintech
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Fixed FCFA 4 charge on money transfers and digital bank transactions</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Fiscalité bancaire : UBA Cameroun intègre le prélèvement de 4 FCFA à ses transactions numériques](https://leconomie.info/article/fiscalite-bancaire-uba-cameroun-integre-le-prelevement-de-4-fcfa-a-ses-transactions-numeriques)** — Le quotidien L'Economie, 20 November 2026
-
-UBA Cameroun told customers it now applies a special charge of FCFA 4 per transaction on its digital channels. These are debit and prepaid cards, the Leo assistant, internet banking and Push & Pull. The charge comes from the 2025 finance law, article 228 quinquies of the tax code, in force since 1 January 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile money transactions</p>
+<p class="monthly-story__name">Joint digital customs declaration system with Nigeria and Benin</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
-**[Cameroon Urges Banks, Fintechs to Expand Digital Lending Beyond Mobile Payments](https://www.businessincameroon.com/public-management/2611-17282-cameroon-urges-banks-fintechs-to-expand-digital-lending-beyond-mobile-payments)** — Business in Cameroon, 26 November 2026
+**[Nigeria’s Non-Oil Export Expansion Push and Economic Benefits of Cameroon, Benin Republic Smart Border Management Pact](https://guardian.ng/opinion/nigerias-non-oil-export-expansion-push-and-economic-benefits-of-cameroon-benin-republic-smart-border-management-pact)** — The Guardian Nigeria, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
-Summarised under [Connectivity](#connectivity).
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Customs plans one-stop border post with Cameroon in Q1 2027](https://www.vanguardngr.com/2026/12/customs-plans-one-stop-border-post-with-cameroon-in-q1-2027/)** — Vanguard, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Summarised under [Data Exchange](#data-exchange).
 
 </div>
 
 </div>
+
+### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
 
@@ -1390,6 +1130,14 @@ Smobilpay reported instability in Orange Money cash-in services in Cameroon on 2
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Perfomance degradataion affecting MTN Momo Disbursement services](https://smobilpay.statuspage.io/incidents/68q8p3my7krf)** — Smobilpay (status page), 31 December 2026
+
+Aggregator reports MTN MoMo disbursement instability on 31 December 2026, resolved same morning.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1429,34 +1177,6 @@ Summarised under [Data protection](#data-protection).
 </div>
 
 ### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital civil-registration programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Promotion de l’état civil : Environ 168 000 demandes de financement introduites par les maires et encore en attente](https://www.newsducamer.com/promotion-de-letat-civil-environ-168-000-demandes-de-financement-introduites-par-les-maires-et-encore-en-attente/)** — News du Cameroun, 23 November 2026
-
-News du Cameroun reported that by September 2026 only 60 of 432 principal civil registration centres had joined Cameroon's digital system. The country seeks FCFA 52 billion.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Family allowance audit of public servants' children's birth certificates</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cameroon to verify over 580,000 birth certificates in family allowance audit](https://www.biometricupdate.com/202611/cameroon-to-verify-over-580000-birth-certificates-in-family-allowance-audit)** — Biometric Update, 26 November 2026
-
-Cameroon's finance ministry has collected 580,856 birth certificates of an expected 968,275 for its family allowance audit. A second phase will check them against civil registration centres with BUNEC. The ministry projects a saving of FCFA 27.9 billion a year.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1549,34 +1269,6 @@ Cameroon's statistics institute invited consulting firms to express interest in 
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Single portal for public services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[servicepublic.gov.cm: Cameroon's public services move towards a digital future](https://www.minfopra.gov.cm/index.php/fr/a-la-une/2400-servicepublic-gov-cm-cameroon-s-public-services-move-towards-a-digital-future)** — MINFOPRA, 11 November 2026
-
-Cameroon's civil service ministry held a validation meeting on 10 November 2026 for its national public service portal. The portal lists about 1,250 procedures from 40 institutions in 25 categories. ADWA SARL built it, CAMTEL hosts it, and launch is set for 18 December 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Pridesoft integrated public-procurement management system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Marchés publics : 20 acteurs du Littoral mis au numérique](https://www.cameroon-tribune.cm/article.html/82737/fr.html/marches-publics-20-acteurs-du-littoral-mis-au-numerique)** — Cameroon Tribune, 18 November 2026
-
-The Littoral regional centre of Cameroon's public procurement regulator began training 20 procurement actors in Douala on 16 November 2026. The course covers the Pridesoft e-procurement system, with the aim of better tracking of procedures and stronger transparency.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1687,26 +1379,8 @@ Cameroon's economy minister discussed a third phase of the COLEPS electronic pro
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
-<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
-
-### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Douala urban-planning acts platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cameroun – Innovation technologique : la Communauté urbaine de Douala lance une plateforme numérique pour les actes d'urbanisme](https://direct-info.net/cameroun-innovation-technologique-la-communaute-urbaine-de-douala-lance-une-plateforme-numerique-pour-les-actes-durbanisme/)** — Direct Info, 18 November 2026
-
-Douala's urban community launched an online platform for urban-planning applications on 17 November 2026. Applicants can file and track dossiers online. Those found eligible must still deposit paper copies for verification of signatures. The system is in a transitional phase.
-
-</div>
-
-</div>
 
 ### Rural digital data capture
 
@@ -1735,34 +1409,6 @@ Cameroon's cocoa and coffee interprofessional council and the European Forest In
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CamSpoken spoken-language dataset (LAB 237)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Dataset Card for CamSpoken](https://huggingface.co/datasets/lab-237/camspoken)** — LAB 237, 1 November 2026
-
-LAB 237, an independent AI research lab in Cameroon, has published CamSpoken, a spoken-language dataset on Hugging Face. Version 1.0 holds 228 pilot examples for testing language inference in Cameroon Pidgin English and Camfranglais, licensed for non-commercial research.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SOMMET DU COMMONWEALTH 2026 : Le Cameroun acte son virage vers l’intelligence artificielle à Antigua](https://www.forumlibre.net/sommet-du-commonwealth-2026-le-cameroun-acte-son-virage-vers-lintelligence-artificielle-a-antigua/)** — Forum Libre, 5 November 2026
-
-Cameroon's prime minister announced the adoption of a national AI strategy at the Commonwealth summit in Antigua on 5 November 2026. A central scenario cited by Forum Libre puts its ten-year economic gain at USD 1.06 billion.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
