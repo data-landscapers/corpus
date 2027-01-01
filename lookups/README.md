@@ -52,6 +52,7 @@ One line a file, read by `scripts/inventory.py` as the file's purpose (R168). A 
 - `holdings-funders.csv`: funders' documents that exist, each marked held or not, kept by `scripts/holdings.py`.
 - `holdings-regulators.csv`: regulators' yearly reports that exist, each marked held or not, matched by `scripts/holdings.py`.
 - `holdings-research.csv`: research papers that exist, each marked held or not, kept by `scripts/holdings.py`.
+- `missing-sources.csv`: sources known to be missing, each fetched, queued or written off, worked by `scripts/missing-sources.py`.
 - `maturity-stage-5.csv`: each indicator's stage 5 test, its criterion and denominator, and the day its study adopted it.
 - `taxonomy.csv`: the chapters and topics, in order, with their labels.
 - `whos-who-deny.csv`: words that mark a sentence as unfit for a Who's Who position.

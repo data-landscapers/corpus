@@ -316,6 +316,7 @@ Electronic court case processing was being built in 2024; none in service is on 
 
 Lawyers filed submissions online from 2025, but no court case management system in service is on record.
 
+- Cabinet approved a digitalisation programme for the judiciary on 13 May 2026, including an electronic case management system and LexVue, a system for publishing legal information and judgments ([source, 2026-05-13](https://statehouse.gov.sc/news/6974/cabinet-business-wednesday-13th-may-2026)).
 - The Judiciary said on 26 November 2025 that the e-Service Platform is phase one of a phased digital rollout, with further services to integrate digital tools into judicial administration to follow ([source, 2025-11-26](https://www.judiciary.sc/news/judiciary-launches-new-e-service-platform-to-streamline-access-to-justice/)).
 
 ### Zambia: 2 Nascent

@@ -85,9 +85,9 @@ def objects() -> list[tuple[str, str]]:
     for p in (ROOT / ".github" / "workflows").glob("*.yml"):
         out.append((p.relative_to(ROOT).as_posix(), "script"))
     # A document git ignores is someone's own paper left in the folder, not an object Corpus runs on.
-    docs = "\n".join(rel for rel, kind in out if kind == "document")
-    ignored = subprocess.run(["git", "check-ignore", "--stdin"], cwd=ROOT, input=docs, capture_output=True,
-                             text=True, encoding="utf-8").stdout.splitlines()
+    docs = "\0".join(rel for rel, kind in out if kind == "document")
+    ignored = subprocess.run(["git", "check-ignore", "-z", "--stdin"], cwd=ROOT, input=docs.encode("utf-8"),
+                             capture_output=True).stdout.decode("utf-8").split("\0")
     return [(rel, kind) for rel, kind in out if kind != "document" or rel not in ignored]
 
 

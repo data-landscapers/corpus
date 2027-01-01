@@ -9,10 +9,10 @@
       "public": "open",
       "cap": "",
       "flags": "",
-      "stage_sources": "SYC-003",
+      "stage_sources": "SYC-005;SYC-003",
       "gaps": "No source found since November 2023 says a court case management system is in service in any court. Online filing and online judgments count only once case management is shown in service.",
-      "note": "The judiciary reports work in 2026 to put judgments online (SYC-004) and launched phase one of an e-Service Platform (SYC-003). No case management system is shown in service, so 2.",
-      "as_at": "2026-12-29"
+      "note": "Cabinet approved an electronic case management system for the courts in May 2026, and the judiciary launched phase one of an e-Service Platform in November 2025. No case management system is shown in service.",
+      "as_at": "2027-01-01"
     }
   ]
 }
