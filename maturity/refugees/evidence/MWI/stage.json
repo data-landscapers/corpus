@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "3",
+      "stage": "4",
       "registration": "documented",
-      "access": "",
-      "counted": "",
+      "access": "open",
+      "counted": "counted",
       "cap": "",
       "flags": "",
-      "stage_sources": "MWI-003",
-      "gaps": "No source found since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
-      "note": "Stage 3: UNHCR counts more than 1,100 asylum-seekers registered in Nsanje by December 2024 (MWI-003). Nothing says refugees may use SIM cards, accounts or digital ID, so not 4.",
+      "stage_sources": "MWI-003;MWI-006",
+      "gaps": "UNHCR's 2025 figure of 94.61% with an account, against a 51.23% baseline, is the one source for half or more. The registration bureau said in 2023 that the law gave it no mandate to register refugees for national ID.",
+      "note": "Refugees open bank and mobile money accounts on their refugee papers. One source reports more than half holding an account, so the top stage is not yet set.",
       "as_at": "2027-01-01"
     }
   ]

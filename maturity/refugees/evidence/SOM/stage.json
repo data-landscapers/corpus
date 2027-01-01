@@ -10,8 +10,8 @@
       "cap": "",
       "flags": "",
       "stage_sources": "SOM-001;SOM-003;SOM-004;SOM-005",
-      "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
-      "note": "Stage 4: 38,026 displaced people were enrolled for the national ID in Baidoa (SOM-003). That is a small part of the country's displaced people, so not 5.",
+      "gaps": "UNHCR's 2025 report gives accounts for 88% of refugees and 73% of displaced people. This one source for half or more has not yet been tested.",
+      "note": "Displaced people enrolled for the national ID, and UNHCR reports most refugees and displaced people with accounts. One source gives that share, so the top stage is not yet set.",
       "as_at": "2027-01-01"
     }
   ]

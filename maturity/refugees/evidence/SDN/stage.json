@@ -6,12 +6,12 @@
       "stage": "4",
       "registration": "documented",
       "access": "open",
-      "counted": "",
+      "counted": "counted",
       "cap": "",
       "flags": "",
       "stage_sources": "SDN-010;SDN-002",
       "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
-      "note": "Stage 4: a Central Bank circular of September 2024 says the refugee card has been accepted for banking services since 2019, though not for bank finance.",
+      "note": "The Central Bank has accepted the refugee card for banking since 2019, and 37.4% of displaced people had accounts in 2025. No figure shows half or more, so the stage is not higher.",
       "as_at": "2027-01-01"
     }
   ]

@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "3",
+      "stage": "4",
       "registration": "documented",
-      "access": "",
-      "counted": "",
+      "access": "open",
+      "counted": "counted",
       "cap": "",
       "flags": "",
-      "stage_sources": "AGO-001",
-      "gaps": "No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID. Registration of new arrivals has been suspended since 2017.",
-      "note": "Stage 3: UNHCR counts 8,921 registered Kasai refugees in April 2026, every registered family holding identity documents. Nothing says refugees may use SIM cards, accounts or digital ID, so not 4.",
+      "stage_sources": "AGO-001;AGO-007",
+      "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID. Registration of new arrivals has been suspended since 2017.",
+      "note": "UNHCR gives 22.94% of refugees and asylum-seekers with a bank or mobile money account in 2024. That is short of half.",
       "as_at": "2027-01-01"
     }
   ]

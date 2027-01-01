@@ -2,7 +2,7 @@
 
 ## Refugees and displaced people
 
-**Registration and documents.** In July 2026 [UNHCR and the Ministry of Home Affairs verified 85,876 Congolese refugees and asylum seekers](<https://data.unhcr.org/en/documents/download/123729>) in Nyarugusu Camp, updating household records and removing duplicates. The same month government bodies and UNHCR [prepared to resume continuous birth registration](<https://data.unhcr.org/en/documents/download/123729>) in the camp.
+**Registration and documents.** In July 2026 [UNHCR and the Ministry of Home Affairs verified 85,876 Congolese refugees and asylum seekers](<https://data.unhcr.org/en/documents/download/123729>) in Nyarugusu Camp, updating household records and removing duplicates. The same month government bodies and UNHCR [prepared to resume continuous birth registration](<https://data.unhcr.org/en/documents/download/123729>) in the camp. UNHCR's 2025 results report says [7,505 refugees and asylum-seekers were registered and documented that year](<https://www.unhcr.org/sites/default/files/2026-06/unhcr-annual-results-report-2025-tanzania.pdf>).
 
 **Digital services.** GSMA research in 2026 found that [national identity rules lead many refugee women to register SIM cards through local citizens or intermediaries](<https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/blog/closing-the-digital-divide-for-refugee-women-means-understanding-their-full-experience-of-connectivity/>). Biometric Update reported that [women are more likely than men to rely on others for SIM registration](<https://www.biometricupdate.com/202609/digital-inclusion-for-refugee-women-must-go-beyond-connectivity-gsma>).
 

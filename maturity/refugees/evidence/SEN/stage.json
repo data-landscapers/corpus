@@ -5,13 +5,13 @@
       "sub_indicator": "displaced",
       "stage": "2",
       "registration": "underway",
-      "access": "",
-      "counted": "",
+      "access": "open",
+      "counted": "counted",
       "cap": "",
       "flags": "",
       "stage_sources": "SEN-001",
-      "gaps": "No source since October 2023 says how many refugees are registered or documented. No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
-      "note": "Stage 2: asylum applicants are registered by the national commission and given a renewable receipt. No number of people registered and documented is held, so not 3.",
+      "gaps": "No source found since October 2023 says how many refugees are registered or documented.",
+      "note": "A 2026 survey finds refugees with bank accounts and using mobile money. No source states how many refugees are registered or documented, so the stage stays at registration under way.",
       "as_at": "2027-01-01"
     }
   ]

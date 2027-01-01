@@ -6,12 +6,12 @@
       "stage": "4",
       "registration": "documented",
       "access": "open",
-      "counted": "",
+      "counted": "counted",
       "cap": "",
       "flags": "",
       "stage_sources": "MOZ-003;MOZ-007",
-      "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
-      "note": "Stage 4: the registries had registered more than 145,000 displaced people by 2025 (MOZ-003), and M-PESA's terms of May 2024 accept the refugee identity card to open a mobile money account (MOZ-007), a rule in force. Nobody counts how many hold one, so not 5.",
+      "gaps": "UNHCR's 2025 report gives 88.86% of displaced people with an account, against 34.75% of refugees. Whether this one figure shows half or more across the displaced is not yet settled.",
+      "note": "The M-PESA terms accept the refugee identity card, and UNHCR's 2025 report finds accounts held by refugees and displaced people. One source reports more than half for displaced people, so the top stage is not yet set.",
       "as_at": "2027-01-01"
     }
   ]

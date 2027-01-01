@@ -6,12 +6,12 @@
       "stage": "4",
       "registration": "documented",
       "access": "open",
-      "counted": "",
+      "counted": "counted",
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-004;KEN-001",
-      "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
-      "note": "Stage 4c 2026-11-12: a February 2024 count of over 650,000 registered refugees with identity cards issued answers registration, and the May 2025 SIM rule answers access. No count of refugees with a SIM, account or ID is held, so not stage 5.",
+      "gaps": "UNHCR gives 62.39% of refugees and asylum-seekers with an account in 2025. Whether this shows half or more of adult refugees has not been tested.",
+      "note": "Refugees hold identity cards that may be used to register SIM cards. The 62% account share for 2025 has not been tested against the standard for the top stage.",
       "as_at": "2027-01-01"
     }
   ]

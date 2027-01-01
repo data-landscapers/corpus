@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "3",
+      "stage": "4",
       "registration": "documented",
-      "access": "",
-      "counted": "",
+      "access": "open",
+      "counted": "counted",
       "cap": "",
       "flags": "",
-      "stage_sources": "COG-001",
-      "gaps": "No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
-      "note": "Stage 3: ministers handed biometric refugee passports to ten refugees in February 2026, documents issued with a number, with more to follow. Nothing says refugees may use SIM cards, accounts or digital ID, so not 4.",
+      "stage_sources": "COG-005;COG-006;COG-010",
+      "gaps": "UNHCR gives 71.19% of refugees and asylum-seekers with an account in 2024, equal to its baseline. Whether this shows half or more of adult refugees has not been tested; over 15,000 lacked documents in 2025.",
+      "note": "Refugees are registered and hold bank or mobile money accounts. The 71% account share for 2024 has not been tested against the standard for the top stage.",
       "as_at": "2027-01-01"
     }
   ]

@@ -11,7 +11,7 @@
       "flags": "",
       "stage_sources": "NER-003;NER-008;NER-012",
       "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
-      "note": "Stage 4: UNHCR's 2025 survey finds 10.3% of refugees and 22.2% of displaced people with a bank or mobile money account (NER-012), so they do open them. Neither share is half, so not 5.",
+      "note": "UNHCR's 2025 figures show refugees and displaced people holding bank or mobile money accounts. The surveys give shares under half, so the stage is not higher.",
       "as_at": "2027-01-01"
     }
   ]

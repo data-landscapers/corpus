@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "3",
+      "stage": "4",
       "registration": "documented",
-      "access": "",
+      "access": "open",
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MAR-001",
-      "gaps": "No source found since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
-      "note": "Stage 3: UNHCR had registered 18,900 people in Morocco by the end of 2024 (MAR-001). Nothing says refugees may use SIM cards, accounts or digital ID, so not 4.",
+      "stage_sources": "MAR-001;MAR-007",
+      "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
+      "note": "UNHCR's 2026 mapping says recognised refugees in Morocco face no legal barrier to accounts or SIM cards. No source counts how many hold them, so the stage is not higher.",
       "as_at": "2027-01-01"
     }
   ]

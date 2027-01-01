@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "3",
+      "stage": "4",
       "registration": "documented",
-      "access": "",
+      "access": "open",
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "COD-003",
-      "gaps": "No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
-      "note": "Stage 3: UNHCR and the CNR count 391,764 refugees and asylum-seekers in proGres in May 2025, each holding at least one protection document. Nothing says they may use SIM cards, accounts or digital ID, so not 4.",
+      "stage_sources": "COD-003;COD-011",
+      "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID. Asylum-seekers are rated as excluded, and many internally displaced people lack the documents a SIM needs.",
+      "note": "Refugees are registered, and UNHCR's 2026 legal review says they may register SIM cards and open accounts. No count of those who do has been found.",
       "as_at": "2027-01-01"
     }
   ]

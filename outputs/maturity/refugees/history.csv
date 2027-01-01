@@ -248,3 +248,42 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2027-01-01,ZAF,include.access--inclusion-of-refugees-and-idps,ladder,3,3,ZAF-007;ZAF-008,"The question on digital access was reworded to say which rules, statements and shares answer it. Restaged from every record held; stage held."
 2027-01-01,ZMB,include.access--inclusion-of-refugees-and-idps,ladder,4,4,ZMB-004;ZMB-005;ZMB-006,"The question on digital access was reworded to say which rules, statements and shares answer it. Restaged from every record held; stage held."
 2027-01-01,ZWE,include.access--inclusion-of-refugees-and-idps,ladder,3,4,ZWE-002;ZWE-003;ZWE-006,The digital access question now counts a share of one in ten or more who hold an account. UNHCR finds 74.66% of refugees with one in 2024.
+2027-01-01,AGO,include.access--inclusion-of-refugees-and-idps,review,3,4,AGO-001;AGO-007,"Read UNHCR's 2024 results report: 22.94% of refugees and asylum-seekers had an account, which shows access and counts it."
+2027-01-01,BDI,include.access--inclusion-of-refugees-and-idps,review,4,4,BDI-001;BDI-004,Read UNHCR's 2025 results report and August 2026 update: more registrations and a 32.71% account share; the stage holds.
+2027-01-01,BEN,include.access--inclusion-of-refugees-and-idps,review,3,4,BEN-004;BEN-014,"Read UNHCR's 2025 multi-country results report: 27.94% of refugees and asylum-seekers had an account, which shows access and counts it."
+2027-01-01,BFA,include.access--inclusion-of-refugees-and-idps,review,5,5,BFA-017;BFA-016;BFA-015,Read a December 2024 survey: 77% of displaced people held an identity document; the stage holds.
+2027-01-01,BWA,include.access--inclusion-of-refugees-and-idps,review,4,4,BWA-001;BWA-007,Read the central bank's 2026 guideline and UNHCR's 2025 report: refugee cards verify customers and 31.14% had an account.
+2027-01-01,CAF,include.access--inclusion-of-refugees-and-idps,review,3,4,CAF-009;CAF-015;CAF-018,"Read UNHCR's 2025 reports and legal review: refugees may register SIM cards and 60% had an account, not yet tested for the top stage."
+2027-01-01,CIV,include.access--inclusion-of-refugees-and-idps,review,4,4,CIV-001;CIV-007;CIV-008,Read UNHCR's 2025 results report: further registrations and card renewals; the stage holds.
+2027-01-01,COD,include.access--inclusion-of-refugees-and-idps,review,3,4,COD-003;COD-011,Read UNHCR's 2026 legal review: refugees may register SIM cards and open accounts.
+2027-01-01,COG,include.access--inclusion-of-refugees-and-idps,review,3,4,COG-005;COG-006;COG-010,"Read UNHCR's results reports and legal review: refugees may open accounts and 71% had one in 2024, not yet tested for the top stage."
+2027-01-01,COM,include.access--inclusion-of-refugees-and-idps,review,3,3,COM-001,Read the 2023 human rights report and UNHCR's 2025 report: more on status and registration; the stage holds.
+2027-01-01,CPV,include.access--inclusion-of-refugees-and-idps,review,1,1,CPV-001,Read an African Commission mission report: no clear asylum procedure in 2024; the stage holds.
+2027-01-01,DJI,include.access--inclusion-of-refugees-and-idps,review,4,4,DJI-002;DJI-006;DJI-007,Read the 2024 census profile and a regional pledge report: registration shares and financial access; the stage holds.
+2027-01-01,ETH,include.access--inclusion-of-refugees-and-idps,review,4,4,ETH-007;ETH-008;ETH-009,Read UNHCR's 2025 results report: more Fayda numbers and a 28% account share; the stage holds.
+2027-01-01,GAB,include.access--inclusion-of-refugees-and-idps,review,3,3,GAB-002;GAB-001,Read the government's migration review report: refugee cards and travel documents; the stage holds.
+2027-01-01,GHA,include.access--inclusion-of-refugees-and-idps,review,4,4,GHA-008;GHA-009;GHA-007,Read UNHCR's 2025 results report: more registrations and a 6.96% account share; the stage holds.
+2027-01-01,KEN,include.access--inclusion-of-refugees-and-idps,review,4,4,KEN-004;KEN-001,"Read UNHCR's 2025 results report: 62% of refugees and asylum-seekers had an account, not yet tested for the top stage."
+2027-01-01,LSO,include.access--inclusion-of-refugees-and-idps,review,1,1,LSO-001;LSO-003,Read UNHCR's 2025 results report: all known refugees registered; the freeze on identity cards keeps the stage.
+2027-01-01,MAR,include.access--inclusion-of-refugees-and-idps,review,3,4,MAR-001;MAR-007,UNHCR's 2026 mapping and 2025 brief were read; recognised refugees face no legal barrier to accounts or SIM cards.
+2027-01-01,MDG,include.access--inclusion-of-refugees-and-idps,review,3,3,MDG-002,UNHCR's 2025 results report was read; it adds individual registration and settles nothing on digital services.
+2027-01-01,MLI,include.access--inclusion-of-refugees-and-idps,review,3,3,MLI-001,"UNHCR's 2025 results report was read; under 1% of refugees had an account, and no rule on access was found."
+2027-01-01,MOZ,include.access--inclusion-of-refugees-and-idps,review,4,4,MOZ-003;MOZ-007,UNHCR's 2025 reports and an IOM survey were read; they add counts of account and mobile money holding.
+2027-01-01,MRT,include.access--inclusion-of-refugees-and-idps,review,4,4,MRT-001;MRT-005;MRT-010,UNHCR's 2025 report and development paper were read; they add identification numbers and account counts.
+2027-01-01,MUS,include.access--inclusion-of-refugees-and-idps,review,3,3,MUS-001,UNHCR's 2025 results report was read; it adds individual registration and settles nothing on digital services.
+2027-01-01,MWI,include.access--inclusion-of-refugees-and-idps,review,3,4,MWI-003;MWI-006,A 2024 labour study and UNHCR's 2025 reports were read; refugees open accounts and use mobile money on their refugee papers.
+2027-01-01,NER,include.access--inclusion-of-refugees-and-idps,review,4,4,NER-003;NER-008;NER-012,"UNHCR's Niger summaries, fact sheet, 2025 report and 2026 mapping were read; they confirm access to accounts and SIM cards."
+2027-01-01,NGA,include.access--inclusion-of-refugees-and-idps,review,4,4,NGA-001;NGA-002;NGA-003,UNHCR's 2025 results report was read; it adds registration and account figures under one in ten.
+2027-01-01,RWA,include.access--inclusion-of-refugees-and-idps,review,5,5,RWA-011;RWA-017;RWA-002,UNHCR's 2025 survey and connectivity study were read; they confirm SIM and account access.
+2027-01-01,SDN,include.access--inclusion-of-refugees-and-idps,review,4,4,SDN-010;SDN-002,UNHCR's 2025 results report was read; it adds account holding by displaced people.
+2027-01-01,SEN,include.access--inclusion-of-refugees-and-idps,review,2,2,SEN-001,The 2026 UNHCR and ANSD household survey was read; it shows refugees holding accounts but no registered number.
+2027-01-01,SLE,include.access--inclusion-of-refugees-and-idps,review,3,3,SLE-001,The migration plan and review were read; they add registration procedures for refugees.
+2027-01-01,SOM,include.access--inclusion-of-refugees-and-idps,review,4,4,SOM-001;SOM-003;SOM-004;SOM-005,UNHCR's 2025 results report was read; it adds account holding by refugees and displaced people.
+2027-01-01,SSD,include.access--inclusion-of-refugees-and-idps,review,4,4,SSD-003;SSD-001,UNHCR's 2025 results report was read; it adds registration and account figures.
+2027-01-01,SWZ,include.access--inclusion-of-refugees-and-idps,review,4,4,SWZ-002,The 2023 subscriber registration directive was read; refugees may register SIM cards on refugee documents.
+2027-01-01,TCD,include.access--inclusion-of-refugees-and-idps,review,4,4,TCD-007;TCD-006;TCD-004,UNHCR's 2025 results report was read; it adds an account share of 18.3%.
+2027-01-01,TGO,include.access--inclusion-of-refugees-and-idps,review,4,4,TGO-004;TGO-008,UNHCR's 2025 results report was read; it adds an account share of 39.2%.
+2027-01-01,TZA,include.access--inclusion-of-refugees-and-idps,review,3,3,TZA-004,UNHCR's 2025 results report was read; it adds registration and documentation.
+2027-01-01,UGA,include.access--inclusion-of-refugees-and-idps,review,5,5,UGA-018;UGA-015;UGA-014;UGA-019,The mid-2025 refugee department report and an IFC report were read; they confirm registration and account access.
+2027-01-01,ZAF,include.access--inclusion-of-refugees-and-idps,review,3,4,ZAF-007;ZAF-008;ZAF-022,A 2025 employment study and UNHCR's 2025 report were read; refugees and asylum-seekers can open bank accounts.
+2027-01-01,ZMB,include.access--inclusion-of-refugees-and-idps,review,4,4,ZMB-004;ZMB-005;ZMB-006,"A 2025 labour study was read; refugee ID cards are recognised for accounts, mobile wallets and SIM cards."

@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "3",
+      "stage": "4",
       "registration": "documented",
-      "access": "",
-      "counted": "",
+      "access": "open",
+      "counted": "counted",
       "cap": "",
       "flags": "",
-      "stage_sources": "CAF-009;CAF-001",
-      "gaps": "No source found since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID. A 2022 report says refugee cards are valid for a SIM, older than the window, and UNHCR counts 0.00% of refugees with an account in 2024, which cannot set stage 5 without stage 4.",
-      "note": "Stage 3: UNHCR and the CNR had biometrically registered 42,141 refugees by December 2024 and 37,389 Sudanese by June 2026 (CAF-009, CAF-001). Nothing in the window says refugees may use SIM cards, accounts or digital ID, so not 4.",
+      "stage_sources": "CAF-009;CAF-015;CAF-018",
+      "gaps": "UNHCR gives 60.00% of refugees and asylum-seekers with an account in 2025, against 0.00% for 2024. Whether this shows half or more of adult refugees has not been tested.",
+      "note": "Refugees are registered and may register SIM cards and open accounts. The 60% account share for 2025 has not been tested against the standard for the top stage.",
       "as_at": "2027-01-01"
     }
   ]

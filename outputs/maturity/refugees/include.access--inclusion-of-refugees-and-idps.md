@@ -21,8 +21,8 @@ The Kampala Convention asks for registers and documents for internally displaced
 | Stage | Countries |
 |---|---|
 | 5 Mature | 3 |
-| 4 Operating | 21 |
-| 3 Established | 21 |
+| 4 Operating | 29 |
+| 3 Established | 13 |
 | 2 Nascent | 3 |
 | 1 Absent | 5 |
 | Unplaced | 1 |
@@ -55,16 +55,30 @@ UNHCR's 2024 survey estimates that 61.5% of refugees had an account or used mobi
 - An op-ed by the head of the Association of Refugees with Disability says a refugee identity card is recognised in Uganda when opening a bank account or registering a SIM card ([source, 2026-12-10](https://ubc.go.ug/2026/12/10/uganda-must-open-economic-empowerment-programmes-to-refugees-with-disabilities/)).
 - U-Learn Uganda's Cash Deep Dive, a survey of refugees and hosts in 12 districts, found 75 per cent of male and 59 per cent of female refugees owned a mobile money account, and 17 per cent of refugees had a bank account ([source, 2021-11](https://ulearn-uganda.org/wp-content/uploads/2022/01/Cash-Deep-Dive_V8_Final-Feb-22.pdf)).
 
+### Angola: 4 Operating
+
+UNHCR gave 23% of refugees with a bank or mobile money account in 2024; how many hold a SIM card is not known.
+
+- UNHCR Angola states that the 2017 Kasai refugee population registered by UNHCR stood at 8,921 individuals in 2,101 households at 30 April 2026, and that 100% of registered refugee families receive identity documents ([source, 2026-04-30](https://data.unhcr.org/en/documents/download/122083)).
+- UNHCR's indicator table gives 22.94% of refugees and asylum-seekers in Angola with a bank, financial institution or mobile money account in 2024 ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/angola_arr_2024.pdf)).
+
+### Benin: 4 Operating
+
+UNHCR gave 28% of refugees with a bank or mobile money account in 2025; their use of SIM cards is not known.
+
+- UNHCR says that as of 30 June 2026 around 30,400 refugees and asylum-seekers in Benin were individually registered, and that under the World Bank-supported COSO project 8,481 asylum-seekers were registered and 2,337 issued vital protection documents in northern Benin, while 2,450 in the south hold valid documents ([source, 2026-06-30](https://reliefweb.int/attachments/f6250826-c828-52ec-84d0-2c6684a94524/Fact%20Sheet%20-%20UNHCR%20Benin%20-%20January%20-%20June%202026%20-%20FINAL.pdf)).
+- UNHCR's indicator table gives 27.94% of refugees and asylum-seekers in Benin with a bank, financial institution or mobile money account in 2025, the same as its baseline ([source, 2025](https://www.unhcr.org/sites/default/files/2026-06/unhcr-annual-results-report-2025-cote-divoire-multi-country-office.pdf)).
+
 ### Botswana: 4 Operating
 
-Refugees received documents in 2026 and re-registered SIM cards in 2025; how many hold a SIM card or account is not known.
+31% of refugees had a bank or mobile money account in 2025; how many hold a SIM card is not known.
 
 - Minister of Labour and Home Affairs Pius Mokgware handed citizenship documents to 64 refugees at the World Refugee Day commemoration at Dukwi, reported by BOPA ([source, 2026-06](https://dailynews.gov.bw/news-detail/91946)).
 - The Botswana Gazette reports that dozens of refugees disconnected for unregistered SIM cards regained mobile access after a re-registration exercise, which UNHCR confirmed it had facilitated with the government, BOCRA and mobile operators, particularly for those at Dukwi camp ([source, 2025-04-17](https://www.thegazette.news/news/refugees-regain-mobile-access-after-sim-card-re-registration/)).
 
 ### Burundi: 4 Operating
 
-54,343 refugees were registered at Busuma by 2026, and SIM registration takes refugees' papers; how many refugees hold a SIM or account is not known.
+33% of refugees had a bank or mobile money account in 2025, and SIM registration takes their papers.
 
 - ONPRA and UNHCR Burundi announced completion of level-2 biometric registration of 54,343 Congolese refugees at the Busuma site ([source, 2026-07-06](https://data.unhcr.org/en/documents/details/123171)).
 - Connecting Africa reports Burundi's mandatory SIM and eSIM registration, begun in mid-June 2026, requires identification documents from nationals, foreigners, tourists, refugees and asylum seekers alike, each presenting papers at a registration point ([source, 2026-06](https://www.connectingafrica.com/regulation/burundi-sim-registration-process-faces-challenges-scams-persist)).
@@ -77,6 +91,14 @@ UNHCR counts 32.35% of refugees with a bank or mobile money account in 2024; gov
 - UNHCR's results report says the government biometric refugee cards issued in Cameroon in 2024 gave refugees access to banking and telecommunications services ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/cameroon_mco_arr_2024.pdf)).
 - UNHCR's indicator 13.1 puts the share of refugees and asylum-seekers in Cameroon with an account at a bank or other financial institution or a mobile-money provider at 32.35% in 2024, down from 59.04% at baseline ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/cameroon_mco_arr_2024.pdf)).
 
+### Central African Republic: 4 Operating
+
+UNHCR gave 60% of refugees with a bank or mobile money account in 2025, up from none reported for 2024.
+
+- UNHCR's Annual Results Report 2024 says 42,141 refugees were biometrically registered in the Central African Republic at 31 December 2024, and 11,553 new refugees were registered and issued documentation during 2024, jointly by the National Commission for Refugees (CNR) and UNHCR ([source, 2024-12-31](https://www.unhcr.org/sites/default/files/2025-06/central_african_republic_arr_2024.pdf)).
+- UNHCR's indicator table gives 60.00% of refugees and asylum-seekers in the Central African Republic with a bank or mobile money account in 2025, against a 0.00% baseline ([source, 2025](https://www.unhcr.org/sites/default/files/2026-06/unhcr-annual-results-report-2025-central-african-republic.pdf)).
+- UNHCR's legal review rates SIM registration for refugees in the Central African Republic as permitted and working, and bank and mobile money accounts as permitted with barriers ([source, 2026-06](https://www.unhcr.org/sites/default/files/docs/default/2026-08/unhcr-financial-inclusion-summary-findings-2026.pdf)).
+
 ### Chad: 4 Operating
 
 Since 2025 refugees in Chad with a refugee ID number can open bank accounts and register SIM cards; how many have is not known.
@@ -85,6 +107,14 @@ Since 2025 refugees in Chad with a refugee ID number can open bank accounts and 
 - UNHCR says that in a World Bank-funded pilot started in N'Djamena, refugees are registered with biometric verification in Chad's SIGPTS and receive a National Refugee Identification Number, with more than 4,000 of a 7,000 target having received secure documents ([source, 2025-05](https://www.unhcr.org/blogs/now-i-belong-refugees-in-chad-receive-national-id-numbers/)).
 - The World Bank states that, with other actors, 25,000 secure identity documents have been issued to refugees to date, against a target of 80,000 ([source, 2025-09](https://documents1.worldbank.org/curated/en/099735205212519675/pdf/IDU-f63a01b3-734b-45cc-bdf8-323adb04c51d.pdf)).
 
+### Congo: 4 Operating
+
+UNHCR gave 71% of refugees with a bank or mobile money account in 2024; many others still lacked documents in 2025.
+
+- UNHCR says a verification and registration operation in 2023 and 2024 resulted in over 8,000 refugee identity cards, and 11,115 people were registered individually in 2024 ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/congo_arr_2024.pdf)).
+- UNHCR says 71.19% of refugees and asylum-seekers in the Republic of the Congo had a bank or mobile money account in 2024, and 80% of those of working age had mobile money accounts ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/congo_arr_2024.pdf)).
+- UNHCR's legal review rates SIM registration and bank, mobile money and digital wallet accounts for refugees in the Republic of the Congo as legally permitted, with practical or documentation barriers ([source, 2026-06](https://www.unhcr.org/sites/default/files/docs/default/2026-08/unhcr-financial-inclusion-summary-findings-2026.pdf)).
+
 ### Cote d'Ivoire: 4 Operating
 
 Refugees were enrolled for national identification numbers from December 2024; how many hold a number, SIM card or account is not known.
@@ -92,6 +122,13 @@ Refugees were enrolled for national identification numbers from December 2024; h
 - UNHCR says it and the Government registered 3,619 new arrivals (684 households) in northern Cote d'Ivoire from April to June 2026, and registered new arrivals receive refugee attestations or other documents that provide proof of identity ([source, 2026-06](https://data.unhcr.org/fr/documents/download/123738)).
 - Semlex states that 1,885 refugees were involved in ONECI's biometric enrolment operation, run from December 2024, and will receive biometric refugee cards ([source, 2025-01](https://www.semlex.com/en/2025/02/25/mise-en-production-des-cartes-de-refugie/)).
 - Semlex states that ONECI's enrolment of refugees assigns them a National Identification Number and registers them in the National Register of Physical Persons ([source, 2025-01](https://www.semlex.com/en/2025/02/25/mise-en-production-des-cartes-de-refugie/)).
+
+### DR Congo: 4 Operating
+
+Refugees are registered and may register SIM cards and open accounts, UNHCR's 2026 review says; how many do is not known.
+
+- UNHCR/CNR say 391,764 refugees and asylum seekers are registered in proGres, all with at least one protection document, with 222,068 aged 5+ registered biometrically, as of 31 May 2025 ([source, 2025-05-31](https://reliefweb.int/attachments/4f09ed69-a5dc-5410-8399-66c46653c05c/COD_MonthlyRefugeeStatistics_31052025_EN_PBI_Okay.pdf)).
+- UNHCR's legal review rates SIM registration and bank, mobile money and digital wallet accounts for refugees in DR Congo as permitted and working, but not for asylum-seekers ([source, 2026-06](https://www.unhcr.org/sites/default/files/docs/default/2026-08/unhcr-financial-inclusion-summary-findings-2026.pdf)).
 
 ### Djibouti: 4 Operating
 
@@ -117,7 +154,7 @@ By March 2026, 191,335 refugees had received Ethiopia's national digital ID; the
 
 ### Ghana: 4 Operating
 
-9,625 Burkinabe refugees were registered in 2025 and refugees may register SIMs with their ID in 2026; how many do is not counted.
+Refugees may register SIM cards with their refugee ID; 7% had a bank or mobile money account in 2025.
 
 - UNHCR says the Ghana Refugee Board with UNHCR had biometrically registered 9,625 displaced Burkinabes of an estimated 17,000 as of 6 February 2025, after prima facie refugee status was gazetted on 30 January 2025 ([source, 2025-02-06](https://www.unhcr.org/africa/news/press-releases/unhcr-welcomes-ghana-s-granting-prima-facie-refugee-status-displaced-burkinabes)).
 - The Ministry of Communication FAQ lists refugees among those who must register SIMs, using the Refugee Non Citizen ID ([source, 2026-03](https://nca.org.gh/wp-content/uploads/2026/03/SIM-Reg-FAQs-2026.pdf)).
@@ -125,10 +162,17 @@ By March 2026, 191,335 refugees had received Ethiopia's national digital ID; the
 
 ### Kenya: 4 Operating
 
-Over 650,000 refugees held identity cards in 2024 and may register SIMs since 2025; how many hold a SIM is not known.
+62% of refugees had a bank or mobile money account in 2025, and their identity cards may register SIM cards.
 
 - The Commissioner of Refugee Affairs said 12,750 refugee identity cards lay uncollected at centres including Dadaab (6,099) and Kakuma and Kalobeyei (2,302), among over 650,000 registered refugees and asylum-seekers, reports The Eastleigh Voice ([source, 2024-02-16](https://eastleighvoice.co.ke/news/18991/refugees-given-30-days-to-collect-unclaimed-id-cards)).
 - GSMA reports that on 30 May 2025 the Kenyan government enacted Legal Notice No. 90, formally recognising Refugee Identity Cards for SIM card registration for the first time, opening mobile connectivity and financial services to refugees ([source, 2025-05-30](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma_resources/connecting-refugees-in-kenya-overcoming-policy-barriers-to-accessing-digital-services/)).
+
+### Malawi: 4 Operating
+
+Refugees open bank and mobile money accounts on refugee papers, and UNHCR reported 94.61% with an account in 2025, from one source.
+
+- UNHCR reports more than 1,100 asylum-seekers from Mozambique registered in Malawi's Nsanje District by end of December 2024, with no documents stated ([source, 2024-12](https://reliefweb.int/attachments/ed47ffb8-b4bc-482f-8115-1a0e08de0a19/UNHCR%20Regional%20Update%20-%20Southern%20Africa%20Operational%20Update%20%28October%20-%20December%202024%29.pdf)).
+- A SAMM study says asylum-seekers and refugees can open bank accounts with their asylum document, refugee ID or factsheet and register for mobile money with a factsheet or ID ([source, 2024-08](https://www.sammproject.org/wp-content/uploads/download-manager-files/Asylum-seekers-and-refugees-access-to-the-labour-market-in-MALAWI.pdf)).
 
 ### Mauritania: 4 Operating
 
@@ -137,6 +181,13 @@ Registered refugees receive a national identification number, as of 2025; how ma
 - UNHCR states around 185,000 refugees were registered in the national population registry by December 2025 ([source, 2025-12](https://reliefweb.int/attachments/a6553726-0803-553f-8c28-d41f409e0d65/UNHCR%20Mauritania_Hodh%20Chargui%20Factsheet%20-%20January%202026%20%281%29.pdf)).
 - UNHCR states the number of refugees in the camp with access to financial products, including bank accounts, rose from 2,400 in 2022 to 5,600 in 2023 ([source, 2023](https://reliefweb.int/attachments/f7061047-915e-4e87-a705-a8682c49a725/Mauritania%20Factsheet%20-%20March%202024%20%281%29.pdf)).
 - UNHCR states that registered refugees in Mauritania receive a National Identification Number with ANRPTS, the national population registry agency ([source, 2025-12](https://reliefweb.int/attachments/a6553726-0803-553f-8c28-d41f409e0d65/UNHCR%20Mauritania_Hodh%20Chargui%20Factsheet%20-%20January%202026%20%281%29.pdf)).
+
+### Morocco: 4 Operating
+
+UNHCR's 2026 mapping finds no legal barrier to accounts or SIM cards for recognised refugees; how many hold them is not known.
+
+- UNHCR states it had registered 18,900 individuals from 64 countries in Morocco by the end of 2024, including 4,679 new registrations in the year, primarily Sudanese ([source, 2024-12](https://www.unhcr.org/where-we-work/countries/morocco)).
+- UNHCR's 2026 regulatory mapping says recognised refugees in Morocco face no legal barrier to opening bank or mobile money accounts or registering SIM cards, while asylum-seekers' UNHCR papers are often not accepted ([source, 2026](https://www.unhcr.org/sites/default/files/docs/default/2026-08/unhcr-financial-inclusion-mena-2026.pdf)).
 
 ### Mozambique: 4 Operating
 
@@ -176,6 +227,14 @@ Over 206,000 refugees and displaced people were in the national identity databas
 - UNDP says the Baidoa pilot registered 38,026 IDPs with biometric technology, against a target of 25,000, and they obtained the national ID ([source, 2026-01-13](https://undpsom.medium.com/baidoas-fast-tracked-cost-effective-and-scalable-legal-id-model-for-idps-0dbb909900eb)).
 - UNDP says IDPs in Baidoa could enrol in the national ID free of charge, the $5 registration fee being waived ([source, 2026-01-13](https://undpsom.medium.com/baidoas-fast-tracked-cost-effective-and-scalable-legal-id-model-for-idps-0dbb909900eb)).
 - UNDP says 38,026 IDPs were enrolled in the national ID in Baidoa, of over 500,000 IDPs there ([source, 2026-01-13](https://undpsom.medium.com/baidoas-fast-tracked-cost-effective-and-scalable-legal-id-model-for-idps-0dbb909900eb)).
+
+### South Africa: 4 Operating
+
+Refugees can open bank accounts on their permits, and UNHCR reported 50% with an account in 2025, from one source.
+
+- The Minister of Home Affairs reported 57,288 refugees with active section 24 permits under the Refugees Act and 80,803 asylum seekers with active section 22 permits ([source, 2026-09-03](https://pmg.org.za/committee-question/40200/)).
+- The Minister of Home Affairs' reply lists active permits at 31 December 2024 by country of origin, which sum to 92,657 section 22 asylum seeker permits and 62,649 section 24 refugee permits ([source, 2024-12-31](https://pmg.org.za/committee-question/30659/)).
+- A 2025 study says refugees and asylum-seekers can open bank accounts in South Africa with a valid permit or refugee identity card, at banks including Nedbank, Absa and FNB ([source, 2025-04](https://amahorocoalition.com/wp-content/uploads/2025/08/Pathways-to-Employment-South-Africa.pdf)).
 
 ### South Sudan: 4 Operating
 
@@ -221,42 +280,11 @@ UNHCR registered 2,229 people in 2025 and counts 1.89% of refugees with an accou
 - UNHCR's Annual Results Report 2025 says that with no national asylum system it registered 2,229 people individually in Algeria in 2025, and that 79% of refugees and asylum-seekers were registered on an individual basis (83.75% in 2024) ([source, 2025](https://www.unhcr.org/sites/default/files/2026-06/unhcr-annual-results-report-2025-algeria.pdf)).
 - With no national asylum system, UNHCR finalised 4,056 new and 15,301 continuous registrations of refugees and asylum seekers in Algeria up to March 2024, according to the RDPP North Africa results sheet ([source, 2024-03](https://rdppna.interno.gov.it/wp-content/uploads/2024/06/Algeria.pdf)).
 
-### Angola: 3 Established
-
-UNHCR counted 8,921 registered Kasai refugees with identity documents in 2026; their access to SIM cards, accounts or digital ID is not known.
-
-- UNHCR Angola states that the 2017 Kasai refugee population registered by UNHCR stood at 8,921 individuals in 2,101 households at 30 April 2026, and that 100% of registered refugee families receive identity documents ([source, 2026-04-30](https://data.unhcr.org/en/documents/download/122083)).
-
-### Benin: 3 Established
-
-About 30,400 refugees and asylum-seekers were registered and 2,337 given protection documents by 2026; their access to digital services is not known.
-
-- UNHCR says that as of 30 June 2026 around 30,400 refugees and asylum-seekers in Benin were individually registered, and that under the World Bank-supported COSO project 8,481 asylum-seekers were registered and 2,337 issued vital protection documents in northern Benin, while 2,450 in the south hold valid documents ([source, 2026-06-30](https://reliefweb.int/attachments/f6250826-c828-52ec-84d0-2c6684a94524/Fact%20Sheet%20-%20UNHCR%20Benin%20-%20January%20-%20June%202026%20-%20FINAL.pdf)).
-
-### Central African Republic: 3 Established
-
-42,141 refugees were registered by 2024; whether refugees may use SIM cards, mobile money or digital ID now is not known.
-
-- UNHCR's Annual Results Report 2024 says 42,141 refugees were biometrically registered in the Central African Republic at 31 December 2024, and 11,553 new refugees were registered and issued documentation during 2024, jointly by the National Commission for Refugees (CNR) and UNHCR ([source, 2024-12-31](https://www.unhcr.org/sites/default/files/2025-06/central_african_republic_arr_2024.pdf)).
-- UNHCR states that as of June 2026, 37,389 Sudanese refugees have been registered in the Central African Republic since April 2023, in collaboration with the National Commission for Refugees (CNR) ([source, 2026-06](https://data.unhcr.org/en/documents/download/123755)).
-
 ### Comoros: 3 Established
 
 UNHCR listed 24 registered asylum-seekers and refugees in 2025; no source found says refugees may use SIM cards, mobile money or digital ID.
 
 - UNHCR SAMCO's monthly statistical report, sourced to the UNHCR Joint Registration Exercise, lists Comoros as country of asylum with 17 asylum-seekers and 7 refugees, 24 in total, as of 30 November 2025 ([source, 2025-11-30](https://reliefweb.int/attachments/0d7e8995-cff6-5bdb-8af2-ca7661bb6e36/Monthly%20Protection%20Dashboard%20-%2030%20NOV%202025.pdf)).
-
-### Congo: 3 Established
-
-Ten refugees received biometric passports in 2026; whether refugees may use SIM cards, accounts or digital ID is not known.
-
-- On 6 February 2026 the foreign affairs and social affairs ministers handed biometric passports (refugee travel documents) to a group of ten refugees in Brazzaville, according to ACI ([source, 2026-02-06](https://www.aci.cg/congo-diplomatie-remise-des-passeports-biometriques-aux-refugies/)).
-
-### DR Congo: 3 Established
-
-391,764 refugees and asylum-seekers were registered and held protection documents in 2025; their access to digital services is not known.
-
-- UNHCR/CNR say 391,764 refugees and asylum seekers are registered in proGres, all with at least one protection document, with 222,068 aged 5+ registered biometrically, as of 31 May 2025 ([source, 2025-05-31](https://reliefweb.int/attachments/4f09ed69-a5dc-5410-8399-66c46653c05c/COD_MonthlyRefugeeStatistics_31052025_EN_PBI_Okay.pdf)).
 
 ### Egypt: 3 Established
 
@@ -298,12 +326,6 @@ UNHCR registered 309 refugees and asylum-seekers in 2024, though the state has n
 
 - UNHCR's South Africa MCO 2024 results report counts 309 refugees and asylum-seekers registered on an individual basis in Madagascar in 2024 ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/South%20Africa%20MCO%20ARR%202024.pdf)).
 
-### Malawi: 3 Established
-
-Over 1,100 asylum-seekers were registered in Nsanje in 2024; no source found says refugees may use SIM cards, mobile money or digital ID.
-
-- UNHCR reports more than 1,100 asylum-seekers from Mozambique registered in Malawi's Nsanje District by end of December 2024, with no documents stated ([source, 2024-12](https://reliefweb.int/attachments/ed47ffb8-b4bc-482f-8115-1a0e08de0a19/UNHCR%20Regional%20Update%20-%20Southern%20Africa%20Operational%20Update%20%28October%20-%20December%202024%29.pdf)).
-
 ### Mali: 3 Established
 
 17,806 refugee identity cards were distributed in mid-2026; whether refugees may use SIM cards, accounts or digital ID is not known.
@@ -316,24 +338,11 @@ UNHCR registered and documented 79 refugees and asylum-seekers in 2024; their ac
 
 - UNHCR's 2024 results report says 79 refugees and asylum-seekers were registered individually in Mauritius, by remote registration, and protection documents were issued to them ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/South%20Africa%20MCO%20ARR%202024.pdf)).
 
-### Morocco: 3 Established
-
-UNHCR had registered 18,900 refugees and asylum-seekers by 2024; no source found says refugees may use SIM cards, mobile money or digital ID.
-
-- UNHCR states it had registered 18,900 individuals from 64 countries in Morocco by the end of 2024, including 4,679 new registrations in the year, primarily Sudanese ([source, 2024-12](https://www.unhcr.org/where-we-work/countries/morocco)).
-
 ### Sierra Leone: 3 Established
 
 Two locally integrated refugees received national ID cards by 2024; general access to digital services was not found.
 
 - The Government of Sierra Leone states that in the year under review two locally integrated Malian and Sudanese refugees were provided with National Identity Cards (NIN) ([source, 2024-10](https://www.unhcr.org/sites/default/files/2024-10/59-sierra-leone-general-debate-statement.pdf)).
-
-### South Africa: 3 Established
-
-Home Affairs counted 57,288 refugees with active permits in 2026; no rule in force on SIM or account access was found.
-
-- The Minister of Home Affairs reported 57,288 refugees with active section 24 permits under the Refugees Act and 80,803 asylum seekers with active section 22 permits ([source, 2026-09-03](https://pmg.org.za/committee-question/40200/)).
-- The Minister of Home Affairs' reply lists active permits at 31 December 2024 by country of origin, which sum to 92,657 section 22 asylum seeker permits and 62,649 section 24 refugee permits ([source, 2024-12-31](https://pmg.org.za/committee-question/30659/)).
 
 ### Tanzania: 3 Established
 
@@ -361,7 +370,7 @@ The refugee commission registers asylum seekers with UNHCR, as of 2026; how many
 
 ### Senegal: 2 Nascent
 
-Senegal registers asylum applications and decreed a biometric refugee card in 2025; how many hold documents is not known.
+Refugees file asylum claims and 10.7% held a bank account in 2026; how many are registered or hold documents is not known.
 
 - UNHCR Senegal states that on lodging an asylum application with the Commission Nationale d'Eligibilite in Dakar, the applicant receives a recepisse valid six months and renewable, which lets them move freely in Senegal pending the decision ([source, 2026-09-03](https://help.unhcr.org/senegal/fr/asile/)).
 

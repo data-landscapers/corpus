@@ -6,12 +6,12 @@
       "stage": "4",
       "registration": "documented",
       "access": "open",
-      "counted": "",
+      "counted": "counted",
       "cap": "",
       "flags": "",
       "stage_sources": "BWA-001;BWA-007",
       "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
-      "note": "Stage 4: the Botswana Gazette reported in April 2025 that refugees re-registered their SIM cards, in an exercise UNHCR says it arranged with the government, the regulator and mobile operators (BWA-007). No number of refugees with a SIM card is given, so not 5.",
+      "note": "Refugees regained mobile access by registering SIM cards in 2025, and bank rules accept the refugee identity card. UNHCR gives 31.14% with an account in 2025, short of half.",
       "as_at": "2027-01-01"
     }
   ]

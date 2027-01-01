@@ -10,8 +10,8 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MRT-001;MRT-005;MRT-010",
-      "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
-      "note": "Stage 4: registered refugees are in the national population registry and receive a national identification number (MRT-001, MRT-010). No source establishes that half or more hold a SIM, account or national digital ID, so not 5.",
+      "gaps": "UNHCR's 2025 report gives 72.2% of adult refugees holding a National Identification Number. Whether that number counts as a national digital ID for the top stage is not yet settled.",
+      "note": "Registered refugees receive a national identification number, and UNHCR reports 72.2% of adults held one in 2025. The top stage is not yet set on that figure.",
       "as_at": "2027-01-01"
     }
   ]

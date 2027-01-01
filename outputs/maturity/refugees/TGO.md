@@ -6,7 +6,7 @@
 
 **Digital services.** The national identification agency ANID says [refugees and asylum-seekers living in Togo may enrol in the e-ID and receive its unique identification number](<https://anid.gouv.tg/faq/>). Its page was published in 2025.
 
-**Inclusion counted.** No source found since October 2023 counts refugees or displaced people with a SIM, an account or a digital ID. The nearest fact is [ANID's statement that refugees may enrol in the e-ID](<https://anid.gouv.tg/faq/>), which gives no number enrolled.
+**Inclusion counted.** UNHCR's 2025 results report found [39.2% of refugees and asylum-seekers in Togo with a bank or mobile money account](<https://www.unhcr.org/sites/default/files/2026-06/unhcr-annual-results-report-2025-cote-divoire-multi-country-office.pdf>).
 
 ***Also on file***. None found.
 
