@@ -1,14 +1,14 @@
 ---
-title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Sudan — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: SDN
-ledger_rows: 79
+ledger_rows: 55
 not_held: 5
-record: 4bc8dbb04f4f
+record: 4b39e8d5d1af
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -24,8 +24,6 @@ record: 4bc8dbb04f4f
 <a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -44,25 +42,9 @@ record: 4bc8dbb04f4f
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#standards">Standards</a>
 </nav>
 
 ### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UNDP Private Sector Engagement Strategy 2026-2028</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Private Sector Engagement Strategy Sudan](https://www.undp.org/sites/g/files/zskgke326/files/2026-11/undp_private_sector_report.pdf)** — UNDP, 1 November 2026
-
-UNDP published a private sector engagement strategy for Sudan covering 2026 to 2028. It treats small businesses, farmers, traders and diaspora-linked firms as central to recovery from the conflict that began in April 2023. Its entry points are access to finance, renewable energy for productive use, skills training, joint public and private action, and diaspora investment.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -124,34 +106,6 @@ Khartoum State's government endorsed proposals for its 2027 recovery and reconst
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Draft Digital Transformation Law of 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[مجلس الوزراء يدين الاعتداءات المتكررة على المنشآت الخدمية عبر المسيرات التي تنطلق دولة إثيوبيا](https://suna.sd/posts/mgls-alozraaa-ydyn-alaaatdaaaat-almtkrr-aal-almnshat-alkhdmy-aabr-almsyrat-alty-tntlk-mn-dakhl-dol-athyobya)** — Sudan News Agency (SUNA), 1 November 2026
-
-Sudan's Council of Ministers approved three draft laws from the Ministry of Digital Transformation and Communications on 1 November 2026. They are a Cybersecurity Regulation Bill, a Data and Artificial Intelligence Regulation Bill and a Digital Transformation Regulation Bill. The bill texts were not published.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybercrime law prosecutions for speech</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudanese Journalists' Syndicate documents 673 violations and calls for end to impunity](https://www.dabangasudan.org/en/all-news/article/sudanese-journalists-syndicate-documents-673-violations-and-calls-for-end-to-impunity)** — Dabanga Radio TV Online, 2 November 2026
-
-The Sudanese Journalists' Syndicate counted 673 violations against journalists from April 2023 to end June 2026, including 34 killings. It recorded 64 prosecutions, among them Cybercrime Act complaints against 47 journalists and outlets, after which 18 were declared wanted. The syndicate demanded repeal of restrictive laws, Dabanga reported on 2 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Business Names Registration Bill 2026</p>
 
 <div class="bulletin-item" markdown="1">
@@ -165,34 +119,6 @@ Sudan's commercial registrar said all registry services moved to the Baladna pla
 </div>
 
 ### Data protection
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Draft Data and Artificial Intelligence Law</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[مجلس الوزراء يدين الاعتداءات المتكررة على المنشآت الخدمية عبر المسيرات التي تنطلق دولة إثيوبيا](https://suna.sd/posts/mgls-alozraaa-ydyn-alaaatdaaaat-almtkrr-aal-almnshat-alkhdmy-aabr-almsyrat-alty-tntlk-mn-dakhl-dol-athyobya)** — Sudan News Agency (SUNA), 1 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Security Act 2010, as amended in 2020</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Global Information Society Watch 2026 Special edition: Decoding the technologies of violence: Women human rights defenders and the continuum of harm in the Global South](https://giswatch.org/sites/default/files/GW2026-SfV.pdf)** — Association for Progressive Communications, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The Association for Progressive Communications published a special edition of Global Information Society Watch on digital harm to women human rights defenders in the Global South. It includes country reports on DR Congo, Nigeria and Sudan.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -226,20 +152,6 @@ The Central Bank of Sudan has extended the deadline for updating bank customer d
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Central bank memorandum with the Central Bank of Egypt</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[محافظ بنك السودان المركزي توقع مذكرة تفاهم مع محافظ البنك المركزي المصري](https://cbos.gov.sd/ar/news/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%AA%D9%88%D9%82%D8%B9-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%85%D8%B9-%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A)** — Central Bank of Sudan, 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-The central banks of Sudan and Egypt signed a memorandum of understanding in Cairo on 26 November 2026. It covers settlement of trade payments, exchange of supervisory data and cooperation on payment systems.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Trans-Saharan Fibre Backbone liaison committee membership</p>
 
 <div class="bulletin-item" markdown="1">
@@ -266,28 +178,10 @@ The central banks of Sudan and Morocco signed a memorandum of understanding in R
 
 </div>
 
-### Standards
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sudanese Standards and Metrology Organization (SSMO)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ISO - SSMO - Sudanese Standards and Metrology Organization](https://www.iso.org/member/2078.html)** — International Organization for Standardization, 9 November 2026
-
-The ISO membership page, on file under 9 November 2026, lists the Sudanese Standards and Metrology Organization as a member body. It describes a government body set up in 1993, with headquarters in Khartoum, state offices and 15 laboratories, and lists its memberships of regional and international standards bodies. The page carries no date of its own.
-
-</div>
-
-</div>
-
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
 <a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#new-investments">New investments</a>
 </nav>
 
 ### Domestic budget appropriations and expenditure
@@ -295,14 +189,6 @@ The ISO membership page, on file under 9 November 2026, lists the Sudanese Stand
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Treasury Single Account (TSA) implementation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan: State Minister of Finance Discusses AfDB Support for Public Financial Management Reform and TSA Systems Development](https://allafrica.com/stories/202611270628.html)** — Sudan News Agency via allAfrica, 26 November 2026
-
-Sudan's state finance minister met the AfDB regional director to seek support for Treasury Single Account systems. The talks included an IPSAS capacity programme for about 200 staff.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -328,22 +214,6 @@ Sudan's joint ministerial sector committees recommended approving the draft 2027
 
 </div>
 
-### New investments
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Proparco investment in Cashi</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Proparco partners with Cashi to expand access to essential financial services in Sudan](https://www.proparco.fr/en/news/proparco-partners-cashi-expand-access-essential-financial-services-sudan)** — Proparco, 9 November 2026
-
-Proparco announced on 9 November 2026 a EUR 600,000 investment in Cashi, a fintech serving Sudan. It is Proparco's first financing in Sudan. Proparco says Cashi's MyCashi wallet has 2.2 million registered users.
-
-</div>
-
-</div>
-
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -362,14 +232,6 @@ Proparco announced on 9 November 2026 a EUR 600,000 investment in Cashi, a finte
 
 <div class="bulletin-item" markdown="1">
 
-**[الدعم السريع تمنع استخدام الإنترنت في النهود](https://darfur24.com/2026/11/07/%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9-%D8%AA%D9%85%D9%86%D8%B9-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%B1%D9%86%D8%AA-%D9%81%D9%8A/)** — Darfur 24, 7 November 2026
-
-Darfur 24 reported on 7 November 2026 that the Rapid Support Forces had confiscated Starlink terminals in Nuhud, West Kordofan. Residents were also barred from using the internet there.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Daytime Curfew, Communications Blackout and Retaliatory Arrest Campaigns in Nyala](https://sudanechoes.com/daytime-curfew-communications-blackout-and-retaliatory-arrest-campaigns-in-nyala/)** — Sudan Echoes, 7 December 2026
 
 Sudan Echoes reported on 7 December 2026 that the forces controlling Nyala, South Darfur, closed telecommunications centres and suspended Starlink service. The measures came after Sudanese army airstrikes and alongside a daytime curfew and arrests.
@@ -381,34 +243,6 @@ Sudan Echoes reported on 7 December 2026 that the forces controlling Nyala, Sout
 **[عاجل من نيالا.. حظر تجوال ومصادرة «ستارلينك» وسط توتر داخل الدعم السريع](https://www.alsahafa.net/48020/)** — Al Sahafa, 8 December 2026
 
 Al Sahafa reported in December 2026 that Rapid Support Forces leaders ordered a month-long, renewable curfew in Nyala from 4pm to 8am. The report says Starlink was also banned and a number of devices were confiscated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile internet bundle prices</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[تفاصيل الزيادة الجديدة على باقات الإنترنت](https://rtmediasd.net/2026/11/09/%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-%d8%a7%d9%84%d8%b2%d9%8a%d8%a7%d8%af%d8%a9-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%b9%d9%84%d9%89-%d8%a8%d8%a7%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%a5%d9%86/)** — ارتي ميديا, 9 November 2026
-
-Rtmediasd reported on 9 November 2026 that Zain, Sudani and MTN raised internet bundle prices in Sudan. The companies cite the rising dollar and the cost of fuel for towers. Zain's 100 GB bundle went from 68,900 to 115,000 pounds, up 67%, and its 300 GB bundle from 93,000 to 137,000, up 47%. Zain increases range from 44% to 130%.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Restriction on WhatsApp voice and video calls</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Global Information Society Watch 2026 Special edition: Decoding the technologies of violence: Women human rights defenders and the continuum of harm in the Global South](https://giswatch.org/sites/default/files/GW2026-SfV.pdf)** — Association for Progressive Communications, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-Summarised under [Data protection](#data-protection).
 
 </div>
 
@@ -490,34 +324,6 @@ The Sudanese Mineral Resources Company opened a data centre in River Nile State,
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Draft Cybersecurity Law</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[مجلس الوزراء يدين الاعتداءات المتكررة على المنشآت الخدمية عبر المسيرات التي تنطلق دولة إثيوبيا](https://suna.sd/posts/mgls-alozraaa-ydyn-alaaatdaaaat-almtkrr-aal-almnshat-alkhdmy-aabr-almsyrat-alty-tntlk-mn-dakhl-dol-athyobya)** — Sudan News Agency (SUNA), 1 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Pakistan-Sudan cybercrime memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Pakistan, Sudan to strengthen security, digital registration efforts](https://thenews.pk/print/1447584-pakistan-sudan-to-strengthen-security-digital-registration-efforts)** — The News International, 7 November 2026
-
-Pakistan and Sudan agreed to widen cooperation on security, cybercrime, police training and civil registration after interior ministers met in Islamabad, The News reported on 7 November 2026. They agreed in principle to sign a cybercrime memorandum. Pakistan's Interior Minister Mohsin Naqvi said Nadra support had helped Sudan issue 36 million citizenship cards and nine million national identity cards.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National vulnerability reward platform (BugBounty.sd)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -550,20 +356,6 @@ Sudan's Ministry of Digital Transformation and Communications launched the natio
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Single window for foreign trade at the ports</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[اللجنة العليا للأداء الاقتصادي توجّه ببدء التشغيل التجريبي للنافذة الموحدة بالموانئ في 28 نوفمبر](https://www.atheernews.net/227475/)** — شبكة أثير نيوز الإخبارية, 16 November 2026
-
-On 16 November 2026, Sudan's higher committee on economic performance ordered a trial of the ports single window from 28 November. Formal launch is set for 1 January 2027, with airports and other bodies to follow.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Electronic link between the health ministry and the Medical Council</p>
 
 <div class="bulletin-item" markdown="1">
@@ -577,56 +369,6 @@ Sudan's health minister and the head of the Medical Council met on 21 December 2
 </div>
 
 ### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Foreign Number system for refugees</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[معتمدية اللاجئين تعكف على إصدار بطاقات اللجوء تمهيدا لتسليمها للاجئين بولاية النيل الأبيض](https://almasarnews.com/33203-2/)** — المسار نيوز, 8 November 2026
-
-Sudan's refugee commission said on 8 November 2026 that it had resumed asylum cards in White Nile State. It began printing more than 2,800 for registered refugees who hold foreigner identification numbers.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Smart identity card upgrade (Mühlbauer)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[مدير السجل المدني بالإنابة يبحث مع شركة مولباور ألالمانية تسريع تطوير البطاقة الشخصية](https://almasarnews.com/39227-2/)** — المسار نيوز, 16 November 2026
-
-Sudan's acting civil registry director met the German company Mühlbauer and representatives of CDS about upgrading the smart personal identity card. The meeting reviewed progress and the company's plan, and discussed how to speed up the work.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-passport production centre, Sudanese embassy in Doha</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[رئيس الوزراء يدشن مركز إنتاج الجواز الإلكتروني بالسفارة السودانية بالدوحة ويوجّه بتسهيل الإجراءات للمواطنين](https://sudan.gov.sd/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d9%8a%d8%af%d8%b4%d9%86-%d9%85%d8%b1%d9%83%d8%b2-%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d8%a7%d9%84%d8%ac%d9%88%d8%a7%d8%b2-%d8%a7%d9%84/)** — Government of the Republic of the Sudan, 30 November 2026
-
-Sudan's prime minister, Kamil Idris, inaugurated an e-passport production centre at the Sudanese embassy in Doha on 30 November 2026. The centre also processes the national number for Sudanese abroad. He ordered simpler procedures and shorter waiting times.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -668,6 +410,22 @@ Sudan's human resources and interior ministers agreed on 21 December 2026 that a
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[حصاد 2026 وخارطة 2027.. وزير الموارد البشرية يكشف عن دعم نقدي لـ 332 ألف أسرة وعودة 77 ألف مواطن طوعاً ومساعٍ لرفع الرواتب](https://www.suna.sd/posts/tkryr-354)** — Sudan News Agency (SUNA), 31 December 2026
+
+332,906 households got SDG 64.6bn via bank and e-channels in 2026; social registry due 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الموارد البشرية والتنمية الاجتماعية:5 أولويات لعمل الوزارة خلال العام 2027](https://www.suna.sd/posts/ozyr-almoard-albshry-oaltnmy-alagtmaaay5-aoloyat-laaml-alozar-khlal-alaaam-2027)** — Sudan News Agency (SUNA), 31 December 2026
+
+Unified social registry due 2027; Bayan civil-service platform to link states and federal units.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -698,35 +456,21 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic passport issuance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[قيادة الجوازات تتفقد مراكز الإصدار وتؤكد استمرار العمل على مدار الساعة](https://www.suna.sd/posts/kyad-algoazat-ttfkd-mrakz-alasdar-otokd-astmrar-alaaml-aal-mdar-alsaaa)** — Sudan News Agency (SUNA), 30 December 2026
+
+Police inspect e-passport centres: round-the-clock issuing, crowding at some, printing to be completed.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Interbank electronic clearing</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan Central Bank Resumes Full-Week Clearing, Lifts Check Limits](https://sudantribune.com/article/321071)** — Sudan Tribune, 9 November 2026
-
-The Central Bank of Sudan resumed interbank electronic clearing every day of the week from 8 November 2026. It also lifted the ceiling on cheque values, Sudan Tribune reported. A circular of 9 November cancelled the earlier caps set in January and March.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Siraj real-time gross settlement system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudanese CBS Director General of Policies: Restoring Banking Systems was the Biggest Challenge](https://sudanhorizon.com/sudanese-cbs-director-general-of-policies-restoring-banking-systems-was-the-biggest-challenge/)** — Sudan Horizon, 9 November 2026
-
-The Central Bank of Sudan's director general of policies spoke to Sudan Horizon on 9 November 2026. He said payments were restored by reactivating the Siraj RTGS and partly reinstating the national switch. He put inflation at 28.3% in September 2026, against 68% in December 2025.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -734,53 +478,9 @@ The Central Bank of Sudan's director general of policies spoke to Sudan Horizon 
 
 <div class="bulletin-item" markdown="1">
 
-**[Sudan traders ‘missing millions’ as hackers target Bankak app](https://www.dabangasudan.org/en/all-news/article/sudan-traders-missing-millions-as-hackers-target-bankak-app)** — Dabanga Radio TV Online, 12 November 2026
-
-More than 50 Bank of Khartoum customers in Kordofan say thieves took money through the Bankak app, Radio Dabanga reported on 12 November 2026. The Dar Hamar Emergency Rooms put losses at SDG 18-45 million each, from thefts on 14 October and 3 November. The group accuses the bank of not freezing accounts and is preparing legal action.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[أبرز مميزات التحديث الجديد لتطبيق بنكك من بنك الخرطوم](https://sudanexpress.com/bankak-app-new-update-features/)** — Sudan Express, 10 December 2026
 
 Bank of Khartoum has updated its Bankak app so customers can amend personal and bank details without visiting a branch. The new version also blocks screenshots inside the app.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Instant Payment System / national payment switch (NIPS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBoS Governor Witnesses Signing of National Instant Payment System (NIPS) Contract](https://sudanhorizon.com/cbos-governor-witnesses-signing-of-national-instant-payment-system-nips-contract/)** — Sudan Horizon, 19 November 2026
-
-The Central Bank of Sudan signed a contract in Khartoum on 19 November 2026 to establish a National Instant Payment System. The other parties are the National Technical Company and Electronic Banking Services. The system is to allow real-time transfers between banks and e-wallets at any hour; no value or timeline was stated.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan central bank plans national instant payment platform to curb cash reliance](https://sudantribune.com/article/321573)** — Sudan Tribune, 23 November 2026
-
-The Central Bank of Sudan signed a contract in November 2026 for a national instant payment system. A pilot for 10,000 to 50,000 users precedes nationwide launch within 18 months of the contract. The bank keeps ownership of the platform, brand and data.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sovereign decision to move fully to electronic payment by 2027</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ورشة عمل تطوير آليات التنسيق ومتطلبات التحول الرقمي](https://www.suna.sd/posts/orsh-alyat-altnsyk-omttlbat-althol-alrkmy-tbda-aaamalha)** — Sudan News Agency (SUNA), 29 November 2026
-
-Sudan's Ministry of Federal Governance and Rural Development opened a workshop in Omdurman on 29 November 2026, with the finance and digital transformation ministries, on coordinating digital transformation between the centre and the states. Khartoum's governor cited the Baladna platform and the Isali receipt system. He welcomed a decision to move fully to electronic payment by 2027.
 
 </div>
 
@@ -854,21 +554,13 @@ Egypt has offered Sudan help with strategic planning and with electronic payment
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National civil registry database</p>
+<p class="monthly-story__name">National livestock database and animal identification and tracking system</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[السجل المدني يستعيد قاعدة البيانات بالكامل رغم خسائر الحرب ويعلن بدء التقديم الإلكتروني للأطفال](https://alwatannewssd.com/79500/)** — الوطن اليوم, 12 November 2026
+**[Livestock Minister discusses with the Minister of Digital Transformation ways to develop electronic services](https://citizen-sd.com/2026/12/livestock-minister-discusses-with-the-minister-of-digital-transformation-ways-to-develop-electronic-services-and-digitize-the-sector)** — The CITIZEN, 3 December 2026
 
-Sudan's General Directorate of Civil Registry says its engineers have restored the registry database in full. The war damaged its archives and offices in Khartoum, Gezira and Sennar. The directorate is widening electronic registration and will take applications for children online.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tales of Return Civil Registry Recovers Its Entire Database Despite War Destruction](https://sudanow-magazine.net/page.php?Id=2229&subId=31)** — Sudanow Magazine, 16 November 2026
-
-Sudan's Civil Registry says it has restored its whole database, Sudanow reported in November 2026. War had damaged the registry's facilities in Khartoum, Al Jazirah and Sennar. Electronic applications to register young children have begun, both in Sudan and abroad.
+Sudan's ministers of livestock and of digital transformation agreed on 3 December 2026 to form a joint technical committee. The committee will work on digitising livestock services. This includes a proposed national livestock database. It also includes a system to identify and track animals.
 
 </div>
 
@@ -877,22 +569,6 @@ Sudan's Civil Registry says it has restored its whole database, Sudanow reported
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">General Commercial Register</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير العدل يشيد بجهود المسجل التجارى في تطبيق النظام الإلكترونى و الربط بمنصة بلدنا](https://www.moj.gov.sd/posts/post/1261)** — وزارة العدل, 15 November 2026
-
-Sudan's justice minister visited the commercial registry and praised its use of the electronic system (November 2026). He heard about problems linking it to the Baladna platform and promised to resolve lawyers' complaints.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[بحث سبل التنسيق والتعاون بين وزارة العدل وديوان الضرائب](https://moj.gov.sd/posts/post/1263)** — وزارة العدل, 16 November 2026
-
-Sudan's justice minister and the secretary-general of the Taxation Chamber discussed company registration through the Baladna platform on 16 November 2026. The tax chief promised to remove obstacles so that tax procedures are completed within 24 hours.
-
-</div>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -906,33 +582,27 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National livestock database and animal identification and tracking system</p>
+<p class="monthly-story__name">Unified Social Registry</p>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
-**[Livestock Minister discusses with the Minister of Digital Transformation ways to develop electronic services](https://citizen-sd.com/2026/12/livestock-minister-discusses-with-the-minister-of-digital-transformation-ways-to-develop-electronic-services-and-digitize-the-sector)** — The CITIZEN, 3 December 2026
+**[حصاد 2026 وخارطة 2027.. وزير الموارد البشرية يكشف عن دعم نقدي لـ 332 ألف أسرة وعودة 77 ألف مواطن طوعاً ومساعٍ لرفع الرواتب](https://www.suna.sd/posts/tkryr-354)** — Sudan News Agency (SUNA), 31 December 2026
 
-Sudan's ministers of livestock and of digital transformation agreed on 3 December 2026 to form a joint technical committee. The committee will work on digitising livestock services. This includes a proposed national livestock database. It also includes a system to identify and track animals.
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزير الموارد البشرية والتنمية الاجتماعية:5 أولويات لعمل الوزارة خلال العام 2027](https://www.suna.sd/posts/ozyr-almoard-albshry-oaltnmy-alagtmaaay5-aoloyat-laaml-alozar-khlal-alaaam-2027)** — Sudan News Agency (SUNA), 31 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic invoice system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ديوان الضرائب يعلن انتهاء التعامل بالفاتورة الورقية وبداية التعامل بالفاتورة الإلكترونية](https://www.suna.sd/posts/dyoan-aldrayb-yaaln-anthaaa-altaaaml-balfator-alorky-obday-altaaaml-balfator-alalktrony)** — Sudan News Agency (SUNA), 15 November 2026
-
-Sudan's Taxation Chamber ended paper invoices on 15 November 2026, after a three-month grace period, and made the electronic invoice mandatory in private-sector dealings with government at federal and state level. Registration runs through the Baladna platform. An offline mode covers areas without network coverage.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1012,57 +682,29 @@ Sudan's health minister wants one digital system for the national blood transfus
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bayan (national civil-service HR platform)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[حصاد 2026 وخارطة 2027.. وزير الموارد البشرية يكشف عن دعم نقدي لـ 332 ألف أسرة وعودة 77 ألف مواطن طوعاً ومساعٍ لرفع الرواتب](https://www.suna.sd/posts/tkryr-354)** — Sudan News Agency (SUNA), 31 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزير الموارد البشرية والتنمية الاجتماعية:5 أولويات لعمل الوزارة خلال العام 2027](https://www.suna.sd/posts/ozyr-almoard-albshry-oaltnmy-alagtmaaay5-aoloyat-laaml-alozar-khlal-alaaam-2027)** — Sudan News Agency (SUNA), 31 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Authenticated electronic correspondence as the state's sole official channel</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[قطاع الحكم والإدارة يناقش ضوابط التعامل مع الوثائق الالكترونية وتأمينها](https://suna.sd/posts/ktaaa-alhkm-oaladar-ynaksh-doabt-altaaaml-maa-alothayk-alalktrony-otamynha)** — Sudan News Agency (SUNA), 3 November 2026
-
-The governance sector of Sudan's cabinet met on 3 November 2026 and backed authenticated electronic correspondence as the state's only official channel. Paper circulation would become a restricted exception that needs justification.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Baladna (national e-government platform)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[السودان يؤكد من قمة الأمم المتحدة للابتكار في الحوكمة أن التحول الرقمي محرك أساسي لإعادة الإعمار](https://www.suna.sd/posts/alsodan-yokd-mn-km-alamm-almthd-llabtkar-fy-alhokm-an-althol-alrkmy-mhrk-asasy-laaaad-alaaamar)** — Sudan News Agency (SUNA), 6 November 2026
-
-Sudan's Digital Transformation Authority told the UN Governance Innovation Summit in Baku on 6 November 2026 that the Baladna platform carries 134 digital services from more than 46 government institutions (SUNA). It described a services-first, legislation-second approach. It presented digital transformation as part of post-war reconstruction.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[منصة بلدنا - الرئيسية وصفحة تسجيل الدخول (Baldna platform home and login pages)](https://baldna.gov.sd/)** — وزارة التحول الرقمي والاتصالات (Ministry of Digital Transformation and Communications, Sudan), 11 November 2026
-
-Sudan's Baldna portal is run by the Ministry of Digital Transformation and Communications. Users log in with the national digital identity, SudaPass. On 11 November 2026 its home page showed 48 government institutions and 141 digital services. It reported more than 265,000 completed transactions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Police public service complexes for identity and civil documents</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[السجل المدني يطلق حملة لتسجيل المواليد وحماية حقوق الأطفال](https://almasarnews.com/47048-2/)** — المسار نيوز, 26 November 2026
-
-Sudan's civil registry in Omdurman has resumed issuing birth certificates and national numbers. Its complex has been rehabilitated. Staff draw on records dating back to 1929. A birth registration campaign is under way with two ministries.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1115,20 +757,6 @@ A columnist noted in December 2026 that Sudan fell from 178th to 189th in the UN
 </nav>
 
 ### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Khartoum State digital system restoration</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[ورشة عمل تطوير آليات التنسيق ومتطلبات التحول الرقمي](https://www.suna.sd/posts/orsh-alyat-altnsyk-omttlbat-althol-alrkmy-tbda-aaamalha)** — Sudan News Agency (SUNA), 29 November 2026
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1266,20 +894,6 @@ The governor of Sudan's Kassala state laid foundation stones on 17 December 2026
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Data and AI Authority shared central AI laboratory</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[بنية تحتية لتعزيز تطوير قدرات الذكاء الاصطناعي السودانية](https://www.suna.sd/posts/bny-thty-ltaazyz-lttoyr-kdrat-althkaaa-alastnaaay-alsodany)** — Sudan News Agency (SUNA), 19 November 2026
-
-Sudan's Data and Artificial Intelligence Authority is building a shared AI laboratory for students and researchers, SUNA reported on 19 November 2026. It will run offline on infrastructure hosted in Sudan and serve about 100 users at once. Operation is expected in about three months.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Dialectal AI Sudanese Arabic voice assistant</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1306,33 +920,29 @@ Sudan took part in the first council meeting of the World AI Cooperation Organis
 
 </div>
 
-## Capacity
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
-<a href="#literacy">Literacy</a>
-</nav>
-
-### Literacy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UNDP digital financial literacy assessment</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital finance skills urgently needed to keep economic transactions going and protect individual incomes during Sudan's war, UNDP assessment finds](https://www.undp.org/arab-states/press-releases/digital-finance-skills-urgently-needed-keep-economic-transactions-going-and-protect-individual-incomes-during-sudans-war)** — United Nations Development Programme, 12 November 2026
-
-UNDP published an assessment of digital financial literacy in Sudan on 5 November 2026. It surveyed 152 people in River Nile, Kassala and Gedaref; the sample is not nationally representative. Of these, 78% own a phone but only 44% have a bank account, 36% a mobile payment app and 10% a digital wallet. UNDP found that wallets from different providers often cannot pay one another.
-
-</div>
-
-</div>
-
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-divides">Digital divides</a>
 </nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social safety commission cash support</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[حصاد 2026 وخارطة 2027.. وزير الموارد البشرية يكشف عن دعم نقدي لـ 332 ألف أسرة وعودة 77 ألف مواطن طوعاً ومساعٍ لرفع الرواتب](https://www.suna.sd/posts/tkryr-354)** — Sudan News Agency (SUNA), 31 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
 
 ### Digital divides
 
@@ -1403,6 +1013,14 @@ Sudan's livestock ministry and ACSAD discussed a four-year project for smart ran
 **[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
 Congress has passed an export bill that would require firms from eight African countries under US arms embargoes to hold a licence to rent advanced AI chips. President Trump said on 24 December that he would sign it. Commerce Department rules would follow within 60 days of enactment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
+
+Trump's 27 December post lets the bill become law unsigned on 1 January; penalties $1.2m, 10-year limit.
 
 </div>
 
