@@ -3,9 +3,9 @@ title: Angola — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: AGO
-ledger_rows: 50
+ledger_rows: 54
 not_held: 6
-record: 65121f5c869d
+record: 8581982d80b6
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -618,6 +618,22 @@ Angola's tax administration had received about 184 million electronic invoices b
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[AGT incentiva a adesão antecipada à facturação electrónica](https://www.giranoticias.com/economia/2026/12/33427-agt-incentiva-a-adesao-antecipada-a-facturacao-electronica.html)** — Gira Notícias, 30 December 2026
+
+10,000-14,000 taxpayers joining daily before 1 January 2027 mandate; over 500 certified invoicing programmes.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Factura electrónica passa a ser obrigatória a partir de amanhã](https://www.rna.ao/pages/new.php?uid=243955)** — Rádio Nacional de Angola, 31 December 2026
+
+Tax official favours voluntary uptake, warns of coercive rollout and of heavy fines for non-compliance.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -684,11 +700,43 @@ Angola's interior minister said on 16 December 2026 that the migration service w
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated land transport management system (SIGTT)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ANTT ultrapassa 156 mil serviços atendidos e 127 mil documentos emitidos](https://www.fetrans.ao/artigo/antt-ultrapassa-156-mil-servicos-atendidos-e-127-mil-documentos-emitidos-digitalizacao-reforca-a-regulacao-dos-transportes-em-angola)** — FETRANS Notícias, 31 December 2026
+
+156,535 services and 127,433 documents on ANTT portal at 31 December 2026; digital services up from 20 to 44.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
+
+### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Artificial-intelligence analysis of historical geological data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2026 em retrospectiva: os acontecimentos que marcaram a tecnologia e a inovação em Angola](https://www.menosfios.com/2026-em-retrospectiva-os-acontecimentos-que-marcaram-a-tecnologia-e-a-inovacao-em-angola/)** — Menos Fios, 30 December 2026
+
+Year recap: USD 89m government cloud, ANGEO-1, free ANGOSAT-2 access for 6,400 Uíge students.
+
+</div>
+
+</div>
 
 ### Innovation ecosystem
 
@@ -739,6 +787,34 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 **[GGPEN apresenta Observa+ Comercial e novas oportunidades de negócio para startups](https://pti.ao/ggpen-apresenta-observa-comercial-e-novas-oportunidades-de-negocio-para-startups/)** — PTI, 16 December 2026
 
 Angola's space programme office, GGPEN, launched Observa+ Comercial on 15 December 2026. It is a satellite-imagery and geospatial-analysis platform with a marketplace, developed with Airbus, GEOSAT and INFOSI. GGPEN also presented InfosiDrive and Ping on Angola Cloud, and over 130 ANGOSAT-2 kits for start-ups.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Angolan Sign Language Statute</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola's first sign language translators are here. Who decides if they're right?](https://www.verangola.net/va/en/122026/Opinion/51201/Angola's-first-sign-language-translators-are-here-Who-decides-if-they're-right-The-opinion-of-Heather-Grizzle.htm)** — Ver Angola, 30 December 2026
+
+Opinion: Deaf community should validate machine-made Angolan Sign Language signs, with public rules and reversal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity-card universalisation plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Plano de Universalização do Bilhete de Identidade alcança no Huambo mais de 320 mil cidadãos em dois anos](https://huambo.gov.ao/web/noticias/plano-de-universalizacao-do-bilhete-de-identidade-alcanca-no-huambo-mais-de-320-mil-cidadaos-em-dois-anos)** — Governo Provincial do Huambo, 30 December 2026
+
+320,000 registered in two years; more than 500,000 adults still without an identity card.
 
 </div>
 
