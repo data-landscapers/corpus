@@ -1,21 +1,19 @@
 ---
-title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Gambia — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: GMB
-ledger_rows: 38
+ledger_rows: 26
 not_held: 2
-record: 4bb620dd6360
+record: d533e31726f3
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -39,20 +37,6 @@ record: 4bb620dd6360
 </nav>
 
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics Act 2005</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gambia’s 20-Year-Old Statistics Law Can’t Handle AI and Data Revolution, GBoS Warns](https://alkambatimes.com/gambias-20-year-old-statistics-law-cant-handle-ai-and-data-revolution-gbos-warns/)** — The Alkamba Times, 19 November 2026
-
-The Gambia Bureau of Statistics said at a national forum opened on 18 November 2026 that the Statistics Act 2005 is no longer fit for purpose. It wants a revised law in place next year. It says the Act sets no clear duty to share data and no common standards across ministries. The National Statistics Council asked for stable budget funding for the Bureau.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -112,31 +96,15 @@ Representatives of national and regional internet governance forums met in Nairo
 
 </div>
 
-## Finance
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
-<a href="#new-investments">New investments</a>
-</nav>
-
-### New investments
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">AfDB digital government project</p>
+<p class="monthly-story__name">World Press Freedom Index position</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[EOI - Gambia - Capacity Development to Effectively Perform Oversight Functions Over Fintech - DIGEST](https://www.afdb.org/en/documents/eoi-gambia-capacity-development-effectively-98329)** — African Development Bank, 6 November 2026
+**[Presidential Media Dinner: Barrow calls for positive image as GPU demands progress](https://thepoint.gm/africa/gambia/headlines/presidential-media-dinner-barrow-calls-for-positive-image-as-gpu-demands-progress)** — The Point, 31 December 2026
 
-The African Development Bank posted an expression of interest on 6 November 2026 for a consultancy to build the capacity of Gambian institutions to oversee fintech. The assignment follows the Gambia's validated fintech policy. No award has been announced.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[EOI - Gambia - Digital Literacy Policy and Strategy Formulation - DIGEST](https://www.afdb.org/en/documents/eoi-gambia-digital-literacy-policy-strategy-98330)** — African Development Bank, 6 November 2026
-
-The African Development Bank posted an expression of interest on 6 November 2026 for a consultancy to formulate a National Digital Literacy Policy and a five-year strategy plan for the Gambia, covering 2027 to 2032. The scope includes an implementation roadmap, a financing plan and a monitoring framework. No award has been announced.
+Press union asks what annual talks changed; Chief of Staff warns AI can fabricate voices and video.
 
 </div>
 
@@ -189,8 +157,6 @@ The Gambia's director of cybersecurity named human behaviour a major weakness. T
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
@@ -230,61 +196,17 @@ The Gambia Immigration Department confirmed that its new national ID system coul
 
 </div>
 
-### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National fintech policy</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[EOI - Gambia - Capacity Development to Effectively Perform Oversight Functions Over Fintech - DIGEST](https://www.afdb.org/en/documents/eoi-gambia-capacity-development-effectively-98329)** — African Development Bank, 6 November 2026
-
-Summarised under [New investments](#new-investments).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Comcach e-Visa Card</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Special Report: Comcach introduces Gambia’s first Visa-linked mobile wallet card](https://thepoint.gm/africa/gambia/national-news/special-report-comcach-introduces-gambias-first-visa-linked-mobile-wallet-card)** — The Point, 13 November 2026
-
-Comcach, the mobile money platform of the telecom operator Comium, introduced the Comcach e-Visa Card in The Gambia, reported on 13 November 2026. It is a Visa-linked prepaid card issued through a licensed partner bank. Comcach's managing director said the country has more than 20 licensed mobile wallets.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Wazzam digital wallet (Africell)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
-
-Africell's chief executive told Semafor on 30 November 2026 that the company plans a financial services business called Wazzam. It would be a digital wallet in The Gambia, Sierra Leone, Angola and DR Congo by end-2027. Lending and credit scoring are planned later.
-
-</div>
-
-</div>
-
 ### Registries
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Land Administration System and Land Information System</p>
+<p class="monthly-story__name">National voter register</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Ministry Updates Public on National Land Policy Implementation](https://senigambia.com/ministry-updates-public-on-national-land-policy-implementation/)** — Senigambia, 9 November 2026
+**[The youth factor: estimating the size of The Gambia's under-35 electorate ahead of the 2026 presidential election](https://standard.gm/the-youth-factor-estimating-the-size-of-the-gambias-under-35-electorate-ahead-of-the-2026-presidential-election/)** — The Standard, 2 December 2026
 
-The Gambia's lands ministry briefed the press on National Land Policy implementation on 9 November 2026. Dr Samba Sowe heads the Land Policy Implementation Unit. Sowe said work began in January 2026, after President Adama Barrow launched the policy in December 2025. The alpha version of a National Land Information System is complete and in testing. A contractor is setting up a centre to digitise historical land records.
+Final register holds 1,146,474 voters; author estimates about 646,000 are aged 18-34.
 
 </div>
 
@@ -320,35 +242,21 @@ The Gambia's Medicines Control Agency launched the MedSafety App, a national mob
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Taye Sama informal-sector social security system (ISMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Informal workers in CRR, LRR rush to join SSHFC Taye Sama](https://thepoint.gm/africa/gambia/headlines/informal-workers-in-crr-lrr-rush-to-join-sshfc-taye-sama)** — The Point, 30 December 2026
+
+Informal-sector pension pilot takes Wave mobile money contributions; 85.8% of workforce is informal (2026).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SICPA Digital Market Intelligence fuel-surveillance platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gambia Revenue Authority Collecting Revenue for National Development](https://www.gra.gm/news/7a597617-e44d-11f1-96d0-029254d29bb1)** — Gambia Revenue Authority, 19 November 2026
-
-The Gambia Revenue Authority said on 19 November 2026 that a delegation visited SICPA in Switzerland from 16 to 20 November. SICPA holds a 2023 concession in The Gambia; topics included mobile-money onboarding for revenue monitoring, tax-stamp authentication and fuel testing. SICPA's AI-assisted fuel surveillance platform is not yet deployed there.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated Digital Cabinet Management System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[GICTA develops digital cabinet system to cut meeting hours, boost efficiency](https://thepoint.gm/africa/gambia/national-news/gicta-develops-digital-cabinet-system-to-cut-meeting-hours-boost-efficiency)** — The Point, 27 November 2026
-
-The Gambia's GICTA unveiled a prototype Integrated Digital Cabinet Management System, built in-house, on 25 November 2026. It came at the close of a WARDIP-funded software engineering course for 17 government staff. The Director General put its cost under USD 150,000, against USD 1-5m through international procurement.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -476,20 +384,6 @@ The Gambia's Commissioner of Customs told The Standard that ASYCUDA World and a 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">E-GATE e-commerce programme for small businesses</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[E-GATE in West Africa | Helping Small Businesses Access Digital Markets](https://www.worldbank.org/en/brief/2026/11/13/e-gate-in-west-africa-helping-small-businesses-access-digital-markets)** — World Bank Group, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce programme will extend to Benin, The Gambia and Guinea. The 2026 to 2028 pilot is for up to 100 small and medium-sized enterprises. The China-World Bank Partnership Facility supports it. No amount is stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Sonatel acquisition of Comium Gambia</p>
 
 <div class="bulletin-item" markdown="1">
@@ -538,20 +432,6 @@ Comium Gambia said in a paid statement that Sonatel has completed its purchase o
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">UniPod, USET Kanifing campus</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gambia to Open University Innovation Hub to Turn Research Into Products](https://www.ecofinagency.com/news-services/1611-60858-gambia-to-open-university-innovation-hub-to-turn-research-into-products)** — Ecofin Agency, 16 November 2026
-
-The Gambia's first National Research and Innovation Fund round gave GMD15 million to 17 of 159 applicant projects. Vice-President Jallow announced it on 29 October 2026. A UNDP-financed University Innovation Pod was due to open on 18 November 2026 at USET's Kanifing campus. It has AI, robotics and prototyping labs.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Innova3 Canary Islands-West Africa business project (Interreg MAC)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -567,78 +447,20 @@ The Innova3 project, led by Proexca, held its launch meeting on 17 December 2026
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
-<a href="#literacy">Literacy</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#research-institutions">Research institutions</a>
 </nav>
-
-### Literacy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Digital Literacy Policy and Strategy 2027-2032</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[EOI - Gambia - Digital Literacy Policy and Strategy Formulation - DIGEST](https://www.afdb.org/en/documents/eoi-gambia-digital-literacy-policy-strategy-98330)** — African Development Bank, 6 November 2026
-
-Summarised under [New investments](#new-investments).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">GICTA digital-engineering training for government ICT staff (WARDIP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[GICTA, WARDIP Launch Digital Engineering Training for Government ICT Personnel - senigambia](https://senigambia.com/gicta-wardip-launch-digital-engineering-training-for-government-ict-personnel/)** — Senigambia, 16 November 2026
-
-GICTA opened a two-week training programme in AI and software engineering for government ICT staff, financed by the World Bank's WARDIP project. It aims to produce in-house government systems, including a cabinet management system. Director General Abdou Karim Jallow said it should be built locally so that sensitive cabinet documents stay off external platforms.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[GICTA develops digital cabinet system to cut meeting hours, boost efficiency](https://thepoint.gm/africa/gambia/national-news/gicta-develops-digital-cabinet-system-to-cut-meeting-hours-boost-efficiency)** — The Point, 27 November 2026
-
-Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
-
-</div>
-
-</div>
 
 ### Training and skills
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Labour Digital Skill programme</p>
+<p class="monthly-story__name">Luban Workshop at the University of Science, Engineering and Technology, Brikama</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Gov't launches D40M digital skills programme for 1,280 youths](https://thepoint.gm/africa/gambia/headlines/govt-launches-d40m-digital-skills-programme-for-1280-youths)** — The Point (The Gambia), 6 November 2026
+**[China renders D38M aid to establish state-of-the-art Luban workshop at USET](https://thepoint.gm/africa/gambia/headlines/china-renders-d38m-aid-to-establish-state-of-the-art-luban-workshop-at-uset)** — The Point, 30 December 2026
 
-The Point reported on 6 November 2026 that The Gambia launched a D40 million digital skills programme under the World Bank-funded WARDIP. Contracts were signed with three training institutions to train 1,280 young people over three years. Courses include software development, cybersecurity and data analytics, and the programme includes three-month internships.
-
-</div>
-
-</div>
-
-### Research institutions
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Research and Innovation Fund (NRIF)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Gambia to Open University Innovation Hub to Turn Research Into Products](https://www.ecofinagency.com/news-services/1611-60858-gambia-to-open-university-innovation-hub-to-turn-research-into-products)** — Ecofin Agency, 16 November 2026
-
-Summarised under [Innovation ecosystem](#innovation-ecosystem).
+RMB 3.5m Chinese grant for equipment and training at USET's Brikama campus, accepted 24 December 2026.
 
 </div>
 
@@ -669,40 +491,8 @@ An international seminar in The Gambia in December 2026 is working on the spelli
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#national-statistics">National statistics</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
-
-### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">GBoS Digital Transformation and Data Innovation Strategy 2027-2031</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Recruitment of a firm to conduct GBoS’ IT Needs Assessment, Data Architecture Design, GIS Modernisation, and Data Science Strategy](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484295)** — World Bank (procurement notice; issuer Gambia Bureau of Statistics), 27 November 2026
-
-The Gambia Bureau of Statistics issued a request for expressions of interest on 27 November 2026 from consulting firms. The two-month assignment covers an IT needs assessment, data architecture design, GIS modernisation and a data science strategy, financed under the World Bank HISWACA project. Expressions of interest are due on 11 December 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">GBoS IT needs assessment, data architecture and GIS modernisation consultancy</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Recruitment of a firm to conduct GBoS’ IT Needs Assessment, Data Architecture Design, GIS Modernisation, and Data Science Strategy](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484295)** — World Bank (procurement notice; issuer Gambia Bureau of Statistics), 27 November 2026
-
-Summarised under [National statistics](#national-statistics).
-
-</div>
-
-</div>
 
 ### Geospatial data
 
