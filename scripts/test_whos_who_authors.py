@@ -44,8 +44,8 @@ for i, (label, body, name, want) in enumerate(CASES):
     check(label, A.signatory(f"{i}.md", name), want)
 
 check("arXiv gives no default row", A.registrable("https://arxiv.org/abs/2601.1") in A.PLATFORMS, True)
-for pub, want in (("SSRN working paper", True), ("arXiv", True), ("HAL", True), ("BMC Health Services Research", False)):
-    check(f"archive name {pub}", bool(A.ARCHIVE_NAME.search(A.journal(pub))), want)
+check("a paper's host is not its author's organisation", "nih.gov" in A.REPOSITORIES, True)
+check("an invited essay still makes a row", "The Conversation" in A.ESSAYS, True)
 
 tmp.cleanup()
 print("\n".join(failures) or "test_whos_who_authors: ok")

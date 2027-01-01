@@ -40,7 +40,7 @@ A sentence (with its neighbours for context) states that a **named person** hold
 - **org**: the organisation as written in the source. Where the title names the organisation ("Ministre de l'Économie et des Finances"), org is that ministry ("Ministère de l'Économie et des Finances"). A country's government or presidency counts only for heads of state and heads of government.
 - **slug**: the matching slug from the source's `entities` list if one clearly is that organisation; otherwise "". Never invent a slug.
 - **tense**: `holds` if the source presents the person in the post (including an appointment it reports); `held` if the source describes them as former, reports their departure, or states a finished term.
-- **year**: the source's `year`, unless the sentence dates the event or term itself — then that year.
+- **year**: the source's `year`, unless the sentence dates the event or term itself — then that year. In an annual or activity report, the year the report covers.
 - **year_to**: only when the source states a term with an end year ("from 2015 to 2019"); otherwise "".
 
 Never record how or why someone left office, and never add anything about a person beyond these fields. Deduplicate: one line per (name, position, org, tense, year) within a source.

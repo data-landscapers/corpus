@@ -20,10 +20,10 @@ country; `whos-who-orgs.py` and `whos-who-people.py` read them beside the cache.
   the source's registrable domain, its slug `slugify(publication)` (so an outlet already
   tagged as an entity is the same body), its place the row's `country`.
 - **Wire copy** whose catalogue `publisher` ends *(Xinhua)* is placed at Xinhua.
-- **Repositories and platforms.** A copy on `doi.org`, PubMed Central or the like is placed
-  at the journal the catalogue's `publisher` names (`journal`); a post on LinkedIn or Medium
-  or a paper on ACL Anthology or arXiv gets no default row, since *Author* there reads as
-  staff; nor does a copy whose `publisher` names only the repository (`ARCHIVE_NAME`).
+- **Journals, repositories and platforms get no default row** (housekeeping 297): a paper's
+  journal, its publisher or the university hosting the PDF is not where its author works, and
+  the audits failed such rows one by one. That is every `academic` outlet bar `ESSAYS`, any
+  `REPOSITORIES` copy, and a post on a platform. A post the piece states still makes a row.
 - **A signature is not authorship.** On a `government` source, a name closing the text beside
   an office (`signatory`) issued the record and gets no default row.
 - **A contributed piece is not staff work** *(Bill, 2026-12-08)*. A *Journalist* default
@@ -75,9 +75,7 @@ CONNECTORS = {"and", "of", "the", "for", "in", "et", "de", "du", "des", "la", "l
 # `publications.csv` on.
 MULTI_TENANT = ("blogspot.com", "wordpress.com", "substack.com", "medium.com", "ghost.io",
                 "over-blog.com")
-# Hosts that carry other people's papers: the outlet is the journal the catalogue's
-# `publisher` names, its brackets and volume references cut (*BMC Health Services Research
-# 21(Suppl 1):691*), not *DOI* or *National Institutes of Health*.
+# Hosts that carry other people's papers, whatever `kind` their own domain has.
 REPOSITORIES = {"doi.org", "nih.gov", "researchgate.net", "ssrn.com", "zenodo.org", "academia.edu",
                 "semanticscholar.org", "hal.science", "osf.io", "figshare.com"}
 # Platforms where anyone posts: *Author* at LinkedIn reads as an employee, so no default row.
@@ -86,9 +84,8 @@ PLATFORMS = {"linkedin.com", "medium.com", "youtube.com", "scribd.com", "x.com",
              # Paper archives: their authors work elsewhere (claim audits 2026-12-16, 6f9ad33aee,
              # and 2026-12-22; housekeeping 293).
              "aclanthology.org", "arxiv.org", "bcu.ac.uk", "ngfrepository.org.ng", "repository.mu"}
-# What a repository copy's `publisher` says when it names the repository and no journal.
-ARCHIVE_NAME = re.compile(r"\b(?:arxiv|ssrn|zenodo|hal|figshare|osf|medrxiv|biorxiv|preprints?|"
-                          r"researchgate|academia\.edu|semantic scholar|repository)\b", re.I)
+# `academic` outlets that print essays by invitation, where *Contributing author* is the fact.
+ESSAYS = {"The Conversation"}
 # The office under a signature closing a government record: *Le Secrétaire Général du
 # Gouvernement, Wilson GAKPETOR*. The signatory issued the record and is not its author.
 OFFICE = re.compile(r"secr[ée]taire g[ée]n[ée]ral|secret[áa]rio[- ]geral|secretary[- ]general|"
@@ -223,12 +220,6 @@ def author_fault(pos: str) -> str | None:
     return None if f == "position has no role word" else f
 
 
-def journal(publisher: str) -> str:
-    s = re.sub(r"\s*[\(\[][^)\]]*[\)\]]", "", publisher)
-    s = re.sub(r"\s+\d[\w()., :;-]*$", "", s).strip(" ,;:-")
-    return s if len(s) >= 3 else ""
-
-
 def whole_org(org: str) -> bool:
     words = org.split()
     if len(words) >= 2:
@@ -290,11 +281,9 @@ def build(dry: bool = False) -> int:
                 drops["posted on a platform, no outlet"] += 1
                 continue
             outlet, place = pub["publication"], pub["country"]
-            if pub["domain"] in REPOSITORIES:
-                outlet, place = journal(item.get("publisher") or ""), ""
-                if not outlet or ARCHIVE_NAME.search(outlet):
-                    drops["repository copy with no journal named"] += 1
-                    continue
+            if pub["domain"] in REPOSITORIES or (pub["kind"] == "academic" and outlet not in ESSAYS):
+                drops["a paper's journal, publisher or host, not its author's organisation"] += 1
+                continue
             if pub["kind"] == "government" and not SECTION.search(url) and signatory(item.get("path") or "", name):
                 drops["signed a government record, not its author"] += 1
                 print(f"  signatory: {name} - {item.get('path')}")
