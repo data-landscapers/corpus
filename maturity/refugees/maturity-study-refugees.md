@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-refugees.md — registration and digital inclusion of refugees and displaced people, in four questions
-last_reviewed: 2026-12-14
+last_reviewed: 2027-01-01
 status: first pass run 2026-10-16; staged, written and on the soft-launch map; waits for Bill's acceptance
 ---
 
@@ -50,7 +50,7 @@ Asked in order. Each is answered with a date and a link.
 **How each rung is read** *(rung 3 rewritten 2026-12-14 to Bill's message 135: a registered count is enough)*.
 
 - **Registered**: an individual registration with a number answers question 2 with no document stated, UNHCR's own included; so does a number of documents issued. A count of how many there are, with no registration stated, does not, nor does a plan, a target or an agreement to register.
-- **Digital access**: a law in force, a rule, or a statement that refugees or displaced people do register SIMs, open accounts or enrol in the national digital ID. A bill not yet law, a recommendation, one person's use, what a system's design would allow, a cash transfer paid by phone, or an identity card with no digital ID named does not.
+- **Digital access** *(rewritten 2027-01-01, R185)*: yes where a law, rule or provider's terms in force accept their papers or number for a SIM card, a mobile money or bank account or a digital ID; where a dated source says they do register, open or enrol, or may; or where a measured share of them of one in ten or more hold one. The population register counts where the source says it gives them a national identification number. No: a bill, plan or recommendation; what a system's design would allow; a cash transfer paid by phone; an identity card or register entry with no digital ID or number named; use by, or papers given to, ten people or fewer; a share under one in ten.
 - **Counted**: a number or share of refugees or displaced people who hold a SIM, an account or the national digital ID. One covering part of them, such as a city, a camp or a scheme, counts, with no half-or-more test *(Bill, 2026-12-14, message 227)*; a share that mixes in host communities, or a refugee-only registration number, does not.
 - **Absent**: no procedure to register or recognise refugees, or status withdrawn, says they are not registered. A suspension for new arrivals alone, or a bar on one service, does not set stage 1 where others are shown registered.
 

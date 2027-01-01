@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "SOM-001;SOM-003;SOM-004;SOM-005",
       "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
-      "note": "Stage 5: NIRA opened the national ID to displaced people in 2026, and UNDP counts 38,026 displaced people enrolled in the Baidoa pilot, a count covering part of them. On the stage 5 standard (R210) this is 4: 16% of IDPs hold a legally recognised ID (UNHCR 2024, via EUAA), but no current SIM or account share.",
-      "as_at": "2026-12-31"
+      "note": "Stage 4: 38,026 displaced people were enrolled for the national ID in Baidoa (SOM-003). That is a small part of the country's displaced people, so not 5.",
+      "as_at": "2027-01-01"
     }
   ]
 }

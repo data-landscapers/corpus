@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "3",
+      "stage": "4",
       "registration": "documented",
-      "access": "",
+      "access": "open",
       "counted": "counted",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZWE-002;ZWE-003",
-      "gaps": "No rule or statement found since October 2023 says refugees may register SIM cards, open accounts or enrol in a digital ID; UNHCR's 74.66% account share cannot set stage 5 without that rung.",
-      "note": "Stage 3: UNHCR registered 16,898 refugees and asylum-seekers individually by end-2024 and the Civil Registry issued 2,439 national IDs to refugees (ZWE-002, ZWE-003). The minister's identity card statement names no SIM, account or digital ID, so under Bill's go-low rule of 2026-12-14 not 4.",
-      "as_at": "2026-12-14"
+      "stage_sources": "ZWE-002;ZWE-003;ZWE-006",
+      "gaps": "UNHCR's 74.66% share of refugees with an account in 2024 is the one source for half or more; no second source was found.",
+      "note": "Stage 4: UNHCR finds 74.66% of refugees with a bank or mobile money account in 2024 (ZWE-006), so they do open them. Stage 5 needs a second source for that scale, and none is held.",
+      "as_at": "2027-01-01"
     }
   ]
 }

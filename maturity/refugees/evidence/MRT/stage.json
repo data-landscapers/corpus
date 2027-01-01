@@ -9,10 +9,10 @@
       "counted": "counted",
       "cap": "",
       "flags": "",
-      "stage_sources": "MRT-001;MRT-004;MRT-005",
+      "stage_sources": "MRT-001;MRT-005;MRT-010",
       "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
-      "note": "Stage 5: around 185,000 refugees were in the national population registry by December 2025, and UNHCR counts 5,600 camp refugees with bank accounts or other financial products in 2023. Every question of the ladder is met inside the window. On the stage 5 standard (R210) this is 4: Accounts 21 per cent of adults 18-65, but 72.2 per cent of adults hold the national ID number (search text only; fetch refused). Whether the number counts as a national digital ID decides it: review.",
-      "as_at": "2026-12-31"
+      "note": "Stage 4: registered refugees are in the national population registry and receive a national identification number (MRT-001, MRT-010). No source establishes that half or more hold a SIM, account or national digital ID, so not 5.",
+      "as_at": "2027-01-01"
     }
   ]
 }

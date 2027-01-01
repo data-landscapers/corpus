@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "DJI-002;DJI-006;DJI-007",
       "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
-      "note": "Stage 5: UNHCR and ONARS issued attestations and refugee ID cards in early 2025, and UNHCR counts 158 refugee teachers who opened bank accounts in 2024, a count covering part of them. The 2024 suspension of registration is older than the 2025 registrations, so it no longer sets the stage. On the stage 5 standard (R210) this is 4: census profile gives 71.8% of refugee household heads with a phone and 42.5% with a refugee card, neither a registered SIM, account or national digital ID; UNHCR 2023 account variable unlabelled.",
-      "as_at": "2026-12-31"
+      "note": "Stage 4: refugees were issued attestations and identity cards in 2025 and 158 refugee teachers opened bank accounts in 2024 (DJI-006). No share of half or more is shown, so not 5.",
+      "as_at": "2027-01-01"
     }
   ]
 }

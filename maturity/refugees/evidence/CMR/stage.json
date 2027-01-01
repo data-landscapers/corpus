@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "CMR-010;CMR-013;CMR-014",
       "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
-      "note": "Stage 5: UNHCR registered 426,537 refugees and asylum-seekers individually in 2024, says the government refugee cards gave access to banking and telecommunications, and counts 32.35% of refugees with an account (CMR-014). Every rung is shown. On the stage 5 standard (R210) this is 4: Conflict in the same report: indicator table gives 83.77% of refugees and asylum seekers; narrative says 33% of refugees 15+. Read by web_fetch_exa: \"33 per cent of refugees aged 15 and above now hold a bank or mobile money account\". Biometric cards 16%.",
-      "as_at": "2026-12-31"
+      "note": "Stage 4: UNHCR says refugees are enrolled in the national identity system and their cards open financial services (CMR-016). The 2024 report gives both 32.35% and 83.77% with an account, so half is not shown and not 5.",
+      "as_at": "2027-01-01"
     }
   ]
 }

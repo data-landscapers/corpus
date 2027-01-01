@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "ZMB-004;ZMB-005;ZMB-006",
       "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
-      "note": "Stage 5: UNHCR registered 11,798 people in 2024, says refugees may open bank accounts and hold SIMs with mobile money, and the Bank of Zambia gives 3.3% of displaced people with bank accounts and 58% with mobile money accounts in 2023 (ZMB-006). Every rung is shown. On the stage 5 standard (R210) this is 4: one source only, the second could not be brought in: 56% of adult refugees hold an account in 2025; central bank gives 58% with mobile money in 2023.",
-      "as_at": "2026-12-31"
+      "note": "Stage 4: UNHCR says refugees may open bank accounts and hold SIM cards with mobile money (ZMB-005). The 58% mobile money share of 2023 has one source, so not 5.",
+      "as_at": "2027-01-01"
     }
   ]
 }

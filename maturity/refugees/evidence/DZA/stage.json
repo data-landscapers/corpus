@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "DZA-002;DZA-001",
-      "gaps": "No source found since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID. UNHCR counts 1.89% of refugees with an account in 2025, which cannot set stage 5 without stage 4.",
-      "note": "Stage 3: UNHCR registered 2,229 people individually in Algeria in 2025 and 79% of refugees and asylum-seekers were registered (DZA-002). Nothing says refugees may use SIM cards, accounts or digital ID, so not 4.",
-      "as_at": "2026-12-14"
+      "gaps": "No source found since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID. UNHCR counts 1.89% of refugees with an account in 2025, under one in ten.",
+      "note": "Stage 3: UNHCR registered 2,229 people individually in 2025. Its 1.89% account share is under one in ten and no rule is held, so not 4.",
+      "as_at": "2027-01-01"
     }
   ]
 }
