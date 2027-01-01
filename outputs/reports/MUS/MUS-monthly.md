@@ -3,9 +3,9 @@ title: Mauritius — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: MUS
-ledger_rows: 67
+ledger_rows: 68
 not_held: 6
-record: cc02afdcf47a
+record: 04cb2eefa396
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -156,13 +156,29 @@ Mauritius's Attorney General defended the National Crime Agency bills at second 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Data Protection (Fees) Regulations 2020</p>
+<p class="monthly-story__name">Data Protection (Fees) Regulations 2026, replacing the 2020 set</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Highlights of Cabinet Meeting, Friday 11 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20-%20Friday%2011%20December%20%202026.pdf)** — Prime Minister's Office, Republic of Mauritius, 11 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué: DPO Certification Programme and Revised Data Protection Fees](https://gisnews.govmu.org/GalleryFile/GetCommuniqueDocument?newsId=3488&communiquesFileName=Communique%CC%81%20-%20Training%20and%20Fees.pdf)** — Data Protection Office, Mauritius, 31 December 2026
+
+Fees Regulations 2026 raise registration to Rs 1,400-3,500 from 1 January 2027; DPO certification opens.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protection des données : Certification obligatoire des délégués et hausse des frais dès ce 1er janvier](https://ionnews.mu/protection-des-donnees-certification-obligatoire-des-delegues-et-hausse-des-frais-des-ce-1er-janvier/)** — ION News, 1 January 2027
+
+Certification course opens; fees Rs 1,400 to Rs 3,500 by staff size replace 2020 schedule from 1 January 2027.
 
 </div>
 
@@ -255,6 +271,28 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Bilan des ministères | Raj Pentiah : Des outils lancés, des réformes encore attendues](https://lexpress.mu/s/raj-pentiah-des-outils-lances-des-reformes-encore-attendues-566244)** — L’Express, 28 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data Protection Officer Regulations 2026</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué: DPO Certification Programme and Revised Data Protection Fees](https://gisnews.govmu.org/GalleryFile/GetCommuniqueDocument?newsId=3488&communiquesFileName=Communique%CC%81%20-%20Training%20and%20Fees.pdf)** — Data Protection Office, Mauritius, 31 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Protection des données : Certification obligatoire des délégués et hausse des frais dès ce 1er janvier](https://ionnews.mu/protection-des-donnees-certification-obligatoire-des-delegues-et-hausse-des-frais-des-ce-1er-janvier/)** — ION News, 1 January 2027
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
