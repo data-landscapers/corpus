@@ -126,6 +126,7 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2025-06-01-bfa-rapport-d-analyse-analyse-des-indicateurs-de-sante-reproductive-matern,2025-06-01,BFA,DHIS2,,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,,,,
 2026-01-20-facility-based-digital-intervention-district-data-quality-burkina-faso,2026-01-20,BFA,DHIS2,District Health Information System 2,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,,,,
 2026-08-08-burkina-faso-health-ministry-launches-e-agrement-ms-portal,2026-08-08,BFA,e-AGRÉMENT-MS,,Facility registry,In use,,2026-08-07,,,,,,,2026,,,,,haiku,,,,
+2026-12-31-bfa-ministere-sante-bilan-2026-e-agrement,2026-12-31,BFA,e-AGRÉMENT-MS,,,,,,,,,,,,,,,,,haiku,,,,
 2020-01-01-bfa-evaluation-de-la-performance-du-systeme-d-information-sanitaire-de-rou,2020-01-01,BFA,ENDOS,Entrepôt National de Données Sanitaires | DHIS2 | District Health Information Software 2,Routine health statistics,In use,,,DHIS2,,,,,,2013,,,,,haiku,BFA-001,,,
 2024-06-29-bfa-rapport-final-bf-evaluation-de-la-sante-numerique-du-mshp,2024-06-29,BFA,ENDOS,,Routine health statistics,In use,,,,,,,,,,,,,,sonnet,BFA-001,,,
 2020-10-01-bfa-coopersmith-nhis-evaluation-executive-summary,2020-10-01,BFA,ENDOS-BF,Entrepôt National des Dnnées Sanitaires,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,sonnet,BFA-001,,,
@@ -316,6 +317,7 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2026-06-10-icap-hiv-insight-dashboard-drc,2026-06-10,COD,DHIS2,District Health Information Software 2,Routine health statistics,In use,,,DHIS2,,,,,,2013,,,,,sonnet,COD-001,,,
 2026-08-05-jmir-basivikidi-one-digital-health-fair-drc,2026-08-05,COD,DHIS2,,Routine health statistics,,,,DHIS2,,,,,,,,,,,haiku,COD-001,,,
 2026-10-02-regional-sciencenigeria-africa-cdc-digital-tools-ebola-drc,2026-10-02,COD,DHIS2,DHIS2,Routine health statistics|Disease surveillance,,,,DHIS2,,,,,,,,,,,haiku,COD-001,,,
+2026-11-01-cod-rapport-biennal-2024-2025-oms-rdc,2026-11-01,COD,DHIS2,système national DHIS2,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,COD-001,,,
 2026-11-01-cod-digitizing-health-campaigns-lessons-from-benin-drc-kenya-and-nigeria,2026-11-01,COD,DHIS2 campaign platform,DHIS2 | HMIS (SNIS),Disease programme case management|Supply chain and logistics|Routine health statistics,Rolling out,,,DHIS2,,ANICNS,,,,2023,,,,,haiku,COD-001,,,status: Rolling out|manager: ANICNS|start_year: 2023
 2025-07-01-cod-rapport-annuel-2024-bureau-de-l-oms-en-rdc,2025-07-01,COD,DHIS2-Tracker,,Disease programme case management,Pilot,,,DHIS2,,,,,,,,,,,haiku,,,,
 2025-11-19-sormas-kwango-digital-surveillance-frontiers,2025-11-19,COD,DHIS2 Tracker,District Health Information Software version 2 (DHIS2) Tracker,Disease surveillance,,,,DHIS2,,,,,,,,,,,haiku,,,,
@@ -336,6 +338,7 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2026-02-26-cod-us-drc-bilateral-health-mou-signed-text,2026-02-26,COD,NiveoCare,Electronic Medical Records (EMR),Patient records,Planned,,,NiveoCare,,,,,,,,,,,haiku,COD-029,,,
 2025-07-01-cod-rapport-annuel-2024-bureau-de-l-oms-en-rdc,2025-07-01,COD,ODK,plateforme ODK,Disease surveillance,Pilot,,,ODK,,,,,,,,,,,haiku,,,,
 2026-02-26-cod-us-drc-bilateral-health-mou-signed-text,2026-02-26,COD,OpenMRS,Electronic Medical Records (EMR),Patient records,Planned,,,OpenMRS,,,,,,,,,,,haiku,,,,
+2026-12-29-cod-aiforkind-google-earth-ai-ebola-forecast,2026-12-29,COD,Planetary Prediction Engine,,Disease surveillance,Pilot,,,Planetary Prediction Engine,,,Google,,,,,,,,haiku,,,,
 2026-10-18-cod-au-beach-ngobila-de-kinshasa-la-technologie-renforce-le-bouclier-sanita,2026-10-18,COD,Preparedness Data Exchange (PDX),PDX,Disease surveillance,In use,,,,,,,,,,,,,,haiku,COD-007,,,
 2022-04-01-cod-feuille-de-route-chiffree-des-investissements-en-sante-numerique,2022-04-01,COD,SICS,Système intégré pour la gestion des centres de santé,Hospital administration,Planned,,,,,,,,,,,,,,haiku,COD-027,,,
 2020-10-12-cod-retro-information-globale-aux-dps-a-lissue-danalyse-des-donnees-du-sni,2020-10-12,COD,SIGL,SIGL FOSA,Supply chain and logistics,In use,,,DHIS2,,,,,,,,,,,sonnet,,,,
@@ -350,6 +353,7 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2024-11-23-cod-rdc-lanicns-dote-les-hopitaux-de-mbuji-mayi-et-kalemie-dequipements-nu,2024-11-23,COD,Système d'Information Hospitalier (SIH),SIH,Hospital administration,,,,,,,,,,,,,,,haiku,COD-025,,,
 2024-07-13-cod-a-kinshasa-lanicns-dote-trois-etablissements-hospitaliers-de-kits-medi,2024-07-13,COD,Système d'Informations Hospitalier (SIH),Système d’Informations Hospitalier|SIH,Hospital administration,Planned,,,,,,,,Gouvernement congolais (fonds propres),,,,,,confirmed,COD-025,funder,,
 2020-10-12-cod-retro-information-globale-aux-dps-a-lissue-danalyse-des-donnees-du-sni,2020-10-12,COD,Système National d’Information Sanitaire (SNIS),SNIS,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,sonnet,COD-001,,,
+2026-11-01-cod-rapport-biennal-2024-2025-oms-rdc,2026-11-01,COD,Système national d'information sanitaire (SNIS),SNIS,Routine health statistics,,,,,,,,,,,,,,,haiku,COD-001,,,
 2026-03-10-sanru-lancement-numerisation-dossier-patients-armee-salut,2026-03-10,COD,Visa Médical,,Patient records,Planned,,,,,,,Armée du Salut|SANRU Asbl,SANOFI,,,,,,sonnet,,,,
 2026-08-13-guinea-kouma-academy-hospital-digitisation-financing,2026-08-13,COD,Visa Medical,,Patient records,Rolling out,,,,,,Kouma Academy,,,,,,,,sonnet,,,,
 2025-11-19-sormas-kwango-digital-surveillance-frontiers,2025-11-19,COD,WER,,Routine health statistics,,,,,,,,,,,,,,,haiku,,,,
@@ -463,8 +467,11 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2026-12-17-egy-draft-law-digital-healthcare-telehealth,2026-12-17,EGY,منصة موحدة للصحة الرقمية,,Health workforce|Medicines regulation,Planned,,,,,وزارة الصحة والسكان,,,,,,,,,haiku,,,,
 2026-07-22-egy-265,2026-07-22,EGY,منظومة الأشعة والأرشفة الرقمية,RIS/PACS,Patient records,In use,94,,,,الهيئة العامة للرعاية الصحية,,,,,,,,,haiku,,,,
 2024-05-18-egy-dostor-mohp-automation-4000-health-units,2024-05-18,EGY,منظومة الألبان,منظومة صرف الألبان,Supply chain and logistics,Rolling out,251,,,,,,,,,,,,,haiku,EGY-013,,,status: Rolling out|sites_connected: 251
+2024-12-01-egy-health-ministry-automated-birth-death-notification-pilot,2024-12-01,EGY,منظومة المواليد والوفيات المميكنة,ميكنة المواليد والوفيات,Routine health statistics,In use,,,,,,,,,,,,,,haiku,,,,
 2024-05-18-egy-dostor-mohp-automation-4000-health-units,2024-05-18,EGY,منظومة قوائم الانتظار,,Hospital administration,,,,,,,,,,,,,,,haiku,EGY-017,,,
 2026-07-22-egy-265,2026-07-22,EGY,منظومة معلومات المعامل,LIS,Laboratory,In use,299,,,,الهيئة العامة للرعاية الصحية,,,,,,,,,haiku,EGY-005,,,manager: الهيئة العامة للرعاية الصحية
+2024-12-01-egy-health-ministry-automated-birth-death-notification-pilot,2024-12-01,EGY,منظومة مكاتب الصحة,,Routine health statistics,,,,,,,,,,,,,,,haiku,,,,
+2024-12-01-egy-health-ministry-automated-birth-death-notification-pilot,2024-12-01,EGY,منظومة ميكنة خدمة الغسيل الكلوي,,Patient records,Pilot,,,,,,,,,,,,,,haiku,,,,
 2026-07-22-egy-265,2026-07-22,EGY,منظومة نظام المعلومات الصحية,HIS,Patient records|Hospital administration,In use,265,,,,الهيئة العامة للرعاية الصحية,,,,,,,,,haiku,EGY-004,,,manager: الهيئة العامة للرعاية الصحية
 2026-12-26-egy-health-council-trainee-information-system,2026-12-26,EGY,نظام معلومات المتدرب,SIS,Health workforce,,,,,,المجلس الصحي المصري,,,,,,,,,haiku,EGY-011,,,manager: المجلس الصحي المصري
 2022-01-01-eri-who-eritrea-annual-report-2022,2022-01-01,ERI,DHIS,district health information system,Routine health statistics,,,,,,,,,,,,,,,haiku,ERI-001,,,
@@ -984,6 +991,7 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2024-05-21-mli-sustaining-quality-partners-earn-recognition-for-health-data-quality,2024-05-21,MLI,DHIS2,,Routine health statistics|Disease surveillance,,,,DHIS2,,,,,,,,,,,haiku,MLI-001,,,
 2025-09-19-muso-integrated-efficient-health-information-ecosystem,2025-09-19,MLI,DHIS2,DHIS2,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,MLI-001,,,
 2026-03-20-mli-evaluation-of-data-quality-and-effective-use-of-dhis2-in-monitoring-ma,2026-03-20,MLI,DHIS2,District Health Information Software 2,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,MLI-001,,,
+2026-06-01-mli-rapport-de-synthese-analyse-des-indicateurs-srmnia-n-2020-2025-mali,2026-06-01,MLI,DHIS2,,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,MLI-001,,,
 2026-11-19-mli-interoperabilite-dhis2ospsante-la-dpm-a-reuni-les-administrateurs-des-deux-plate,2026-11-19,MLI,DHIS2,,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,sonnet,MLI-001,,,
 2024-02-01-mli-annuaire-statistique-national-du-mali-2022,2024-02-01,MLI,DHIS2 (SNISS),SNISS|DHIS2,Routine health statistics,,,,DHIS2,,,,,,,,,,,haiku,MLI-001,,,
 2024-10-01-asc-hawa-kone-disc-mali,2024-10-01,MLI,DISC-Mali,Digitalisation de la Santé Communautaire,Community health,In use,,,Community Health Toolkit,,Ministère de la Santé et de l’Hygiène Publique,,Medic,,2023,,,,,refused,MLI-004,,,manager: Ministère de la Santé et de l’Hygiène Publique
@@ -1010,6 +1018,7 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2021-01-01-moz-reflections-learnings-and-proposed-interventions-on-data-validation-an,2021-01-01,MOZ,DHIS2,,Routine health statistics,In use,,,,,,,,,,,,,,sonnet,,,,
 2023-01-01-moz-misau-anuario-estatistico-saude-2022,2023-01-01,MOZ,DHIS2,SIS-MA,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,MOZ-001,,,
 2024-07-31-ago-sauditigus-strengthening-health-systems-in-portuguese-speaking-africa,2024-07-31,MOZ,DHIS2,,,,,,DHIS2,,Ministry of Health (MoH),,Saudigitus,,,,,,,haiku,,,,
+2025-06-01-moz-analysis-of-rmncah-indicators-2019-2024-mozambique,2025-06-01,MOZ,DHIS2,,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,,,,
 2025-06-30-moz-dhis2-chap-malaria-forecast-pilots,2025-06-30,MOZ,DHIS2,,Routine health statistics,,,,DHIS2,,,,,,,,,,,haiku,,,,
 2024-07-31-ago-sauditigus-strengthening-health-systems-in-portuguese-speaking-africa,2024-07-31,MOZ,DHIS v1.4,,,,,,DHIS v1.4,,Ministry of Health (MoH),,,,2005,,,,,haiku,,,,
 2025-12-15-afghs-mou-mozambique,2025-12-15,MOZ,DISA,,Laboratory,,,,,,,,,,,,,,,haiku,MOZ-005,,,
@@ -1019,10 +1028,12 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2017-01-01-crs-302-2017020003-2017-health-strategic-information-si,2017-01-01,MOZ,District Health Information System-2,,Routine health statistics,,,,,,,,,United States (Agency for International Development),,,,,,sonnet,,,,
 2018-01-01-crs-302-2018014290a-2018-health-strategic-information-si,2018-01-01,MOZ,District Health Information System-2,,Routine health statistics,,,,,,,,,United States (Agency for International Development),2013,,,,,haiku,,,,
 2025-01-01-moz-transforming-child-health-with-dhis2-in-mozambique,2025-01-01,MOZ,Electronic Child Registry,ECR,Patient records,Pilot,25,,DHIS2 Tracker,,,,,,,,,,,haiku,MOZ-013,,,
+2025-04-16-moz-global-fund-audit-mozambique,2025-04-16,MOZ,eLMIS,,Supply chain and logistics,,88,2024-04,,,,,,,,,,,,haiku,,,,
 2024-07-24-moz-epts-centralization-in-mozambique-transforming-provincial-health-data,2024-07-24,MOZ,EPTS,,Patient records|Disease programme case management,Rolling out,,,OpenMRS,,,,C-Saúde,,,,,,,sonnet,MOZ-003,,,system_type: Patient records|Disease programme case management|status: Rolling out
 2024-06-11-moz-health-information-systems,2024-06-11,MOZ,EPTS/SESP,SESP|Electronic Patient Tracking System,Disease programme case management,,670,,,,,C-Saúde,,,,,,,,haiku,MOZ-003,,,
 2025-12-15-afghs-mou-mozambique,2025-12-15,MOZ,eVIDR,Integrated Disease Surveillance and Response Platform,Disease surveillance,,,,,,,,,,,,,,,haiku,MOZ-007,,,
 2025-12-15-state-moz-afghs-data-systems-2025-record,2025-12-15,MOZ,eVIDR,,Disease surveillance,Planned,,,,,,,,U.S. Department of State,,,,,,haiku,MOZ-007,,,status: Planned
+2025-04-16-moz-global-fund-audit-mozambique,2025-04-16,MOZ,Ferramenta Centrale,,Supply chain and logistics,,,,,,,,,,,,,,,haiku,,,,
 2024-06-11-moz-health-information-systems,2024-06-11,MOZ,iDMED,,Supply chain and logistics,,370,,,,,C-Saúde,,,,,,,,haiku,MOZ-004,,,system_type: Supply chain and logistics
 2024-01-01-moz-improving-the-quality-and-use-of-malaria-surveillance-data-results-fro,2024-01-01,MOZ,iMISS,Integrated Malaria Information Storage System,Disease surveillance,In use,94,2021,,,,,,,2021,,,,,haiku,MOZ-008,,,
 2026-08-03-moz-mocambique-dhis2-clima-e-saude,2026-08-03,MOZ,iMISS,,Disease surveillance|Routine health statistics,In use,,,DHIS2,,,,,,,,,,,sonnet,MOZ-008,,,
@@ -1037,6 +1048,7 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2025-12-15-state-moz-afghs-data-systems-2025-record,2025-12-15,MOZ,SIS-LAB,,Laboratory,Planned,,,,,,,,U.S. Department of State,,,,,,haiku,MOZ-006,,,
 2022-03-01-ins-mozambique-catalogo-bases-de-dados,2022-03-01,MOZ,SIS-MA,Sistema de Informação em Saúde para Moçambique,Routine health statistics,,,,,,,,,,,,,,,haiku,MOZ-001,,,
 2025-01-01-misau-plano-melhoria-qualidade-dados-2025-2029,2025-01-01,MOZ,SIS-MA,Sistema de Informacao de Saúde de Moçambique,Routine health statistics,In use,,,,,MISAU,,,,,,,,,haiku,MOZ-001,,,
+2025-04-16-moz-global-fund-audit-mozambique,2025-04-16,MOZ,SISMA,,Routine health statistics,,,,,,,,,,,,,,,haiku,MOZ-001,,,
 2025-06-06-moz-program-paper-on-a-proposed-additional-grant-to-the-republic-of-mozamb,2025-06-06,MOZ,SISMA,Sistema de informação para a saúde para a monitoria e avaliação | DHIS2,Routine health statistics,,,,DHIS2,,MISAU,,,,,,,,,haiku,MOZ-001,,,
 2025-11-01-moz-m-e-system-vulnerabilities-and-steps-towards-resiliency-mozambique,2025-11-01,MOZ,SIS-MA,,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,sonnet,MOZ-001,,,
 2026-08-03-moz-mocambique-dhis2-clima-e-saude,2026-08-03,MOZ,SISMA,DHIS2,Routine health statistics,In use,,,DHIS2,,Ministério da Saúde,,Saudigitus,,2015,,,,,sonnet,MOZ-001,,,manager: Ministério da Saúde
@@ -1131,6 +1143,7 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2024-10-04-nam-u-s-cdc-namibia,2024-10-04,NAM,DHIS2,District Health Information System,Routine health statistics,,,,DHIS2,,,,,,,,,,,haiku,,,,
 2025-01-01-nam-namtac,2025-01-01,NAM,DHIS2,,Routine health statistics,,,,DHIS2,,,,,,,,,,,haiku,,,,
 2025-09-01-nam-challenges-in-implementing-integrated-electronic-health-records-ehrs-i,2025-09-01,NAM,DHIS2,District Health Information System,Routine health statistics,,,,DHIS2,,,,,,,,,,,haiku,,,,
+2026-01-01-nam-countdown-to-2030-synthesis-report-namibia,2026-01-01,NAM,DHIS2,,Routine health statistics,,,,DHIS2,,,,,,,,,,,haiku,,,,
 2026-03-26-nam-managers-perspectives-on-using-routine-health-information-systems-for,2026-03-26,NAM,DHIS2,District Health Information Software,Routine health statistics,In use,,,DHIS2,,Ministry of Health and Social Services,,,,,,,,,sonnet,NAM-001,,,
 2026-07-29-namibia-digital-community-system-health-rollout,2026-07-29,NAM,Digital Community System,DCS,Community health,Planned,,,,,Ministry of Health and Social Services,,,,,,,,,sonnet,,,,
 2026-12-10-nam-who-digit-hcm-vaccination-platform,2026-12-10,NAM,DIGIT-HCM,,Supply chain and logistics,Pilot,,,DIGIT-HCM,,,,,,,,,,,haiku,,,,
@@ -1154,6 +1167,7 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2023-09-21-ner-ouverture-de-la-reunion-de-vulgarisation-du-ps-snis-2023-2026,2023-09-21,NER,DHIS2,,,,,,DHIS2,,,,,,,,,,,haiku,,,,
 2025-02-06-ner-how-dhis2-and-a-brand-new-vaccine-helped-niger-beat-a-major-meningitis,2025-02-06,NER,DHIS2,,,,,,DHIS2,,"Ministry of Health, Directorate of Statistics",,,,,,,,,haiku,,,,
 2025-09-26-joghep-niger-integrating-specialised-services-phc,2025-09-26,NER,DHIS-2,District Health Information System,Routine health statistics,,,,,,,,,,,,,,,sonnet,,,,
+2026-01-01-ner-niger-2026-cam-report-synthesis,2026-01-01,NER,DHIS2,,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,,,,
 2026-09-30-ner-connecting-niger-s-health-information-systems,2026-09-30,NER,DHIS2,,Routine health statistics,,,,DHIS2,,,,,,,,,,,haiku,,,,
 2024-09-17-ner-statistiques-sanitaires-et-sociales-2023-annuaire-des-statistiques-nig,2024-09-17,NER,DHIS2 Niger,DHIS2 | District Health Information Software Version 2,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,NER-001,,,
 2025-07-30-ner-statistiques-sanitaires-et-sociales-2024,2025-07-30,NER,DHIS2 Niger,DHIS Niger|SNIS|District Health Information Software Version 2,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,NER-001,,,
@@ -1249,6 +1263,7 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2022-06-01-rwa-national-and-subnational-coverage-and-other-service-statistics-for-rep,2022-06-01,RWA,DHIS2,HMIS | Health Management Information System (HMIS),Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,RWA-001,,,
 2024-10-25-rwa-rwanda-health-information-system-ecosystem-rhie-achievements-over-the,2024-10-25,RWA,DHIS2,,Routine health statistics,,,,DHIS2,,,,,,2012,,,,,haiku,RWA-001,,,
 2024-12-16-rwa-audit-report-global-fund-grants-in-the-republic-of-rwanda-gf-oig-24-02,2024-12-16,RWA,DHIS2,national health management information system,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,RWA-001,,,
+2025-01-01-rwa-analysis-of-rmncah-indicators-2019-2024-synthesis-report-rwanda,2025-01-01,RWA,DHIS2,,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,RWA-001,,,
 2026-01-01 Digital Public Goods Alliance,2026,RWA,DHIS2,,,,,,DHIS2,,,,,,,,,,,haiku,RWA-001,,,
 2026-01-20 Building Open Digital States Country Case Studies on the Impact of DPGs for DPI,2026-01-20,RWA,DHIS2,,Routine health statistics,In use,700,,DHIS2,,,,,,,,,,,haiku,RWA-001,,,
 2026-05-01-rwa-thematic-snapshot-rwanda-digitizing-rural-health-facilities,2026-05-01,RWA,eBuzima,,Patient records,,,,,,,,,,,,,,,haiku,RWA-003,,,
@@ -1294,6 +1309,8 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2026-12-09-sdn-health-digital-transformation-high-committee-first-meeting,2026-12-09,SDN,منصة (بلدنا),,,,,,,,,,,,,,,,,haiku,,,,
 2026-07-29-sdn-suna-health-recovery-plan-endorsed-130-baladna-e-services,2026-07-29,SDN,منصة بلدنا للقطاع الصحي,,Health insurance and claims,Planned,,,,,,,,,,,,,,haiku,,,,
 2026-05-20 Comms Ministry and WHO discuss health-sector digital transformation; Afia platform (SUNA),2026-05-20,SDN,منصة عافية,Afia,,,,,,,,,,,,,,,,haiku,,,,
+2026-10-24-sdn-khartoum-integrated-birth-death-registry,2026-10-24,SDN,منظومة السجل المتكامل للمواليد والوفيات,,Routine health statistics,,,,,,وزارة الصحة بولاية الخرطوم,,,برنامج الأمم المتحدة الإنمائي (UNDP),2023,,,,,haiku,,,,
+2026-12-30-sdn-atelier-numerisation-sante-mere-enfant,2026-12-30,SDN,نظام التقصي والاستجابة لوفيات الأمهات والأطفال حولي وحديثي الولادة على مستوى المجتمع,,Disease surveillance,,,,,,,,,,,,,,,haiku,,,,
 2026-12-04-sdn-health-ministry-dhis2-electronic-reporting-north-darfur,2026-12-04,SDN,نظام المعلومات الصحية الإلكتروني (DHIS2),DHIS2|نظام المعلومات الصحية الإلكتروني,Routine health statistics,,,,DHIS2,,وزارة الصحة,,,,,,,,,haiku,SDN-001,,,manager: وزارة الصحة
 2026-12-07-sdn-gezira-dhis2-maternal-death-surveillance-training,2026-12-07,SDN,نظام المعلومات الصحية الإلكتروني (DHIS2),DHIS2,Routine health statistics|Disease surveillance,,,,DHIS2,,,,,,,,,,,haiku,SDN-001,,,system_type: Routine health statistics|Disease surveillance
 2026-07-24-lesoleil-anacod3-donnees-mortalite,2026-07-24,SEN,ANACoD3,outil d’analyse de la mortalité et des causes de décès,Routine health statistics,,,,,,,OMS,,,,,,,,haiku,,,,
@@ -1349,11 +1366,15 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2023-01-01-sle-health-data-ecosystem-mapping-national-digital-health-landscape-assess,2023-01-01,SLE,DHIS2,DHIS 2|DHIS-2,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,SLE-001,,,
 2023-02-01-sle-consultancy-to-implement-a-viral-load-sample-management-system-laborat,2023-02-01,SLE,DHIS2,District Health Information System 2,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,sonnet,SLE-001,,,
 2025-01-01-sle-analysis-report-2025-analysis-of-reproductive-maternal-newborn-child-a,2025-01-01,SLE,DHIS2,HMIS,Routine health statistics,,,,DHIS2,,,,,,,,,,,haiku,SLE-001,,,
+2025-01-01-sle-sierra-leone-rmncah-synthesis-report-2019-2024,2025-01-01,SLE,DHIS2,,Routine health statistics,,,,,,,,,,,,,,,haiku,SLE-001,,,
+2025-05-15-sle-electronic-disease-surveillance-scale-up,2025-05-15,SLE,DHIS2,District Health Information System 2,Routine health statistics,In use,,,,,,,,,2008,,,,,haiku,SLE-001,,,
 2026-03-08-tgo-waho-initie-la-mise-en-uvre-du-partage-automatise-des-donnees-de-sante,2026-03-08,SLE,DHIS2,Systèmes nationaux DHIS2 | NHMIS,Routine health statistics,Pilot,,,DHIS2,,,,,,,,,,,haiku,SLE-001,,,status: Pilot
 2026-07-01-sle-improving-access-to-essential-medicines-via-decision-aware-machine-lea,2026-07-01,SLE,DHIS2,District Health Information Software 2,Routine health statistics,,,,DHIS2,,,,,,,,,,,haiku,SLE-001,,,
 2021-08-04 Health information systems in developing countries case of African countries,2021-08-04,SLE,District Health Information System (DHIS),DHIS|DHIS2,Routine health statistics,,,,DHIS2,,,,,,,,,,,haiku,SLE-001,,,
+2025-05-15-sle-electronic-disease-surveillance-scale-up,2025-05-15,SLE,eCBDS,electronic case-based disease surveillance,Disease surveillance,In use,,,DHIS2 tracker,,,,,,,,,,,haiku,SLE-002,,,
 2022-06-10-sle-digital-health-solutions-and-state-of-interoperability-landscape-analy,2022-06-10,SLE,eIDSR,electronic Integrated Disease Surveillance and Response,Disease surveillance,In use,,,,,,,,,,,,,,sonnet,SLE-002,,,
 2025-01-01-sierra-leone-sustains-digital-health-gains-through-nationwide-health-facility-de,2025-01-01,SLE,eIDSR,electronic Integrated Disease Surveillance and Response,Disease surveillance,In use,,,DHIS2,,Ministry of Health,,,,2019,,,,,sonnet,SLE-002,manager,,start_year: 2019
+2025-05-15-sle-electronic-disease-surveillance-scale-up,2025-05-15,SLE,eIDSR,electronic IDSR,Routine health statistics|Disease surveillance,In use,,,DHIS2,,,,,,2008,,,,,haiku,SLE-002,,,start_year: 2008
 2025-02-14-sle-assessing-the-implementation-of-an-electronic-integrated-disease-surve,2025-02-14,SLE,electronic Integrated Disease Surveillance and Response System (eIDSR),eIDSR|electronic Integrated Disease Surveillance and Response System,Disease surveillance,In use,1500,2024-01,DHIS2,,,,,,2016,,,,,haiku,SLE-002,,,
 2025-12-18-sle-hiring-of-a-consulting-firm-to-develop-customize-deploy-manage-and-mai,2025-12-18,SLE,Electronic Medical Record (EMR) System,EMR|Electronic Medical Record (EMR) System,Patient records,Planned,,,OpenMRS,,,,,Large Anonymous Donor (LAD),,,,,,haiku,SLE-010,,,
 2023-01-01-sle-health-data-ecosystem-mapping-national-digital-health-landscape-assess,2023-01-01,SLE,e-SMT,,Supply chain and logistics,,,,,,,,,,,,,,,haiku,SLE-005,,,
@@ -1381,6 +1402,7 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2024-01-16-som-somalia-launches-electronic-immunization-registry-in-latest-leap-of-in,2024-01-16,SOM,DHIS2,,Routine health statistics,In use,,,DHIS2,,Federal Ministry of Health,,,,,,,,,haiku,,,,
 2025-06-01-som-evaluation-of-sweden-s-support-to-health-systems-in-somalia-through-ph,2025-06-01,SOM,DHIS2,National Health Management Information System (HMIS),Routine health statistics,,,,DHIS2,,,,,,,,,,,haiku,,,,
 2025-08-15-unicef-and-hisp-uio-expand-partnership-somalia,2025-08-15,SOM,DHIS2,,,In use,,,DHIS2,,,,HISP Tanzania,,,,,,,haiku,,,,
+2026-01-01-som-somalia-countdown-to-2030-synthesis-report,2026-01-01,SOM,DHIS2,,Routine health statistics,,,,DHIS2,,,,,,,,,,,haiku,,,,
 2026-01-01-somalia-human-capital-review-worldbank,2026-01-01,SOM,DHIS2,District Health Information Software 2,Routine health statistics,,,,,,,,,,,,,,,sonnet,SOM-001,,,
 2026-05-11-som-project-paper-on-a-proposed-additional-grant-improving-healthcare-serv,2026-05-11,SOM,DHIS2,District Health Information Software 2|HMIS,Routine health statistics|Disease surveillance,In use,,,DHIS2,,,,,,,,,,,sonnet,SOM-001,,,
 2026-08-21-dovepress-somalia-hmis-data-quality-commentary,2026-08-21,SOM,DHIS2,,Routine health statistics,,,,DHIS2,,,,,,,,,,,haiku,,,,
@@ -1810,6 +1832,7 @@ slug,published,country,system_name,other_names,system_type,status,sites_connecte
 2023-01-01-zwe-zimbabwe-malaria-profile,2023-01-01,ZWE,DHIS2,District Health Information System 2|HMIS,Routine health statistics,In use,1776,,DHIS2,,,,,,,,,,,sonnet,ZWE-002,sites_connected,,
 2025-01-01-zwe-analysis-of-reproductive-maternal-newborn-child-and-adolescent-health,2025-01-01,ZWE,DHIS2,,Routine health statistics,In use,,,DHIS2,,,,,,,,,,,haiku,ZWE-002,,,
 2025-01-01-zwe-integration-and-interoperability-of-impilo-electronic-health-record-eh,2025-01-01,ZWE,DHIS2,,Routine health statistics,In use,,,,,,,,,,,,,,sonnet,ZWE-002,,,
+2026-01-01-zwe-zimbabwe-synthesis-report-analysis-of-rmncah-indicators-for-2020-2025,2026-01-01,ZWE,DHIS2,,Routine health statistics,,,,DHIS2,,,,,,,,,,,haiku,ZWE-002,,,
 2026-01-30-zwe-transforming-routine-health-data-use-in-lmics-through-modular-ai-suppo,2026-01-30,ZWE,DHIS2,District Health Information System 2,Routine health statistics,,,,,,,,,,,,,,,haiku,ZWE-002,,,
 2025-08-01-global-fund-zimbabwe-digital-health-case-study,2025-08-01,ZWE,DHIS2 Tracker,DHIS2,Disease programme case management,,,,,,Zimbabwe National AIDS Council,,,,,,,,,refused,ZWE-002,,,system_type: Disease programme case management
 2012-01-01-zimbabwe-e-health-strategy-2012-2017,2012-01-01,ZWE,District Health Information System (DHIS),DHIS|National Health Management Information System (HMIS),Routine health statistics,In use,,,,,,,,,,,,,,haiku,,,,
