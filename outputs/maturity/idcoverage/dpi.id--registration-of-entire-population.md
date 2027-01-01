@@ -23,10 +23,10 @@ The African Union's Digital Transformation Strategy sets a target of 99.9% of pe
 | 5 Mature | 0 |
 | 4 Operating | 0 |
 | 3 Established | 7 |
-| 2 Nascent | 10 |
+| 2 Nascent | 11 |
 | 1 Absent | 8 |
 | Unplaced | 2 |
-| No evidence | 27 |
+| No evidence | 26 |
 
 ## Countries
 
@@ -82,6 +82,12 @@ Two-thirds of the population or more held a national ID in 2026.
 A third of the population or more held a national ID in 2025.
 
 - Secretary of State for Justice Osvaldo Amaro said only 16,297,777 citizens hold the Bilhete de Identidade in a country of about 35 million inhabitants, about half the population ([source, 2025-09-18](https://angop.ao/noticias/sociedade/cerca-de-16-milhoes-de-angolanos-possuem-bilhete-de-identidade/)).
+
+### Botswana: 2 Nascent
+
+The national identity register counted at least a third of the population in 2025; a higher share is not known.
+
+- Botswana's country presentation says the National Identity Register holds a cumulative 1,814,627 entries from 1988 to date, against a total population it gives as 2.4 million ([source, 2025-03](https://unstats.un.org/unsd/demographic-social/meetings/2025/migration-wk-sadc-20250317/Country%20-%20Botswana%20-%20Elements%20for%20country%20presentations.pdf)).
 
 ### Cote d'Ivoire: 2 Nascent
 
@@ -209,12 +215,6 @@ Nothing found since 2023 names a count of people holding a national ID, so no st
 Not established: Nothing found since October 2023 counts the people holding a national ID. The only count, from 2018, is outside the window.
 
 ### Algeria: No evidence
-
-Nothing found names a count of people holding a national ID or says there is none, so no stage is set.
-
-Not established: Nothing found counts the people holding a national ID.
-
-### Botswana: No evidence
 
 Nothing found names a count of people holding a national ID or says there is none, so no stage is set.
 

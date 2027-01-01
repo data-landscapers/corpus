@@ -114,6 +114,7 @@ CMR,SYSTAC 2,CMR,other,,BEAC,,2026-12-03-xca-beac-governor-plans-cemac-wide-inst
 CMR,GIMACPAY,Cameroon,other,,GIMAC,,2025-08-25-cmr-africanenda-gimac-building-an-inclusive-payment-ecosystem-in-central-a
 CMR,GIMACPAY,Cameroon,oversight,GIMAC,,,2026-12-13-cmr-cash-tax-payment-sovereignty
 CMR,GIMAC (GIMACPAY),Cameroun,oversight,GIMACPAY,"GIMAC, under BEAC mandate",,2026-12-17-cmr-forum-fintech-douala-usage-mobile-money
+CMR,GimacPay,Cameroon,oversight,GimacPay,GIMAC,,2026-12-31-xca-ecomatin-gimacpay-restarts-after-incident
 COD,PAPSS,Democratic Republic of the Congo,other,,Afreximbank,,2026-09-22-cod-standard-drc-joins-papss
 COD,PAPSS,PAPSS,other,,,,2026-09-21-cod-actualitecd-bcc-adhesion-papss-eac-convertibilite
 COD,EAC currency convertibility MoU,EAC central banks MoU,other,,,,2026-09-21-cod-actualitecd-bcc-adhesion-papss-eac-convertibilite
@@ -219,6 +220,8 @@ EGY,PAPSS,Egypt,other,PAPSS,,,2026-12-12-egy-digital-trade-outlook-papss-status-
 EGY,Instant Payment Network,Egypt,other,,,,2026-12-12-egy-digital-trade-outlook-papss-status-still-not-live
 EGY,Automated clearing house (ACH),غرفة المقاصة الآلية (ACH),oversight,,,,2026-12-14-egy-house-economic-committee-post-instapay-exclusion
 EGY,InstaPay,إنستا باي,other,InstaPay,,,2026-12-14-egy-house-economic-committee-post-instapay-exclusion
+EGY,Instant Payment Network,EGY,other,instant payments,,,2026-12-08-egy-egypt-s-financial-inclusion-reaches-79-as-digital-payments-expand
+EGY,Instant Payments Network,EGY,other,instant payments,,,2026-12-08-egy-idsc-analysis-digital-payments
 ETH,Instant Payment System,Ethiopia,other,,National Bank of Ethiopia,,2025-12-09 Ethiopia launches National Digital Payments Strategy 2026-2030
 ETH,ZooryaPay,Ethiopia,other,ETTA Solutions,ETTA Solutions PLC,PSO licence,2026-10-07-eth-capital-visa-etta-contactless-devices
 ETH,National switch,Ethiopia,other,,,,2026-10-07-eth-capital-visa-etta-contactless-devices
@@ -257,6 +260,7 @@ GAB,MaDigiPaie,Gabon,other,GIMACPAY QR,BEAC / GIMAC,,2025-12-09-gimac-madigipaie
 GAB,GIMACPAY,Gabon,oversight,GIMAC,COBAC/GIMAC,,2024-05-01-gab-mobile-money-au-gabon-tr3-arcep-gabon
 GAB,B-CASH,Gabon,other,mobile banking,BCEG,,2026-12-03-gab-agp-bceg-launches-b-cash-mobile-banking
 GAB,GIMACPAY,Gabon,other,,,,2026-05-27-gab-gimacpay-est-desormais-disponible-sur-lapplication-ecobank-mobile
+GAB,GimacPay,Gabon,oversight,GimacPay,GIMAC,,2026-12-31-xca-ecomatin-gimacpay-restarts-after-incident
 GHA,Enhanced Payment Service Provider licence,Ghana,oversight,licence,Bank of Ghana,enhanced,2026-09-09-techcabal-dlocal-ghana-epsp-licence
 GHA,PAPSS,Ghana,oversight,,,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 GHA,Licence Passporting Framework,Ghana,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
@@ -283,6 +287,7 @@ GHA,Ghana Interbank Payment and Settlement Systems (GhIPSS),Ghana,oversight,,,,2
 GHA,Ghana Interbank Payment and Settlement Systems (GhIPSS),GhIPSS,other,,,,2026-12-08-gha-gcb-fidelity-restore-digital-banking-services
 GHA,Central payment switch,central payment switch,other,,,,2026-12-09-gha-banks-cyber-overhaul-ai-driven-breach
 GHA,GhIPSS,GhIPSS,other,,,,2026-12-27-what-the-november-cyber-attacks-mean-for-ghanas-fintech-ecosystem-ii
+GHA,PAPSS,GHA,other,regional payment system,Afreximbank,,2026-12-31-xaf-ictworks-afcfta-small-business-digital-sale
 GIN,WARDIP,Guinea,other,legal reform project,BCRG / World Bank,,2026-07-31-guinee-bcrg-projets-reformes-dsmp
 GIN,RTGS,Guinea,other,gross settlement,BCRG,,2026-07-31-guinee-bcrg-projets-reformes-dsmp
 GIN,PAPSS,Guinea,other,Afreximbank,Afreximbank,no transactions yet,2026-07-31-guinee-bcrg-projets-reformes-dsmp
@@ -312,6 +317,7 @@ GIN,Digital Wallet Guinee SA,Guinea,other,,Digital Wallet Guinee SA,,2024-12-01-
 GIN,Switch National Monétique et Digital,Guinée,oversight,national switch,Guinéenne de Monétique (GuiM) with BCRG,,2025-01-13-gin-communique-de-presse-lancement-du-switch-national-monetique-et-digital
 GIN,NimbaPay,Guinea,oversight,Mojaloop,La Guineenne de Monetique under BCRG supervision,,2026-11-30-nimbapay-guinea-instant-payment-mojaloop
 GIN,Switch national,Guinea,other,,BCRG,,2025-11-01-gin-la-bcrg-echange-avec-la-commission-des-finances-du-cnt-sur-letat-de-le
+GIN,NimbaPay,Guinea,other,,Guinéenne de Monétique,,2026-11-11-gin-nimbapay-franchit-le-cap-symbolique-de-gnf-100-milliards-de-valeurs-de
 GMB,BANTABA 2.0,The Gambia,oversight,Mojaloop,Gamswitch,,2026-02-23-gamswitch-iidia-gambia-launches-npsac-payment-systems-advisory-committee
 GMB,National Payment Systems Advisory Committee (NPSAC),The Gambia,other,,Central Bank of The Gambia,,2026-02-23-gamswitch-iidia-gambia-launches-npsac-payment-systems-advisory-committee
 GMB,PAPSS,Gambia,other,pan-African payment and settlement system,Pan-African Payment and Settlement System,,2026-04-01-papss-list-of-live-commercial-banks-april-2026
@@ -322,6 +328,7 @@ GMB,PAPSS,Gambia,other,Pan-African Payment and Settlement System,PAPSS,"Particip
 GMB,Gamswitch,The Gambia,oversight,,central bank,,2026-11-06-dpi-map-2026-11-12
 GMB,Wazzam,GMB,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 GMB,instant payment system (unnamed),Gambia,other,,,,2025-11-26-crs-1601-2025014613-01-2025-tazama-poc-the-gambia
+GMB,GamSwitch Bantaba,GMB,other,national instant switch,Gamswitch Company Ltd,,2026-02-09-gmb-all-banks-are-now-connected-to-gamswitch-bantaba
 GNB,Intouch Guinee-Bissau,Guinea-Bissau,other,,,,2026-06-29-cb-umoa-liste-etablissements-agrees-guinee-bissau
 GNB,Finances Mobiles Bissau,Guinea-Bissau,other,,,,2026-06-29-cb-umoa-liste-etablissements-agrees-guinee-bissau
 GNB,INTOUCH Guinée-Bissau SARL,Guinée-Bissau,other,,,,2025-09-15-bceao-liste-etablissements-paiement-agrees-umoa
@@ -399,6 +406,8 @@ LBR,Inclusive Instant Payment System,Liberia,oversight,National Electronic Payme
 LBR,Domestic Card Switch,Liberia,other,National Electronic Payment System,Central Bank of Liberia,,2026-12-17-lbr-cbl-neps-participation-agreements
 LBR,Inclusive Instant Payment System (IIPS),Liberia,oversight,National Electronic Payment System,Central Bank of Liberia,national,2026-12-17-lbr-lra-revenue-iips-onboarding
 LBR,Pay Na-Na (Inclusive Instant Payment System),Liberia,other,,Central Bank of Liberia,,2026-12-18-lbr-kanacash-first-fintech-live-pay-na-na
+LBR,Supervisory Reporting System,"bank regulatory returns platform, expressions of interest only",other,,Central Bank of Liberia,,2026-12-28-lbr-cbl-eoi-supervisory-reporting-system
+LBR,Pay Na-Na,Liberia,oversight,,Central Bank of Liberia,,2026-12-18-lbr-liberia-instant-bank-transfers-phone-tax-payments-as-pay-na-na-grows
 LBY,LYPay,Libya,other,instant payment service,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
 LBY,OnePay,Libya,other,instant payment service,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-cbl-electronic-transactions-865-billion-dinars
@@ -443,6 +452,7 @@ MAR,UnionPay contactless and Mobile Pay,Morocco,other,card scheme,UnionPay Inter
 MAR,Centre Monétique Interbancaire merchant network,Morocco,other,POS network,CMI,,2026-12-02-mar-unionpay-expands-contactless-payment-acceptance-to-80000-pos-terminals-in-morocco
 MAR,Switch Al-Maghrib (SWAM),Morocco,oversight,national payment switch,"SWAM, supervised by Bank Al-Maghrib",,2026-01-23-mar-switch-al-maghrib-swam-et-paytic-annoncent-un-partenariat-strategique
 MAR,National switch (المبدّل الوطني),Morocco,other,,,,2026-12-15-mar-jouahri-crypto-bill-revolut
+MAR,e-dirham,"central bank digital currency, tested as proof of concept by Bank Al-Maghrib",other,,Bank Al-Maghrib,,2026-12-30-mar-e-dirham-cybersecurite-dgssi
 MDG,Commission de supervision bancaire et financière (CSBF),CSBF,oversight,,BFM,,2026-06-11-bfm-audits-eme-2424-mg
 MDG,Mobile money,Madagascar,other,,commercial,,2026-11-06-dpi-map-2026-11-12
 MDG,Switch National de Paiement,MDG,other,BPC turnkey solution,Banky Foiben'i Madagasikara,,2024-02-19-mdg-ceremonie-de-signature-du-contrat-pour-la-poursuite-des-travaux-de-mis
@@ -479,6 +489,8 @@ MOZ,SIMORede,Mozambique,oversight,Euronet,,,2023-11-19-moz-national-switch-fully
 MOZ,PAPSS,Mozambique,other,,Afreximbank,,2026-11-01-papss-payments-network-coverage-november-2026
 MOZ,national switch,Mozambique,other,,,,2025-02-06-moz-fines-imposed-on-credit-institutions-and-financial-companies-for-rule
 MOZ,Metix,Mozambique,oversight,instant payment system,Banco de Moçambique,,2026-03-26-moz-metix-o-novo-sistema-de-pagamentos-instantaneos-de-mocambique-ainda-na
+MOZ,SIMOrede,MOZ,other,national payment switch,Sociedade Interbancária de Moçambique (SIMO),,2024-06-24-moz-e-money-institutions-lead-simo-network
+MOZ,SADC-RTGS,MOZ,other,regional settlement system,,,2026-10-01-moz-sadc-rtgs-settlement-statistics-and-indicators-october-2026
 MRT,MNBC,Mauritania,other,,Banque Centrale de Mauritanie,,2026-09-20-mrt-trustmag-bcm-fintech-monnaie-numerique
 MRT,Stratégie Nationale de Paiement Numérique,Mauritanie,other,,Banque Centrale de Mauritanie,,2026-09-06-bcm-strategie-nationale-paiement-numerique
 MRT,"Conseil des Systemes de Paiement, de Compensation et de Reglement des Titres",Mauritania,oversight,,Banque Centrale de Mauritanie,,2026-07-13-bcm-conseil-systemes-paiement-compensation-reglement-titres
@@ -493,6 +505,7 @@ MRT,Mattel Money (Mechili wallet),Mauritania,oversight,Mechili,Mattel,,2026-11-0
 MRT,BCM DigiLab and regulatory sandbox (PAFIID),Mauritania,other,,Central Bank of Mauritania,,2026-10-26-mrt-mauritania-s-fintech-startups-is-investment-following
 MRT,GIMTEL,GIMTEL,other,,,,2026-02-10-mrt-mauritania-fintech
 MRT,GIMTEL interoperability platform,Mauritania,other,,GIMTEL,,2025-01-16-mrt-moov-money-mauritel-gimtel-interconnexion-applications-bancaires
+MRT,Systeme national de paiement,Mauritania,other,,,,2026-12-29-mrt-bcm-reformes-modernisation-bilan-novembre
 MUS,MauCAS,Mauritius,oversight,,Bank of Mauritius,,2026-10-13-xss-bis-thakoor-cross-border-payments-necessity-africa-resilience
 MUS,MACSS,Mauritius,oversight,,Bank of Mauritius,,2026-10-13-xss-bis-thakoor-cross-border-payments-necessity-africa-resilience
 MUS,REPSS,Mauritius,oversight,,COMESA,,2026-10-13-xss-bis-thakoor-cross-border-payments-necessity-africa-resilience
@@ -570,6 +583,7 @@ NGA,CBN Service Suite,Nigeria,other,service-request portal,Central Bank of Niger
 NGA,PAPSS,Nigeria,other,Pan-African Payment and Settlement System,Afreximbank,,2026-12-09-nga-firstbank-brings-papss-to-its-apps
 NGA,PAPSS,Nigeria,other,,,,2026-12-18-nga-campusbusiness-opay-palmpay-papss
 NGA,NIBSS,Nigeria,other,,,,2026-12-22-techcabal-nigeria-receiving-banks-scams
+NGA,PAPSS,NGA,other,regional payment system,Afreximbank,,2026-12-31-xaf-ictworks-afcfta-small-business-digital-sale
 RWA,RSwitch,Rwanda,other,,,,2026-08-29-eac-rwanda-tanzania-cybersecurity-instant-payments
 RWA,eKash,Rwanda,other,"open-source, AfricaNenda-supported",National Bank of Rwanda via RSwitch,,2026-07-27-rwanda-unifies-digital-payments-national-launch-ekash
 RWA,Licence Passporting Framework,Rwanda,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
@@ -609,6 +623,7 @@ SDN,National Instant Payment System (NIPS),Sudan,oversight,,Central Bank of Suda
 SDN,EBS (Electronic Banking Services),Sudan,oversight,national clearing house and payment switch,"Electronic Banking Services company, under Central Bank of Sudan authority",,2026-10-06-sdn-understanding-ebs-how-it-powers-wallet-top-ups-for-cashi-users-in-suda
 SDN,National Instant Payment System (NIPS),Sudan,oversight,,Central Bank of Sudan,,2026-12-15-sdn-the-national-instant-payment-system-nips-a-step-towards-rebu
 SDN,National Instant Payment System (NIPS),نظام الدفع اللحظي القومي,other,,Central Bank of Sudan,,2026-12-20-altaghyeer-sdn-who-holds-banking-data
+SDN,Basic Bank Account Number (BBAN) transfers platform,SDN,other,interbank transfer platform,Electronic Banking Services Company (Central Bank of Sudan),,2026-07-18-sdn-sudanese-central-bank-completed-a-strategic-upgrade-to-the-basic-banki
 SEN,PI-SPI,Senegal,oversight,instant payment,BCEAO,,2026-10-01-sen-agenceecofin-wave-rejoint-pi-spi
 SEN,PI-SPI,PI-SPI,other,,BCEAO,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
 SEN,Orange Money,Orange Money,other,,Orange,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
@@ -690,6 +705,8 @@ SSD,Interbank Payment and Settlement System,Interbank Payment and Settlement Sys
 SSD,Automated Clearing House (ACH),Automated Clearing House,oversight,,,,2026-12-23-ssd-central-bank-digital-banking-mandatory
 SSD,Real-Time Gross Settlement (RTGS),RTGS,other,,Bank of South Sudan,,2026-12-23-ssd-central-bank-digital-banking-mandatory
 STP,Dobra24,São Tomé and Príncipe,oversight,domestic interoperable retail payment infrastructure,,,2026-09-23-stp-financial-inclusion-in-sao-tome-and-principe
+STP,SPAUT,STP,other,payment system operator,,,2026-01-01-stp-instituicoes-autorizadas
+STP,GTI Switch,STP,other,payment system operator,,,2026-01-01-stp-instituicoes-autorizadas
 SWZ,MTN Fintech Limited,Eswatini,other,,,,2025-01-01-central-bank-eswatini-national-payment-systems
 SWZ,E-Mali (Pty) Ltd,Eswatini,other,,,,2025-01-01-central-bank-eswatini-national-payment-systems
 SWZ,Instacash Services,Eswatini,other,,,,2025-01-01-central-bank-eswatini-national-payment-systems
@@ -813,6 +830,7 @@ ZAF,PayShap,South Africa,oversight,BankservAfrica,Payments Association of South 
 ZAF,Payments Ecosystem Modernisation (PEM) programme,South Africa,other,,South African Reserve Bank,,2026-12-09-araxi-job-cuts-sarb-payments-modernisation-limbo
 ZAF,National payment system,South Africa,other,,,,2026-12-14-zaf-cdh-ai-framework-fintechs
 ZAF,PayShap,South Africa,other,instant payment,PayInc,,2026-12-15-black-friday-and-cyber-monday-essentials-dominate-as-new-ways-to-pay-gain-ground
+ZAF,SADC-RTGS,ZAF,other,regional settlement system,,,2026-12-04-zaf-sarb-notice-amendment-directive-1-of-2025-tcib-limit
 ZMB,National Financial Switch,Zambia,oversight,,,,2026-07-27-zambia-from-rails-to-routine-national-financial-switch
 ZMB,CIPS,Cross-Border Interbank Payment System,other,,China,,2026-09-23-zmb-rmb-payment-system-china-cips
 ZMB,ZIPSS,ZIPSS,other,RTGS,Bank of Zambia,,2026-01-01-zmb-boz-nps-annual-report-2024

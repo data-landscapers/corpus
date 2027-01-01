@@ -433,6 +433,7 @@ COD,"Raxio data centre, Limete",COD,datacentre,"colocation, operator-neutral",Ra
 COD,Data Center Cloud souverain,RDC,other,,Government,,2026-12-12-cod-kibassa-formation-cloud-souverain
 COD,ONIP data centre,DR Congo; used for the ID system,other,,ONIP,,2026-12-21-biometricupdate-drc-resumes-national-id-enrolment
 COD,Centre de Donnees et Supercalculateur Lofoyi,COD,other,,Universite Nouveaux Horizons,,2026-07-01-cod-j-ai-eu-le-plaisir-de-presenter-lugayetu-notre-plateforme-de-collecte
+COD,Hosting.CD,SCPT web hosting platform,other,,SCPT,,2026-12-30-cod-scpt-hosting-disruption
 COG,Data center national (planned sovereign tier 3/4 data centres),data center national,other,,State,planned,2026-07-28-cg-feuille-de-route-numerique-tribune
 COG,"Regional data centre at Cote-Matheve gas plant, Pointe-Noire (feasibility study)",,other,,CEO / Pratic,,2026-06-02-ceo-ong-pratic-souverainete-numerique-ldb
 COG,ST DIGITAL,ST DIGITAL,datacentre,,ST DIGITAL,Tier 3 / TIA-942 (operator statement),2026-03-03-st-digital-iso-27001-certification
@@ -741,6 +742,7 @@ EGY,e-finance data centres,Egypt,datacentre,data centres and cloud platforms,e-f
 EGY,Government Electronic Certification Authority data centre,EGY,other,,Ministry of Finance,,2026-06-16-egy-upgraded-government-e-signature-data-centre
 EGY,Africa Data Centres Egypt data centre (under development),Egypt,other,,"Joint venture of Vodafone Business, Elsewedy Electric and Cassava Technologies",,2026-12-29-egy-vodafone-egypt-5g-sovereign-ai
 EGY,NEOIX and DAI Infrastruktur data centre complex,data centre complex near Cairo,other,,NEOIX; DAI Infrastruktur,,2026-12-29-egy-neoix-dai-14bn-data-centre-complex
+EGY,Public Prosecution AI data centre,Egypt,other,,Public Prosecution,,2026-12-31-eg-public-prosecution-ai-data-centre
 ERI,National Statistics Office data centre,National Statistics Office data centre,other,,Eritrea National Statistics Office,,2016-07-04-afdb-eri-001-eritrea-pfm-statistics-capacity-building
 ERI,Eritel Datacenters,Eritel's Datacenters,datacentre,,Eritel Telecom Corporation,,2026-08-31-eritel-private-cloud-services
 ERI,Eritel Nextcloud,Eritel Private Cloud Services,other,Nextcloud,Eritel Telecom Corporation,Platinum; Gold; Silver,2026-08-31-eritel-private-cloud-services
@@ -1313,6 +1315,7 @@ MAR,N+ONE Datacenters,Maroc,datacentre,OneCloud managed services,N+ONE Datacente
 MAR,Igoudar Numerique de Dakhla,"Dakhla green data-centre campus, target 500 MW",other,,,,2026-12-15-mar-igoudar-dakhla-data-centre-committee
 MAR,Oracle Cloud Infrastructure Casablanca region,Morocco,datacentre,public cloud region,Oracle,,2026-12-20-xaf-businessday-africa-in-the-cloud-ownership
 MAR,Toubkal,MAR,other,supercomputer,UM6P,,2026-10-31-mar-hicham-el-habti-sept-fonctions-a-l-ocp-et-a-l-um6p
+MAR,"Hassan data centre, Rabat",higher education ministry data centre,other,,higher education ministry,,2026-12-30-mar-study-university-data-centres-digitisation
 MDG,PRODIGY Tsimbazaza primary data centre,Data Center principal Tsimbazaza,other,,UGD / PRODIGY (state),,2026-04-21-publication-documents-gres-prodigy-datacenters
 MDG,PRODIGY Iavoloha secondary data centre,Data Center secondaire Iavoloha,other,,UGD / PRODIGY (state),,2026-04-21-publication-documents-gres-prodigy-datacenters
 MDG,STELLARIX data centres (Galaxy Andraharo; Analakely),Nos Datacenters,datacentre,,STELLARIX,"described as Tier III ready, not certified",2025-12-11-stellarix-colocation-housing-antananarivo
@@ -1461,6 +1464,7 @@ MUS,Rose-Belle data centre,Mauritius,other,Tier IV data centre,Mauritius Telecom
 MUS,Emtel Arsenal data centre,Mauritius,datacentre,,Emtel,,2026-12-05-mus-u-s-africa-business-summit-questions-a-marcelo-aleman-maurice-peut-auj
 MUS,Rose-Belle data centre (Tier IV),Maurice,datacentre,,Mauritius Telecom,IV,2026-12-28-accord-sur-le-mauritius-africa-asia-cable-mt-et-emtel-faire-de-maurice
 MUS,ai.emtel.com,Maurice,other,NVIDIA GPU,Emtel,,2026-12-28-accord-sur-le-mauritius-africa-asia-cable-mt-et-emtel-faire-de-maurice
+MUS,"Tier IV Data Centre, Rose-Belle",Mauritius,datacentre,,,IV,2026-12-30-mus-personnalites-2026-technologies-de-linformation-et-de-la-communication
 MWI,"OCL Tier 3 data centre, Kanengo",MWI,datacentre,,TNM (acquired from OpenConnect Limited),,2026-09-11-tnm-malawi-ocl-data-centre-cloud-infrastructure
 MWI,"TNM data centre, Limbe",MWI,other,,TNM,,2026-09-11-tnm-malawi-ocl-data-centre-cloud-infrastructure
 MWI,"CTN AI-enabled edge data centre, Lilongwe",MWI,other,,Converged Technology Networks,,2026-09-09-mwi-linkedin-longwe-ctn-ai-edge-data-centres
@@ -1835,6 +1839,11 @@ NGA,INFRAGORA data centres,two proposed centres in Lagos and Delta states under 
 NGA,Digital Realty Nigeria,Nigeria,datacentre,,,,2026-12-27-nga-data-localisation-digital-realty-equinix-mtn-others-assure-cbn-of-read
 NGA,Medallion Data Centres,Nigeria,datacentre,,,,2026-12-27-nga-data-localisation-digital-realty-equinix-mtn-others-assure-cbn-of-read
 NGA,Equinix,Nigeria,datacentre,,,,2026-12-27-nga-data-localisation-digital-realty-equinix-mtn-others-assure-cbn-of-read
+NGA,Digital Realty data centre,NGA,datacentre,,Digital Realty,,2026-12-31-nga-cbn-keeps-local-data-deadline-readiness
+NGA,Equinix data centre,NGA,datacentre,,Equinix,,2026-12-31-nga-cbn-keeps-local-data-deadline-readiness
+NGA,Rack Centre,NGA,datacentre,,,,2026-12-31-nga-cbn-keeps-local-data-deadline-readiness
+NGA,21st Century Technologies data centre,NGA,datacentre,,21st Century Technologies,,2026-12-31-nga-cbn-keeps-local-data-deadline-readiness
+NGA,MTN data centre,NGA,datacentre,,MTN,,2026-12-31-nga-cbn-keeps-local-data-deadline-readiness
 RWA,"AOS data centre, Kigali","AOS data centre, Kigali",other,,AOS,,2026-03-19-water-policy-data-centres-newtimes
 RWA,"Africa Data Centres Kigali (2MW, planned)","Africa Data Centres Kigali (2MW, planned)",other,,Africa Data Centres (Cassava Technologies),,2022-11-28-africa-data-centres-kigali-2mw-data-centre
 RWA,Strettch Cloud,Strettch Cloud,other,,Strettch,,2026-08-26-four-african-cloud-startups-to-watch-2026

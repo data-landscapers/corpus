@@ -376,13 +376,14 @@ Internet kits and subscriptions were handed to 23 communes in 2026; nothing foun
 
 ### Congo: 2 Nascent
 
-In February 2026 a World Bank-funded project was asked to extend internet access to town halls; no source found says how many communes are connected.
+A Brazzaville town hall was connected in 2025 under a World Bank-funded project; no source found says how many communes are connected.
 
 *Advancing.*
 
 - The PATN steering committee, at its fifth session on 26 February 2026, recommended continuing and intensifying efforts to extend internet access within public administrations, town halls (mairies) among them with ministries and hospitals, so that they can interconnect with the state's digital platforms, and approved reallocating funds towards the connectivity component; ACI reports it and gives no number of town halls connected ([source, 2026-02-26](https://www.aci.cg/congo-numerique-le-budget-du-patn-pour-lexercice-2026-arrete-a-21872-milliards-de-fcfa/)).
 - The internet access the PATN steering committee asked on 26 February 2026 to be extended is access within the public administrations themselves, town halls included, provided under the state's project; the document describes an effort to be continued and does not say any town hall is connected ([source, 2026-02-26](https://www.aci.cg/congo-numerique-le-budget-du-patn-pour-lexercice-2026-arrete-a-21872-milliards-de-fcfa/)).
 - ACI's account of the PATN steering committee of 26 February 2026 names town halls among the administrations to be given internet access and gives no count or share of town halls connected ([source, 2026-02-26](https://www.aci.cg/congo-numerique-le-budget-du-patn-pour-lexercice-2026-arrete-a-21872-milliards-de-fcfa/)).
+- ACI reports that the Ouenzé town hall in Brazzaville is among sites connected under the fibre deployment programme of the digital transformation acceleration project, with the minister saying connected administrations are given five years of free broadband and inauguration is due in April ([source, 2025-03-06](https://www.aci.cg/congo-numerique-visite-des-installations-des-sites-connectes-pour-faciliter-lacquisition-des-pieces-administratives/)).
 
 ### Cote d'Ivoire: 2 Nascent
 

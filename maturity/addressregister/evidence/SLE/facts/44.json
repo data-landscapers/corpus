@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-30-sierra-leone-digital-farmer-registry-national-id",
+ "facts": [],
+ "systems": [
+  {
+   "system": "National Digital Farmer Registry",
+   "country_label": "Sierra Leone",
+   "class": "other",
+   "platform": "",
+   "owner": "Ministry of Agriculture and Food Security",
+   "tiers": ""
+  }
+ ],
+ "note": "The pilot farmer registry records farm geolocation but does not give places addresses."
+}

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "protection",
-      "stage": "unplaced",
-      "rules": "",
+      "stage": "3",
+      "rules": "inforce",
       "redress": "",
       "enforced": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether consumer-protection rules apply to digital finance.",
-      "note": "First pass: counted from the four questions by study-ladder-consumerprotection.py.",
-      "as_at": "2026-11-30"
+      "stage_sources": "LBR-005;LBR-001",
+      "gaps": "No source found since October 2023 says a financial ombudsman or complaints unit takes complaints.",
+      "note": "A December 2026 statement by the central bank governor, with the 2020 regulations and 2022 digital credit guidelines, shows rules in force. The complaints route is known only from the 2020 regulations, outside the window, so not 4.",
+      "as_at": "2027-01-01"
     }
   ]
 }

@@ -68,6 +68,7 @@ BEN,2026-04-14-ben-ciomag-souverainete-cloud-hebergement,,2026-10-19
 BEN,"2026-05-16 World Bank, African DPAs outline formula for trusted digital identity, DPI",,2026-10-19
 BEN,2026-06-08-ben-what-is-ai-regulation-in-benin,,2026-10-22
 BEN,2026-06-25-apdp-bilan-2025-conformite,,2026-10-19
+BEN,2026-06-25-ben-data-protection-authority-2025-results,,2027-01-01
 BEN,2026-07-01-ben-decret-2026-422-nomination-membres-apdp,,2026-11-10
 BEN,2026-09-03-ben-lanation-apdp-gouvernance-donnees,,2026-10-19
 BEN,2026-09-15-ben-techreviewafrica-apdp-17-officers-sworn-in,,2026-10-19
@@ -225,6 +226,7 @@ CPV,2024-01-01-cpv-coopstat-janeiro-julho-january-july-2024,,2026-11-15
 CPV,2024-04-30-cpv-cnpd-apresenta-relatorio-de-atividades-de-2023,,2026-10-30
 CPV,2024-12-30-cpv-2025-cnpd,,2026-10-19
 CPV,2024-12-30-cpv-lei-45-x-2024-orcamento-do-estado-2025-source,,2026-10-19
+CPV,2025-01-01-cpv-autorizacoes,,2027-01-01
 CPV,2025-01-16-cape-verde-data-protection-law-dla-piper,,2026-10-19
 CPV,2025-02-02-cnpd-faustino-varela-ia-big-data-direitos-expressodasilhas,,2026-10-19
 CPV,2025-03-19-cnpd-dialogo-governanca-dados-regulacao-ia-expressodasilhas,,2026-10-19
@@ -237,6 +239,7 @@ CPV,2026-04-24-cpv-cnpd-cabo-verde-um-percurso-de-onze-anos,,2026-10-30
 CPV,2026-06-23 Bimonthly Update on Privacy in Africa (January & February 2026),,2026-10-19
 CPV,2026-10-01-2026-iiag-scorecard-cape-verde,,2026-12-23
 CPV,2026-11-13-cpv-microsoft-outage-state-platforms,,2026-11-15
+CPV,2026-12-30-cpv-rtp-cadastro-social-unico-cnpd-investigating,,2027-01-01
 DJI,2025-07-01 Djibouti Digital Code adopted by National Assembly,,2026-10-19
 DJI,2025-11-05 Review of Djibouti Data Protection Law,,2026-10-19
 DJI,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -431,8 +434,10 @@ KEN,2025-09-12-ken-national-data-governance-policy-formulation-kicks-off,,2026-1
 KEN,2025-10-22-ken-multi-agency-committee-formed-to-coordinate-cybersecurity-matters,,2026-10-28
 KEN,2025-12-04-ken-platinum-credit-to-pay-complainant-sh400-000-for-unsolicited-texts-cal,,2026-10-30
 KEN,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+KEN,2026-01-26-ken-odpc-issues-184-compensation-orders,,2027-01-01
 KEN,2026-02-23-nga-gpa-joint-statement-ai-generated-imagery-privacy,,2026-11-25
 KEN,2026-04-30-bbc-meta-row-workers-smart-glasses-lose-jobs,,2026-10-28
+KEN,2026-05-12-ken-afcfta-digital-trade-gap-analysis-validation,,2027-01-01
 KEN,2026-05-13-kabogo-betting-firms-children-data-nation,,2026-10-19
 KEN,2026-05-18-ken-kenya-builds-ai-policy-framework-through-multi-stakeholder-collaborati,,2026-11-13
 KEN,2026-06-23 Bimonthly Update on Privacy in Africa (January & February 2026),,2026-10-19
@@ -489,6 +494,7 @@ KEN,2026-12-25-ken-court-cancels-odpc-cctv-award,,2026-12-25
 KEN,2026-12-26-privacy-violation-what-you-post-online-this-festive-season,,2026-12-27
 KEN,2026-12-28-betika-odibets-face-probe-over-subscriber-data-theft,,2026-12-28
 KEN,2026-12-30-ken-odpc-2026-compensation-orders,,2026-12-31
+KEN,2026-12-31-ken-ai-cyberattacks-outlook-2027,,2027-01-01
 LBR,2024-02-23-lbr-data-protection-laws-of-the-world-liberia,,2026-12-02
 LBR,2025-02-27 Liberia struggles to enforce privacy and data protection laws,,2026-10-19
 LBR,2025-06-11-house-reviews-privacy-data-protection-bill-observer,,2026-10-19
@@ -852,6 +858,7 @@ SDN,2026-05-21-sudan-sudapass-terms-and-conditions,,2026-12-18
 SDN,2026-06-23 Bimonthly Update on Privacy in Africa (January & February 2026),,2026-10-19
 SDN,2026-10-01-2026-iiag-scorecard-sudan,,2026-12-23
 SDN,2026-11-01-sdn-sudan-council-of-ministers-approves-draft-cybersecurity-data-ai-digital-transformation-laws,,2026-11-04
+SDN,2026-12-20-altaghyeer-sdn-who-holds-banking-data,,2027-01-01
 SDN,2026-12-25-sdn-cbos-extends-bank-customer-data-update-to-31-january-2027,,2026-12-25
 SEN,2018-05-11-data-security-cybercrime-senegal,,2026-10-19
 SEN,2024-04-20-sen-la-plateforme-kay-voter-mise-en-demeure-par-la-cdp-pour-des-sms-non-so,,2026-10-19
@@ -1113,6 +1120,7 @@ UGA,2026-11-23-xea-eac-advances-regional-framework-for-trusted-cross-border-data
 UGA,2026-11-24-bdi-burundi-faces-data-protection-test-as-eac-advances-regional-rules,,2026-11-25
 UGA,2026-11-26-uga-eight-government-agencies-fail-data-protection-audit,,2026-11-26
 UGA,2026-11-26-uga-eight-government-institutions-fail-data-protection-audit,,2026-11-26
+UGA,2026-11-26-uga-pdpo-knowledge-center,,2027-01-01
 UGA,2026-11-27-uga-ict-ministry-lumumba-pdpo-audit-manual-consolidated-report-63-71,,2026-11-30
 UGA,2026-12-14-uga-cipesa-napbhr-digital-rights,,2026-12-16
 UGA,2026-12-14-uga-mutabazi-trust-ai-governance-op-ed,,2026-12-16
@@ -1218,6 +1226,7 @@ ZAF,2026-12-15-opt-out-registry-tweaks-wont-delay-direct-marketing-enforcement,,
 ZAF,2026-12-15-zaf-pick-n-pay-asap-offline,,2026-12-18
 ZAF,2026-12-15-zaf-right-to-care-cyber-incident,,2026-12-18
 ZAF,2026-12-15-zaf-spot-money-security-update,,2026-12-18
+ZAF,2026-12-15-zaf-sundayworld-telecoms-giants-clash-eca-amendment-bill,,2027-01-01
 ZAF,2026-12-16-zaf-amplifin-cyber-notice,,2026-12-18
 ZAF,2026-12-17-zaf-citizen-pick-n-pay-breach,,2026-12-18
 ZAF,2026-12-17-zaf-psg-update-cyber-incident,,2026-12-18
@@ -1230,11 +1239,13 @@ ZAF,2026-12-20-zaf-cyberattacks-raise-questions-over-south-africa-s-public-and-p
 ZAF,2026-12-20-zaf-mr-price-yotpo-breach,,2026-12-21
 ZAF,2026-12-21-intelwatch-watchtower-gvg-lesotho-zimbabwe,,2026-12-23
 ZAF,2026-12-22-ramaphosa-appoints-stroom-information-regulator,,2026-12-23
+ZAF,2026-12-22-zaf-parliament-2026-year-end-statement,,2027-01-01
 ZAF,2026-12-23-zaf-citizen-data-breaches-top-3000-2026,,2026-12-24
 ZAF,2026-12-23-zaf-rain-delivery-system-breach-customer-data,,2026-12-25
 ZAF,2026-12-24-zaf-moneyweb-stroom-regulator-breaches-funding,,2026-12-25
 ZAF,2026-12-24-zaf-pepkor-security-breach-exposes-data-of-1-57-million-customers,,2026-12-25
 ZAF,2026-12-25-zaf-pepkor-plus-more-rewards-breach,,2026-12-27
+ZAF,2026-12-30-zaf-citadel-client-portal-data-breach,,2027-01-01
 ZMB,2024-02-23-zmb-data-protection-commission-to-initiate-inspections-and-enforcement,,2026-11-01
 ZMB,2024-04-26-zmb-data-protection-compliance-insights-into-the-revised-enforcement-roadm,,2026-10-30
 ZMB,2024-12-11-zmb-smart-zambia-dzap-general-procurement-notice,,2026-10-23
@@ -1282,6 +1293,7 @@ ZWE,2026-10-15-zwe-hanyani-data-protection-act-protect-or-censor,,2026-10-19
 ZWE,2026-10-22-zwe-fraud-in-2030-starts-now-what-the-econet-whatsapp-business-hijackings-revea,,2026-10-24
 ZWE,2026-10-23-zwe-potraz-ordered-to-crack-down-on-poor-network-service-data-fraud-news-hour,,2026-10-26
 ZWE,2026-10-25-lso-southern-africa-s-women-are-online-but-the-law-protecting-them-has-yet-to-follow,,2026-10-27
+ZWE,2026-11-09-zwe-potraz-crowned-africa-s-top-data-protection-regulator-at-piccaso-award,,2027-01-01
 ZWE,2026-11-12-zwe-potraz-puts-zimbabwe-on-africas-digital-map,,2026-11-13
 ZWE,2026-11-30-sadc-launches-regional-data-protection-working-group-in-kariba,,2026-12-01
 ZWE,2026-12-01-zwe-ictworks-zwe-health-records,,2026-12-02

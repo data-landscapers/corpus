@@ -124,3 +124,5 @@
 {"n": 460, "slug": "2026-12-28-cod-3000-sites-telecoms-ruraux-2030", "facts": [], "systems": [], "note": "No government payment to people stated."}
 {"n": 461, "slug": "2026-12-28-cod-audit-paie-systeme-numerique-integre", "facts": [{"sub_indicator": "g2p", "aspect": "payment", "value": "inservice", "fact": "The Prime Minister's office reports the head of the Inspection Generale des Finances saying that the pay of state agents and civil servants passes through the banks.", "as_of": "2026-12-09", "date_precision": "day", "system": "civil service payroll through banks", "class": "g2p"}], "systems": [], "note": ""}
 {"n": 462, "slug": "2026-12-28-high-hopes-advancing-africa-s-satellite-ambitions", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
+{"n": 463, "slug": "2026-12-30-africa-d2d-connectivity-ambitions-accelerating", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
+{"n": 466, "slug": "2026-12-30-pay1st-drc-mpesa-downtime", "facts": [], "systems": [], "note": "Gateway incident notice; no government payments to people."}

@@ -112,3 +112,11 @@
 {"n": 770, "slug": "2026-12-28-ken-questions-over-somali-national-id-registration", "facts": [], "systems": [], "note": "No identity number at birth is mentioned."}
 {"n": 771, "slug": "2026-12-28-kenya-jkia-egates-immigration-system-failures", "facts": [], "systems": [], "note": "Nothing on numbers given at birth."}
 {"n": 772, "slug": "2026-12-29-attackers-went-around-national-digital-id-2026", "facts": [], "systems": [], "note": "Nothing on a number given at birth."}
+{"n": 774, "slug": "2026-12-31-ken-ghost-schools-learners-scandal-senior-education-officials-face-arrests", "facts": [], "systems": [], "note": "Pupils without birth certificates may now be registered; no identity number at birth is mentioned."}
+{"n": 775, "slug": "2026-12-17-ken-8-million-gen-z-not-yet-registered-as-voters-ahead-of-2027-polls", "facts": [], "systems": [], "note": "No number at birth stated."}
+{"n": 776, "slug": "2024-03-19-ken-kenya-licences-four-e-certification-providers", "facts": [], "systems": [], "note": "Nothing on an ID number at birth."}
+{"n": 782, "slug": "2025-12-10-ken-kenya-s-birth-registrations-attain-70-per-cent-mark-statistics-show", "facts": [{"sub_indicator": "frombirth", "aspect": "number", "value": "underway", "fact": "The Star reports that the state plans to introduce a Unique Personal Identifier, to be assigned at birth and serve as a lifelong identity number.", "as_of": "2025-12-10", "date_precision": "day", "system": "Unique Personal Identifier (UPI)", "class": "birthnumber"}], "systems": [], "note": ""}
+{"n": 784, "slug": "2026-12-31-ken-cctv-national-id-facial-recognition-critique", "facts": [], "systems": [], "note": "No number at birth stated."}
+{"n": 785, "slug": "2026-12-30-ken-duale-eastleigh-id-drive", "facts": [], "systems": [], "note": "Nothing on an ID number at birth."}
+{"n": 787, "slug": "2026-12-31-ken-ai-cyberattacks-outlook-2027", "facts": [], "systems": [], "note": "No identity number at birth is mentioned."}
+{"n": 788, "slug": "2026-12-31-kenya-high-court-freezes-miru-contract-nation", "facts": [], "systems": [], "note": "Nothing on an ID number at birth."}

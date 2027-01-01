@@ -9,10 +9,10 @@
       "reported": "reported",
       "cap": "",
       "flags": "",
-      "stage_sources": "MOZ-004;MOZ-002;MOZ-003",
+      "stage_sources": "MOZ-004;MOZ-005;MOZ-006",
       "gaps": "No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.",
-      "note": "MTN MoMo's South Africa-Mozambique wallet corridor is in service (MOZ-004), and the SARB lists six banks for Mozambique in SADC-RTGS (MOZ-002). Its June 2026 table gives the country 215 settlements worth ZAR 261.79 million (MOZ-003), a figure for the country. On the stage 5 standard (R210) this is 4: 40%; 15 banks from BM Annual Report 2025. Seven were linked in 2023. No count found for other African systems.",
-      "as_at": "2026-12-31"
+      "note": "A wallet corridor from South Africa is in service, and SADC-RTGS lists six banks and settled 469 transactions for the country in October 2026 (MOZ-005, MOZ-006). Six banks are 40% of the 15 in the central bank's 2025 annual report, so not 5.",
+      "as_at": "2027-01-01"
     }
   ]
 }

@@ -1,7 +1,7 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
 RWA,hmis,governance,qualifier,owner:ministry;plan:none,2025,RWA-012;RWA-020,RWA-017=owner:ministry;RWA-028=owner:ministry;RWA-031=owner:ministry,not stated: finance
-RWA,hmis,tiers,coverage,T1;T2;T3;T4,2024-06,RWA-024;RWA-025,RWA-002=T3;RWA-030=T2;T3,
-RWA,hmis,digitised,coverage,facility,2023-12,RWA-026;RWA-029,,
+RWA,hmis,tiers,coverage,T1;T2;T3,2024-06,RWA-024,RWA-025=T1;T2;T3;T4;RWA-002=T3;RWA-030=T2;T3,
+RWA,hmis,digitised,coverage,facility,2023-12,RWA-026;RWA-029,,nothing dated since 2024-01-01
 RWA,hmis,last12,qualifier,,,,,nothing found
 RWA,hmis,clinics,coverage,share:100%,2023-12,RWA-027,RWA-011=count:700,
 RWA,emr,governance,qualifier,owner:ministry;plan:current;finance:donor,2026-05,RWA-006;RWA-038;RWA-039,RWA-013=finance:donor;RWA-014=plan:current;RWA-015=owner:ministry;RWA-037=owner:partner,

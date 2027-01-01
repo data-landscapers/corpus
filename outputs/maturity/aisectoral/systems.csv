@@ -67,6 +67,7 @@ COD,Etoile Bleue,DR Congo,sectorai,"digital platform with geolocation and AI-ass
 COD,"AI radiology equipment, PNLT",PNLT AI radiology,sectorai,,Programme national de lutte contre la tuberculose,,2025-03-25-cod-acp-pnlt-tuberculose-radiologie-ia
 COD,IRMS-DGRK,DRC (Kinshasa),sectorai,,Direction générale des recettes de Kinshasa,city,2026-08-12-cod-dgrk-apres-la-vignette-kinshasa-veut-digitaliser-les-impots-et-taxes
 COD,AI-assisted State Exam grading,DR Congo,sectorai,automated grading,Ministry of National Education and New Citizenship,,2025-08-06-cod-minedu-nc-tribune-ai-grading-state-examination
+COD,Planetary Prediction Engine,DR Congo,sectorai,Google,Google,,2026-12-29-cod-aiforkind-google-earth-ai-ebola-forecast
 COM,DHIS2 (malaria case data),Comoros,other,DHIS2,,,2026-05-11-dhis2-community-ai-predictive-epidemiology-malaria-comoros
 COM,EIOS,Comoros,sectorai,Epidemic Intelligence from Open Sources,WHO with Ministry of Health,,2025-04-24-com-comores-l-oms-forme-sur-l-initiative-d-intelligence-epidemique-a-parti
 CPV,Monitoring Tools and Artificial Intelligence for Smart Agriculture,Cabo Verde,other,"sensors, drones and AI models","University of Cape Verde with UNDP Accelerator Lab, Primebotics and a producers' association",,2024-03-15-cpv-agricultural-transition-using-the-internet-of-things-and-artificial-in
@@ -119,6 +120,8 @@ EGY,Remote diagnostic units,Presidential Initiative for Remote Diagnostics,other
 EGY,Robots and AI in surgical operations,Egypt,sectorai,,Ministry of Health,,2026-12-17-egy-draft-law-digital-healthcare-telehealth
 EGY,AI and machine learning satellite image analysis applications,Ministry of Water Resources and Irrigation applications,sectorai,,Ministry of Water Resources and Irrigation,,2026-12-27-egy-irrigation-ministry-satellite-ai-nile-encroachment
 EGY,AI applications under the second-generation water system 2.0,Egypt,sectorai,,Ministry of Water Resources and Irrigation,,2026-12-28-egy-irrigation-ministry-microsoft-ai
+EGY,Egyptian Climate Insights Platform (ECIP),Egypt,sectorai,,,,2026-12-31-eg-idsc-ai-climate-study-workshop
+EGY,smart assistant for members of the Public Prosecution,Egypt,sectorai,,Public Prosecution,,2026-12-31-eg-public-prosecution-ai-data-centre
 ERI,CAD4TB,CAD4TB,sectorai,offline software,Thirona and Delft Imaging,,2020-03-06-eri-delft-cad4tb-moh-tb-screening
 ERI,CAD4TB,Eritrea,sectorai,Delft Light,Ministry of Health,,2026-01-01-eri-delft-imaging-impact-eritrea-cad4tb
 ETH,national monitoring and evaluation platform,Ethiopia,sectorai,"unified digital platform ('One Plan, One Report')",Ministry of Planning and Development,national,2026-05-18-ethiopia-data-sovereignty-ai-monitoring-platform
@@ -159,6 +162,7 @@ GHA,AI tutor,GHA,other,,,,2026-12-12-xgl-world-bank-group-calls-for-ai-driven-de
 GHA,MechAfrica,Ghana,other,MechAfrica,MechLink,,2026-12-14-elvis-gyasi-owusu-mechafrica-offline-farmers
 GHA,AI-enabled digital X-ray systems for tuberculosis screening,Ghana,sectorai,,Ghana Health Service,,2026-12-17-gha-communications-committee-chair-warns-ai-could-widen-africa-s-rural-urban-digital
 GHA,Speak GA,Ghana,other,www.speakga.org,Codetrain Africa,,2026-12-21-gha-codetrain-speak-ga-ai-platform
+GHA,Publican,Ghana,sectorai,,Ghana Revenue Authority,,2026-12-30-more-revenue-no-new-taxes-what-ghana-achieved-together-in-2026
 GIN,Plateforme numerique de suivi des alertes du COU-SP,Guinee,other,,ANSS / Ministere de la Sante et de l'Hygiene publique,,2026-09-15-gin-guineejet-anss-oim-ia-urgences-sanitaires
 GIN,AI-powered fundus camera,Guinea,other,,,,2026-12-23-xgl-xinhua-china-open-source-ai-developing-countries
 GIN,AI pediatric assistant,Guinea,other,,,,2026-12-23-xgl-xinhua-china-open-source-ai-developing-countries
@@ -292,6 +296,7 @@ MWI,NDK AI loan scoring,Malawi,other,,TNM,,2026-12-09-mwi-tnm-ai-credit-scoring-
 MWI,AI for Public Good Challenge,AI for Public Good Challenge,other,,"UniPod Malawi, supported by UNDP",,2026-06-24-mwi-malawi-government-stakeholders-convene-at-unipod-to-shape-ai-solutions
 MWI,AI Collaborative: Health (AIC:H),Malawi,other,,"Emerson Collective, Google.org, Global Fund, Gates Foundation Exemplars with health ministries",,2026-12-09-gha-aic-h-40m-ai-for-health-in-africa
 MWI,AutLearn,AutLearn,other,AI tutor application,Student developers,,2026-12-18-mwi-times-ai-special-needs-education
+MWI,Opportunity International AI chatbot,Malawi,other,,Opportunity International,,2025-09-12-mwi-malawi-farmers-turn-to-ai-to-boost-their-yields
 NAM,Remote Sensing Agricultural Services Agreement crop monitoring system,Namibia,sectorai,AI and satellite imagery,Ministry of Agriculture (contractor 6th Grain Corporation),,2026-08-20-namibian-cabinet-blocks-us-ai-crop-monitoring-tender
 NAM,AI agricultural monitoring programme,Namibia,sectorai,6th Grain Corporation,"Ministry of Agriculture, Fisheries, Water and Land Reform",,2026-08-17-namibia-agriculture-ai-deal-6th-grain-transparency
 NAM,CAD4TB,Namibia,sectorai,,Delft Imaging,,2026-02-15-nam-namibia-occurrence-of-asymptomatic-tb-in-active-case-finding-campaign
@@ -354,6 +359,7 @@ SEN,SAED AI models for recession-crop area estimation,Senegal,sectorai,,SAED,,20
 SEN,Tolbi,Senegal,other,,Tolbi (company),,2026-12-09-google-accra-ai-community-centre-first-year
 SEN,hub d’intelligence artificielle,hub d’intelligence artificielle,other,,,,2025-09-24-sen-le-senegal-signe-un-partenariat-strategique-de-10-millions-de-dollars
 SEN,Tolbi,Senegal,other,voice guidance for smallholder farmers,Tolbi (company),,2026-12-09-gha-google-blog-accra-ai-centre-applied-ai-lab-demo-day
+SEN,Senegal country node (hybrid AI-enabled surveillance architecture),Senegal,sectorai,WHO AFRO Dakar emergency hub initiative,,,2026-12-29-xaf-frontiers-who-afro-sovereign-data-infrastructure
 SLE,Medicine allocation decision-support system,Sierra Leone medicine allocation tool,sectorai,,Government of Sierra Leone,,2026-06-22-sle-penn-today-healthcare-logistics-ai
 SLE,BabyChecker,Sierra Leone,sectorai,smartphone AI ultrasound,Delft Imaging,,2026-02-16-sle-how-ai-ultrasound-babychecker-is-strengthening-pregnancy-monitoring-in
 SOM,SAADAAL,Somalia,sectorai,AI-powered early warning system,"Shaqodoon Organization, deployed with the Ministry of Humanitarian Affairs and Disaster Management of Southwest State",sub-national,2026-04-29-somalia-shaqodoon-saadaal-ai-early-warning

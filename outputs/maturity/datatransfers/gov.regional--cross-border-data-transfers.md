@@ -24,8 +24,8 @@ The African Union's Convention on Cyber Security and Personal Data Protection (t
 | 4 Operating | 2 |
 | 3 Established | 14 |
 | 2 Nascent | 25 |
-| 1 Absent | 2 |
-| Unplaced | 11 |
+| 1 Absent | 3 |
+| Unplaced | 10 |
 | No evidence | 0 |
 
 ## Countries
@@ -305,6 +305,12 @@ Eritrea has no data protection law and no rule on sending data abroad, as review
 
 - Levellers, in a legal-status page last reviewed 8 June 2026, states that Eritrea has no data protection legislation and no restriction on cross-border transfer of data in its law ([source, 2026-06-08](https://www.levellers.ai/what-is/ai-regulation-eritrea)).
 
+### South Sudan: 1 Absent
+
+As at September 2026 no rule protects personal data sent abroad; whether a draft bill would set one is not known.
+
+- Youth Democracy Cohort states that South Sudan has no data protection law in force and no rules on cross-border data transfers; a civil society draft bill handed to the National Communications Authority is not tabled ([source, 2026-09-11](https://youthdemocracycohort.com/stories/digital-rights-south-sudan/)).
+
 ### Sudan: 1 Absent
 
 As of July 2026 no Sudanese law governs sending data abroad; the country signed the Malabo Convention in 2023 but has not ratified it.
@@ -364,12 +370,6 @@ Not established: No source found says whether Niger has a law, regulation or dra
 Sierra Leone requires telecoms regulator approval to send subscriber registration data abroad (2020); no general transfer rule or Malabo ratification is on file.
 
 Not established: No source found of a law setting a condition on sending personal data in general abroad, or of a ratification of the Malabo Convention.
-
-### South Sudan: Unplaced
-
-No rule on sending data abroad is on file for South Sudan, and it has not signed or ratified the Malabo Convention.
-
-Not established: No source found of any law on sending personal data abroad, or of a signature or ratification of the Malabo Convention.
 
 ### Togo: Unplaced
 

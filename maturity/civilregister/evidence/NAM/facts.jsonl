@@ -43,3 +43,4 @@
 {"n": 159, "slug": "2026-12-23-nam-kunene-residents-face-hundreds-of-kilometres-for-ids", "facts": [], "systems": [], "note": "No digital registration system or paper-only statement."}
 {"n": 160, "slug": "2026-10-01-nam-business-today-bipa-launches-online-name-reservation-platform", "facts": [], "systems": [], "note": "Nothing on civil registration."}
 {"n": 161, "slug": "2026-03-07-nam-only-45-3-compliant-with-beneficial-ownership-declaration", "facts": [], "systems": [], "note": "Nothing on civil registration."}
+{"n": 162, "slug": "2026-09-18-nam-namibia-strengthens-digital-birth-and-death-notification-system", "facts": [], "systems": [{"system": "eNotification", "country_label": "Namibia", "class": "other", "platform": "", "owner": "Ministry of Health and Social Services", "tiers": ""}], "note": "The platform notifies births and deaths, which the document distinguishes from formal registration."}

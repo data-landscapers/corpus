@@ -159,3 +159,11 @@
 {"n": 595, "slug": "2026-12-29-xwa-sikafinance-mobile-money-uemoa-inclusion-financiere", "facts": [], "systems": [], "note": "BCEAO rules and PI-SPI are stated for the UEMOA, not for the country by name."}
 {"n": 596, "slug": "2026-12-28-sen-diba-reforme-fiscale-jeux-en-ligne-plateforme-artp", "facts": [], "systems": [], "note": "No central bank role stated."}
 {"n": 597, "slug": "2026-12-29-xwa-sikafinance-banques-mal-protegees-cyberattaques-banque-mondiale", "facts": [], "systems": [], "note": "The WAEMU Banking Commission cybersecurity circular answers none of the payment-role questions."}
+{"n": 598, "slug": "2026-12-30-sen-fidak-journee-dakar-digitalisation", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 599, "slug": "2026-12-30-sen-numerique-culture-artisanat-tourisme", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 600, "slug": "2026-06-29-sen-licensed-institutions-list-senegal", "facts": [{"sub_indicator": "centralbank", "aspect": "mandate", "value": "licensing", "fact": "The BCEAO and UMOA Banking Commission list of licensed institutions, updated 29 June 2026, shows 12 payment institutions and 5 electronic money institutions licensed in Senegal.", "as_of": "2026-06-29", "date_precision": "day", "system": "Listes des établissements agréés de l'UMOA", "class": "oversight"}], "systems": [], "note": ""}
+{"n": 601, "slug": "2026-12-31-african-languages-ai-commercial-value", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 602, "slug": "2026-12-31-sen-ofnac-sonko-plateforme-mobile-money", "facts": [], "systems": [], "note": "Corruption allegation; nothing on the central bank."}
+{"n": 603, "slug": "2026-12-29-sen-quickpay-agent-accounts-hack-complaint", "facts": [], "systems": [], "note": "No central bank role is stated."}
+{"n": 604, "slug": "2026-12-31-sle-ncra-ecowas-id-passport-free-travel", "facts": [], "systems": [], "note": "Nothing on payments oversight."}
+{"n": 605, "slug": "2026-12-31-what-did-africa-do-with-ai-2026", "facts": [], "systems": [], "note": "No central bank is mentioned."}

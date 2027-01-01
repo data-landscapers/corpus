@@ -99,3 +99,6 @@
 {"n": 355, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No central bank role stated."}
 {"n": 356, "slug": "2026-12-27-development-banks-are-now-leading-african-startup-funding-rounds", "facts": [], "systems": [], "note": "Nothing on the central bank."}
 {"n": 358, "slug": "2026-12-27-maroc-etude-adoption-dirham-numerique", "facts": [], "systems": [], "note": "No payments mandate, licensing, switch or PAPSS stated; a digital dirham is only prospective."}
+{"n": 360, "slug": "2026-12-30-mar-e-dirham-cybersecurite-dgssi", "facts": [], "systems": [{"system": "e-dirham", "country_label": "central bank digital currency, tested as proof of concept by Bank Al-Maghrib", "class": "other", "platform": "", "owner": "Bank Al-Maghrib", "tiers": ""}], "note": "The document covers cyber supervision of banks and CBDC experiments, not payment licensing, a switch or PAPSS."}
+{"n": 361, "slug": "2026-12-30-mar-sante-education-transition-numerique-dco-navigator", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 362, "slug": "2026-12-30-mar-auto-entrepreneur-electronic-payment-tax-relief", "facts": [], "systems": [], "note": "Nothing on the central bank."}

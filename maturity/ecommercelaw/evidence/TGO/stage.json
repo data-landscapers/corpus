@@ -8,10 +8,10 @@
       "reach": "rules",
       "cap": "",
       "flags": "",
-      "stage_sources": "TGO-002;TGO-003",
+      "stage_sources": "TGO-002;TGO-003;TGO-007",
       "gaps": "No source found shows that the law has been applied repeatedly in the past three years: four or more providers of electronic signatures or online sellers licensed or registered under it, orders or penalties, or an official count.",
-      "note": "Counted from the four questions by study-ladder-ecommercelaw.py.",
-      "as_at": "2026-10-13"
+      "note": "The decree under the law is in force and ARCEP Togo lists three trust service providers authorised in February 2026 (TGO-007). The top rung asks for four or more, penalties or an official count, so 4.",
+      "as_at": "2027-01-01"
     }
   ]
 }

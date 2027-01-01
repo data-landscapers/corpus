@@ -97,3 +97,4 @@
 {"n": 315, "slug": "2026-12-28-tza-what-2026-taught-us-digital-future", "facts": [], "systems": [], "note": "Data centres mentioned only in general."}
 {"n": 317, "slug": "2026-12-30-tza-tanzanias-2026-tech-breakthroughs-90-million-startup-funding-firs", "facts": [], "systems": [{"system": "National Internet Data Centre", "country_label": "Sh39bn allocated in 2026/27 to equip and expand it; first phase 42 racks", "class": "datacentre", "platform": "", "owner": "government", "tiers": ""}], "note": "An expansion budget is stated, but not that the centre rents to others, its Tier or a cloud region."}
 {"n": 318, "slug": "2026-12-30-africa-internet-subsea-cables-rest-of-world", "facts": [], "systems": [], "note": "No data centre or cloud region named."}
+{"n": 320, "slug": "2026-12-31-what-did-africa-do-with-ai-2026", "facts": [], "systems": [], "note": "No data centre in the country is mentioned."}

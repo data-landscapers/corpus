@@ -50,6 +50,7 @@ CMR,DHIS2,Cameroun,hmis,DHIS2,Ministere de la Sante Publique,"facilities, distri
 CMR,EWARS,Cameroun,other,EWARS,Ministere de la Sante Publique,districts,2023-03-20-cmr-minsante-bulletin-epidemiologique-annuel-2022
 CMR,DHIS2,système national d'information sanitaire (DHIS2),hmis,DHIS2,,,2025-11-03-cmr-vih-le-cameroun-muscle-sa-riposte-avec-le-nouvel-algorithme-de-depista
 CMR,iRHIS (Integrated Refugee Health Information System),Cameroon,other,iRHIS,UNHCR,,2026-12-14-cmr-unhcr-irhis-data-breach
+CMR,DHIS2,Cameroon,hmis,DHIS2,MINSANTE,,2026-10-24-cmr-cameroun-moins-de-10-des-deces-enregistres-la-solution-numerique-annon
 COD,DHIS2 Tracker (Ebola configuration),DRC,other,DHIS2,Ministry of Health with HISP DRC,provincial response teams,2026-06-02-dhis2-africa-cdc-ebola-outbreak-response-toolkit
 COD,national DHIS2 system,DRC,hmis,DHIS2,,"health facilities, health zones, province",2026-04-22-dhis2-community-surveillance-mpox-sud-kivu
 COD,Mpox surveillance mobile/web app connected to DHIS2,"South Kivu, DRC",other,"Flutter/Vue.js, ODK, DHIS2 REST API",Provincial Health Division Sud-Kivu,3 health zones,2026-04-22-dhis2-community-surveillance-mpox-sud-kivu
@@ -60,6 +61,8 @@ COD,DHIS2,DRC,hmis,DHIS2,Ministry of Health,,2025-10-15-cod-path-snapiform-ai-he
 COD,Etoile Bleue,Etoile Bleue emergency response,other,,Ministry of Health,,2026-11-09-rdc-un-systeme-connecte-pour-mieux-organiser-les-interventions-medical
 COD,InfoMed SIGL App,DR Congo,other,,ANAMED,,2026-11-21-cod-sante-la-cnss-engage-1-5-million-pour-digitaliser-la-gestion-de-ses-ce
 COD,Logimev,DR Congo,other,,,,2026-11-21-cod-sante-la-cnss-engage-1-5-million-pour-digitaliser-la-gestion-de-ses-ce
+COD,DHIS2,Kinshasa (birth data notified from health facilities),other,DHIS2,,,2025-05-01-cod-synergie-etat-civil-sante-pour-l-enregistrement-de-naissances-et-de-de
+COD,DHIS 2,DR Congo (birth registration pilot),other,DHIS 2,,,2024-06-27-cod-kongo-central-formation-sur-la-digitalisation-de-l-enregistrement-des
 COG,DHIS-2,Congo,hmis,DHIS2,Ministère de la Santé et de la Population,52 health districts to central,2022-08-12-cog-santetropicale-formation-cadres-dhis2
 COG,Systeme d'Information Communautaire (SIC),Congo,other,,Ministry of Health and Population,,2026-10-28-cog-talangai-lancement-de-la-formation-des-relais-communautaires-sur-lutil
 COG,DHIS2,Congo,hmis,DHIS2,,,2024-11-04-cog-selection-d-un-cabinet-international-pour-la-formation-de-52-gestionna
@@ -249,12 +252,14 @@ SDN,DHIS2,SDN,hmis,DHIS2,Ministry of Health,,2026-12-04-sdn-health-ministry-dhis
 SDN,DHIS2 maternal and perinatal death surveillance and response (MPDSR),نظام المعلومات الصحية الإلكتروني (DHIS2),other,DHIS2,,,2026-12-07-sdn-gezira-dhis2-maternal-death-surveillance-training
 SDN,Electronic epidemiological reporting system (النظام الإلكتروني للتبليغ الوبائي),"Gedaref State electronic epidemic reporting, in preparation, WHO-supported",other,,Gedaref State Ministry of Health,,2026-12-10-sdn-www-suna-sd-posts-sh-alkdarf-ttgh-llthol-alalktrony-fy-ntham
 SDN,"Early Warning, Alert and Response System (EWARS)",Sudan,other,EWARS,WHO and Health Cluster partners,,2026-12-10-sdn-who-electronic-disease-surveillance-ict-equipment
+SDN,منظومة السجل المتكامل للمواليد والوفيات,Sudan (Khartoum State),hmis,,Khartoum State Ministry of Health,state,2026-10-24-sdn-khartoum-integrated-birth-death-registry
 SEN,DHIS2,Senegal,hmis,DHIS2,Ministry of Health,"facility, district, region, national",2025-01-01-sen-rapport-d-analyse-analyse-des-indicateurs-de-sante-reproductive-matern
 SEN,DHIS2,Senegal,hmis,DHIS2,MSAS,,2024-01-01-sen-digitalisation-de-certains-systemes-et-services-de-sante
 SEN,DHIS2 for Education,Senegal,other,DHIS2,Ministry of Education,two districts,2024-01-01-dhis2-education-senegal
 SEN,DHIS2,DHIS2,hmis,DHIS2,Ministry of Health and Social Action,,2024-02-02-sen-osiris-dossier-patient-unique-partage
 SEN,national DHIS2 platform,Senegal,hmis,DHIS2,Ministry of Health and Public Hygiene,,2026-05-01-sen-projet-de-declaration-dsiss-ams79-point-12-10
 SEN,Dossier Patient Informatise (DPI),DPI national,other,,Ministere de la Sante et de l'Hygiene publique,,2026-12-01-sen-digitalisation-des-services-de-sante-une-amelioration-de-la-tracabilit
+SEN,plateformes nationales,national health data platforms,hmis,,ministry of health (DPRS),T3;T4,2026-12-31-sen-donnees-sanitaires-retention-dialogue-kaly
 SLE,Health Information Hub,Sierra Leone,hmis,,Ministry of Health,"national, district, facility",2026-01-20-sierra-leone-moh-launches-health-information-hub
 SLE,District Health Information System (DHIS2),Sierra Leone,hmis,DHIS2,Ministry of Health,,2026-01-20-sierra-leone-moh-launches-health-information-hub
 SLE,DHIS2-based health management information system,Sierra Leone,hmis,DHIS2,,national,2026-04-07-sierra-leone-mbsse-dhis2-national-education-data-hub

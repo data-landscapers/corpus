@@ -8,10 +8,10 @@
       "use": "enforcer",
       "cap": "",
       "flags": "",
-      "stage_sources": "NGA-023;NGA-011;NGA-009",
+      "stage_sources": "NGA-023;NGA-011;NGA-009;NGA-239",
       "gaps": "No source found shows that the rule has been applied repeatedly in the past three years: four or more organisations ordered, penalised, exempted or moved under it, or an official count.",
-      "note": "Reassessed 2026-10-29 on NITDA's survey with the CBN: compliance is due on 1 January 2027 and the survey counts institutions yet to begin, so the rule is not yet applied. The CBN is named to enforce it, which holds stage 4.",
-      "as_at": "2026-10-29"
+      "note": "Reassessed on the central bank's extension of 31 December 2026: compliance is now due on 30 September 2027, so the rule is not yet applied. The bank is named to enforce it, which holds stage 4.",
+      "as_at": "2027-01-01"
     }
   ]
 }

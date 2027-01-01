@@ -1,17 +1,18 @@
 {
- "iso3": "NGA",
- "cells": [
-  {
-   "sub_indicator": "population",
-   "stage": "no evidence",
-   "register": "",
-   "vital": "",
-   "used": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found names a population register, or says there is none.",
-   "note": "First pass: counted from the four questions by study-ladder-populationregister.py."
-  }
- ]
+  "iso3": "NGA",
+  "cells": [
+    {
+      "sub_indicator": "population",
+      "stage": "2",
+      "register": "underway",
+      "vital": "",
+      "used": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "NGA-001",
+      "gaps": "No source found says a population register is in service; the one row speaks of efforts to build a national population database.",
+      "note": "Reassessed 2027-01-01: the population commission's chairman spoke in August 2026 of efforts to build a national population database (NGA-001). That is a register under way; nothing says one is in service.",
+      "as_at": "2027-01-01"
+    }
+  ]
 }

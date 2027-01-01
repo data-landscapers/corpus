@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-006;GHA-004;GHA-001",
-      "gaps": "No source found shows electronic filing and payment in service for the main taxes and for customs duties.",
-      "note": "Reassessed 2026-11-04: the President gave GH¢1.6 billion of transactions through Ghana.gov since 2019 (May 2024), a figure for revenue paid electronically, which answers question 4; under the study file a later yes answers the earlier ones, so stage 5 although the main taxes are not shown. On the stage 5 standard (R210) this is 3: An MP's floor statement about digital platforms, not a share paid electronically. Read again for stage 4, which is not shown either: no source found shows electronic filing and payment in service for the main taxes and for customs duties.",
-      "as_at": "2026-12-31"
+      "gaps": "No source found shows that customs duties are filed and paid electronically; the move of domestic taxpayers onto the new tax system is phased.",
+      "note": "Domestic taxpayers are moving onto ITAS in phases (GHA-015) and the central bank lists duty payments by wallet (GHA-009), but no source shows customs duties filed and paid electronically, so 3 and not 4.",
+      "as_at": "2027-01-01"
     }
   ]
 }

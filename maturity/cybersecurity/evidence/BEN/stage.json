@@ -3,17 +3,17 @@
   "cells": [
     {
       "sub_indicator": "readiness",
-      "stage": "2",
+      "stage": "3",
       "foundation": "body",
-      "response": "",
+      "response": "responded",
       "cii": "",
-      "figures": "",
+      "figures": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "BEN-006",
-      "gaps": "No source found says the national body handled an incident or issued a public alert since October 2023.",
-      "note": "Rung 5 rewritten 2026-10-30 (a count recorded is not incidents dealt with; window one year). ASIN's 2021-2024 report counts vulnerabilities and incidents found, not dealt with, and ends outside the year. No source states bjCSIRT handled an incident or issued an alert.",
-      "as_at": "2026-10-30"
+      "stage_sources": "BEN-017;BEN-006",
+      "gaps": "No source found says the country designated its critical information infrastructure.",
+      "note": "ASIN, which runs the alert and incident response centre, reports 23 incidents handled in 2025, which answers question 2. No designation of critical infrastructure is held, so not 4.",
+      "as_at": "2027-01-01"
     }
   ]
 }

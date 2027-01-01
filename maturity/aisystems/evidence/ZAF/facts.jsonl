@@ -258,3 +258,8 @@
 {"n": 989, "slug": "2026-12-29-ai-hogs-chips-africa-needs-for-cheap-phones", "facts": [], "systems": [], "note": "No AI model, dataset or computing in South Africa is mentioned."}
 {"n": 990, "slug": "2026-12-29-uga-kampala-report-2096-ai-climate-story", "facts": [], "systems": [], "note": "No model, dataset or AI computing stated."}
 {"n": 992, "slug": "2026-12-30-zaf-webber-wentzel-data-localisation-cross-border", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}
+{"n": 994, "slug": "2026-12-22-zaf-parliament-2026-year-end-statement", "facts": [], "systems": [], "note": "No AI model, dataset or computing is mentioned."}
+{"n": 996, "slug": "2026-11-27-xaf-ida-letter-ratify-digital-trade-protocol", "facts": [], "systems": [], "note": "No AI model, dataset or computing is mentioned."}
+{"n": 999, "slug": "2026-12-31-zaf-ai-policy-failed-catch-up", "facts": [], "systems": [], "note": "Nothing on a model, dataset or computing built or hosted in South Africa."}
+{"n": 1000, "slug": "2026-12-31-what-did-africa-do-with-ai-2026", "facts": [{"sub_indicator": "localai", "aspect": "build", "value": "inservice", "fact": "TechCabal reports that South Africa's Vambo AI released MORENA, a model for 12 African languages, in 2026.", "as_of": "2026", "date_precision": "year", "system": "MORENA", "class": "localai"}], "systems": [{"system": "MORENA", "country_label": "South Africa", "class": "localai", "platform": "", "owner": "Vambo AI", "tiers": ""}], "note": ""}
+{"n": 1001, "slug": "2026-12-30-xaf-independent-aslm-diagnostic-systems-data", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}

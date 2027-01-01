@@ -219,7 +219,7 @@ Firms could register online in 2026; no source found reports a number shared wit
 
 ### Senegal: 3 Established
 
-Firms could register online in 2025; no source found reports a number shared with tax, and the commercial register's beneficial-owner records covered few firms.
+Firms could register online in 2026; no source found reports a number shared with tax, and beneficial-owner records covered few firms.
 
 - ODS states that Seninfogreffe gives access to the RCCM registry information on all companies in Senegal, has digitised the archives, and lets users carry out formalities online securely ([source, 2023-12-22](https://ods.sn/portfolio/projet-2/)).
 - Senegal launched a digital platform for obtaining the NINEA, inaugurated by Economy Minister Abdourahmane Sarr, to speed up business and association registration ([source, 2025-01](https://www.wearetech.africa/en/fils-uk/news/public-management/senegal-launches-new-platform-to-streamline-business-registration)).

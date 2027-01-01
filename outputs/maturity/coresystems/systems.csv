@@ -201,6 +201,10 @@ ETH,IFMIS,Ethiopia,core,,Ministry of Finance,,2025-11-19-eth-ethiopia-and-develo
 ETH,digital excise tax stamp system,digital excise tax stamp system,other,,Ministry of Revenues,,2026-12-06-eth-mor-set-to-launch-digital-excise-stamp-system-this-month
 ETH,IFMIS,Integrated Financial Management System,core,,,,2025-04-01-eth-strengthening-public-procurement-in-ethiopia-successes-challenges-and
 ETH,Tax System,Tax System,core,,,,2025-04-01-eth-strengthening-public-procurement-in-ethiopia-successes-challenges-and
+ETH,IFMIS,Ethiopia,core,,Ministry of Finance,,2026-12-13-eth-wb-isr-governance-modernization-egp
+ETH,IBEX,Ethiopia,core,,Ministry of Finance,,2026-12-13-eth-wb-isr-governance-modernization-egp
+ETH,ICMIS,Ethiopia,other,,,,2026-12-13-eth-wb-isr-governance-modernization-egp
+ETH,IFMIS,Ethiopia,core,,,,2026-09-26-eth-fpppa-egp-nigerian-delegation
 GAB,Système Intégré de Gestion des Ressources Humaines (SIGRH),SIGRH,other,,Ministère de la Fonction Publique et du Renforcement des Capacités,central,2026-10-13-gab-fonction-publique-sigrh-preparatifs
 GAB,Solde,Solde (payroll),other,,,,2026-10-13-gab-fonction-publique-sigrh-preparatifs
 GAB,SIGRH,"Système intégré de gestion des ressources humaines et de la paie (SIGRH), being advanced, not stated as in use",other,,,,2026-08-31-wearetech-gabon-rwanda-digital-transformation
@@ -281,6 +285,7 @@ GHA,DHIMS,Ghana,other,,Ministry of Health,,2026-11-24-gha-health-minister-direct
 GHA,GHIMS,Ghana,other,,Ministry of Health,,2026-11-24-gha-health-minister-directs-integration-of-dhims-and-ghims-to-unify-health-data-s
 GHA,GIFMIS,Ghana Integrated Financial Management Information System,core,ERP,Ministry of Finance,,2026-11-20-gha-government-to-relaunch-gifmis-ghana-news-agency
 GHA,Digital Permit Application Platform,Digital Permit Application Platform,other,,Petroleum Commission,,2026-11-11-gha-ghana-petroleum-commission-introduces-digital-permit-platform
+GHA,Integrated Tax Administration System (ITAS),Ghana,core,,Ghana Revenue Authority,,2026-12-30-more-revenue-no-new-taxes-what-ghana-achieved-together-in-2026
 GIN,GEDA,GEDA,other,,Presidency,,2026-08-14-guinea-geda-doumbouya-decrets-arretes
 GIN,GEME,GEME,other,,Government,,2026-08-13-guinea-geme-digitalisation-missions-etat
 GIN,RTGS,RTGS,other,,BCRG,,2026-07-31-guinee-bcrg-projets-reformes-dsmp
@@ -396,6 +401,7 @@ LBR,LITAS,Liberia,other,,Liberia Revenue Authority,,2026-04-15-lbr-lra-hosts-fir
 LBR,LRA revenue monitoring dashboard,dashboard integrating Customs and Domestic Taxes,other,,Liberia Revenue Authority,,2026-12-15-lbr-gambia-revenue-chief-digital-collection-lra-visit
 LBR,national E-Procurement platform,Liberia,other,,Public Procurement and Concessions Commission,,2026-08-12-liberia-sierra-leone-digital-transformation-cooperation
 LBR,Liberia Integrated Tax Administration System (LITAS),Liberia,other,,Liberia Revenue Authority,national,2026-12-17-lbr-lra-revenue-iips-onboarding
+LBR,Supervisory Reporting System,"tender, Central Bank of Liberia",other,,Central Bank of Liberia,,2026-12-28-lbr-cbl-eoi-supervisory-reporting-system
 LBY,Libya e-payment system (card/POS),e-payment system,other,,Central Bank of Libya,,2026-05-27-cbl-epayment-system-crash-2m-pos-libyaherald
 LBY,LYPay,LYPay,other,,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
 LBY,OnePay,OnePay,other,,,,2026-03-03-cbl-record-epayment-qr-launch-alwasat
@@ -439,6 +445,7 @@ MDG,IFMIS,Integrated Public Finance Management System (being upgraded),other,,Mi
 MDG,AUGURE,AUGURE payroll (being modernised),other,,Ministry of Economy and Finance,,2025-09-01-mdg-interview-with-hon-rindra-rabarinirinarison-minister-of-economy-and-fi
 MDG,SIGPensions,SIGPensions,other,,Ministry of Economy and Finance,,2025-09-01-mdg-interview-with-hon-rindra-rabarinirinarison-minister-of-economy-and-fi
 MDG,SIG-DP (Systeme integre de gestion de la dette publique),Madagascar,other,,"Ministry of Economy and Finance, with AfDB support (PREGODI)",,2026-11-28-mdg-dette-publique-lancement-du-sig-dp
+MDG,SIGDP,Madagascar,other,,,,2026-12-31-mdg-plfi-2027-electronic-invoicing-taxpayer-identification
 MLI,Système intégré de gestion des ressources humaines des fonctions publiques de l'État et des collectivités (SIGRH),SIGRH,core,,Ministère de la Refondation de l'État,central government and local authorities,2026-02-20-lessor-sigrh-controle-biometrique-agents-etat
 MLI,"Tier III data centre, Bamako",Mali,other,,"Ministry of Communication, Digital Economy and Administration Modernisation",,2026-02-02-mali-inauguration-data-center-tier-iii-bamako
 MLI,COCCASFR,Mali,other,,AGETIC,,2026-01-12-agetic-plan-passation-marches-2026
@@ -454,6 +461,7 @@ MLI,Système Intégré de Gestion des Ressources Humaines de l'Etat et des Colle
 MLI,SIGRH,Systeme Integre de Gestion des Ressources Humaines,other,,Government,,2023-11-13-mli-fonctions-publiques-de-l-etat-et-des-collectivites-territoriales-mise
 MLI,SIGRH,Mali civil-service HR and payroll system,other,"in-house software, server hosted in Mali",Government of Mali,,2025-06-25-mli-operationnalisation-du-sigrh-tres-bientot-un-outil-efficace-de-gestion
 MLI,SIGRH,Mali,core,software built and hosted in Mali,Ministry of State Refoundation,,2025-08-19-mli-gestion-des-ressources-humaines-des-fonctions-publiques-le-rapport-du
+MLI,SIGRH,"SIGRH (state and local public service HR system, being installed)",other,,,,2025-06-11-mli-digitalisation-de-ladministration-le-sigrh-et-le-logiciel-de-gestion-d
 MOZ,Sistema de Gestão Autárquico (SGA) / e-SISTAFE Autárquico,"SGA, e-SISTAFE Autárquico",other,,"CEDSIF, IP",municipal,2020-02-21-moz-lancado-o-sistema-de-gestao-autarquico-sga-na-componente-e-sistafe-aut
 MOZ,e-SISTAFE,e-SISTAFE (State Financial Administration System),core,,,,2026-10-12-moz-consulting-co-mz-ai-public-finance-management-strategy
 MOZ,e-SISTAFE,e-SISTAFE,core,,Ministry of Finance,central;provincial;municipal,2025-11-01-mef-cge-2024-discurso-sespe
@@ -570,6 +578,7 @@ RWA,IPPIS,IPPIS,other,,,,2025-12-31-rwa-mandatory-artificial-intelligence-ai-tra
 RWA,Integrated Payroll and Personnel Information System (IPPIS),Rwanda,core,,Ministry of Public Service and Labour (MIFOTRA),,2026-01-01-rwa-mifotra-spiu-ippis
 RWA,IFMIS,Rwanda,core,,,,2026-12-11-rwa-kfw-tender-loda-meis-platform-modernisation
 RWA,IFMIS,Rwanda,core,,,,2024-06-03-rwa-strengthening-public-procurement-in-africa-a-conversation-with-joyeuse
+RWA,Joget-based low-code platform,Rwanda,other,Joget,,,2026-12-11-rwa-kfw-tender-low-code-egovernment-platform
 SDN,Esali (electronic collection and payment system),Sudan,other,,Ministry of Finance,,2026-04-16-sudan-esali-ifmis-undp-briefing
 SDN,Online e-invoicing system,Sudan,other,,Ministry of Finance,,2026-04-16-sudan-esali-ifmis-undp-briefing
 SDN,Treasury Single Account (TSA),Sudan,other,,Ministry of Finance / Central Bank of Sudan,,2026-04-16-sudan-esali-ifmis-undp-briefing
@@ -582,6 +591,8 @@ SDN,Kafaa government recruitment platform,Kafaa,other,,,central,2026-08-05-minis
 SDN,GIFIMS,GIFIMS,core,,Accounts Chamber,,2026-08-23-sdn-accounts-chamber-ipsas-gifims-isali-states
 SDN,Isali,Isali electronic collection,other,,Accounts Chamber,,2026-08-23-sdn-accounts-chamber-ipsas-gifims-isali-states
 SDN,IFMIS,Sudan,other,,Ministry of Finance and Economic Planning,,2024-08-29-sdn-mof-ifmis-implementation-plan
+SDN,بيان,SDN,other,,ديوان شؤون الخدمة,,2026-12-31-sdn-cinq-priorites-2027-registre-social-bayan
+SDN,Bayan,Sudan,other,,Ministry of Human Resources and Social Welfare,,2026-12-31-sdn-ressources-humaines-bilan-2026-registre-social
 SEN,Senegalese National Interoperability Platform (PINS),Senegal,other,,Sénégal Numérique S.A.,,2026-07-31-senegal-advances-digital-transformation-agenda-with-government-enterprise-architecture-project
 SEN,DAF biometric national ID and passport system,Senegal,other,,Direction de l'automatisation des fichiers,,2026-03-09-connectingafrica-free-internet-cyber-risks
 SEN,DAF biometric national ID and passport system,Senegal,other,,Direction de l'automatisation des fichiers,,2026-02-12-darkreading-senegal-breach-security-maturity
@@ -786,6 +797,7 @@ UGA,UMCS,Unified Messaging and Collaboration System,other,,NITA-U,,2022-01-01-ni
 UGA,IFMS (Oracle and FMSFM),Uganda,other,Oracle,Ministry of Finance,,2024-08-01-uga-accountability-systems-and-compliance
 UGA,Human Capital Management (HCM),Uganda,other,,Ministry of Finance,,2024-08-01-uga-accountability-systems-and-compliance
 UGA,Integrated Financial Management System,Integrated Financial Management System,core,,,,2026-09-01-uga-dpp-ordered-to-disclose-exhibits-in-shs60-billion-payment-fraud-case
+UGA,EMIS,Uganda,other,,Ministry of Education and Sports,,2026-06-09-newvision-emis-rules-mandatory-compliance
 ZAF,Home Affairs revenue administration system,Home Affairs revenue administration system (tender),other,,Department of Home Affairs,275 fixed sites and 230 mobile units,2026-08-31-itweb-co-za-home-affairs-revenue-admin-tender
 ZAF,SITA government network,SITA network,other,,SITA,,2026-10-11-zaf-applesandoranges-agsa-sita-sites-slow-copper
 ZAF,SafetyWeb Banking System,SafetyWeb,other,,"National Treasury, Office of the Accountant-General",,2026-08-24-sa-top-ict-tenders-inmate-telephone-system-itweb

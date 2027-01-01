@@ -140,6 +140,7 @@ DZA,Trans-Saharan Fibre Optic Backbone,Algeria,shared,cross-border fibre link,"A
 DZA,Trans-Saharan fibre backbone,Algeria,shared,,,,2026-12-14-trans-saharan-fibre-backbone-six-new-countries
 DZA,Trans-Saharan Fibre Optic Backbone,Trans-Saharan Fibre Optic Backbone,other,fibre,,,2026-12-14-algeria-medusa-cable-2027
 DZA,Dorsale Transsaharienne (DTS) à fibre optique,Algérie,shared,,,,2026-12-17-ner-algeria-transsaharan-fibre-talks
+DZA,Algerian-Tunisian terrestrial link,existing terrestrial link,shared,,,,2026-06-06-dza-zerrouki-co-chairs-the-4th-session-of-the-algerian-tunisian-joint-tech
 EGY,Heka Data hyperscale data centre and AI zone (proposed),integrated zone for hyperscale data centers and artificial intelligence,other,,Heka Data with a US alliance of data centre developers,,2026-09-03-egypt-sis-heka-data-hyperscale-hub
 EGY,Regional Data Center Hub (RDH),Regional Data Center Hub,other,,"Telecom Egypt, to be a wholly-owned subsidiary",,2026-07-17-telecom-egypt-cancels-helios-data-center-stake-sale
 EGY,2Africa,2Africa,shared,submarine cable with two trans-Egypt terrestrial routes,2Africa consortium; Telecom Egypt a member,,2025-11-19-telecom-egypt-completion-of-2africa
@@ -224,7 +225,7 @@ LBY,Medusa,Libya,other,,,,2026-12-10-lby-o3-980m-medusa-benghazi-data-centre
 LBY,Amdjarass-Koufra fibre link,Libya,shared,,,,2026-12-28-tcd-fibre-amdjarass-liaison-libye-ndjampost
 LBY,PAPSS,Pan-African Payment & Settlement System,other,,,,2026-06-01-papss-payments-network-coverage-june-2026
 LBY,PAPSS,Pan-African Payment & Settlement System,other,,,,2025-12-31-lby-nous-cloturons-2025-en-beaute-avec-la-libye-qui-rejoint-papss
-LBY,Amdjarass-Kufra fibre optic interconnection,Libya,shared,,,,2026-12-29-chad-kufra-fibre-link
+LBY,Amdjarass-Kufra fibre optic interconnection,Libya,shared,,,,2026-12-29-tcd-chad-begins-1-028-km-fibre-optic-project-connecting-to-kufra-liby
 LSO,SADC-RTGS,SADC Real-Time Gross Settlement,other,,SADC,,2025-08-25-codevelop-sadc-cross-border-digital-identity-framework
 LSO,TCIB,Transactions Cleared on Immediate Basis,other,,SADC,,2025-08-25-codevelop-sadc-cross-border-digital-identity-framework
 LSO,Federated eKYC ecosystem (Lesotho-South Africa pilot),,other,,FinMark Trust; Co-Develop; SADC CCBG,,2025-08-25-codevelop-sadc-cross-border-digital-identity-framework
@@ -431,7 +432,7 @@ TCD,Trans-Saharan fibre backbone,Chad,shared,,,,2026-12-14-trans-saharan-fibre-b
 TCD,DTS-Chade / Trans-Saharan Fibre Backbone,Chad,shared,fibre link,"Ministry of Telecommunications, Digital Economy and Digitalisation",,2026-12-14-tcd-afdb-rede-dorsal-transaariana-chade
 TCD,Trans-Saharan fibre-optic backbone (Chad section),Chad,shared,,,,2026-12-15-tcd-atpe-td-2
 TCD,Amdjarass-Koufra fibre link,Chad,shared,,,,2026-12-28-tcd-fibre-amdjarass-liaison-libye-ndjampost
-TCD,Amdjarass-Kufra fibre optic interconnection,Chad,shared,,Safitel Chad,,2026-12-29-chad-kufra-fibre-link
+TCD,Amdjarass-Kufra fibre optic interconnection,Chad,shared,,Safitel Chad,,2026-12-29-tcd-chad-begins-1-028-km-fibre-optic-project-connecting-to-kufra-liby
 TGO,Lagos-to-Accra terrestrial fibre route,"Lagos-Accra via Ghana, Togo, Benin",shared,terrestrial fibre,"CSquared, Phase3, SBIN",,2025-05-06-gha-csquared-lagos-accra-terrestrial-fibre
 TGO,TGIX,Togo,other,,,,2026-07-01-isoc-pulse-ixp-tracker-tgix-togo
 TGO,Lome Data Centre,Togo,other,,SIN (state-owned),Tier 3,2026-05-28-st-digital-sin-partenariat-lome-data-centre-cloud-prive

@@ -152,3 +152,5 @@
 {"n": 305, "slug": "2026-12-27-asbis-va-commercialiser-au-maroc-les-solutions-dia-de-vast-data", "facts": [], "systems": [], "note": "Only an ambition of about 1 GW data-centre capacity by 2030; no facility in service."}
 {"n": 306, "slug": "2026-12-26-un-sebsi-au-guichet-la-reforme-de-letat-a-lepreuve-du-reel", "facts": [], "systems": [], "note": "Data centres are mentioned in passing only; no facility named."}
 {"n": 307, "slug": "2026-12-28-uae-leads-middle-east-push-to-develop-ai-in-africa", "facts": [], "systems": [], "note": "Only a capacity figure for five countries together; no facility for hire stated."}
+{"n": 309, "slug": "2026-12-30-mar-study-university-data-centres-digitisation", "facts": [], "systems": [{"system": "Hassan data centre, Rabat", "country_label": "higher education ministry data centre", "class": "other", "platform": "", "owner": "higher education ministry", "tiers": ""}], "note": "University and ministry data centres serving their own applications; none is said to rent to others."}
+{"n": 310, "slug": "2026-12-31-xna-telquel-tribune-diplomatie-arabe-ia", "facts": [], "systems": [], "note": "Nothing on a data centre in Morocco."}

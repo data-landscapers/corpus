@@ -10,8 +10,8 @@
       "flags": "",
       "stage_sources": "BEN-020;BEN-001",
       "gaps": "No ruling of the authority against a named organisation in the last three years has been found.",
-      "note": "Counted from the four questions by study-ladder-dataprotectionauthority.py.",
-      "as_at": "2026-11-09"
+      "note": "Counted from the four questions by study-ladder-dataprotectionauthority.py. The 2025 results report fines in some cases (BEN-041) but name no organisation, so the ruling question is still unanswered.",
+      "as_at": "2027-01-01"
     }
   ]
 }

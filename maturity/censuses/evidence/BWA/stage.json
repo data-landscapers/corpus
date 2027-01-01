@@ -5,14 +5,14 @@
       "sub_indicator": "census",
       "stage": "5",
       "census": "taken",
-      "results": "preliminary",
+      "results": "final",
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "BWA-002;BWA-004;BWA-001",
+      "stage_sources": "BWA-002;BWA-004;BWA-001;BWA-012",
       "gaps": "",
-      "note": "Stage 5 standard (R210): 2022 census count published; household survey labour force results published March 2026, though preliminary. The blind second reader puts it at 5 too.",
-      "as_at": "2026-12-31"
+      "note": "Stage 5 standard (R210): 2022 census count published; household survey labour force results published March 2026. Analytical reports of the 2022 census were being published in March 2025 (BWA-012), so results are final. The blind second reader puts it at 5 too.",
+      "as_at": "2027-01-01"
     }
   ]
 }

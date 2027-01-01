@@ -31,3 +31,5 @@
 {"n": 129, "slug": "2026-12-18-xaf-data-landscapers-africa-data-centres-update", "facts": [], "systems": [], "note": "Document states no localisation rule for the country."}
 {"n": 130, "slug": "2026-12-24-2026-regulators-african-tech-fine-print", "facts": [], "systems": [], "note": "No data localisation rule stated."}
 {"n": 131, "slug": "2026-12-28-africas-leverage-in-the-race-to-build-its-ai-infrastructure", "facts": [], "systems": [], "note": "No localisation rule."}
+{"n": 132, "slug": "2026-12-30-zaf-webber-wentzel-data-localisation-cross-border", "facts": [], "systems": [{"system": "Protection of Personal Information Act 4 of 2013 (POPIA)", "country_label": "POPIA section 72", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Only conditions on sending data abroad under POPIA; no statement that South Africa has or lacks a rule keeping data in the country."}
+{"n": 133, "slug": "2026-11-27-xaf-ida-letter-ratify-digital-trade-protocol", "facts": [], "systems": [], "note": "Only a general recommendation to States to avoid localisation; no national rule is stated."}

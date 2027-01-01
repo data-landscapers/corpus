@@ -3,17 +3,17 @@
   "cells": [
     {
       "sub_indicator": "rule",
-      "stage": "unplaced",
-      "standing": "",
+      "stage": "1",
+      "standing": "none",
       "open": "",
       "route": "",
       "africa": "none",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "No source found of any law on sending personal data abroad, or of a signature or ratification of the Malabo Convention.",
-      "note": "Rescored under Bill's ruling of 2026-10-31 (messages-for-bill 58): The only row held shows no signature or ratification of the Malabo Convention [SSD-001], which sets no stage.",
-      "as_at": "2026-12-02"
+      "stage_sources": "SSD-002",
+      "gaps": "No source found says South Sudan has a rule in force or in draft on sending personal data abroad.",
+      "note": "A September 2026 account says there is no data protection law in force and no rules on cross-border transfers (SSD-002), a dated statement that nothing protects data sent abroad, so stage 1. The draft bill it names is not shown to set a transfer rule, so not 2.",
+      "as_at": "2027-01-01"
     }
   ]
 }

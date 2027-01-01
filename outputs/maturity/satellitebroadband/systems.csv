@@ -200,6 +200,7 @@ DJI,Starlink,Starlink,satellite,LEO satellite,SpaceX,,2026-07-28-starlink-adds-c
 DJI,Starlink,Starlink,satellite,LEO satellite,SpaceX,,2026-07-17-starlink-launches-27th-african-country-ivory-coast
 DJI,Starlink,Starlink,satellite,LEO satellite,SpaceX,,2026-06-29-starlink-africa-availability-costs-performance
 DJI,Starlink,Starlink,satellite,LEO satellite,SpaceX,,2026-05-19-le360-starlink-operationnel-dans-un-pays-africain-sur-deux
+DJI,SpaceX Starlink,Djibouti,satellite,Starlink,SpaceX,,2026-01-01-dji-country-report-for-djibouti
 DZA,NGSO constellation licences (tender N°01/2026),,other,,ARPCE,,2026-04-09-algeria-arpce-ngso-satellite-licence-tender
 DZA,VSAT,VSAT,satellite,,Algerie Telecom Satellite; Djezzy,"businesses, isolated sites",2026-04-10-algeria-satellite-market-opening-ecofin
 DZA,Starlink,Starlink,satellite,,SpaceX,,2026-04-10-algeria-satellite-market-opening-ecofin
@@ -559,6 +560,8 @@ NGA,NIGCOMSAT-1R,Nigeria,,,NIGCOMSAT,,2021-03-01-nga-fmcde-national-policy-vsat-
 NGA,Starlink,Nigeria,satellite,LEO constellation,Starlink Internet Services Nigeria Limited,,2026-11-13-nga-ground-segment
 NGA,OneWeb,Nigeria,satellite,LEO constellation,Airtel Networks Limited,,2026-11-13-nga-ground-segment
 NGA,Starlink,"108,072 active subscribers, Q3 2026 (NCC)",satellite,low Earth orbit,SpaceX,,2026-12-30-starlink-nigeria-biggest-isp-ncc-data
+NGA,Starlink,Nigeria,satellite,,Starlink,,2026-12-29-nga-policies-innovations-that-impacted-tech-ecosystem-in-2026
+NGA,SpaceX Starlink,Nigeria,satellite,Starlink,SpaceX,,2026-01-01-nga-country-report-for-nigeria
 RWA,Starlink,Starlink,satellite,,SpaceX,,2026-02-17-bsc-starlink-reseller-newtimes
 RWA,Starlink,Starlink,satellite,,SpaceX,,2026-07-17-starlink-launches-27th-african-country-ivory-coast
 RWA,Starlink,Starlink,satellite,,SpaceX,,2026-06-29-starlink-africa-availability-costs-performance
@@ -633,6 +636,7 @@ SLE,Starlink,Starlink,satellite,,,clinics; schools; farmers,2026-03-13-natca-spe
 SLE,Starlink,Sierra Leone,satellite,LEO satellite,Starlink,,2024-09-17-sle-global-internet-service-provider-starlink-now-licensed-to-operate-in-s
 SLE,Starlink,Sierra Leone,satellite,LEO satellite,SpaceX,"Standard, Mobile",2024-06-11-sle-how-to-order-and-pay-for-starlink-internet-subscription-in-sierra-leon
 SLE,Starlink,Sierra Leone,satellite,Starlink,,,2026-12-15-sle-natca-car16-resolutions
+SLE,Starlink,Sierra Leone,satellite,Starlink,SpaceX,,2026-01-01-sle-country-report-for-sierra-leone
 SOM,Starlink,Starlink,satellite,low-Earth orbit constellation,SpaceX,"households, businesses, schools, humanitarian organisations, government offices",2025-09-24-astaanconnect-starlink-reseller
 SOM,Starlink,Starlink,satellite,LEO constellation,SpaceX,,2025-08-05-starlink-launches-somalia-rural
 SOM,Starlink,Starlink,satellite,LEO constellation,SpaceX,,2025-04-14-starlink-license-somalia
@@ -663,6 +667,7 @@ SWZ,Paratus EduLINK,Paratus EduLINK,other,Starlink,Paratus Eswatini,schools in u
 SWZ,Paratus EduLink,Paratus EduLink,other,Starlink,Paratus (reseller),schools,2026-06-27-starlink-rural-africa-impact-techtrends
 SWZ,Starlink,Eswatini,satellite,low-orbit,SpaceX,"residential, business",2023-12-20-swz-eighth-african-country-gets-starlink-before-south-africa-with-rand-pri
 SWZ,Starlink,Eswatini,satellite,Starlink,Paratus Eswatini,,2024-11-06-swz-paratus-group-announces-its-joint-venture-with-real-image-and-launches
+SWZ,Starlink,Starlink,other,,,,2026-12-31-swz-geocables-eswatini-internet-outage-monitor
 SYC,Starlink,Starlink,satellite,low-Earth-orbit constellation,SpaceX,households and businesses,2026-07-24-seychelles-starlink-begins-operations
 SYC,Starlink,Starlink,satellite,low-Earth-orbit constellation,SpaceX,households and businesses,2026-07-22-starlink-seychelles-launch
 SYC,Starlink,Starlink,satellite,low-Earth-orbit constellation,SpaceX,households and businesses,2026-05-19-le360-starlink-operationnel-dans-un-pays-africain-sur-deux
@@ -685,6 +690,7 @@ TCD,Starlink,Chad,satellite,,,,2026-10-26-tcd-ndjamena-les-habitants-se-tournent
 TCD,VSAT,Chad,satellite,,,,2026-10-26-tcd-ndjamena-les-habitants-se-tournent-vers-le-wi-fi-prive-face-aux-defail
 TCD,Starlink,Chad,satellite,low-orbit satellite,SpaceX,,2025-05-01-tcd-connectivite-au-tchad-entre-vulnerabilite-et-ambitions-de-transformati
 TCD,Starlink,Chad,satellite,Starlink,Starlink Tchad SARL,,2025-07-01-tcd-situation-update
+TCD,Starlink,Starlink,other,,,,2026-12-31-tcd-fibre-eastern-chad-minister-tour
 TGO,Starlink,Starlink,satellite,LEO satellite,SpaceX,,2026-06-29-starlink-africa-availability-costs-performance
 TUN,Starlink,Starlink,satellite,LEO,SpaceX,,2026-06-29-starlink-africa-availability-costs-performance
 TUN,Starlink,Starlink,satellite,LEO,SpaceX,,2026-06-24-namibia-shuts-door-starlink-twice-cioafrica
@@ -732,6 +738,7 @@ UGA,Starlink,"Paratus Rwanda Starlink services (RWA, not UGA)",other,,Paratus,,2
 UGA,NCIP partner-state-owned communications satellite (proposed),,other,,"Uganda, Kenya, Rwanda, South Sudan",,2026-08-24-chimpreports-ncip-partner-state-communications-satellite-study
 UGA,NCRCBSI regional communication and broadcasting satellite (proposed),Northern Corridor Regional Communication and Broadcasting Satellite Initiative,other,,"Kenya, South Sudan, Uganda, Rwanda",,2026-05-04-east-africa-regional-satellite-ncrcbsi
 UGA,Paratus Essential Access,Starlink-powered satellite connectivity for qualifying organisations,satellite,Starlink,Paratus Uganda (joint venture of Paratus and Roke),,2026-12-08-paratus-uganda-essential-access-starlink
+UGA,Starlink,Starlink,satellite,Starlink,,,2026-12-29-uga-muhoozi-threatens-starlink-switch-off
 ZAF,Amazon Leo,Amazon Leo,satellite,LEO constellation,Amazon,fixed satellite broadband to be distributed by Herotel (evry) from 2027; not yet on sale,2026-10-08-starlink-rival-maps-out-sa-strategy-beyond-satellite-broadband
 ZAF,Amazon Leo direct-to-device,,other,,Amazon,"licences applied for, via mobile operators from about 2028",2026-10-08-starlink-rival-maps-out-sa-strategy-beyond-satellite-broadband
 ZAF,Starlink,Starlink,satellite,,SpaceX,,2026-08-20-itweb-malatsi-leo-icasa

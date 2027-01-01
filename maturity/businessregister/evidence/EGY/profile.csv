@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-EGY,business,registration,coverage,inservice,2026-12-29,EGY-001;EGY-002;EGY-003;EGY-006;EGY-008;EGY-010,EGY-004=underway;EGY-005=underway;EGY-007=underway;EGY-011=underway,
-EGY,business,shared,coverage,shared,2024-03-05,EGY-012,,
+EGY,business,registration,coverage,inservice,2026-12-31,EGY-001;EGY-002;EGY-003;EGY-006;EGY-008;EGY-010;EGY-013,EGY-014=underway;EGY-004=underway;EGY-005=underway;EGY-007=underway;EGY-011=underway,
+EGY,business,shared,coverage,,,,,nothing found
 EGY,business,owners,coverage,partial,2026-11,EGY-009,,

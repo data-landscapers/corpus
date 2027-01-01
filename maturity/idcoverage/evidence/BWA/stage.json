@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "coverage",
-      "stage": "no evidence",
-      "share": "",
+      "stage": "2",
+      "share": "third",
       "everyone": "",
       "births": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found counts the people holding a national ID.",
-      "note": "No row on this sub-indicator is held, so no stage is set.",
-      "as_at": "2026-11-06"
+      "stage_sources": "BWA-001",
+      "gaps": "No source found since October 2023 counts two-thirds of the population or more holding a national ID.",
+      "note": "Botswana's March 2025 count of 1,814,627 cumulative register entries against 2.4 million people shows at least a third. Cumulative entries may include people who have died, so two-thirds is not taken as shown.",
+      "as_at": "2027-01-01"
     }
   ]
 }

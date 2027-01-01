@@ -91,3 +91,6 @@
 {"n": 347, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No survey of account ownership."}
 {"n": 348, "slug": "2026-12-27-development-banks-are-now-leading-african-startup-funding-rounds", "facts": [], "systems": [], "note": "No survey figure."}
 {"n": 349, "slug": "2026-12-27-maroc-etude-adoption-dirham-numerique", "facts": [], "systems": [], "note": "A university-linked sample on adoption intent; no account ownership figure."}
+{"n": 351, "slug": "2026-12-30-mar-e-dirham-cybersecurite-dgssi", "facts": [], "systems": [], "note": "No survey of account ownership or digital payment use."}
+{"n": 352, "slug": "2026-12-30-mar-sante-education-transition-numerique-dco-navigator", "facts": [], "systems": [{"system": "Digital Economy Navigator 2026", "country_label": "44.4% of people aged 15 and over hold a financial account; no survey named", "class": "other", "platform": "", "owner": "Digital Cooperation Organization", "tiers": ""}], "note": "The 44.4% account figure is tied to no named survey."}
+{"n": 353, "slug": "2026-12-30-mar-auto-entrepreneur-electronic-payment-tax-relief", "facts": [], "systems": [], "note": "No survey of account holding."}

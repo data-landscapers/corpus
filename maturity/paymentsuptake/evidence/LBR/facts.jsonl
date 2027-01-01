@@ -82,3 +82,7 @@
 {"n": 316, "slug": "2026-12-18-lbr-gmb-revenue-assurance-benchmark-mobile-operators", "facts": [], "systems": [], "note": "No survey figure on account holding or digital payment use is given."}
 {"n": 317, "slug": "2026-12-17-gsma-lagos-to-brussels-data-protection-trust", "facts": [], "systems": [], "note": "No survey figure on account holding or digital payment."}
 {"n": 323, "slug": "2026-12-27-pawapay-performance-degradation-affecting-liberia-ora-gtnq8g", "facts": [], "systems": [], "note": "No survey figure on account holding or digital payment."}
+{"n": 325, "slug": "2026-12-28-lbr-cbl-eoi-supervisory-reporting-system", "facts": [], "systems": [], "note": "No survey of account ownership."}
+{"n": 326, "slug": "2026-12-18-lbr-liberia-instant-bank-transfers-phone-tax-payments-as-pay-na-na-grows", "facts": [{"sub_indicator": "uptake", "aspect": "share", "value": "quarter", "fact": "Liberian Investigator cites the World Bank's Global Findex report as finding that 52% of Liberian adults have an account with a bank or other financial provider.", "as_of": "2026-12-18", "date_precision": "day", "system": "Global Findex", "class": "survey"}], "systems": [], "note": ""}
+{"n": 327, "slug": "2026-12-30-monrovia-mcc-digitise-revenue-mobile-money", "facts": [], "systems": [], "note": "No survey figure."}
+{"n": 328, "slug": "2026-12-31-sle-ncra-ecowas-id-passport-free-travel", "facts": [], "systems": [], "note": "Nothing on account ownership."}

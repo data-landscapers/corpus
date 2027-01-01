@@ -150,3 +150,7 @@
 {"n": 303, "slug": "2026-12-17-iati-xm-dac-7-ppr-250002225-adpme-benin-epme-online-platform", "facts": [], "systems": [], "note": "Document concerns Benin only."}
 {"n": 304, "slug": "2026-06-27-ken-murkomen-govt-to-roll-out-digital-maisha-card-as-birth-certificate-ser", "facts": [], "systems": [], "note": "Online certificate services are certificate class; nothing on how local offices record births or deaths."}
 {"n": 305, "slug": "2026-12-29-iebc-growing-controversies-election-technology", "facts": [], "systems": [], "note": "Nothing on civil registration offices."}
+{"n": 306, "slug": "2026-12-17-ken-kictanet-after-access-2026-kenya-digital-divide", "facts": [], "systems": [], "note": "Civil registration is not mentioned."}
+{"n": 307, "slug": "2026-12-29-attackers-went-around-national-digital-id-2026", "facts": [], "systems": [], "note": "Nothing on civil registration."}
+{"n": 309, "slug": "2025-12-10-ken-kenya-s-birth-registrations-attain-70-per-cent-mark-statistics-show", "facts": [], "systems": [{"system": "E-Notification module", "country_label": "Kenya", "class": "notification", "platform": "", "owner": "Department of Civil Registration", "tiers": ""}], "note": "Only notification from hospitals and promised digitisation are stated; nothing on entry at registry offices."}
+{"n": 310, "slug": "2026-12-31-ken-cctv-national-id-facial-recognition-critique", "facts": [], "systems": [], "note": "Nothing on how local registry offices record births or deaths."}

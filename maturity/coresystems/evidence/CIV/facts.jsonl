@@ -15,3 +15,4 @@
 {"n": 66, "slug": "2026-12-11-civ-cnam-numero-cmu-identifiant-unique-sante", "facts": [], "systems": [], "note": "No central finance, tax or payroll system."}
 {"n": 70, "slug": "2026-12-18-civ-cote-divoire-aip-administration-publique-le-deploiement-du-sigescom-fr", "facts": [], "systems": [{"system": "SIGESCOM", "country_label": "SIGESCOM (public property accounting, modules rolling out)", "class": "other", "platform": "", "owner": "Ministry of Budget (DSIB)", "tiers": ""}], "note": "SIGESCOM is an asset-accounting system in a phased rollout; SIGOBE is named but its use across government, tax and payroll systems are not stated."}
 {"n": 71, "slug": "2026-10-01-2026-iiag-scorecard-cote-d-ivoire", "facts": [], "systems": [], "note": "Budgetary and tax index scores only; no computer system named."}
+{"n": 72, "slug": "2026-12-31-sle-ncra-ecowas-id-passport-free-travel", "facts": [], "systems": [], "note": "Nothing on core government systems."}

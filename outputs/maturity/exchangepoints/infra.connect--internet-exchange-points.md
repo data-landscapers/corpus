@@ -23,8 +23,8 @@ The African Union's Digital Transformation Strategy 2020–2030 and its African 
 | 5 Mature | 1 |
 | 4 Operating | 7 |
 | 3 Established | 7 |
-| 2 Nascent | 31 |
-| 1 Absent | 5 |
+| 2 Nascent | 30 |
+| 1 Absent | 6 |
 | Unplaced | 0 |
 | No evidence | 3 |
 
@@ -274,12 +274,6 @@ An exchange point in service by 2026; no global content network is known to serv
 
 - The Internet Society Pulse IXP Tracker lists HubSIX, an exchange point in Dakar, with 6 member ASNs in PeeringDB, 5 of 6 peering at the route server, and 260 Gbps cumulative member port capacity (PeeringDB self-declared data, September 2026) ([source, 2026-09](https://pulse.internetsociety.org/en/ixp-tracker/ixp/1594/)).
 
-### Seychelles: 2 Nascent
-
-An exchange point in service by 2015; no global content network is known to serve from it.
-
-- The African Union Commission says the Internet Exchange Point in Seychelles (dateline Victoria) was launched on 20 February 2015, officiated by the Vice President and ICT Minister, with the AU listing Seychelles among eight Member States that have set up IXPs with its AXIS support; no member count or traffic figure is given ([source, 2015-02-20](https://au.int/en/newsevents/20150220/au-launches-internet-exchange-point-seychelles-keeping-intra-country-internet)).
-
 ### Somalia: 2 Nascent
 
 An exchange point in service by 2026; no global content network is known to serve from it.
@@ -346,6 +340,12 @@ A 2026 source says no exchange point operates in the country.
 A 2026 source says no exchange point operates in the country.
 
 - The Internet Society Pulse IXP Tracker states there are no active Internet Exchange Points in Sao Tome and Principe and none listed in PeeringDB with three or more member ASNs (page read 2026-09-04, dated 2026 at year precision) ([source, 2026](https://pulse.internetsociety.org/en/ixp-tracker/country/ST/)).
+
+### Seychelles: 1 Absent
+
+Internet Society Pulse found no active exchange point in 2026, after one was reported launched in 2015.
+
+- Internet Society Pulse states that there are no active Internet Exchange Points in Seychelles, counting those listed in PeeringDB with three or more member networks ([source, 2026](https://pulse.internetsociety.org/en/ixp-tracker/country/SC/)).
 
 ### South Sudan: 1 Absent
 

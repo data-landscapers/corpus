@@ -6,7 +6,7 @@
 
 **Electronic payment.** [In 2025 Ethiopia told the World Bank's GovTech survey that its tax portal offers registration, filing and payment](<https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset>). [The ministry put electronic payments at 75 to 80 percent of tax payments over the same ten months](<https://www.fanamc.com/archives/294707>).
 
-**Mostly online.** [In June 2025 the Ministry of Revenue's IT centre head said over 95 percent of tax declarations over the past ten months were made electronically](<https://www.fanamc.com/archives/294707>). [He said 75 to 80 percent of tax payments went through the electronic system](<https://www.fanamc.com/archives/294707>).
+**Mostly online.** [In June 2025 the Ministry of Revenue's IT centre head said over 95 percent of tax declarations over the past ten months were made electronically](<https://www.fanamc.com/archives/294707>). [He said 75 to 80 percent of tax payments went through the electronic system](<https://www.fanamc.com/archives/294707>). [The World Bank reported that 69.87% of registered VAT taxpayers were filing e-tax returns on time in November 2026](<https://documents1.worldbank.org/curated/en/099121326151525351/pdf/P178808-9c1645c2-073e-4588-a6eb-e0067df6c9e3.pdf>).
 
 ***Also on file***. None found.
 

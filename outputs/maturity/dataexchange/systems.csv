@@ -242,6 +242,8 @@ GMB,CRVS,The Gambia,other,,,,2025-11-29-worldbank-gambia-rise-project-isr05520
 GMB,Health insurance system,The Gambia,other,,,,2025-11-29-worldbank-gambia-rise-project-isr05520
 GNB,eGIF-GW,Guinea-Bissau,other,,ITMA / MTTDE (WARDIP),,2024-07-31-gnb-wardip-egif-gw-interoperability-framework-v2
 GNB,KONTAKTU,Guinea-Bissau,other,,,,2024-07-31-gnb-wardip-egif-gw-interoperability-framework-v2
+GNB,ASYCUDAWorld,customs management system,other,ASYCUDAWorld,,,2026-01-26-unctad-guinea-bissau-launches-asycudaworld
+GNB,CFE-DGCI link,CFE business registration forwarding to the tax directorate,other,CFE,Centro de Formalização de Empresas,,2026-01-01-cfe-gw-numero-identificacao-fiscal
 KEN,interoperability platform,Kenya,exchange,,State Department for ICT and the Digital Economy,national,2026-09-23-ken-techweez-manual-backend-interoperability
 KEN,Government Enterprise Architecture,Kenya,other,,,national,2026-09-23-ken-techweez-manual-backend-interoperability
 KEN,interoperability platform (X-Road test environment),Kenya,exchange,X-Road (GovStack information mediator building block),Ministry of ICT; ICT Authority,national,2026-01-20-cybernetica-piloted-interoperability-platform-kenya
@@ -573,6 +575,7 @@ TUN,National interoperability platform (phase 1),Tunisia,exchange,,Ministry of C
 TUN,National electronic single window for foreign trade,Tunisia,other,,Ministry of Trade and Export Development,,2026-11-17-tun-foreign-trade-ministry-simplifies-procedures-via-electronic-single-win
 TUN,Plateforme d'interopérabilité du CNI,CNI interoperability platform,exchange,,Centre National de l'Informatique,,2026-12-23-tun-ftusa-cni-douane-convention-interoperabilite
 TUN,système d'interconnexion,Tunisia,exchange,,,,2025-07-08-tun-plus-de-24-mille-entites-enregistrees-au-rne-au-premier-semestre-2025
+TUN,البوابة الوطنية للترابط البيني,national interoperability portal,exchange,,Centre National de l'Informatique,,2026-12-31-tun-cni-national-interoperability-portal
 TZA,GovESB (Government Enterprise Service Bus),Tanzania,exchange,,e-Government Authority,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
 TZA,GePG,Tanzania,other,,,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
 TZA,GovESB (e-GA),TZA,exchange,,e-Government Authority (e-GA),,2025-06-23-majaliwa-taasisi-umma-kujiunga-govesb
@@ -673,3 +676,4 @@ ZWE,Government Service Bus,Government Service Bus,other,,"Ministry of ICT, Posta
 ZWE,OpenHIM,OpenHIM Zimbabwe,exchange,OpenHIM,Ministry of Health and Child Care,,2026-06-30-zwe-improving-reporting-of-morbidity-and-cause-of-death-in-zimbabwe-with-d
 ZWE,Zimbabwe Government Data Exchange,Zimbabwe,exchange,,"Ministry of ICT, Postal and Courier Services",,2026-11-19-zwe-ict-ministry-gets-zig1-billion-in-2027-budget
 ZWE,National Health Data Warehouse (NHDWH),Zimbabwe,other,,MoHCC,,2026-11-25-zwe-ta-to-develop-national-health-data-warehouse-data-marts-and-analytics
+ZWE,health sector to Civil Registry API,Zimbabwe,other,,government,,2026-07-19-zwe-zimbabwe-digitises-birth-registration-through-health-facilities

@@ -9,10 +9,10 @@
       "terms": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BFA-010;BFA-003",
+      "stage_sources": "BFA-010;BFA-003;BFA-022",
       "gaps": "No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are hosted in the country, under terms that let the state move its data or change supplier.",
-      "note": "Two government-cloud data centres opened in January 2026 and FasoSign's keys and data are hosted on national territory (BFA-010, BFA-003), so stage 4. No contract with data terms is on file, so not 5.",
-      "as_at": "2026-11-28"
+      "note": "State data rules and national data centres are in place, and the ministry says more than 50% of data hosted abroad has been brought home (BFA-022). That is not a count of core systems and no data terms are on file, so not 5.",
+      "as_at": "2027-01-01"
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-31-eg-orange-esim-issuance-abroad-max-it",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Max it (SayShield eKYC)",
+   "country_label": "EGY",
+   "class": "other",
+   "platform": "SayShield",
+   "owner": "Orange Egypt",
+   "tiers": ""
+  }
+ ],
+ "note": "eKYC is named but no check against the national ID is stated."
+}

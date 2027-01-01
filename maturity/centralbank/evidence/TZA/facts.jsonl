@@ -158,3 +158,21 @@
 {"n": 695, "slug": "2026-12-28-tza-what-2026-taught-us-digital-future", "facts": [], "systems": [], "note": "No central bank role stated."}
 {"n": 696, "slug": "2026-12-27-xea-trendsnafrica-mpesa-cross-border-merchant-payments", "facts": [], "systems": [], "note": "No central bank role is mentioned."}
 {"n": 697, "slug": "2026-12-29-the-star-equity-regional-payment-links", "facts": [], "systems": [], "note": "No central bank role or PAPSS participation stated."}
+{"n": 698, "slug": "2026-12-30-tza-tanzanias-2026-tech-breakthroughs-90-million-startup-funding-firs", "facts": [], "systems": [], "note": "No central bank role is mentioned."}
+{"n": 699, "slug": "2026-12-29-tza-govt-deploys-ai-to-improve-parking-fee-accuracy", "facts": [], "systems": [], "note": "The central bank is not mentioned."}
+{"n": 700, "slug": "2026-12-30-africa-internet-subsea-cables-rest-of-world", "facts": [], "systems": [], "note": "Cable article; nothing on a central bank's payments role."}
+{"n": 701, "slug": "2026-12-30-homegrown-reimagining-africas-ecommerce-landscape", "facts": [], "systems": [], "note": "Nothing on the central bank or payment systems."}
+{"n": 706, "slug": "2026-12-31-pawapay-tanzania-airtel-outage", "facts": [], "systems": [], "note": "Outage notice; nothing on the central bank."}
+{"n": 707, "slug": "2026-12-30-pawapay-tanzania-yas-instability", "facts": [], "systems": [], "note": "Gateway incident notice; nothing on the central bank."}
+{"n": 708, "slug": "2026-12-30-rafiki-tanzania-mobile-money-downtime", "facts": [], "systems": [], "note": "Notice names TIPS maintenance but no central bank role."}
+{"n": 709, "slug": "2026-12-27-pawapay-performance-degradation-affecting-tanzania-ya-52h7yk", "facts": [], "systems": [], "note": "Gateway incident notice; nothing on the central bank."}
+{"n": 710, "slug": "2026-12-25-pawapay-performance-degradation-affecting-tanzania-airtel-yas-v-svrd5h", "facts": [], "systems": [], "note": "Gateway incident notice; nothing on the central bank."}
+{"n": 711, "slug": "2026-12-24-pawapay-performance-degradation-affecting-tanzania-yas-vodacom-xf0qqb", "facts": [], "systems": [], "note": "Outage notice; nothing on the central bank."}
+{"n": 712, "slug": "2026-12-21-pawapay-performance-degradation-affecting-tanzania-airtel-servi-t9cz5t", "facts": [], "systems": [], "note": "Outage notice only; nothing on the central bank's role."}
+{"n": 713, "slug": "2026-12-21-pawapay-performance-degradation-affecting-tanzania-halotel-serv-lf26vy", "facts": [], "systems": [], "note": "Status notice only; nothing on the central bank's role."}
+{"n": 714, "slug": "2026-12-21-pawapay-performance-degradation-affecting-tanzania-vodacom-serv-j3qpp2", "facts": [], "systems": [], "note": "Outage notice only; nothing on the central bank's role."}
+{"n": 715, "slug": "2026-12-21-pawapay-performance-degradation-affecting-tanzania-yas-services-0bzlm7", "facts": [], "systems": [], "note": "Status notice only; nothing on the central bank's role."}
+{"n": 716, "slug": "2026-12-21-pawapay-performance-degradation-affecting-tanzania-yas-vodacom-vnmkhv", "facts": [], "systems": [], "note": "Outage notice only; nothing on the central bank's role."}
+{"n": 717, "slug": "2026-12-19-pawapay-performance-degradation-affecting-tanzania-airtel-servi-qzvtrp", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 719, "slug": "2026-09-01-zmb-sadc-rtgs-settlement-statistics-and-indicators-september-2026", "facts": [{"sub_indicator": "centralbank", "aspect": "regional", "value": "regional", "fact": "SADC-RTGS statistics list six Tanzanian banks as participants in the regional settlement system in September 2026.", "as_of": "2026-09", "date_precision": "month", "system": "SADC-RTGS", "class": "oversight"}], "systems": [], "note": ""}
+{"n": 720, "slug": "2026-12-31-what-did-africa-do-with-ai-2026", "facts": [], "systems": [], "note": "No central bank is mentioned."}

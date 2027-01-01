@@ -1061,7 +1061,10 @@ KEN,61,2026-12-27-ken-access-to-information-policy,2026-12-30,nothing,2026-12-31
 LBR,46,2026-12-20-lbr-iic-digital-foi-request-platform,2026-12-30,nothing,2026-12-31
 MAR,62,2026-12-30-mar-sante-education-transition-numerique-dco-navigator,2026-12-30,nothing,2026-12-31
 SEN,54,2026-02-01-sen-eiti-validation-report-senegal-2026,2026-12-30,instrument,2026-12-30
-DJI,23,2026-12-01-dji-rapport-annuel-2025,2026-12-31,,
-LBY,42,2026-01-01-lby-organisations-on-the-libyan-open-data-platform,2026-12-31,,
-SLE,45,2025-01-01-sle-raic-annual-report-2024,2026-12-31,,
-UGA,61,2026-10-01-uga-uganda-public-procurement-and-disposal-of-public-assets-authority-ppda,2026-12-31,,
+DJI,23,2026-12-01-dji-rapport-annuel-2025,2026-12-31,instrument,2027-01-01
+LBY,42,2026-01-01-lby-organisations-on-the-libyan-open-data-platform,2026-12-31,fact,2027-01-01
+SLE,45,2025-01-01-sle-raic-annual-report-2024,2026-12-31,instrument,2027-01-01
+UGA,61,2026-10-01-uga-uganda-public-procurement-and-disposal-of-public-assets-authority-ppda,2026-12-31,nothing,2027-01-01
+GHA,64,2026-01-01-gha-right-to-information-commission-annual-report-2025,2027-01-01,instrument,2027-01-01
+MAR,63,2026-12-31-xna-telquel-tribune-diplomatie-arabe-ia,2027-01-01,nothing,2027-01-01
+ZAF,64,2026-02-01-zaf-procurement-payments-dashboard-user-guide,2027-01-01,instrument,2027-01-01

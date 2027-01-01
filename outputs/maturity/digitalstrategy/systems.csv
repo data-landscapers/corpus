@@ -152,6 +152,7 @@ BEN,"National E-Government Strategy (Smart Government Initiative, phase 1)",Beni
 BEN,Plan National de Développement 2018-2025,Benin,development-plan,,Government of Benin,,2019-01-14-ben-plan-national-de-developpement-2018-2025
 BEN,Décret n° 2018-531 on governance bodies for digital programmes and projects,Benin,directive,,Présidence de la République,,2018-11-14-ben-decret-2018-531-gouvernance-programmes-projets-numeriques
 BEN,Pacte pour le numérique et l'intelligence artificielle 2026-2033,Bénin,national,,Gouvernement du Bénin,,2026-12-18-benin-654-millions-numerique
+BEN,Stratégie numérique du Bénin à l'horizon 2031,Benin,national,,Government of Benin,,2026-12-31-ben-numerique-en-2026-bilan
 BFA,"Lignes directrices pour une intelligence artificielle éthique, inclusive et responsable en Afrique francophone",Lignes directrices IA (six pays dont le Burkina Faso),regional,,"Ministère burkinabè de la Transition digitale, des Postes et des Communications électroniques (pilotage), avec Niyel",Six countries; non-binding,2026-10-10-xwa-seneplus-ia-afrique-francophone-lignes-directrices
 BFA,feuille de route spécifique à l'IA,Feuille de route IA,thematic,,Government of Burkina Faso,National; to become dedicated AI regulation,2026-08-03-burkina-alp-adopte-loi-protection-donnees-surete-aerienne
 BFA,douze chantiers de la transformation digitale à l'horizon 2030,Douze chantiers de la transformation digitale,national,,"Ministère de la Transition digitale, des Postes et des Communications électroniques; evaluated by the Premier ministre",National,2026-07-26-burkina-faso-zero-data-abroad-120-platforms
@@ -807,6 +808,7 @@ ETH,Digital Ethiopia 2025,Ethiopia,national,,Government of Ethiopia,,2025-01-01-
 ETH,Digital Ethiopia 2025,Digital Ethiopia 2025,national,,Government of Ethiopia,,2024-09-18-eth-ethiopia-digital-economy
 ETH,Digital Government Strategy 2025-2030,Ethiopia,government,,Ministry of Innovation and Technology,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 ETH,Digital Ethiopia 2030,Ethiopia,national,,,,2026-12-22-eth-ethswitch-deloitte-organisational-review
+ETH,Digital Ethiopia strategy,Ethiopia,national,,Government of Ethiopia,,2026-12-31-ethiopian-ai-institute-four-mous
 GAB,Gabon Digital,Gabon Digital,programme,,"Ministry of Digital Economy, Digitalization and Innovation",World Bank-supported national digital transformation programme launched November 2024 to modernise public administration,2026-09-11-gabon-digital-id-interoperability-implementation
 GAB,eGabon-SIS,eGabon-SIS,programme,,"Ministry of Digital Economy, Digitalization and Innovation",health sector information architecture project,2026-09-11-gabon-digital-id-interoperability-implementation
 GAB,Gabon Digital,Gabon Digital,programme,,"Ministry of Digital Economy, Digitalization and Innovation",steering committee sixth session held 8 September 2026,2026-09-09-techafricanews-gabon-four-digital-projects
@@ -1094,6 +1096,8 @@ GNB,National Digital Transformation Strategy 2025-2030,ENTD.GW,national,,Governm
 GNB,ENTD.GW,Estrategia Nacional para a Transformacao Digital (ENTD.GW),national,,"Ministry of Transport, Telecommunications and Digital Economy",,2024-12-02-gnb-estrategia-nacional-para-a-transformacao-digital
 GNB,National Digital Transformation Strategy,Guinea-Bissau,national,,government,,2026-11-01-gnb-guinea-bissau-pp-26-policy-statement
 GNB,ENTD-GW,Guinea-Bissau,national,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
+GNB,Politica Nacional de Competencias Digitais,Guinea-Bissau,thematic,,government,,2026-07-01-ang-conselho-ministros-aprova-politica-nacional-competencias-digitais
+GNB,Politica Nacional de Competencias Digitais,Guinea-Bissau,thematic,,government,,2026-05-19-guine-bissau-comunicado-conselho-ministros-politica-nacional-competencias-digitais
 GNQ,Estrategia Nacional de Economía Digital,Estrategia Nacional de Economía Digital,national,,"Ministerio de Transportes, Telecomunicaciones y Aviación Civil",,2026-09-02-guinea-ecuatorial-estrategia-nacional-economia-digital-banco-mundial
 GNQ,Ley de Servicios Digitales,Ley de Servicios Digitales,directive,,"Ministerio de Transportes, Telecomunicaciones y Aviación Civil","planned law, not yet adopted",2026-09-02-guinea-ecuatorial-estrategia-nacional-economia-digital-banco-mundial
 GNQ,"Plan de acción consolidado julio-diciembre 2026 (Ministerio de Transportes, Telecomunicaciones y Aviación Civil)",plan de acción consolidado julio-diciembre de 2026,ministry-plan,,"Ministerio de Transportes, Telecomunicaciones y Aviación Civil","35 strategic objectives, one on sovereignty over the national digital space including .GQ; text not published",2026-07-31-guinea-ecuatorial-consejo-directivo-ministerio-transportes-dominio-gq
@@ -1360,6 +1364,7 @@ LBY,خطة التحول الرقمي (Ministry of Interior digital transformatio
 LBY,E-Libya,E-Libya (e-government strategy),government,,Ministry of Communications and Informatics,"national; mandated in 2010 to modernise government services, suspended in 2015; PricewaterhouseCoopers talks on an e-government plan from late 2017",2021-01-01-lby-e-government-and-digital-transformation-in-libyan-local-authorities
 LBY,digital development agenda,Digital development agenda,national,,General Information Authority with ESCWA,,2024-09-05-lby-escwa-digital-development-agenda-workshop
 LBY,Digital Transformation Strategy,LBY,national,,,,2026-11-01-lby-libya-pp-26
+LBY,الاستراتيجية الوطنية للتحول الرقمي,National digital transformation strategy,national,,,,2026-12-29-lby-gia-ifap-national-pathways
 LSO,AI strategy,"Lesotho AI strategy (classified as published, revision under way)",thematic,,,,2026-10-01-xss-world-bank-africa-economic-update-october-2026-ai-readiness
 LSO,"Electronic Transactions and Communications Bill, 2026","Electronic Transactions and Communications Bill, 2026",directive,,MICSTI,national,2026-09-30-lso-itweb-electronic-transactions-bill-2026
 LSO,National Digital Transformation Strategy,National Digital Transformation Strategy,national,,MICSTI,national,2026-09-29-lso-gov-cto125-commonwealth-digital-leaders
@@ -1476,6 +1481,7 @@ MAR,Plan National du Haut Debit 2,Morocco,thematic,,,,2024-09-18-maroc-digital-2
 MAR,Morocco Digital Acceleration Program,Morocco,programme,,World Bank financing,,2026-10-12-mar-how-morocco-unlocked-private-capital-for-startups
 MAR,Digital Morocco 2030,Morocco,national,,Ministry of Digital Transition,,2024-09-25-mar-digital-morocco-2030-budget-formation-emploi-les-contours-de-la-strate
 MAR,Stratégie nationale pour le développement numérique,Morocco,national,,,,2023-11-27-mar-decret-2-23-951-commission-nationale-developpement-numerique
+MAR,Education ministry digital strategy,Morocco,ministry-plan,,"Ministry of National Education, Preschool, Vocational Training and Qualification",,2026-12-30-mar-digischool-2026-huawei-cloture
 MDG,Inclusive Digitalisation for East and Southern Africa (IDEA) Programme,IDEA Programme,programme,,"COMESA Secretariat, World Bank-funded",Madagascar preparing to join under Phase II (July 2026),2026-07-27-comesa-idea-annual-digital-forum-launch-lusaka
 MDG,PSRSIS 2023-2027,PSRSIS 2023-2027,thematic,,,"listed as Madagascar's operative national digital health instrument, July 2026",2026-07-23-ictworks-african-national-digital-health-strategies-2026
 MDG,Plan Stratégique de Renforcement du Système d'Information Sanitaire 2023-2027,PSRSIS 2023-2027,thematic,DHIS2,Ministry of Public Health (MSANP),national health information system; electronic RMA piloted in 10 districts,2026-03-31 Africa we have a data problem

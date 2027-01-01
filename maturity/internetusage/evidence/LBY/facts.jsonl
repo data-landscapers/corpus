@@ -19,3 +19,4 @@
 {"n": 72, "slug": "2026-10-01-2026-iiag-scorecard-libya", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}
 {"n": 74, "slug": "2026-12-28-libya-digital-development-indicators-2025", "facts": [{"sub_indicator": "use", "aspect": "users", "value": "survey:91.8", "fact": "The General Authority for Communications' 2025 report, as reported by Alwasat, says 91.8% of individuals aged 5 to 85 used the internet from any place in the previous three months.", "as_of": "2025", "date_precision": "year", "system": "Libya digital development indicators report 2025", "class": "use"}], "systems": [], "note": ""}
 {"n": 75, "slug": "2026-12-29-tcd-ecofin-new-international-internet-route-libya", "facts": [], "systems": [], "note": "No internet use figure for Libya."}
+{"n": 77, "slug": "2026-12-11-lby-medusa-submarine-cable-inaugurated-misrata", "facts": [], "systems": [], "note": "No share of people using the internet."}

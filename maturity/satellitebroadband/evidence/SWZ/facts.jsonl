@@ -14,3 +14,4 @@
 {"n": 45, "slug": "2026-12-13-swz-swazi-bridge-maziya-digital-eswatini-eptc-loan", "facts": [], "systems": [], "note": "No satellite broadband provider or licence is mentioned."}
 {"n": 46, "slug": "2024-03-11 Eswatini strives for digital sovereignty amid technological advancements", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 47, "slug": "2026-10-01-2026-iiag-scorecard-eswatini", "facts": [], "systems": [], "note": "Internet index score only; nothing on satellite service."}
+{"n": 48, "slug": "2026-12-31-swz-geocables-eswatini-internet-outage-monitor", "facts": [], "systems": [{"system": "Starlink", "country_label": "Starlink", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Starlink appears with an estimated 4.5% of users, but nothing says it is licensed or on sale in Eswatini."}

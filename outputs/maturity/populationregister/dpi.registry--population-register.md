@@ -23,10 +23,10 @@ The African Union's Digital Transformation Strategy puts an electronic populatio
 | 5 Mature | 1 |
 | 4 Operating | 10 |
 | 3 Established | 12 |
-| 2 Nascent | 7 |
+| 2 Nascent | 8 |
 | 1 Absent | 0 |
 | Unplaced | 3 |
-| No evidence | 21 |
+| No evidence | 20 |
 
 ## Countries
 
@@ -234,6 +234,12 @@ A population register was under way in 2026; none in service is on record.
 - Niger's Registre National de la Population is being constituted, centred on biometric enrolment of the population, with deconcentrated actors to carry out the registration operations, officials said at the Agadez workshop (ANP) ([source, 2026-08-28](https://anp.ne/ouverture-a-agadez-dun-atelier-de-sensibilisation-sur-les-reformes-en-matiere-de-letat-civil-et-didentification-des-personnes-au-niger/)).
 - Biometric Update reports that Niger's ANEI, created by decree in April 2026, already has an interim register and is preparing the move to a full national population register ([source, 2026-12-11](https://www.biometricupdate.com/202612/niger-looks-to-togos-wuri-experience-as-it-builds-national-population-register)).
 
+### Nigeria: 2 Nascent
+
+A national population database was being sought in 2026; no population register in service is on record.
+
+- Vanguard reports the NPC chairman describing low registration coverage as a challenge to Nigeria's efforts to build a comprehensive national population database ([source, 2026-08-12](https://www.vanguardngr.com/2026/08/only-40-of-births-registered-in-nigeria-npc/)).
+
 ### Burundi: Unplaced
 
 Nothing found since 2023 names a population register, so no stage is set.
@@ -319,12 +325,6 @@ Nothing found names a population register or says there is none, so no stage is 
 Not established: Nothing found names a population register, or says there is none.
 
 ### Libya: No evidence
-
-Nothing found names a population register or says there is none, so no stage is set.
-
-Not established: Nothing found names a population register, or says there is none.
-
-### Nigeria: No evidence
 
 Nothing found names a population register or says there is none, so no stage is set.
 

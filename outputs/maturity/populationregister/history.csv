@@ -74,3 +74,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-31,TUN,dpi.registry--population-register,ladder,5,4,TUN-004,"Stage 5 standard (R210): Identifier register covers citizens from birth (ID4Africa 2026 playbook, held) but no dated coverage count since 2022."
 2026-12-31,ZAF,dpi.registry--population-register,ladder,5,4,ZAF-012;ZAF-006,Stage 5 standard (R210): No count of the register against population. Proxies: adult ID ownership 89% (2024 survey); birth registration 90.0% complete (2011-2022).
 2026-12-31,ZWE,dpi.registry--population-register,ladder,5,4,ZWE-008;ZWE-006;ZWE-005;ZWE-001,Stage 5 standard (R210): 2022 census. Vital statistics report gives 26.4% birth registration completeness for 2024.
+2027-01-01,NGA,dpi.registry--population-register,fact,no evidence,2,NGA-001,The population commission's chairman spoke in August 2026 of efforts to build a national population database; no register is reported in service.

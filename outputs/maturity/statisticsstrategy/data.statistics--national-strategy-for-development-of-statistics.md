@@ -21,8 +21,8 @@ The African Charter on Statistics (2009) and the Strategy for the Harmonisation 
 | Stage | Countries |
 |---|---|
 | 5 Mature | 1 |
-| 4 Operating | 5 |
-| 3 Established | 27 |
+| 4 Operating | 6 |
+| 3 Established | 26 |
 | 2 Nascent | 13 |
 | 1 Absent | 0 |
 | Unplaced | 6 |
@@ -37,6 +37,14 @@ Tanzania's 2022/23-2026/27 statistical master plan was 92.5% implemented by Dece
 - Tanzania's National Bureau of Statistics reports that at the fifth Joint Steering Committee meeting of TSMP II on 8 December 2026 the Finance Permanent Secretary said implementation since 2022/23 had reached 92.5 percent, with 77.5 percent of disbursement-linked results completed and the rest averaging 72.5 percent ([source, 2026-12-08](https://www.nbs.go.tz/news/dkt-mwamba-asisitiza-uimarishwaji-wa-uwekezaji-mifumo-ya-takwimu-rasmi-nchini)).
 - The fourth meeting of the TSMP II Steering Committee, chaired by the Ministry of Finance Permanent Secretary, met on 15 July 2026 and reviewed implementation for 2025/26, reporting 88.9% implementation since 2022/23, and approved the 2026/27 work plan and budget ([source, 2026-07-15](https://www.nbs.go.tz/index.php/events/kamati-ya-uongozi-mof-yapitia-utekelezaji-mradi-wa-tsmp-ii-kupitisha-bajeti-mwaka-wa-fedha-2026-2027)).
 - The Statistician General says 80 per cent of year-two TSMP II activities are done, at a seven-day NBS and World Bank meeting assessing implementation ([source, 2024-03](https://dailynews.co.tz/statistical-master-plan-implementation-on-track/)).
+
+### Burkina Faso: 4 Operating
+
+The 2026-2030 statistics master plan is current and the statistics council met on progress in 2026; no evaluation is known.
+
+- At the 11 September 2026 session of the Conseil national de la statistique, the INSD director general described the 2026-2030 schema directeur de la statistique as the new framework governing statistical activities, and the 2027 national statistical programme as aligned with it ([source, 2026-09-11](https://lefaso.net/spip.php?article149178)).
+- PARIS21's January 2026 NSDS status table lists the strategy as implementing (adopted): SDS 2026-2030 ([source, 2026-01](https://www.paris21.org/sites/default/files/media/document/2026-02/nsds_summary_table_2026.pdf)).
+- iBurkina reports that the National Statistics Council met on 11 September 2026, examined the 2025 national statistical report and heard that the execution rate of statistical activities rose from 65.6% in 2024 to 67.8% in 2025 ([source, 2026-09-11](https://www.iburkina.com/2026/09/production-de-donnees-statistiques-le-burkina-1er-en-open-data-en-afrique-de-louest/)).
 
 ### Burundi: 4 Operating
 
@@ -84,13 +92,6 @@ The BSDS 2026-2030 is current; no review of its progress since 2023 is known.
 
 - Statistics Botswana and the University of Botswana launched the second Botswana Strategy for Development of Statistics (BSDS 2026-2030), a five-year national roadmap for the statistical system; no launch date is given, so the document's published date is used ([source, 2026-08-12](https://www.ub.bw/news/ub-joins-statistics-botswana-launch-second-bsds-2026-2030-strategy)).
 - PARIS21's January 2026 NSDS status table lists the strategy as implementing (adopted): BSDS 2026-2030 ([source, 2026-01](https://www.paris21.org/sites/default/files/media/document/2026-02/nsds_summary_table_2026.pdf)).
-
-### Burkina Faso: 3 Established
-
-The Schema directeur de la statistique 2026-2030 is current; no review of its progress since 2023 is known.
-
-- At the 11 September 2026 session of the Conseil national de la statistique, the INSD director general described the 2026-2030 schema directeur de la statistique as the new framework governing statistical activities, and the 2027 national statistical programme as aligned with it ([source, 2026-09-11](https://lefaso.net/spip.php?article149178)).
-- PARIS21's January 2026 NSDS status table lists the strategy as implementing (adopted): SDS 2026-2030 ([source, 2026-01](https://www.paris21.org/sites/default/files/media/document/2026-02/nsds_summary_table_2026.pdf)).
 
 ### Cape Verde: 3 Established
 

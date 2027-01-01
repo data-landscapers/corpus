@@ -181,6 +181,7 @@ Togo's 2017 electronic transactions law, amended in 2023, and its 2018 decree on
 
 - Decree 2018-062/PR, adopted by the Council of Ministers on 21 March 2018 (105 articles), regulates electronic transactions and services under Law 2017-007: formalities for e-commerce sellers (Art. 6), electronic signatures and qualified certificates, trust service providers and the accreditation procedure ([source, 2018-03-21](https://arcep.tg/wp-content/uploads/2020/11/Decret_2018_062_PR_portant_reglementation_des_transactions_services_electronique.pdf)).
 - Law 2023-012 of 19 July 2023, promulgated and published in Journal officiel no. 55 bis, amends Law 2017-007 of 22 June 2017 on electronic transactions, redefining its terms and adding rules on electronic seals, digital safes, 20-year retention of electronic copies and signatures, and a penalty for usurping the status of trust service provider ([source, 2023-07-19](https://arcep.tg/wp-content/uploads/2025/07/Loi-n2023_012-du-19-juillet-2023-de-2023-portant-modification-de-la-loi-sur-les-transactions-electroniques.pdf)).
+- ARCEP Togo lists three companies authorised as electronic trust service providers on 19 February 2026: Axendit Togo, Augura Technologies Togo and Chronoservices International ([source, 2026-02-19](https://arcep.tg/wp-content/uploads/2026/11/Liste-des-PSCE-261106.pdf)).
 
 ### Tunisia: 4 Operating
 

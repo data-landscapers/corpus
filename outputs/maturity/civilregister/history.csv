@@ -122,3 +122,5 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-27,MOZ,dpi.registry--civil-register,fact,2,2,MOZ-003;MOZ-001,The national director of registries and notaries said in 2025 that all 68 civil registry offices were digitised; this does not show that births are registered digitally across the country.
 2026-12-31,CPV,dpi.registry--civil-register,ladder,5,4,CPV-003;CPV-004;CPV-001;CPV-002,Stage 5 standard (R210): 90% test failed: 99% is the registry's own approximate claim; the statistics office's report behind CPV-003 puts 2023 births registered at 77.6%.
 2026-12-31,RWA,dpi.registry--civil-register,ladder,5,5,RWA-007;RWA-010;RWA-011;RWA-009,Stage 5 standard (R210): Births and deaths registered in the national digital system; statistics institute puts completeness at 92.9% in 2025.
+2027-01-01,MOZ,dpi.registry--civil-register,fact,2,2,MOZ-003;MOZ-001,"A 2025 return to the UN shows births and deaths recorded digitally, without showing every office does so."
+2027-01-01,NGA,dpi.registry--civil-register,fact,4,4,NGA-009;NGA-010,"Digital registration had reached about 4,000 of 8,809 wards by August 2026, after the national launch in July."

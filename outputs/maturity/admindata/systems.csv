@@ -227,6 +227,7 @@ MOZ,e-SIRCEV,e-SIRCEV,other,web portal,Direcção Nacional dos Registos e Notari
 MOZ,SIRCEV (Sistema de Registo Civil e Estatísticas Vitais),SIRCEV,other,,Direcção Nacional dos Registos e Notariado,,2018-12-04-lei-12-2018-revisao-codigo-registo-civil
 MOZ,MOZDATA,MOZDATA microdata catalogue,other,NADA-style catalogue,Instituto Nacional de Estatistica,licensed access,2026-08-08-mozdata-ine-microdata-catalogue-mozambique
 MOZ,Estatisticas Vitais 2024-2025,Estatisticas Vitais 2024-2025,admin,,INE,,2026-08-28-moz-ine-mocambique-falha-registo-de-9-em-cada-10-bebes-que-nascem
+MOZ,Publicação de Estatísticas Vitais,Estatísticas Vitais 2022-2023,admin,,Instituto Nacional de Estatística,,2025-01-01-moz-questionnaire-on-vital-statistics-mozambique-reporting-year-2025
 MUS,Fisheries Information System (FIS),Fisheries Information System (proposed),other,,"Ministry of Agro-Industry, Food Security, Blue Economy and Fisheries",,2026-08-21-lexpress-mu-systeme-information-integre-peches-cotieres
 MUS,computerised system at the Civil Status Division,Civil Status Division computerised system,other,,Civil Status Division,,2026-08-28-mus-statsmauritius-pop-vital-jan-jun-2026
 MUS,Statistical Business Register,Mauritius,admin,,Statistics Mauritius,,2024-10-01-mus-statsmauritius-annual-report-2023-2024
@@ -257,6 +258,7 @@ NGA,e-CRVS,Electronic Civil Registration and Vital Statistics System (e-CRVS),ot
 NGA,Demographic Statistics Bulletin 2022,Nigeria,admin,,National Bureau of Statistics,,2023-12-01-nga-nbs-demographic-statistics-bulletin-2022
 NGA,Integrated Systems of Administrative Statistics (ISAS),Nigeria,admin,centralised data repository,National Bureau of Statistics,15 MDAs in the pilot phase,2025-05-15-nga-nbs-commits-to-effective-mgt-of-administrative-data
 NGA,Integrated System of Administrative Statistics (ISAS),ISAS,admin,,National Bureau of Statistics,,2025-05-22-nga-stakeholders-convene-in-katsina-for-first-bi-annual-meeting-of-the-nat
+NGA,National Geospatial Data Repository,Nigeria,other,,National Population Commission,,2025-07-17-nga-npc-begins-digital-transformation-of-birth-death-registration-systems
 RWA,Rwanda Vital Statistics Report 2025,Rwanda Vital Statistics Report 2025,vital,,National Institute of Statistics of Rwanda (NISR),,2026-04-16-rwanda-vital-statistics-report-2025
 RWA,NCI_CRVS system,NCI_CRVS system,other,,,,2026-04-16-rwanda-vital-statistics-report-2025
 RWA,2024/2025 Education Statistical Yearbook,Education Statistical Yearbook 2024/2025,admin,,Ministry of Education (MINEDUC),,2026-02-01-education-statistical-yearbook-2024-2025
@@ -297,6 +299,8 @@ SLE,Provisional Annual Report on Vital Events 2024,Sierra Leone,admin,,National 
 SLE,Provisional Annual Report on Vital Events 2023,Sierra Leone,admin,,National Civil Registration Authority,,2023-12-31-sle-ncra-reveals-vital-statistics-for-sierra-leone-in-2023
 SLE,2024 Crime Statistics Report,Sierra Leone Police Crime Statistics Report 2024,admin,,Sierra Leone Police,,2025-03-06-sle-sierra-leone-police-unveils-2024-crime-statistics-report
 SLE,National Population and Housing Census (sixth),Population and Housing Census 2026,other,,Statistics Sierra Leone,,2026-12-04-sle-chief-minister-hails-2026-census-says-government-funded-95-of-exercise
+SLE,"Analysis of Reproductive, Maternal, Newborn, Child and Adolescent Health Indicators",Synthesis Report 2019-2024,admin,DHIS2,Statistics Sierra Leone; Ministry of Health,,2025-01-01-sle-sierra-leone-rmncah-synthesis-report-2019-2024
+SLE,annual vital statistics reports,Annual vital statistics report,admin,,National Civil Registration Authority,,2026-12-31-sle-ncra-ecowas-id-passport-free-travel
 SOM,Somalia CRVS system,Civil Registration and Vital Statistics system,other,,"Directorate General of Civil Registration and Vital Statistics, Ministry of Interior",,2026-06-07-somalia-interior-minister-crvs-update
 SOM,Somalia CRVS system,Civil registration (municipal),other,,Municipalities; MoIFAR,,2021-12-01-somalia-unfpa-crvs-country-profile
 SOM,Digital crime statistics system,Digital crime statistics system,other,,Somali Police Force; created with UNODC,,2022-07-05-somalia-unodc-criminal-investigation-programme

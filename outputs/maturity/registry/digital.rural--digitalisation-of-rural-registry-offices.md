@@ -93,7 +93,7 @@ A national system registered births and deaths in 2024; no source found says how
 
 ### Burkina Faso: 3 Established
 
-Birth-entry software was deployed in 170 civil registration centres by 2025; the total number of centres and how many register in it are not known.
+Birth-entry software was deployed in 520 of 2,054 civil registration centres in 2026; how many register in it is not known.
 
 *Advancing; Backlog capture.*
 
@@ -356,7 +356,7 @@ The digital register ran in 101 of 266 communes in December 2024, a share of com
 
 ### Nigeria: 3 Established
 
-Births and deaths are entered digitally at ward and local government offices from July 2026; no source reports the share of local offices doing so.
+Births and deaths are entered digitally from July 2026, in about 4,000 of 8,809 wards by August 2026; entry at each is not confirmed.
 
 *Identity integrated; Advancing.*
 
@@ -577,7 +577,7 @@ A digital pilot registers births in Malabo only; in 2025 a system to register ne
 
 ### Ethiopia: 2 Nascent
 
-Digital registration of births and deaths is in pilot, in Addis Ababa and 1,300 of 19,202 kebeles in 2025; no source reports use beyond pilots.
+Digital birth and death registration is mostly piloted; one undated account reports over 700 South West kebeles registering digitally.
 
 *Rural gap; Advancing.*
 

@@ -44,3 +44,4 @@
 {"n": 107, "slug": "2026-12-17-uganda-internet-exchange-point-25-years", "facts": [], "systems": [], "note": "Satellite is mentioned only as how the country reached the internet in 2001."}
 {"n": 109, "slug": "2026-12-28-high-hopes-advancing-africa-s-satellite-ambitions", "facts": [], "systems": [], "note": "SES connects an NGO's learning centres; no sale to households or businesses stated."}
 {"n": 111, "slug": "2026-12-30-africa-d2d-connectivity-ambitions-accelerating", "facts": [], "systems": [], "note": "Trials and the regulator's integration stance; no licence or sale stated."}
+{"n": 112, "slug": "2026-12-29-uga-muhoozi-threatens-starlink-switch-off", "facts": [], "systems": [{"system": "Starlink", "country_label": "Starlink", "class": "satellite", "platform": "Starlink", "owner": "", "tiers": ""}], "note": "A threat to switch off Starlink; no suspension, licence or sale is stated."}

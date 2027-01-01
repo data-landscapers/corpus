@@ -5,14 +5,14 @@
       "sub_indicator": "civil",
       "stage": "2",
       "births": "underway",
-      "deaths": "",
+      "deaths": "digital",
       "coverage": "",
       "cap": "",
       "flags": "",
       "stage_sources": "MOZ-003;MOZ-001",
       "gaps": "No source found since October 2023 establishes that births are registered digitally across the country. The registry's 2026 page gives e-RCEV's coverage of all centres as proposed. The national director (2025, MOZ-016) says all 68 conservatories are digitised and UNICEF's 2024 brief says all 165 are (MOZ-006); the counts disagree, both speak of offices digitised, and the registry's page is the newer source.",
-      "note": "The newest dated statement of coverage still gives coverage of all centres as proposed, and real-time registration was piloted in 19 facilities in 2024. The director's statement that all 68 conservatories are digitised does not say births are registered digitally nationwide, so stage 3 is not met.",
-      "as_at": "2026-12-27"
+      "note": "The 2025 UN return shows e-SIRCEV recording births and deaths of 2022 and 2023, but gives no coverage of offices, and the registry page still proposes coverage of all centres. Stage 3 is not met.",
+      "as_at": "2027-01-01"
     }
   ]
 }

@@ -65,6 +65,7 @@ BFA,Population census,Population census 2019,census,,INSD,,2025-05-28-tcd-improv
 BFA,Étude pour une meilleure estimation de la production artisanale d'or,Artisanal gold production study 2026,other,,INSD,,2026-12-07-bfa-artisanal-gold-production-study-data-gap
 BFA,6e Recensement général de la population et de l'habitation,"6th RGPH, planned 2029",census,,INSD,,2025-03-25-bfa-sixieme-recensement-general-de-la-population-et-de-lhabitation-un-atel
 BFA,Enquête nationale semestrielle sur l'emploi,ENES 2024,census,,INSD,,2025-04-10-bfa-dynamique-du-marche-de-lemploi-au-burkina-faso-linsd-revele-les-result
+BFA,RGPH 2029,RGPH 2029,census,,INSD,,2024-07-19-bfa-national-statistics-council-first-session-2024
 BWA,BMTHS 2024/25,BMTHS 2024/25,survey,,Statistics Botswana,,2026-03-01-bmths-2024-25-labour-force-preliminary-stats-brief
 BWA,BMTHS 2015/16,BMTHS 2015/16,survey,,Statistics Botswana,,2026-03-01-bmths-2024-25-labour-force-preliminary-stats-brief
 BWA,PHC 2022,PHC 2022,census,,Statistics Botswana,,2026-03-01-bmths-2024-25-labour-force-preliminary-stats-brief
@@ -82,6 +83,7 @@ BWA,2022 census,Census 2022,census,,,,2024-08-28-bwa-dailynews-smartbots-schools
 BWA,Core Welfare Indicator Questionnaire Survey (CWIQ) 2015/16,CWIQ 2015/16,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 BWA,STEPwise Survey for Non Communicable Diseases Risk Factors 2014,STEPS 2014,other,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 BWA,Statistics Botswana 2024 ICT Household Survey,ICT Household Survey 2024,survey,,Statistics Botswana,,2026-12-09-bwa-paratus-home-internet-three-towns
+BWA,Population and Housing Census,PHC 2022,census,,Statistics Botswana,,2025-03-01-bwa-sadc-regional-workshop-on-the-use-of-administrative-data-sources-for-m
 CAF,RGPH-4,RGPH-4,census,CSPro,ICASEES,,2026-10-10-caf-icasees-evaluation-mi-parcours-snds2
 CAF,EHCVM2,EHCVM2,survey,,ICASEES,,2026-10-10-caf-icasees-evaluation-mi-parcours-snds2
 CAF,ECTI (informal cross-border trade survey),ECTI,other,,ICASEES,,2026-10-10-caf-icasees-evaluation-mi-parcours-snds2
@@ -306,6 +308,7 @@ GMB,GBoS Microdata Catalog,GBoS Microdata Catalog (microdata.gbosdata.org),other
 GMB,Integrated household survey (IHS) 2015,IHS 2015,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 GMB,Gambia census 2024,Population and Housing Census 2024,census,,Gambia Bureau of Statistics,,2024-11-26-gmb-gbos-commemorates-african-statistics-day
 GMB,Population and Housing Census,PHC 2024,census,,Gambia Bureau of Statistics,,2024-07-15-gmb-embracing-the-digital-age-the-gambia-conducts-its-first-ever-digital-p
+GMB,2024 Population and Housing Census,PHC 2024,census,,Gambia Bureau of Statistics,,2026-12-02-gmb-the-youth-factor
 GNB,RGPH-4 2026,RGPH-4 2026,census,CAPI tablets,INE Guinea-Bissau,,2026-07-24-ang-rgph4-banco-mundial-capacidade-estatistica
 GNB,RGPH-4 2026,RGPH-4 2026,census,CAPI tablets,INE Guinea-Bissau,,2026-07-23-ang-rgph4-resultados-preliminares-ine
 GNB,RGPH-4 2026,RGPH-4 2026,census,CAPI tablets,INE Guinea-Bissau,,2026-07-23-guinea-bissau-rgph4-first-fully-digital-census-preliminary-results
@@ -353,6 +356,7 @@ KEN,Kenya Demographic and Health Survey,KDHS 2022,census,,KNBS,,2024-12-01-ken-c
 KEN,Kenya Demographic and Health Survey,KDHS 2022,survey,,KNBS,,2024-12-17-ken-ca-kdhs-2022-ict-uptake-electricity
 KEN,Integrated household survey (IHS) 2015/16,IHS 2015/16,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 KEN,Demographic and Health Survey,DHS 2025/26,survey,,,,2026-12-03-ken-kictanet-ai-online-abuse-women-panel
+KEN,Population census,2019 census,census,,Kenya National Bureau of Statistics,national,2026-12-17-ken-8-million-gen-z-not-yet-registered-as-voters-ahead-of-2027-polls
 LBR,Liberia Annual Agricultural Survey 2024 (LAAS),LAAS 2024,other,,LISGIS,,2026-07-01-lisgis-microdata-liberia-annual-agricultural-survey-2024-public-use
 LBR,Liberia Agriculture Census 2024,LAC 2024,other,,LISGIS,,2026-07-01-lisgis-microdata-liberia-annual-agricultural-survey-2024-public-use
 LBR,Annual School Census,School census 2025/2026,other,,Ministry of Education,,2026-03-30-liberia-moe-launches-2025-2026-national-school-census
@@ -559,6 +563,7 @@ NER,CWIQ/Priority survey (PS) 2014,Niger,survey,,,,2026-10-08-world-development-
 NER,Population census 2012,Niger,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
 NER,2024 Agricultural Loss Survey,Enquete sur les pertes agricoles 2024,other,INS Central Data Catalogue,Ministry of Agriculture and Livestock,,2025-10-10-ner-first-data-release-under-50x2030-in-niger-the-2024-agricultural-loss-s
 NER,RGPH-5,RGPH-5,census,,Institut national de la statistique (INS),,2026-12-14-ner-census-digital-mapping-projects
+NER,ENAFEME 2021,ENAFEME 2021,survey,,,,2026-01-01-ner-niger-2026-cam-report-synthesis
 NGA,Katsina State General Household Survey,Katsina General Household Survey 2026,other,,Katsina State Government,,2026-08-28-vanguard-katsina-data-driven-governance
 NGA,Nigeria population census 2006,Census 2006,census,,National Population Commission,,2025-03-08-nigerias-first-biometric-census
 NGA,Nigeria biometric population census,Biometric census (planned),census,"digital tablets, biometric devices",National Population Commission,,2025-03-08-nigerias-first-biometric-census

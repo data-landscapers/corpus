@@ -89,6 +89,7 @@ BWA,National Identification System (Omang),Botswana,other,,Department of Civil a
 BWA,Bank Gaborone Self-Onboarding platform,Botswana,authentication,Bank Gaborone website,Bank Gaborone,,2026-07-30-bwa-bank-gaborone-self-onboarding-omang-ekyc
 BWA,Electronic Identification (Digital ID) system,Botswana,authentication,,Ministry of Labour and Home Affairs,,2025-11-10-bwa-electronic-id-system-aims-to-improve-efficiency
 BWA,Omang,Botswana,other,,Ministry of Labour and Home Affairs,,2025-11-10-bwa-electronic-id-system-aims-to-improve-efficiency
+BWA,Public Key Directory,Botswana,other,ICAO PKD,Ministry of Labour and Home Affairs,,2025-03-01-bwa-sadc-regional-workshop-on-the-use-of-administrative-data-sources-for-m
 CAF,CNI (national ID card),CAF,other,,,,2024-10-08 Central African Republic in full biometric voter registration preparations
 CIV,Registre Social Unique (RSU),Cote d'Ivoire,other,,BCPFS,,2026-04-03-rsu-convention-bcpfs-oneci
 CIV,Registre National des Personnes Physiques (RNPP),Cote d'Ivoire,other,,ONECI,,2026-04-03-rsu-convention-bcpfs-oneci
@@ -308,6 +309,11 @@ EGY,Government Electronic Certification Authority,EGY,authentication,,Ministry o
 EGY,Digital signature and e-seal services,EGY,authentication,,ITIDA (regulator),,2025-03-01-egy-itida-regulates-digital-signature-to-secure-transactions-drive-digital
 EGY,Digital identity (Digital Egypt platform),الهوية الرقمية / منصة مصر الرقمية,authentication,Digital Egypt,,,2026-01-31-egy-gafi-new-incorporation-system-digital-identity
 EGY,Electronic signature in GAFI's company-incorporation system,Egypt,authentication,,General Authority for Investment and Free Zones (GAFI),,2026-12-29-eg-gafi-electronic-company-incorporation-system
+EGY,منظومة الهوية الرقمية (NTRA digital identity system),EGY,authentication,,NTRA,,2026-12-31-eg-ntra-spokesperson-banking-apps-abroad-free
+EGY,Max it (SayShield eKYC),EGY,other,SayShield,Orange Egypt,,2026-12-31-eg-orange-esim-issuance-abroad-max-it
+EGY,منظومة الهوية الرقمية,EGY,authentication,,,,2026-12-30-eg-mcit-directs-ntra-banking-access-abroad
+EGY,ماكينات الأحوال المدنية الذكية,EGY,authentication,,Ministry of Interior,,2026-12-31-eg-interior-smart-civil-status-kiosks
+EGY,Investor services Kiosk,Egypt,authentication,,General Authority for Investment and Free Zones,,2026-12-31-eg-investment-ministry-new-platforms-90-entities
 ERI,CAPS online portal user account,Eritrea,other,CAPS,"Consulate General of Eritrea, Frankfurt",,2026-12-07-eri-consulate-frankfurt-caps-notices-passport-id-card
 ETH,VeriFayda eKYC,Ethiopia,other,Fayda (eSignet),Faydaverse,,2026-10-09-eth-biometricupdate-fayda-developer-sandbox
 ETH,Fayda eKYC,Ethiopia,other,Fayda,Ethiopia National ID Program (now Faydaverse),,2026-08-24-fayda-digital-id-49-1m-enrolments-ethiopia-biometricupdate
@@ -374,6 +380,8 @@ ETH,Fayda ID,Ethiopia,other,,,,2026-12-19-eth-ethiopia-opens-startup-designation
 ETH,MESOB,Ethiopia,other,,government,,2026-12-25-eth-digital-id-access-to-services-opinion
 ETH,National Root Certificate Authority,National Root Certificate Authority,authentication,,Information Network Security Administration (INSA),,2026-04-28-eth-insa-conducts-national-root-certificate-key-ceremony
 ETH,Fayda,Ethiopia,other,,,,2026-12-27-eth-digital-transformation-anti-corruption
+ETH,Fayda National Digital ID,Ethiopia,authentication,,,,2026-09-26-eth-fpppa-egp-nigerian-delegation
+ETH,Fayda digital ID system,ETH,other,,,,2026-12-29-stock-exchange-earns-nearly-11-times-more-from-bank-deposits-than-trading-f
 GAB,Declaration unique des salaires (DUS),Gabon,other,Gabon Connect (built with Ika Technology),"DGI, CNSS, CNAMGS",,2026-04-29-gabon-dus-tournant-numerique-transparence-salariale
 GAB,Registre biometrique des personnes physiques (RBPP),Gabon,other,,Government of Gabon (Ministry of Interior),,2025-06-23-gabon-legal-digital-id-three-projects
 GAB,Systeme national d'identite digitale (SNID),Gabon,other,,ANINF / Government of Gabon,,2025-06-23-gabon-legal-digital-id-three-projects
@@ -512,6 +520,7 @@ KEN,Maisha Number,Maisha Number,other,,government,,2026-12-17-ken-kictanet-after
 KEN,Taifa One,Kenya,other,,ICTA shared service for the Ministry of ICT and the Digital Economy,"announced, not launched",2026-12-18-ken-taifa-one-unified-government-platform
 KEN,Maisha Card,Kenya,authentication,,Ministry of Interior,,2026-06-27-ken-murkomen-govt-to-roll-out-digital-maisha-card-as-birth-certificate-ser
 KEN,National Public Key Infrastructure (NPKI),Kenya,authentication,,,,2024-03-20-ken-state-unveils-sh10b-plan-to-expand-broadband-access
+KEN,National Public Key Infrastructure,KEN,authentication,,Communications Authority of Kenya,,2024-03-19-ken-kenya-licences-four-e-certification-providers
 LBR,SIM registration (LTA regulations),Liberia,other,NIR platform,Liberia Telecommunications Authority,,2025-04-30-no-national-id-no-transaction-eo147-observer
 LBR,National Biometric Identification System (NBIS),Liberia,other,,National Identification Registry (NIR),,2025-04-30-no-national-id-no-transaction-eo147-observer
 LBR,Civil Service payroll verification,Liberia,other,,Civil Service Agency,,"2025-03-12 Liberia says national ID system drives digital economy, facilitates service delivery"
@@ -603,6 +612,7 @@ MAR,Barid Al Maghrib qualified electronic signature and seal certificates,Morocc
 MAR,Barid eSign,Morocco,authentication,Lleida.net workflow and registered management platform,Barid Al Maghrib,,2026-01-29-mar-lleida-net-will-provide-electronic-signature-technology-to-morocco-s-n
 MAR,electronic authentication of documents (المصادقة الإلكترونية على الوثائق),Morocco,authentication,,,,2026-12-24-mar-alalam-gid-fournisseurs-platform-complaints
 MAR,Hoyati digital identity app (هويتي الرقمية),Morocco,authentication,,,,2026-12-28-mar-hoyati-digital-id-lekjaa-answer
+MAR,qualified electronic signature certificate,MAR,authentication,,DGSSI,,2026-11-11-mar-electronic-signature-certificate-public-procurement
 MDG,IDMS,MDG,other,,Presidency / UGD (PRODIGY),,2026-03-02-ugd-idms-audit-tdr
 MDG,digital identity card,Madagascar digital identity,other,,Ministry of Digital Development,,2025-08-21-mdg-interview-with-hon-stephanie-delmotte-minister-of-digital-development
 MDG,PKI (ejbca.pki.gov.mg),Madagascar,authentication,EJBCA,,,2025-12-18-worldbank-govtech-dataset-dec2025

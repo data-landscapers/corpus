@@ -56,3 +56,7 @@ CMR,Orange Cameroon remittance gateway,Cameroon,retail,,,,2026-12-22-pawapay-per
 CMR,Orange money,CMR,retail,mobile money,Orange,,2026-12-22-smobilpay-perfomance-degradataion-of-orange-money-services-33l74b
 CMR,MTN mobile money,Cameroon,retail,,MTN,,2026-12-24-pawapay-performance-degradation-affecting-mtn-openapi-services-x9fh9q
 CMR,Mobile Money,Cameroon,retail,,,,2026-12-30-cmr-loi-de-finances-2027-au-cameroun-voici-les-12-mesures-phares-qui-impac
+CMR,MTN Momo,Cameroon,retail,,MTN,,2026-12-31-smobilpay-cameroon-mtn-momo-degradation
+CMR,Cameroon Orange services,Cameroon,retail,pawaPay,Orange,,2026-12-23-pawapay-performance-degradation-affecting-cameroon-orange-servi-m44lk3
+CMR,MTN Cashin/Depot services,Cameroon,retail,Smobilpay,,,2026-12-21-smobilpay-performance-degradation-of-mtn-cashin-depot-services-j5xl46
+CMR,GimacPay,Cameroon,retail,GimacPay,GIMAC,,2026-12-31-xca-ecomatin-gimacpay-restarts-after-incident

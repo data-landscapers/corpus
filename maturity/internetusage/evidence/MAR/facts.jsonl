@@ -21,3 +21,6 @@
 {"n": 114, "slug": "2026-12-21-mar-arrestation-reseau-rancongiciel-kazu", "facts": [], "systems": [], "note": "No share of people using the internet."}
 {"n": 115, "slug": "2026-10-01-2026-iiag-scorecard-morocco", "facts": [], "systems": [], "note": "Internet appears only as an index score, not a share of people using it."}
 {"n": 118, "slug": "2026-04-21-mar-telquel-pnhd-phase1-10690-zones-vsat", "facts": [], "systems": [], "note": "Coverage and 5G subscriber figures only; no share of people using the internet."}
+{"n": 119, "slug": "2026-12-30-mar-douane-refonte-portail-intranet", "facts": [], "systems": [], "note": "No share of people using the internet stated."}
+{"n": 120, "slug": "2026-12-30-mar-sante-education-transition-numerique-dco-navigator", "facts": [], "systems": [{"system": "Digital Economy Navigator 2026", "country_label": "91.2% of the population uses the internet; source survey not stated", "class": "other", "platform": "", "owner": "Digital Cooperation Organization", "tiers": ""}], "note": "The 91.2% figure is a DCO compilation that names neither an ITU series nor a national survey."}
+{"n": 121, "slug": "2026-12-30-mar-maroc-hebdo-ankateam-claim-commerce-ministry", "facts": [], "systems": [], "note": "No figure on internet use."}

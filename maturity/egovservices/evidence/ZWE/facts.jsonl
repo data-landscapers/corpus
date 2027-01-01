@@ -42,3 +42,4 @@
 {"n": 161, "slug": "2026-10-01-2026-iiag-scorecard-zimbabwe", "facts": [], "systems": [], "note": "Index scores only; no online services."}
 {"n": 162, "slug": "2026-12-20-zwe-village-elders-free-starlink", "facts": [], "systems": [], "note": "Nothing on government online services."}
 {"n": 164, "slug": "2026-12-24-upu-postal-networks-igf2026-connect-post-tanzania", "facts": [], "systems": [], "note": "No online government service stated."}
+{"n": 166, "slug": "2026-12-30-zwe-online-passport-application-website-flagged", "facts": [], "systems": [{"system": "Online passport application platform", "country_label": "Zimbabwe (Registrar-General says it is fake; a real one is being worked towards)", "class": "other", "platform": "", "owner": "Civil Registry Department", "tiers": "national"}], "note": "The Registrar-General calls the passport portal fake and says a real one is still being worked towards."}

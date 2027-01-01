@@ -63,3 +63,7 @@
 {"n": 96, "slug": "2026-12-14-cmr-unhcr-irhis-data-breach", "facts": [], "systems": [], "note": "iRHIS is UNHCR's refugee health data platform, not the national routine reporting or patient record system."}
 {"n": 97, "slug": "2025-11-14-cmr-systeme-dinformation-statistique-le-cameroun-franchit-le-cap-de-la-mod", "facts": [], "systems": [], "note": "No health data system stated."}
 {"n": 101, "slug": "2024-01-01-cmr-cameroon-business-registration-project-easybusiness-cm", "facts": [], "systems": [], "note": "Nothing on health data."}
+{"n": 103, "slug": "2026-12-30-nga-customs-plans-one-stop-border-post-with-cameroon-in-q1-2027", "facts": [], "systems": [], "note": "Nothing on health data."}
+{"n": 104, "slug": "2026-08-28-cmr-liste-des-composantes-du-snis-2026", "facts": [], "systems": [], "note": "The SNIS here is the statistical information system, not a health information system."}
+{"n": 105, "slug": "2026-05-15-cmr-liste-des-entites-du-snis-2026", "facts": [], "systems": [], "note": "Nothing on health information systems."}
+{"n": 107, "slug": "2026-10-24-cmr-cameroun-moins-de-10-des-deces-enregistres-la-solution-numerique-annon", "facts": [], "systems": [], "note": "DHIS2 is to be extended to morgues, but its reporting, tiers and clinic coverage are not described and no patient record is mentioned."}

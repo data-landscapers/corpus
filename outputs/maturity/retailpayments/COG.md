@@ -6,7 +6,7 @@
 
 **Between providers.** [Yano's product manager says the platform lets users pay and be paid by mobile payment regardless of telephone operator](<https://www.aci.cg/fintech-yano-se-positionne-dans-la-structuration-des-transactions-financieres-mobiles/>). Payment is made by QR code or link. [The CEMAC QR Code standard was launched on 29 July 2026 across six states including Congo](<https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac>). It lets a client with a bank account, mobile money wallet or microfinance account pay by scan whatever their institution. [In June 2026 Mobile Money Congo said its interoperability through GIMAC carried more than 230,000 transactions in six months](<https://www.vox.cg/le-gimac-presente-ses-services-digitaux-et-vise-le-zero-cash/>). Only four of ten banks are integrated for transfers between wallets and accounts.
 
-**National switch.** [AfricaNenda says GIMACPAY also provides domestic instant payment functionality connecting banks and mobile money wallets in each CEMAC state](<https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf>). That includes the Republic of Congo.
+**National switch.** [AfricaNenda says GIMACPAY also provides domestic instant payment functionality connecting banks and mobile money wallets in each CEMAC state](<https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf>). That includes the Republic of Congo. GIMAC's members page, read on 31 December 2026, [lists nine banks in Congo, with Airtel Money and MTN](<https://gimac-afr.com/nos-membres/>).
 
 ***Also on file***. [DigiTransfer](<https://www.wearetech.africa/en/fils-uk/news/tech/belmoney-digipay-launch-instant-transfer-app-for-congo-and-drc>).
 

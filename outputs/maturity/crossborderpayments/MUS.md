@@ -6,7 +6,7 @@
 
 **Regional system.** [Bank of Mauritius Governor Thakoor says the bank is settlement bank for COMESA's REPSS](<https://www.bis.org/speeches/20261013-cross-border-payments-necessity-africas-resilience-and-economic-transformation>). REPSS facilitates cross-border payments among member states.
 
-**Volumes reported.** No source found since October 2023 gives a figure for cross-border digital payments. The nearest fact: [in July 2026 Governor Thakoor said MauCAS QR payments were interlinked with India's UPI](<https://www.bis.org/speeches/20261013-cross-border-payments-necessity-africas-resilience-and-economic-transformation>).
+**Volumes reported.** The operator's statistics give Mauritius [203 settled SADC-RTGS transactions worth ZAR 2,170.22 million in September 2026](<https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/settlement-services/sadc-rtgs/2026-stats/SADC-RTGS%20Settlement%20Statistics%20and%20Indicators%20-%20September%202026.pdf>). Three Mauritian banks [took part in the system](<https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/settlement-services/sadc-rtgs/2026-stats/SADC-RTGS%20Settlement%20Statistics%20and%20Indicators%20-%20September%202026.pdf>) that month.
 
 ***Also on file***. None found.
 

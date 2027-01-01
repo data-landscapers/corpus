@@ -6,13 +6,13 @@
       "stage": "4",
       "corridor": "inservice",
       "regional": "regional",
-      "reported": "",
+      "reported": "reported",
       "cap": "",
       "flags": "",
-      "stage_sources": "MWI-006;MWI-009;MWI-011",
+      "stage_sources": "MWI-006;MWI-009;MWI-011;MWI-018",
       "gaps": "No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.",
-      "note": "MTN MoMo and Revolut send to wallets in Malawi (MWI-006, MWI-009), and nine Malawian institutions took part in SADC-RTGS in December 2025 (MWI-011). The COMESA platform is still a pilot (MWI-008) and no figure has been found, so not 5.",
-      "as_at": "2026-11-30"
+      "note": "Wallet corridors are in service and nine Malawian participants are in SADC-RTGS, which settled 977 transactions for the country in October 2026 (MWI-018). No source shows half the banks sending or a year's volume, so not 5.",
+      "as_at": "2027-01-01"
     }
   ]
 }

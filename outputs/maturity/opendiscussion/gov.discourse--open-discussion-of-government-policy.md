@@ -14,7 +14,7 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 | 2 Preparing | Yes to 1: policy is criticised in public |
 | 3 Establishing | Yes to 1 and 2: and no one was punished for it in twelve months |
 | 4 Operating | Yes to 1, 2 and 3: and a law that punished speech has gone |
-| 5 Mature | Yes to all four: and the government is barred from cutting the internet |
+| 5 Mature | In the past three years courts of the country have repeatedly protected people who criticised or published against public authorities: four or more rulings, or an official count. *(R210)* |
 
 ## Countries by stage
 

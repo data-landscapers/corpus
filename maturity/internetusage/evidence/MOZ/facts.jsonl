@@ -24,3 +24,4 @@
 {"n": 134, "slug": "2026-12-21-mozambique-begins-national-roaming-trials", "facts": [], "systems": [], "note": "No share of people using the internet."}
 {"n": 135, "slug": "2026-12-21-the-children-southern-africa-must-listen-to", "facts": [], "systems": [], "note": "No internet use share."}
 {"n": 136, "slug": "2026-12-07-moz-incm-5g-4g-towers-rural-connectivity-targets", "facts": [], "systems": [], "note": "Gives no share of people using the internet."}
+{"n": 139, "slug": "2026-01-01-moz-country-report-for-mozambique", "facts": [{"sub_indicator": "use", "aspect": "users", "value": "estimate:21", "fact": "Internet Society Pulse gives 21 per cent of Mozambique's population as having used the internet at least once over a three-month period in 2024.", "as_of": "2024", "date_precision": "year", "system": "Internet Society Pulse internet penetration", "class": "use"}], "systems": [], "note": ""}

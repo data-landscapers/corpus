@@ -14,7 +14,7 @@ The African Charter on Democracy, Elections and Governance asks for citizen part
 | 2 Asked online | Yes to 1 |
 | 3 Standing channel | Yes to 2 |
 | 4 Answers published | Yes to 3 |
-| 5 Required | Yes to 4 |
+| 5 Mature | Half or more of the laws and regulations adopted in a year were put online for public comment first. *(R210)* |
 
 ## Countries by stage
 

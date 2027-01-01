@@ -71,3 +71,5 @@
 {"n": 254, "slug": "2026-11-23-cog-ecofin-wacs-outage-rerouting", "facts": [], "systems": [], "note": "The document states nothing this study asks."}
 {"n": 255, "slug": "2026-10-26-cog-arpce-perturbations-energie", "facts": [], "systems": [], "note": "No cross-border payment corridor stated."}
 {"n": 256, "slug": "2026-01-01-cog-fouta", "facts": [], "systems": [], "note": "No fact: the document states nothing this study asks about Congo."}
+{"n": 264, "slug": "2026-01-01-tcd-nos-membres", "facts": [{"sub_indicator": "crossborder", "aspect": "regional", "value": "regional", "fact": "GIMAC's members page lists institutions from Congo, including banks, Airtel Money and MTN, in its common infrastructure for regional payments.", "as_of": "2026", "date_precision": "year", "system": "GIMAC", "class": "crossborder"}], "systems": [], "note": ""}
+{"n": 265, "slug": "2026-12-30-rafiki-congo-airtelmoney-outage", "facts": [], "systems": [], "note": "Gateway incident notice; no cross-border channel named."}

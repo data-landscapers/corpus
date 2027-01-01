@@ -178,3 +178,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-31,MUS,dpi.mis--tax,ladder,5,5,MUS-013;MUS-014;MUS-009;MUS-012;MUS-015;MUS-007,Stage 5 standard (R210): Filing and payment online; electronic filing is a legal obligation for individuals and for every company.
 2026-12-31,RWA,dpi.mis--tax,ladder,5,5,RWA-001;RWA-002;RWA-003;RWA-004,Stage 5 standard (R210): Filing and payment online; published tax statistics put electronic filing at 96 to 100% across core taxes.
 2026-12-31,SLE,dpi.mis--tax,ladder,5,4,SLE-001;SLE-002;SLE-004;SLE-006;SLE-010,"Stage 5 standard (R210): Uptake test failed: 100% digital filing rests only on the revenue authority head's interview; no filing statistics, mandate or outside confirmation."
+2027-01-01,ETH,dpi.mis--tax,fact,4,4,ETH-003;ETH-004;ETH-006;ETH-007;ETH-008,"A new figure on electronic filing covers VAT only, not all returns."

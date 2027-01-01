@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-CMR,civil,births,coverage,underway,2026-11,CMR-001;CMR-002;CMR-003;CMR-004;CMR-005;CMR-006;CMR-007;CMR-010;CMR-012;CMR-013;CMR-014;CMR-015,,
+CMR,civil,births,coverage,underway,2026-11,CMR-001;CMR-002;CMR-003;CMR-004;CMR-005;CMR-006;CMR-007;CMR-010;CMR-012;CMR-013;CMR-014;CMR-015;CMR-016;CMR-017;CMR-018,,
 CMR,civil,deaths,coverage,,,,,nothing found
-CMR,civil,coverage,coverage,general,2023,CMR-008;CMR-009;CMR-011,,
+CMR,civil,coverage,coverage,general,2023,CMR-008;CMR-009;CMR-011,,nothing dated since 2024-01-01

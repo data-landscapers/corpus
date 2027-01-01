@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "exchange",
-      "stage": "3",
+      "stage": "4",
       "platform": "inservice",
       "reach": "wide",
       "usage": "reported",
       "cap": "",
       "flags": "",
-      "stage_sources": "TUN-009;TUN-001;TUN-003",
-      "gaps": "No source found since October 2023 counts ten or more institutions, systems or services connected to the platform; phase 2 extends UXP to six more bodies by 2027.",
-      "note": "Restaged 2026-11-09 on Bill's ruling (message 114), each step met on its own evidence: no source counts ten or more bodies connected; the 900 million citizen-register exchanges of 2025 answer the use question and no longer stand in for that count.",
-      "as_at": "2026-11-09"
+      "stage_sources": "TUN-009;TUN-018;TUN-019",
+      "gaps": "No source found shows that half or more of ministries and agencies exchange data through the platform in routine use.",
+      "note": "The portal counts 40 participating bodies and 160 services, so ten or more are connected. No total of ministries and agencies is given, so not 5.",
+      "as_at": "2027-01-01"
     }
   ]
 }

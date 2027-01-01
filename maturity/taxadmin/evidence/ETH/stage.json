@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "ETH-003;ETH-004;ETH-006;ETH-007;ETH-008",
       "gaps": "The Ministry of Revenue gives over 95% of declarations and 75 to 80% of payments made electronically, for federal taxpayers; no share of all returns nationwide and no mandate for all filers is shown.",
-      "note": "The IT centre head says over 95% of tax declarations were electronic over ten months to June 2025 (ETH-007), but the story speaks of federal taxpayers and the regions are still being added, so a share of all returns is not plain and the cell stays at 4.",
-      "as_at": "2026-12-18"
+      "note": "Over 95% of federal declarations were electronic to June 2025, and 69.87% of registered VAT payers filed e-tax returns on time in November 2026. Both are sub-groups, not all returns, so the cell stays at 4.",
+      "as_at": "2027-01-01"
     }
   ]
 }

@@ -86,3 +86,5 @@
 {"n": 205, "slug": "2026-12-18-angola-cloud-offre-nationale", "facts": [], "systems": [{"system": "Data Center and Cloud do Governo", "country_label": "government Data Center and Cloud, Camama", "class": "other", "platform": "", "owner": "government", "tiers": ""}], "note": "The government data centre is only said to be intended to offer services to private firms; no renting to outside customers in service is stated."}
 {"n": 206, "slug": "2026-12-17-xaf-ustda-dfc-briefing-aid-to-trade-pipeline", "facts": [], "systems": [], "note": "No data centre is named for Angola."}
 {"n": 209, "slug": "2026-12-24-bcs-yonas-maru-east-west-fibre-corridors", "facts": [], "systems": [], "note": "Data centres raised only as a prospect for spare hydro power; none named in service."}
+{"n": 211, "slug": "2026-01-01-ago-country-report-for-angola", "facts": [], "systems": [], "note": "Counts eight active data centres (2026) but does not say any rents space or computing to others, and states no Tier or cloud region."}
+{"n": 212, "slug": "2026-12-31-what-did-africa-do-with-ai-2026", "facts": [], "systems": [], "note": "No data centre in the country is mentioned."}

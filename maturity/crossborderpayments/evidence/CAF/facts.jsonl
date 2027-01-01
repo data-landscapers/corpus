@@ -53,3 +53,4 @@
 {"n": 173, "slug": "2025-06-27-caf-implementation-status-results-report-car-public-sector-digital-governa", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
 {"n": 176, "slug": "2026-01-01-caf-decouvrir-le-ministere", "facts": [], "systems": [], "note": "The document states nothing this study asks for CAF."}
 {"n": 179, "slug": "2025-09-09-caf-icasees-troisieme-point-de-presse-avec-les-journalistes-sur-la-formati", "facts": [], "systems": [], "note": "Census training article; states nothing this study asks."}
+{"n": 184, "slug": "2026-01-01-tcd-nos-membres", "facts": [{"sub_indicator": "crossborder", "aspect": "regional", "value": "regional", "fact": "GIMAC's members page lists institutions from the Central African Republic, including Ecobank, BGFIBank and Orange Money, in its common infrastructure for regional payments.", "as_of": "2026", "date_precision": "year", "system": "GIMAC", "class": "crossborder"}], "systems": [], "note": ""}

@@ -62,3 +62,5 @@
 {"n": 260, "slug": "2026-12-24-bcs-yonas-maru-east-west-fibre-corridors", "facts": [], "systems": [], "note": "Nothing on the central bank or payments."}
 {"n": 262, "slug": "2026-12-24-xaf-african-tech-policy-wrap-2026", "facts": [], "systems": [], "note": "Nothing on the central bank."}
 {"n": 264, "slug": "2026-12-28-high-hopes-advancing-africa-s-satellite-ambitions", "facts": [], "systems": [], "note": "No central bank mentioned."}
+{"n": 267, "slug": "2026-09-01-zmb-sadc-rtgs-settlement-statistics-and-indicators-september-2026", "facts": [{"sub_indicator": "centralbank", "aspect": "regional", "value": "regional", "fact": "SADC-RTGS statistics list the Banco Nacional de Angola among Angola's participants in the regional settlement system in September 2026.", "as_of": "2026-09", "date_precision": "month", "system": "SADC-RTGS", "class": "oversight"}], "systems": [], "note": ""}
+{"n": 268, "slug": "2026-12-31-what-did-africa-do-with-ai-2026", "facts": [], "systems": [], "note": "No central bank is mentioned."}

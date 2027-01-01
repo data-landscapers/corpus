@@ -17,3 +17,4 @@
 {"n": 63, "slug": "2026-12-07-moz-intic-digital-civic-space-debate", "facts": [], "systems": [], "note": "No exchange point mentioned."}
 {"n": 66, "slug": "2026-12-21-mozambique-begins-national-roaming-trials", "facts": [], "systems": [], "note": "Nothing on an internet exchange point."}
 {"n": 67, "slug": "2026-12-07-moz-incm-5g-4g-towers-rural-connectivity-targets", "facts": [], "systems": [], "note": "No exchange point is mentioned."}
+{"n": 68, "slug": "2026-01-01-moz-country-report-for-mozambique", "facts": [{"sub_indicator": "exchange", "aspect": "exchange", "value": "service", "fact": "Internet Society Pulse reports one active internet exchange point in Mozambique, through which all 31 active local networks are reachable.", "as_of": "2026", "date_precision": "year", "system": "IXP in Mozambique", "class": "exchange"}], "systems": [], "note": ""}

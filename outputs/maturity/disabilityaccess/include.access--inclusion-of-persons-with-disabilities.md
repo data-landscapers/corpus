@@ -1,6 +1,6 @@
 # Inclusion of persons with disabilities: digital accessibility
 
-*As at 2026-11-01.*
+*As at 2027-01-01.*
 
 ## The norm
 
@@ -21,14 +21,22 @@ The AU Disability Protocol asks for public information in accessible formats and
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 13 |
-| 3 Established | 5 |
+| 4 Operating | 14 |
+| 3 Established | 4 |
 | 2 Nascent | 17 |
 | 1 Absent | 4 |
 | Unplaced | 4 |
 | No evidence | 11 |
 
 ## Countries
+
+### Algeria: 4 Operating
+
+In 2026 a rule required accessible information and the solidarity ministry delivered devices and an online service; no audit is known.
+
+- Executive decree 26-98 of 31 January 2026 (Arts 15-18, Journal officiel no. 13) requires ministries and bodies to take measures for access to information and communication for persons with specific needs, using braille press, adapted computing tools, sign language and subtitling, and to provide adapted ICT equipment and technical aids to pupils, students and trainees ([source, 2026-01-31](https://www.joradp.dz/FTP/jo-francais/2026/F2026013.pdf)).
+- The same review says the ministry acquired 7,533 technical devices and 9,461 accessories for pupils with special needs and distributed equipment to 2,198 pupils ([source, 2026](https://www.echoroukonline.com/%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-%d9%85%d9%8a%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d8%ab%d9%82%d9%8a%d9%84%d8%a9-%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%aa%d8%b6%d8%a7%d9%85%d9%86-%d8%a7%d9%84%d9%88)).
+- Echorouk's account of the National Solidarity ministry's 2026 review says it introduced an electronic card for persons with special needs in the national digital services portal, letting them and their parents lodge files remotely and track them ([source, 2026](https://www.echoroukonline.com/%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-%d9%85%d9%8a%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d8%ab%d9%82%d9%8a%d9%84%d8%a9-%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%aa%d8%b6%d8%a7%d9%85%d9%86-%d8%a7%d9%84%d9%88)).
 
 ### Cote d'Ivoire: 4 Operating
 
@@ -118,12 +126,6 @@ Accessible digital services or assistive technology were delivered to persons wi
 
 - The Herald reports the government-commissioned National Information Access Centre at Zimbabwe Open University includes an inclusive library with assistive technologies, and the vice chancellor says it has smart boards and assistive devices for students with disabilities ([source, 2026-03-20](https://www.heraldonline.co.zw/minister-shava-launches-ai-hub-at-zimbabwe-open-university/)).
 - The Herald says the National ICT Policy (2022-2027) requires Government digital platforms to progressively meet international accessibility standards, and that advocates see few enforceable standards ([source, 2026-07](https://www.heraldonline.co.zw/digital-inclusion-the-next-frontier-for-disability-rights-in-zimbabwe/)).
-
-### Algeria: 3 Established
-
-A rule in force required accessible information or digital services in 2026; delivery is not on record.
-
-- Executive decree 26-98 of 31 January 2026 (Arts 15-18, Journal officiel no. 13) requires ministries and bodies to take measures for access to information and communication for persons with specific needs, using braille press, adapted computing tools, sign language and subtitling, and to provide adapted ICT equipment and technical aids to pupils, students and trainees ([source, 2026-01-31](https://www.joradp.dz/FTP/jo-francais/2026/F2026013.pdf)).
 
 ### Chad: 3 Established
 

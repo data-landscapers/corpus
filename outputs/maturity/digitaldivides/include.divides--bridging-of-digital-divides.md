@@ -1,6 +1,6 @@
 # Bridging of digital divides: rural internet gap
 
-*As at 2026-10-30.*
+*As at 2027-01-01.*
 
 ## The norm
 
@@ -21,8 +21,8 @@ The Digital Transformation Strategy asks for universal, equitable and affordable
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 2 |
-| 3 Established | 27 |
+| 4 Operating | 4 |
+| 3 Established | 25 |
 | 2 Nascent | 21 |
 | 1 Absent | 0 |
 | Unplaced | 2 |
@@ -30,11 +30,27 @@ The Digital Transformation Strategy asks for universal, equitable and affordable
 
 ## Countries
 
+### Botswana: 4 Operating
+
+A rural programme was delivering by 2025, and in 2024 internet penetration was 37% rural against 67% urban.
+
+- The Universal Access and Service Fund reports 51 more villages given 4G mobile network connectivity in 2024-25, bringing 279 villages connected by March 2025, plus 37 highway sites ([source, 2025-03](https://www.bocra.org.bw/sites/default/files/sites/default/files/documents/UASF_Annual_Report_2024_25_WEB.pdf)).
+- Minister Segokgo says the government's village connectivity project, aimed at over 500 villages, had in its first phase connected 1,138 public facilities across 144 villages ([source, 2024-08](https://dailynews.gov.bw/news-detail/81395)).
+- Internet Society Pulse gives internet penetration in Botswana of 67 per cent urban and 37 per cent rural for 2024, noting that measurement methods vary by country ([source, 2024](https://pulse.internetsociety.org/en/reports/BW/)).
+
 ### Cote d'Ivoire: 4 Operating
 
 Rural and urban internet use were measured in 2025, rural use below four-fifths of urban.
 
 - Citing ITU DataHub, the article gives internet penetration of 52.7% in urban areas against 24.6% in rural areas ([source, 2025-09](https://www.wearetech.africa/en/fils-uk/news/telecom/cote-d-ivoire-to-extend-broadband-to-30-rural-towns-by-end-september)).
+
+### Kenya: 4 Operating
+
+A rural programme was delivering by 2025, and in 2024 internet penetration was 25% rural against 57% urban.
+
+- Kenya's Communications Authority says its Universal Service Fund mobile infrastructure phases 1-4 targeted 369 sub-locations and 155 are connected to date, within a KES 17.674 billion, 11-project portfolio with an estimated 1.6 million beneficiaries ([source, 2025-08](https://www.kictanet.or.ke/major-usf-transparency-update-kenyas-communications-authority-responds-to-public-inquiry/)).
+- The Communications Authority says its Sh5 billion programme to lay 2,500 km of fibre across 19 counties for rural internet access is 50 per cent complete with 1,300 km laid, and that over five years it deployed base stations across over 130 sub-locations covering over 750,000 people in 24 counties ([source, 2024-09](https://www.ca.go.ke/ca-lay-2500km-fibre-accross-19-counties)).
+- Internet Society Pulse gives internet penetration in Kenya of 57 per cent urban and 25 per cent rural for 2024, noting that measurement methods vary by country ([source, 2024](https://pulse.internetsociety.org/en/reports/KE/)).
 
 ### Morocco: 4 Operating
 
@@ -54,13 +70,6 @@ Universal-service 4G reached its first rural localities in 2024; rural and urban
 A rural connectivity programme had connected a stated number of sites or people by 2024; rural and urban use is not measured.
 
 - MINTTICS says its Conecta Angola project, launched in June 2023 to bring voice and internet to remote areas operators do not serve, has reached more than 300,000 people previously without communications, per GGPEN director-general Zolana João ([source, 2024-10-02](https://minttics.gov.ao/ao/noticias/angosat-2-alcanca-mais-de-300-mil-angolanos-sem-acesso-as-telecomunicacoes/)).
-
-### Botswana: 3 Established
-
-A rural connectivity programme had connected a stated number of sites or people by 2025; rural and urban use is not measured.
-
-- The Universal Access and Service Fund reports 51 more villages given 4G mobile network connectivity in 2024-25, bringing 279 villages connected by March 2025, plus 37 highway sites ([source, 2025-03](https://www.bocra.org.bw/sites/default/files/sites/default/files/documents/UASF_Annual_Report_2024_25_WEB.pdf)).
-- Minister Segokgo says the government's village connectivity project, aimed at over 500 villages, had in its first phase connected 1,138 public facilities across 144 villages ([source, 2024-08](https://dailynews.gov.bw/news-detail/81395)).
 
 ### Burkina Faso: 3 Established
 
@@ -95,13 +104,6 @@ A rural connectivity programme had connected a stated number of sites or people 
 
 - The minister said about 1,400 Rural Telephony Project sites are carrying traffic, with another 300 complete awaiting connection and about 300 under construction towards a target of 2,016 sites ([source, 2026-09-05](https://www.myjoyonline.com/govt-to-upgrade-all-rural-telephony-networks-to-4g-capability-sam-george/)).
 - The NPP says 1,961 rural telephony sites had been constructed by the January 2025 handover, while alleging many are now non-operational ([source, 2025-01](https://www.citinewsroom.com/2026/09/npp-gives-communications-ministry-30-days-to-disclose-rural-telephony-status/)).
-
-### Kenya: 3 Established
-
-The Universal Service Fund had connected 155 sub-locations by 2025; rural and urban use is not measured.
-
-- Kenya's Communications Authority says its Universal Service Fund mobile infrastructure phases 1-4 targeted 369 sub-locations and 155 are connected to date, within a KES 17.674 billion, 11-project portfolio with an estimated 1.6 million beneficiaries ([source, 2025-08](https://www.kictanet.or.ke/major-usf-transparency-update-kenyas-communications-authority-responds-to-public-inquiry/)).
-- The Communications Authority says its Sh5 billion programme to lay 2,500 km of fibre across 19 counties for rural internet access is 50 per cent complete with 1,300 km laid, and that over five years it deployed base stations across over 130 sub-locations covering over 750,000 people in 24 counties ([source, 2024-09](https://www.ca.go.ke/ca-lay-2500km-fibre-accross-19-counties)).
 
 ### Lesotho: 3 Established
 

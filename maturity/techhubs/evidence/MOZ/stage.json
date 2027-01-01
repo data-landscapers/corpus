@@ -6,13 +6,13 @@
       "stage": "4",
       "hubs": "inservice",
       "cities": "several",
-      "park": "",
+      "park": "tenants",
       "cap": "",
       "flags": "",
       "stage_sources": "MOZ-004;MOZ-006",
-      "gaps": "No source found shows that A technology park or hub with programmes is in service in half or more of the country's regions or provinces.",
-      "note": "Rebuild 2026-11-13: ThinkLab in Maputo took 12 startups in its first cycle (MOZ-004) and the ATDI incubator in Nampula runs a pre-incubation cohort of seven (MOZ-006, July 2026), so hubs with programmes run in two cities: 3 to 4. The science parks have no tenants on record, so not 5.",
-      "as_at": "2026-11-13"
+      "gaps": "No source found shows a technology park or hub with programmes in service in half or more of the country's regions or provinces.",
+      "note": "Hubs with programmes run in Maputo and Nampula (MOZ-004, MOZ-006), and a November 2026 directory shows the Maluana park with incubation and tenants (MOZ-017). That is short of half the provinces, so 4 and not 5.",
+      "as_at": "2027-01-01"
     }
   ]
 }

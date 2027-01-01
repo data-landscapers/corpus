@@ -79,3 +79,5 @@
 {"n": 133, "slug": "2026-01-01-dza-l-arpce-par-les-chiffres-2025", "facts": [], "systems": [], "note": "Nothing on civil registration."}
 {"n": 134, "slug": "2025-01-21-dza-vers-la-generalisation-du-certificat-et-de-la-signature-electroniques", "facts": [], "systems": [], "note": "Nothing on civil registration."}
 {"n": 135, "slug": "2024-05-26-dza-digital-identity-for-every-algerian-by-end-2024", "facts": [], "systems": [{"system": "national civil status register (السجل الوطني للحالة المدنية)", "country_label": "Algeria", "class": "civil", "platform": "", "owner": "Ministry of Interior", "tiers": "national"}], "note": "A national civil status register is named, but nothing says where or how local offices enter births or deaths when declared."}
+{"n": 137, "slug": "2026-12-29-dza-diaspora-services-consulaires-numerisation", "facts": [], "systems": [], "note": "Nothing on local offices entering births or deaths digitally."}
+{"n": 138, "slug": "2024-12-01-dza-country-factsheet-the-situation-of-children-in-algeria", "facts": [], "systems": [], "note": "A share of births registered says nothing of how local offices make the record."}

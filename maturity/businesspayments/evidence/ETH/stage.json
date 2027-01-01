@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "ETH-009;ETH-022;ETH-004",
       "gaps": "Stage 5 is not shown: the World Bank puts 37.8% of public procurement value through the system in November 2026, below half and later than the authority's own 65% for 2016 (Ethiopian calendar).",
-      "note": "Rebuild: 308.75 billion Birr of procurement went through the electronic system in EFY 2017 (ETH-004, August 2025), across 169 federal institutions (ETH-003). On the stage 5 standard (R210) this is 4: The World Bank puts 37.8% of public procurement value through the system in November 2026, below half and later than the authority's own 65% for 2016 (Ethiopian calendar).",
-      "as_at": "2026-12-31"
+      "note": "The authority said nearly 100% of federal tenders run through e-GP (September 2026), a share of federal tenders only. The World Bank puts 37.8% of public procurement value through it in November 2026, below half, so 4.",
+      "as_at": "2027-01-01"
     }
   ]
 }

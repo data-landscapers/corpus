@@ -2,7 +2,7 @@
 
 ## Civil registration
 
-**Governance, planning, finance.** ONECI, the civil status and identification office, [runs the national civil-status software with the digital transition ministry](<https://www.sikafinance.com/marches/cote-divoire-le-logiciel-national-detat-civil-deploye-la-connectivite-reste-un-defi_65266>). The 2026 finance law [appropriates FCFA 500 million from domestic revenue](<https://www.dgbf.ci/wp-content/uploads/2025/12/Loi-de-Finances-2026.pdf>) for modernising civil status. In 2025 the European Union [paid for the software's roll-out in Cavally and Guémon](<https://digitalmag.ci/logiciel-etat-civil-oneci-cavally-guemon/>).
+**Governance, planning, finance.** ONECI, the civil status and identification office, [runs the national civil-status software with the digital transition ministry](<https://www.sikafinance.com/marches/cote-divoire-le-logiciel-national-detat-civil-deploye-la-connectivite-reste-un-defi_65266>). The 2026 finance law [appropriates FCFA 500 million from domestic revenue](<https://www.dgbf.ci/wp-content/uploads/2025/12/Loi-de-Finances-2026.pdf>) for modernising civil status.
 
 **Events registered digitally.** ONECI's software, which AIP names Citiweb, is [for the digital registration of births, deaths and other acts](<https://www.aip.ci/cote-divoire-aip-digitalisation-de-letat-civil-les-sous-prefets-du-goh-mobilises-pour-accompagner-la-reforme-de-loneci/>). Since August 2024 [a birth can be registered in it from the maternity ward](<https://digitalmag.ci/digitalisation-lenregistrement-des-naissances-desormais-possible-depuis-les-maternites-en-cote-divoire/>).
 

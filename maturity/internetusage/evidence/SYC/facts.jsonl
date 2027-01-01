@@ -11,3 +11,4 @@
 {"n": 66, "slug": "2026-12-21-syc-pillay-r-group-starlink-kits", "facts": [], "systems": [], "note": "Gives no share of people using the internet."}
 {"n": 67, "slug": "2026-10-01-2026-iiag-scorecard-seychelles", "facts": [], "systems": [], "note": "Internet figure is an index score, not a share of people online."}
 {"n": 69, "slug": "2026-12-21-syc-seychelles-sets-out-to-get-nearly-everyone-online-by-2031", "facts": [{"sub_indicator": "use", "aspect": "users", "value": "survey:88", "fact": "Ecofin reports, from the government's Digital and AI Strategy, that 88% of the population of Seychelles used the internet in 2024, with a target of more than 95% by 2031.", "as_of": "2024", "date_precision": "year", "system": "Digital and AI Strategy 2026–2031", "class": "use"}], "systems": [], "note": ""}
+{"n": 71, "slug": "2026-01-01-syc-ixp-tracker-seychelles", "facts": [], "systems": [], "note": "No share of people using the internet."}

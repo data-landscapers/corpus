@@ -76,3 +76,4 @@
 {"n": 174, "slug": "2026-12-28-kenyan-telcos-sell-bulk-internet-abroad", "facts": [], "systems": [], "note": "Only says satellite internet capacity stayed flat; no licence, sale or subscriber count."}
 {"n": 175, "slug": "2026-12-28-high-hopes-advancing-africa-s-satellite-ambitions", "facts": [], "systems": [], "note": "No satellite broadband licence or sale stated."}
 {"n": 177, "slug": "2026-12-30-africa-d2d-connectivity-ambitions-accelerating", "facts": [], "systems": [], "note": "Only direct-to-phone tests and announced plans."}
+{"n": 178, "slug": "2026-01-01-ken-country-report-for-kenya", "facts": [{"sub_indicator": "satellite", "aspect": "service", "value": "sale", "fact": "Internet Society Pulse lists SpaceX Starlink among Kenya's top internet service providers by market share in 2026, with 3 per cent.", "as_of": "2026", "date_precision": "year", "system": "SpaceX Starlink", "class": "satellite"}], "systems": [], "note": ""}

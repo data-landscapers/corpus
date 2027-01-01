@@ -21,8 +21,8 @@ The African Charter on Statistics (2009, Art. 3) and SHaSA 2 (strategic objectiv
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 26 |
-| 3 Established | 13 |
+| 4 Operating | 27 |
+| 3 Established | 12 |
 | 2 Nascent | 10 |
 | 1 Absent | 0 |
 | Unplaced | 3 |
@@ -112,7 +112,7 @@ The education ministry publishes a statistical yearbook from school returns ever
 
 ### Kenya: 4 Operating
 
-Statistics from civil registration records were published twice in three years, the latest in 2024; no source found reports three sources published twice.
+Statistics from civil registration records were published in 2025; no source found reports three sources published twice.
 
 - The Civil Registration Services' Kenya Vital Statistics Report 2023 states that it presents 2023 vital statistics extracted from the civil registration system, covering births, deaths and causes of death registered in health facilities and the community; the 2024 date is the publication year, the figures cover 2023 ([source, 2024](https://www.knbs.or.ke/wp-content/uploads/2025/01/2023-Kenya-Vital-Statistics-Report.pdf)).
 - The report's foreword says the 2023 edition is the eleventh in a series of annual CRVS reports produced since 2010, so that production of an annual vital statistics report is a continuous process; dated by the report's 2024 publication year ([source, 2024](https://www.knbs.or.ke/wp-content/uploads/2025/01/2023-Kenya-Vital-Statistics-Report.pdf)).
@@ -145,6 +145,15 @@ Statistics from civil registration records were published twice in three years, 
 - Statistics Mauritius published Population and Vital Statistics for 2025 on 11 March 2026, giving 13,250 live births and 12,685 deaths registered in 2025 ([source, 2026-03-11](https://statsmauritius.govmu.org/Pages/Statistics/ESI/Population/Pop_Vital_Yr25.aspx)).
 - Statistics Mauritius published Population and Vital Statistics for 2023 on 11 March 2024, giving 12,872 live births and 11,839 deaths registered in 2023 ([source, 2024-03-11](https://statsmauritius.govmu.org/Pages/Statistics/ESI/Population/Pop_Vital_Yr23.aspx)).
 - Statistics Mauritius published Economic and Social Indicators Issue No 1949, Population and Vital Statistics Jan-Jun 2026, on 28 August 2026, with vital statistics drawn from the Civil Status Division's computerised system ([source, 2026-08-28](https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1949/Pop_Vital_Midyr26_280826.pdf)).
+
+### Mozambique: 4 Operating
+
+Vital statistics from civil registration records were published in two editions, for 2022-2023 and for 2024-2025.
+
+- INE's Estatisticas Vitais 2024-2025 draws its birth and death figures from the civil registration system's records ([source, 2026-08](https://dossiersefactos.com/2026/08/28/mocambique-falha-registo-de-9-em-cada-10-bebes-que-nascem/)).
+- INE published its Estatisticas Vitais 2024-2025 report, with births and deaths registered by the civil registration system in 2025 (8.8% and 38,032 deaths), reported on 2026-08-28 ([source, 2026-08](https://dossiersefactos.com/2026/08/28/mocambique-falha-registo-de-9-em-cada-10-bebes-que-nascem/)).
+- The Vital Statistics Publication 2022-2023 uses births and deaths that occurred in 2022 and 2023 and were recorded in the e-SIRCEV civil registration system, according to Mozambique's UN return ([source, 2025](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/metadata/2025/Mozambique-2025-VT-Metadata.pdf)).
+- Mozambique's return to the UN Statistics Division says data are available in the National Statistics Institute's Vital Statistics Publication 2022-2023, with completeness computed from births and deaths recorded in the e-SIRCEV system ([source, 2025](https://unstats.un.org/unsd/demographic-social/products/dyb/documents/metadata/2025/Mozambique-2025-VT-Metadata.pdf)).
 
 ### Namibia: 4 Operating
 
@@ -277,13 +286,6 @@ Civil registration statistics for the first half of 2026 were published in Decem
 Statistics from civil registration records were published in 2025; no administrative source is known to have been published twice since 2023.
 
 - The National Statistics Office, National Registration Bureau and Ministry of Health published Malawi's first vital statistics report from civil registration records (births 2015-2022, deaths 2017-2022, with causes of death), launched in April 2025; the date is the month of publication, not the years the figures cover ([source, 2025-04](https://apai-crvs.uneca.org/sites/default/files/resourceuploads/malawi-vital-statistics-report-2024.pdf)).
-
-### Mozambique: 3 Established
-
-Vital statistics drawn from civil registration records were published in 2026; no second edition since 2023 is known.
-
-- INE's Estatisticas Vitais 2024-2025 draws its birth and death figures from the civil registration system's records ([source, 2026-08](https://dossiersefactos.com/2026/08/28/mocambique-falha-registo-de-9-em-cada-10-bebes-que-nascem/)).
-- INE published its Estatisticas Vitais 2024-2025 report, with births and deaths registered by the civil registration system in 2025 (8.8% and 38,032 deaths), reported on 2026-08-28 ([source, 2026-08](https://dossiersefactos.com/2026/08/28/mocambique-falha-registo-de-9-em-cada-10-bebes-que-nascem/)).
 
 ### Niger: 3 Established
 

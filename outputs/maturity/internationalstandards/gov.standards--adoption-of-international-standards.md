@@ -14,7 +14,7 @@ The African Continental Free Trade Area's annex on technical barriers to trade, 
 | 2 Preparing | Yes to 1: the standards body is a member |
 | 3 Establishing | Yes to 1 and 2: an international standard on information technology or data is a national standard |
 | 4 Operating | Yes to 1, 2 and 3: public bodies must meet a named international standard |
-| 5 Mature | Yes to all four: the country has taken part in writing such standards in the last three years |
+| 5 Mature | Half or more of the country's standards on information technology or data are adoptions of international standards, on the standards body's own catalogue. *(R210)* |
 
 ## Countries by stage
 

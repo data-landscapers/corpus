@@ -22,10 +22,10 @@ The African Union's Digital Transformation Strategy asks for consumer protection
 |---|---|
 | 5 Mature | 4 |
 | 4 Operating | 17 |
-| 3 Established | 11 |
+| 3 Established | 12 |
 | 2 Nascent | 3 |
 | 1 Absent | 1 |
-| Unplaced | 10 |
+| Unplaced | 9 |
 | No evidence | 8 |
 
 ## Countries
@@ -214,6 +214,13 @@ Consumer-protection standards covered e-money clients in 2026; no source found r
 
 - The article by lawyer Me Fode Mourana Soumah says the BCRG adopted instruction I/DGSIF/DSIMF/006/2018 setting consumer-protection standards for inclusive financial institutions, which include e-money institutions, requiring displayed fees, written contracts, plain language and client data access ([source, 2026-08](https://actuguinee.net/institutiins-financieres-inclusives-microfiances-et-autres-les-clients-sont-ils-vraiment-proteges-me-fode-mourana-soumah/)).
 
+### Liberia: 3 Established
+
+The central bank said in 2026 that instant payment participants must meet consumer protection requirements; a current complaints body is not known.
+
+- Central Bank of Liberia Governor Henry Saamoi said each institution joining the instant payment system must meet consumer protection requirements, among others, before offering services ([source, 2026-12-16](https://liberianinvestigator.com/pay-na-na-banks-join/)).
+- The Central Bank of Liberia's Guidelines Concerning Digital Credit for Financial Institutions, taking effect 17 March 2022, set consumer-protection requirements (disclosure, prohibitions, complaint handling, data privacy, a US$400 loan cap) for banks, non-bank financial institutions and licensed mobile money entities offering digital credit, under Consumer Protection and Market Conduct Regulations No. CBL/RSD/004/2020 ([source, 2022-03-17](https://cbl.org.lr/sites/default/files/documents/Digital_Credit_Guideline%20_2022.pdf)).
+
 ### Madagascar: 3 Established
 
 Consumer-protection rules for digital finance were in force in 2026; no source found reports a complaints body.
@@ -289,12 +296,6 @@ Nothing found since 2023 names consumer-protection rules for digital finance, so
 Not established: Nothing found since October 2023 says whether consumer-protection rules apply to digital finance.
 
 ### Congo: Unplaced
-
-Nothing found since 2023 names consumer-protection rules for digital finance, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether consumer-protection rules apply to digital finance.
-
-### Liberia: Unplaced
 
 Nothing found since 2023 names consumer-protection rules for digital finance, so no stage is set.
 

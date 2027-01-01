@@ -75,3 +75,5 @@
 {"n": 110, "slug": "2026-10-01-2026-iiag-scorecard-dr-congo", "facts": [], "systems": [], "note": "Health scores only; no HMIS or EMR."}
 {"n": 111, "slug": "2026-12-23-cod-3000-sites-connectivite-rurale", "facts": [], "systems": [], "note": "Remote medical help is only mentioned as an expected benefit of connectivity."}
 {"n": 112, "slug": "2026-12-17-iati-xm-dac-7-ppr-250002225-adpme-benin-epme-online-platform", "facts": [], "systems": [], "note": "Document concerns Benin only."}
+{"n": 115, "slug": "2025-05-01-cod-synergie-etat-civil-sante-pour-l-enregistrement-de-naissances-et-de-de", "facts": [], "systems": [], "note": "DHIS2 is mentioned only for notifying birth data, not routine reporting of patients treated."}
+{"n": 116, "slug": "2024-06-27-cod-kongo-central-formation-sur-la-digitalisation-de-l-enregistrement-des", "facts": [], "systems": [], "note": "DHIS 2 is used here to collect newborn registration and vaccination data, not routine health reporting."}

@@ -124,3 +124,7 @@
 {"n": 596, "slug": "2026-12-27-eth-digital-transformation-anti-corruption", "facts": [], "systems": [], "note": "No civil register or link to the ID stated."}
 {"n": 597, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "Nothing on civil registration or ID links."}
 {"n": 600, "slug": "2026-12-29-attackers-went-around-national-digital-id-2026", "facts": [], "systems": [], "note": "Nothing on civil registration."}
+{"n": 602, "slug": "2026-09-26-eth-fpppa-egp-nigerian-delegation", "facts": [], "systems": [], "note": "Nothing on the civil register."}
+{"n": 604, "slug": "2026-12-31-ethiopia-ai-exhibition-abrehot-library", "facts": [], "systems": [], "note": "The civil registration agency and Fayda are only listed as exhibitors; no link is stated."}
+{"n": 605, "slug": "2026-12-29-stock-exchange-earns-nearly-11-times-more-from-bank-deposits-than-trading-f", "facts": [], "systems": [], "note": "Nothing on the civil register."}
+{"n": 606, "slug": "2025-12-31-eth-digital-civil-and-family-registration-underpins-ethiopias-digital-tran", "facts": [{"sub_indicator": "link", "aspect": "link", "value": "underway", "fact": "Fana reports the Director General of the Immigration and Citizenship Service saying civil and family registration data will contribute to the development of a national ID system.", "as_of": "2025-12-31", "date_precision": "day", "system": "civil and family registration system", "class": "crvslink"}], "systems": [], "note": ""}

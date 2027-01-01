@@ -32,3 +32,4 @@
 {"n": 78, "slug": "2026-11-01-tcd-ixp-tracker-tchad", "facts": [], "systems": [], "note": "Nothing about satellite internet."}
 {"n": 79, "slug": "2026-10-20-tcd-tchad-le-plan-de-connexion-au-rseau-internet-mondial-prsent-au-gaids-s", "facts": [], "systems": [], "note": "Satellite broadband is not mentioned."}
 {"n": 82, "slug": "2026-12-28-tcd-fibre-amdjarass-liaison-libye-ndjampost", "facts": [], "systems": [], "note": "Nothing on satellite internet."}
+{"n": 83, "slug": "2026-12-31-tcd-fibre-eastern-chad-minister-tour", "facts": [], "systems": [{"system": "Starlink", "country_label": "Starlink", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "A mayor says some residents turn to Starlink; no licence or sale by a licensed provider is stated."}

@@ -15,3 +15,4 @@
 {"n": 55, "slug": "2026-12-21-syc-pillay-r-group-starlink-kits", "facts": [], "systems": [], "note": "Satellite service only; no cable or fibre route."}
 {"n": 56, "slug": "2026-10-01-2026-iiag-scorecard-seychelles", "facts": [], "systems": [], "note": "Internet index score only; no bandwidth figure."}
 {"n": 58, "slug": "2026-12-21-syc-seychelles-sets-out-to-get-nearly-everyone-online-by-2031", "facts": [{"sub_indicator": "routes", "aspect": "routes", "value": "two", "fact": "Ecofin says three international undersea cables serve Seychelles: SEAS, PEACE and 2Africa.", "as_of": "2026-12-21", "date_precision": "day", "system": "SEAS, PEACE and 2Africa", "class": "route"}], "systems": [], "note": ""}
+{"n": 60, "slug": "2026-01-01-syc-ixp-tracker-seychelles", "facts": [], "systems": [], "note": "Rates international connections as excellent but names no fibre route."}

@@ -95,3 +95,6 @@
 {"n": 378, "slug": "2026-12-21-zwe-procode-pre-seed-tokenisation", "facts": [], "systems": [], "note": "No tax, duty or fee payments."}
 {"n": 384, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No electronic tax or fee payment stated."}
 {"n": 389, "slug": "2026-12-30-africa-d2d-connectivity-ambitions-accelerating", "facts": [], "systems": [], "note": "Nothing on paying taxes or fees."}
+{"n": 391, "slug": "2026-12-31-zwe-diaspora-financial-system-digital-payments-opinion", "facts": [], "systems": [], "note": "A tax on electronic transactions, not electronic payment of taxes."}
+{"n": 392, "slug": "2026-10-27-zwe-iecms-nears-full-coverage-as-harare-bulawayo-come-on-board", "facts": [{"sub_indicator": "revenue", "aspect": "payment", "value": "inservice", "fact": "New Ziana reports that Zimbabwe's IECMS allows litigants to pay court fees electronically.", "as_of": "2026-10-26", "date_precision": "day", "system": "Integrated Electronic Case Management System (IECMS)", "class": "revenue"}], "systems": [], "note": ""}
+{"n": 393, "slug": "2026-12-30-xaf-afreximbank-edordu-research-competition-winners", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}

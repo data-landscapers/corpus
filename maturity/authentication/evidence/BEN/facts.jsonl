@@ -83,3 +83,6 @@
 {"n": 373, "slug": "2026-12-24-initiation-de-48-eleves-du-ceg-goho-a-la-cybersecurite-asin-prepare-un", "facts": [], "systems": [], "note": "A pupils' cybersecurity course that mentions digital identity as a lesson topic; no authentication service is stated."}
 {"n": 374, "slug": "2025-07-09-ben-modernisation-de-lidentification-des-personnes-le-projet-wuri-benin-ap", "facts": [], "systems": [], "note": "No authentication or e-signature service stated."}
 {"n": 376, "slug": "2025-01-30-ben-monentreprise-bj-une-revolution-numerique-pour-simplifier-la-creation", "facts": [], "systems": [], "note": "No service confirming identity electronically is mentioned."}
+{"n": 377, "slug": "2024-01-01-ben-online-public-services-the-national-portal", "facts": [], "systems": [], "note": "The portal is interconnected with the population register, but no identity check or authentication service is stated."}
+{"n": 378, "slug": "2026-12-31-sle-ncra-ecowas-id-passport-free-travel", "facts": [], "systems": [], "note": "No authentication service is stated."}
+{"n": 379, "slug": "2024-10-23-ben-la-banque-mondiale-renforce-les-capacites-operationnelles-de-l-anip-a", "facts": [], "systems": [], "note": "No authentication service is mentioned."}

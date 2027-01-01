@@ -137,10 +137,11 @@ Cross-border digital payment volumes or costs were reported in 2024.
 
 ### DR Congo: 4 Operating
 
-The country takes part in a regional payment system in 2026, with low use; no figure for its cross-border payments is known.
+The country takes part in regional payment systems; SADC's system settled seven transactions for it in September 2026.
 
 - An Orange Money RDC manager announced the launch of outbound international wallet-to-wallet transfers from the DRC to Congo-Brazzaville, Tanzania, Zambia, Senegal and Cote d'Ivoire, with a USD 2,500 daily limit ([source, 2025-06-24](https://fr.linkedin.com/posts/eric-kashila-3804133a_orangemoney-transfertinternational-mobilemoney-activity-7343208213359550464-Y6YG)).
 - At a September 2026 workshop with the COMESA Clearing House, the Banque Centrale du Congo's General Manager said REPSS flows remain low and urged DRC banks to use the COMESA Regional Payment and Settlement System more ([source, 2026-09-25](https://www.linkedin.com/posts/comesa-clearing-house_comesa-repss-drpp-activity-7509181598395707392-_JWN)).
+- SADC-RTGS statistics report 7 settled transactions for the DRC in September 2026 ([source, 2026-09](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/settlement-services/sadc-rtgs/2026-stats/SADC-RTGS%20Settlement%20Statistics%20and%20Indicators%20-%20September%202026.pdf)).
 
 ### Djibouti: 4 Operating
 
@@ -182,10 +183,11 @@ Cross-border digital payment volumes or costs were reported in 2025.
 
 ### Ghana: 4 Operating
 
-The country took part in a regional payment system in 2026; cross-border volumes are not reported.
+The country takes part in a regional payment system; in 2025 sending money to Nigeria cost 12% to 14%.
 
 - Governor Asiama described PAPSS as existing infrastructure in use by Ghana, extended to mobile wallets on the Ghana-Nigeria corridor ([source, 2026-10-13](https://www.graphic.com.gh/news/general-news/ghana-news-ghana-rwanda-nigeria-test-new-cross-border-digital-payment-systems.html)).
 - Ghana News Agency reports the Bank of Ghana saying it has extended PAPSS to mobile wallets in the Ghana-Nigeria corridor ([source, 2026-10-13](https://gna.org.gh/2026/10/bank-of-ghana-pilots-digital-cross-border-payments-with-rwanda-nigeria/)).
+- ICTworks says the World Bank measured in August 2025 that every service on the Ghana to Nigeria route cost the sender between 12% and 14% ([source, 2025-08](https://www.ictworks.org/africa-has-afcfta-can-a-small-business-complete-the-sale/)).
 
 ### Guinea: 4 Operating
 
@@ -229,11 +231,12 @@ Cross-border digital payment volumes or costs were reported in 2024.
 
 ### Malawi: 4 Operating
 
-The country took part in a regional payment system in 2025; cross-border volumes are not reported.
+The country takes part in a regional payment system, which settled 977 transactions worth ZAR 263.70 million for it in October 2026.
 
 - MTN's MoMo app opened a wallet corridor from South Africa to Malawi, so migrants in South Africa can send money home to wallets there, ITWeb reports ([source, 2024-04-15](https://itweb.africa/article/mtn-momo-increases-remittance-services-to-10-new-countries/lLn147mQr947J6Aa)).
 - Revolut says that from 28 May 2024 its UK and EEA customers can send money to Airtel Money wallets in Malawi ([source, 2024-05-28](https://www.finextra.com/pressarticle/100931/revolut-connects-mobile-wallets-to-african-telcos-airtel-orange-money-and-mtn)).
 - The Namibian, citing the South African Reserve Bank's December 2025 settlement report, says Malawi took part in SADC-RTGS through nine participating institutions ([source, 2025-12](https://www.namibian.com.na/namibian-banks-handle-25-of-sadc-payments/)).
+- The South African Reserve Bank reports 977 settled SADC-RTGS transactions worth ZAR 263.70 million for Malawi in October 2026 ([source, 2026-10](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/settlement-services/sadc-rtgs/2026-stats/sadc-rtgssettlementstatisticsandindicators-oct2026.pdf)).
 
 ### Mali: 4 Operating
 
@@ -244,17 +247,19 @@ Cross-border digital payment volumes or costs were reported in 2024.
 
 ### Mauritius: 4 Operating
 
-The country took part in a regional payment system in 2026; cross-border volumes are not reported.
+The country takes part in regional payment systems; one settled 203 transactions worth ZAR 2,170 million for it in September 2026.
 
 - Bank of Mauritius Governor Thakoor says the bank is settlement bank for COMESA's REPSS, which facilitates cross-border payments among member states ([source, 2026-07-15](https://www.bis.org/speeches/20261013-cross-border-payments-necessity-africas-resilience-and-economic-transformation)).
+- SADC-RTGS statistics show three Mauritian banks participating in the regional settlement system in September 2026 ([source, 2026-09](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/settlement-services/sadc-rtgs/2026-stats/SADC-RTGS%20Settlement%20Statistics%20and%20Indicators%20-%20September%202026.pdf)).
+- SADC-RTGS statistics report 203 settled transactions worth ZAR 2,170.22 million for Mauritius in September 2026 ([source, 2026-09](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/settlement-services/sadc-rtgs/2026-stats/SADC-RTGS%20Settlement%20Statistics%20and%20Indicators%20-%20September%202026.pdf)).
 
 ### Mozambique: 4 Operating
 
-Cross-border digital payment volumes or costs were reported in 2026.
+The country takes part in a regional payment system, which settled 469 transactions worth ZAR 717.96 million for it in October 2026.
 
 - MTN's MoMo app opened a wallet corridor from South Africa to Mozambique, so migrants in South Africa can send money home to wallets there, ITWeb reports ([source, 2024-04-15](https://itweb.africa/article/mtn-momo-increases-remittance-services-to-10-new-countries/lLn147mQr947J6Aa)).
-- SARB's June 2026 SADC-RTGS statistics list Mozambique as a participating country with six participating banks (Absa, Access Bank, FNB, Nedbank, Mozabanco, Standard Bank) ([source, 2026-06](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/settlement-services/sadc-rtgs/2026-stats/SADC-RTGS%20Settlement%20Statistics%20and%20Indicators%20-%20June%202026.pdf)).
-- SARB's June 2026 SADC-RTGS per-country table gives Mozambique 215 settled transactions with a value of ZAR 261.79 million ([source, 2026-06](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/settlement-services/sadc-rtgs/2026-stats/SADC-RTGS%20Settlement%20Statistics%20and%20Indicators%20-%20June%202026.pdf)).
+- The South African Reserve Bank's SADC-RTGS statistics list six banks in Mozambique as participants in the regional settlement system in October 2026 ([source, 2026-10](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/settlement-services/sadc-rtgs/2026-stats/sadc-rtgssettlementstatisticsandindicators-oct2026.pdf)).
+- The South African Reserve Bank reports 469 settled SADC-RTGS transactions worth ZAR 717.96 million for Mozambique in October 2026 ([source, 2026-10](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/settlement-services/sadc-rtgs/2026-stats/sadc-rtgssettlementstatisticsandindicators-oct2026.pdf)).
 
 ### Niger: 4 Operating
 
@@ -288,11 +293,12 @@ The country took part in a regional payment system in 2025; cross-border volumes
 
 ### South Africa: 4 Operating
 
-Bank and wallet corridors and a regional payment scheme were in service in 2026; the only volume reported is one bank's, not the country's.
+The country takes part in a regional payment system, which settled 57,123 transactions worth ZAR 126 billion for it in September 2026.
 
 - MTN South Africa said on 15 April 2024 that MoMo added 25 outbound wallet corridors from South Africa to 10 African countries, at a 4% fee with immediate clearing ([source, 2024-04-15](https://techcentral.co.za/mtn-momo-expands-africa-remittance/242941/)).
 - IT-Online reports that the SADC TCIB scheme, live since 2021 and operated by BankservAfrica, now carries the South Africa-Zambia corridor, with SendHome and SamPay as its newest participants ([source, 2024-03-01](https://it-online.co.za/2024/03/01/cross-border-payments-now-live-between-sa-and-zambia/)).
 - The South African Reserve Bank directive says Common Monetary Area low-value transfers, including this country's, run through the SADC-RTGS regional system and must move to the TCIB scheme by April 2027 ([source, 2025-04-01](https://www.gov.za/sites/default/files/gcis_document/202504/52435gon3106.pdf)).
+- SADC-RTGS statistics report 57,123 settled transactions worth ZAR 126,026.67 million for South Africa in September 2026 ([source, 2026-09](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/settlement-services/sadc-rtgs/2026-stats/SADC-RTGS%20Settlement%20Statistics%20and%20Indicators%20-%20September%202026.pdf)).
 
 ### Tanzania: 4 Operating
 

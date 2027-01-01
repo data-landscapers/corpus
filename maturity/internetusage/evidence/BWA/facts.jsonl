@@ -17,3 +17,5 @@
 {"n": 116, "slug": "2026-12-16-bwa-connecting-every-community-bridging-botswanas-digital-divide", "facts": [], "systems": [], "note": "No usage figure."}
 {"n": 117, "slug": "2026-11-01-bwa-botswana-pp-26-policy-statement", "facts": [], "systems": [], "note": "Gives no share of people using the internet."}
 {"n": 118, "slug": "2026-12-23-bwa-ecofin-network-sharing-rules", "facts": [], "systems": [], "note": "Only subscription counts and mobile broadband market shares; no share of people using the internet."}
+{"n": 123, "slug": "2026-12-28-bwa-mobile-money-leads-subscription-growth", "facts": [], "systems": [], "note": "Only internet subscription counts, which are not a share of people using the internet."}
+{"n": 124, "slug": "2026-01-01-bwa-country-report-for-botswana", "facts": [{"sub_indicator": "use", "aspect": "users", "value": "estimate:57", "fact": "Internet Society Pulse gives 57 per cent of Botswana's population as having used the internet at least once over a three-month period in 2024.", "as_of": "2024", "date_precision": "year", "system": "Internet Society Pulse internet penetration", "class": "use"}], "systems": [], "note": ""}

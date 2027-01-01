@@ -22,8 +22,8 @@ The Malabo Convention, chapter III, asks each party for a national cybersecurity
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 9 |
-| 3 Established | 13 |
-| 2 Nascent | 31 |
+| 3 Established | 14 |
+| 2 Nascent | 30 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
 | No evidence | 0 |
@@ -102,6 +102,13 @@ Critical information infrastructure designated by 2026; the national body publis
 - The policy, stated to be mandatory for operators of critical information infrastructure, requires MDAs, local governments and critical infrastructure operators to report information security breaches to the National CSIRT/CERT-UG; this is a national policy requirement, and the document lists no designated CII operators ([source, 2026-07-15](https://www.nita.go.ug/sites/default/files/2026-07/Updated-National%20Information%20Security%20Framework%20(NISF).pdf)).
 - The Uganda National CERT and Coordination Center (CERT.UG/CC) issued a critical advisory on the SharePoint 'ToolShell' spoofing and remote code execution chain, recommending Microsoft's mitigations and upgrades ([source, 2025-07-24](https://www.cert.ug/spoofing-and-remote-code-execution-chain-vulnerability)).
 - A World Bank implementation mission visited Uganda's National CERT, among other sites, to assess progress under the UDAP-GovNet project; mission dates are not given, so the published date is used ([source, 2026-09-13](https://techreviewafrica.com/news/7186/world-bank-mission-reviews-uganda-digital-acceleration-project-progress)).
+
+### Benin: 3 Established
+
+The national digital agency handled 23 incidents in 2025; no designation of critical information infrastructure is known.
+
+- La Nation reports that the annual report of the Agency for Information Systems and Digital (ASIN) records 23 incidents handled in 2025 ([source, 2025](https://lanation.bj/actualites/numerique-au-benin-en-2026-une-annee-portee-par-lacceleration-de-la-transformation-digitale)).
+- ASIN's director general says ASIN was created to set cybersecurity policies and check compliance, and that it collects data through its laboratories and its alert and incident response centre (article dated 2025-07-02, used as date) ([source, 2025-07-02](https://www.lanation.bj/numerique/marc-andre-loko-apres-le-lancement-du-rapport-sur-les-vulnerabilites-du-cyberspace-beninois-nous-disposons-aujourdhui-dun-dispositif-solide)).
 
 ### Botswana: 3 Established
 
@@ -211,12 +218,6 @@ Angola approved a national cybersecurity strategy by 2026; an incident handled o
 - Lei n.º 9/26 of 28 September 2026, in force on publication, creates a National Cybersecurity System comprising the Conselho Nacional de Cibersegurança, the Centro Nacional de Cibersegurança and a national CSIRT network; CERT.ao is the Centre's operational arm (PTI, 2 October 2026) ([source, 2026-09-28](https://pti.ao/nova-lei-da-ciberseguranca-impoe-registo-e-notificacao-de-incidentes-a-operadores/)).
 - PLMJ reports that Law 9/26 of 28 September 2026 created Angola's National Cybersecurity System, made up of a National Cybersecurity Council, the National Cybersecurity Centre (CNC) and a national CSIRT network, in force on publication ([source, 2026-09-28](https://www.plmj.com/pt/conhecimento/notas-informativas/Angola-Lei-da-Ciberseguranca/34718/)).
 - PLMJ reports that Law 9/26 sets categories of entities with cybersecurity duties, including operators of critical infrastructure and essential services, who must register with the CNC and notify significant incidents to the competent bodies including CERT.ao ([source, 2026-09-28](https://www.plmj.com/pt/conhecimento/notas-informativas/Angola-Lei-da-Ciberseguranca/34718/)).
-
-### Benin: 2 Nascent
-
-The country had a national cyber body by 2025; no incident response by a national body is known since 2023.
-
-- ASIN's director general says ASIN was created to set cybersecurity policies and check compliance, and that it collects data through its laboratories and its alert and incident response centre (article dated 2025-07-02, used as date) ([source, 2025-07-02](https://www.lanation.bj/numerique/marc-andre-loko-apres-le-lancement-du-rapport-sur-les-vulnerabilites-du-cyberspace-beninois-nous-disposons-aujourdhui-dun-dispositif-solide)).
 
 ### Burundi: 2 Nascent
 

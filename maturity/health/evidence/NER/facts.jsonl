@@ -33,3 +33,4 @@
 {"n": 54, "slug": "2024-06-06-ner-sante-numerique-vers-l-adoption-d-un-schema-directeur-pour-la-digitali", "facts": [], "systems": [], "note": "Only a digital-health master plan workshop and committees; no named system, tiers or digitisation stated."}
 {"n": 59, "slug": "2026-01-01-ner-ceos-garbal-eo-call-centre-farmers-herders-sahel", "facts": [], "systems": [], "note": "Nothing on health information systems or patient records."}
 {"n": 63, "slug": "2026-10-01-2026-iiag-scorecard-niger", "facts": [], "systems": [], "note": "Health index scores only; no information system."}
+{"n": 65, "slug": "2026-01-01-ner-niger-2026-cam-report-synthesis", "facts": [], "systems": [{"system": "DHIS2", "country_label": "Niger", "class": "hmis", "platform": "DHIS2", "owner": "", "tiers": ""}], "note": "Facility reporting completeness is given, but not which tiers use DHIS2 or where the data are keyed."}

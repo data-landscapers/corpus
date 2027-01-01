@@ -238,3 +238,12 @@
 {"n": 891, "slug": "2026-12-28-ghanaweb-otchere-darko-papss-afcfta", "facts": [], "systems": [], "note": "Gives continent-wide PAPSS counts only; nothing about Ghana by name."}
 {"n": 892, "slug": "2026-12-28-xinhua-booming-mobile-payments-africa", "facts": [], "systems": [], "note": "The e-money framework is not attributed to the central bank, and no live PAPSS send and receive is stated."}
 {"n": 893, "slug": "2026-12-29-xaf-ghanaweb-afcfta-trade-finance-gap", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 898, "slug": "2026-12-30-gha-ghana-s-supreme-court-and-court-of-appeal-go-paperless", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 901, "slug": "2026-12-31-mtn-ghana-honours-mobile-money-agents-and-merchants-in-northern-ghana-as-tr", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 902, "slug": "2026-12-31-xaf-ictworks-afcfta-small-business-digital-sale", "facts": [{"sub_indicator": "centralbank", "aspect": "regional", "value": "joined", "fact": "ICTworks reports, citing TechCabal in September 2026, that more than 90% of commercial banks in Ghana have joined PAPSS.", "as_of": "2026-09", "date_precision": "month", "system": "PAPSS", "class": "oversight"}], "systems": [{"system": "PAPSS", "country_label": "GHA", "class": "other", "platform": "regional payment system", "owner": "Afreximbank", "tiers": ""}], "note": ""}
+{"n": 903, "slug": "2026-12-30-16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-janu", "facts": [], "systems": [], "note": "The Bank of Ghana directive concerns bad loans, not payments."}
+{"n": 904, "slug": "2026-12-31-kantanka-group-targets-ghanas-telecommunications-market-with-safotel", "facts": [], "systems": [], "note": "No central bank role is stated."}
+{"n": 905, "slug": "2026-12-31-telecel-cash-expands-digital-lifestyle-offering-with-egotickets-on-telecel", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 906, "slug": "2026-12-30-gha-mtn-ghana-board-edward-effah-appointment", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 907, "slug": "2026-12-30-kora-airtel-ghana-downtime", "facts": [], "systems": [], "note": "Gateway incident notice; nothing on the central bank."}
+{"n": 908, "slug": "2026-12-31-sle-ncra-ecowas-id-passport-free-travel", "facts": [], "systems": [], "note": "Nothing on payments oversight."}

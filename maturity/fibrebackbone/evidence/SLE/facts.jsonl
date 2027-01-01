@@ -16,3 +16,5 @@
 {"n": 74, "slug": "2026-12-17-xaf-ustda-dfc-briefing-aid-to-trade-pipeline", "facts": [], "systems": [], "note": "Nothing on fibre."}
 {"n": 76, "slug": "2026-10-01-2026-iiag-scorecard-sierra-leone", "facts": [], "systems": [], "note": "Index scores only; no fibre backbone stated."}
 {"n": 77, "slug": "2024-08-14-sle-key-highlights-by-the-minister-from-the-press-conference", "facts": [{"sub_indicator": "backbone", "aspect": "reach", "value": "in-service", "fact": "The Ministry of Communication, Technology and Innovation reports that the National Fiber Backbone 2 project now extends fibre coverage to 14 of 16 districts, with work to reach all districts.", "as_of": "2024-08-14", "date_precision": "day", "system": "National Fiber Backbone 2", "class": "backbone"}], "systems": [], "note": ""}
+{"n": 79, "slug": "2026-06-03-sierra-leone-michcom-ix-peeringdb-exchange-record", "facts": [], "systems": [], "note": "Exchange points of presence only, with nothing on long-distance fibre."}
+{"n": 80, "slug": "2026-01-01-sle-country-report-for-sierra-leone", "facts": [], "systems": [], "note": "Nothing on a national fibre backbone."}

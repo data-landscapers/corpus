@@ -1,17 +1,18 @@
 {
- "iso3": "BFA",
- "cells": [
-  {
-   "sub_indicator": "strategy",
-   "stage": "3",
-   "standing": "adopted",
-   "review": "",
-   "evaluation": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "BFA-001;BFA-003",
-   "gaps": "No source found dates a review of progress on the strategy in the last three years.",
-   "note": "Counted from the four questions by study-ladder-statisticsstrategy.py."
-  }
- ]
+  "iso3": "BFA",
+  "cells": [
+    {
+      "sub_indicator": "strategy",
+      "stage": "4",
+      "standing": "adopted",
+      "review": "reviewed",
+      "evaluation": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "BFA-001;BFA-003;BFA-006",
+      "gaps": "No source found reports an evaluation showing half or more of the strategy carried out.",
+      "note": "The National Statistics Council met on 11 September 2026 on the current plan and the 2025 statistical report: progress reviewed, stage 4. No evaluation of the 2026-2030 plan is held.",
+      "as_at": "2027-01-01"
+    }
+  ]
 }

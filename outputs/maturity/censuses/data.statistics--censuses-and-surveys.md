@@ -46,6 +46,7 @@ Figures from the 2022 census have been published, and results of a 2024 househol
 - The brief refers to the 2022 Population and Housing Census as a de facto count of the entire population ([source, 2022](https://www.statsbots.org.bw/sites/default/files/publications/BOTSWANA%20MULTI%20TOPIC%20HOUSEHOLD%20SURVEY%202024%205%20%20%20%20Labour%20Force%20Preliminary%20Stats%20Brief.pdf)).
 - The annual report gives a 2022 actual count of 2,359,609 people and states the Population and Housing Census was conducted ([source, 2022](https://statsbots.org.bw/sites/default/files/documents/Statistics%20Botswana%20Annual%20Report%202023-24.pdf)).
 - Statistics Botswana published preliminary labour force results (unemployment 21.0% for ages 15+) from the nationally representative 2024/25 Botswana Multi Topic Household Survey (fieldwork Nov 2024 to Nov 2025), in a brief dated March 2026 (Version 2) ([source, 2026-03](https://www.statsbots.org.bw/sites/default/files/publications/BOTSWANA%20MULTI%20TOPIC%20HOUSEHOLD%20SURVEY%202024%205%20%20%20%20Labour%20Force%20Preliminary%20Stats%20Brief.pdf)).
+- Botswana's country presentation says analytical reports for the 2022 Population and Housing Census were being finalised and published in March 2025 ([source, 2025-03](https://unstats.un.org/unsd/demographic-social/meetings/2025/migration-wk-sadc-20250317/Country%20-%20Botswana%20-%20Elements%20for%20country%20presentations.pdf)).
 
 ### Burkina Faso: 5 Mature
 

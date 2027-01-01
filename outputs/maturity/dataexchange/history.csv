@@ -98,3 +98,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-31,SDN,dpi.exchange--national-data-exchange-system,ladder,5,4,SDN-006;SDN-007;SDN-008,Stage 5 standard (R210): Over 48 institutions on Baldna; no total of ministries and agencies and few government-to-government transactions.
 2026-12-31,UGA,dpi.exchange--national-data-exchange-system,ladder,5,4,UGA-014;UGA-011,"Stage 5 standard (R210): NITA-U Executive Director: UGHub connects 37 per cent of MDAs (connected, not routine use). Held in evidence store."
 2026-12-31,ZMB,dpi.exchange--national-data-exchange-system,ladder,5,4,ZMB-024;ZMB-023,Stage 5 standard (R210): No count of ministries exchanging data; the new ZamConnect platform had on-boarded none.
+2027-01-01,TUN,dpi.exchange--national-data-exchange-system,fact,3,4,TUN-009;TUN-018;TUN-019,"The national interoperability portal, read on 31 December 2026, counts 40 participating bodies, so ten or more are connected."

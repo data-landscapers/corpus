@@ -63,3 +63,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-31,GHA,infra.cybersec--national-cybersecurity-readiness,ladder,5,4,GHA-011;GHA-002;GHA-046,Stage 5 standard (R210): No closure or resolution rate found; incident count only.
 2026-12-31,KEN,infra.cybersec--national-cybersecurity-readiness,ladder,5,4,KEN-013;KEN-016;KEN-024;KEN-025,Stage 5 standard (R210): Quarterly KE-CIRT reports give threats and advisories; no closure share of reported incidents found.
 2026-12-31,MAR,infra.cybersec--national-cybersecurity-readiness,ladder,5,4,MAR-013;MAR-020;MAR-001,Stage 5 standard (R210): 419 incident reports January-September 2026; no share closed.
+2027-01-01,BEN,infra.cybersec--national-cybersecurity-readiness,fact,2,3,BEN-017;BEN-006,"The national digital agency's annual report, published in December 2026, records 23 incidents handled in 2025."

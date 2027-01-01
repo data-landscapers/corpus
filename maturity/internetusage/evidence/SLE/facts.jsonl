@@ -19,3 +19,5 @@
 {"n": 107, "slug": "2026-12-21-techcabal-shared-infrastructure-own-ai-future", "facts": [], "systems": [], "note": "Only an Africa-wide internet use figure."}
 {"n": 108, "slug": "2026-10-01-2026-iiag-scorecard-sierra-leone", "facts": [], "systems": [], "note": "Internet index score 30.1 only; no share of people using the internet."}
 {"n": 112, "slug": "2024-08-14-sle-key-highlights-by-the-minister-from-the-press-conference", "facts": [], "systems": [], "note": "No share of people using the internet stated."}
+{"n": 113, "slug": "2026-01-01-sle-country-report-for-sierra-leone", "facts": [{"sub_indicator": "use", "aspect": "users", "value": "estimate:25", "fact": "Internet Society Pulse reports that 25% of Sierra Leone's population used the internet at least once over a three-month period in 2024.", "as_of": "2024", "date_precision": "year", "system": "", "class": "use"}], "systems": [], "note": ""}
+{"n": 114, "slug": "2026-06-03-sierra-leone-michcom-ix-peeringdb-exchange-record", "facts": [], "systems": [], "note": "No figure for people using the internet."}

@@ -177,10 +177,12 @@ MRT,Houwiyeti,Mauritania,idsystem,,Agence nationale du registre des populations 
 MRT,national biometric system,MRT,idsystem,,National Agency for People Registry and Secure Documents,,2024-08-01 Mauritania pilots digital ID app (e-ID Mauritania)
 MRT,Registre biométrique national (ANRPTS),MRT,other,,Agence Nationale du Registre des Populations et des Titres Sécurisés,,2023-11-21-mrt-procedures-enrolement-enfant-rnp
 MRT,registre national biométrique des populations,Mauritania,idsystem,,Agence nationale du registre des populations et des titres sécurisés,,2026-12-29-mauritanie-ministre-interieur-visite-agence-registre-populations
+MRT,national identity card,MRT,idsystem,,ANRPTS,,2026-12-30-mrt-wali-brakna-visite-registre-population-aleg
 MUS,Mobile digital ID,Mauritius,other,mobile,,,2026-05-27-no-digital-id-without-data-protection-madhub-biometricupdate
 MUS,Mauritius National Identity Card (MNIC 3.0),Mauritius,idsystem,,Government of Mauritius,smart ID card; Mobile ID app in development,2025-02-06 Smart and Mobile ID in Mauritius - Recommendations for a Balanced Approach
 MUS,MauPass,Mauritius,other,,"Ministry of Information Technology, Communication and Innovation",e-authentication levels 0-3,2024-01-01-maupass
 MUS,Central Population Database,Mauritius,other,,,,2024-01-01-maupass
+MUS,Mauritius National Identity Card System,MUS,idsystem,,,,2025-01-01-mus-civil-status-division-budget-estimates-2025-26-programme-0203-civil-st
 MWI,NRIS,Malawi,idsystem,,National Registration Bureau,,2026-09-26-mwi-nzika-wallet-laxton-biometric-contract
 MWI,National Identity Card,Malawi,idsystem,,National Registration Bureau,,2026-09-16-mwi-malawi24-drops-expiry-dates-national-ids
 MWI,Nzika Digital ID Wallet,Malawi,other,,National Registration Bureau,,2026-09-16-mwi-malawi24-drops-expiry-dates-national-ids
@@ -253,6 +255,7 @@ SLE,National Identification Number and National ID card,SLE,idsystem,,NCRA,,2026
 SLE,National Identification Management System (IDMS),SLE,idsystem,,NCRA,,2024-10-24-sle-ncra-restores-national-automated-biometric-identification-system-servi
 SLE,National Biometric Identity Management System,Sierra Leone,idsystem,,National Civil Registration Authority,,2026-08-07-sle-sierra-leone-must-build-dpi-on-legal-identity-and-institutional-collab
 SLE,national ID,SLE,idsystem,MOSIP,National Civil Registration Authority,,2026-12-30-sierra-leone-digital-farmer-registry-national-id
+SLE,National biometric identity card,SLE,idsystem,,National Civil Registration Authority,,2025-08-29-sle-sierra-leone-knowledge-base-profile
 SOM,eAqoonsi,Somalia,idsystem,,NIRA,,2026-09-20-som-hiiraan-national-id-1-5-million
 SOM,National ID (NIRA),Somalia,idsystem,,National Identification and Registration Authority,,2026-09-19-som-sonna-national-identification-week-2026
 SOM,National Identification and Registration Authority identity number,Somalia,idsystem,,National Identification and Registration Authority,,2026-09-09-som-somalidigest-nira-id-behind-every-social-media-account
@@ -306,6 +309,7 @@ TZA,NIDA National Identification Number,Tanzania,idsystem,,National Identificati
 TZA,NIDA national ID,Tanzania,idsystem,,National Identification Authority (NIDA),,2026-01-07-nida-mulls-child-registration
 TZA,NIDA national ID,Tanzania,idsystem,,National Identification Authority,,2026-10-12-tza-6-308-nida-cards-remain-uncollected-in-zanzibar
 TZA,National ID project (NIN and national ID card),Tanzania,idsystem,,National Identification Authority (NIDA),,2024-03-16-tza-nida-yapongezwa-kumaliza-kero-ya-vitambulisho
+TZA,Zanzibar Resident Identification System (Zan ID),Zanzibar,other,,Zanzibar Civil Status Registration Agency,,2024-08-10-tza-connecting-social-events-registration-systems-and-people-identificatio
 UGA,National Identification Register / national ID card,Uganda,idsystem,,NIRA,,2026-09-09-uga-independent-nira-staffing-crisis-uncollected-ids
 UGA,NIRA new national ID system,Uganda,idsystem,,NIRA,,2026-09-11-business-focus-nira-new-national-ids-fail-services
 UGA,National Identification Register / national ID card,UGA,idsystem,,NIRA,,2026-08-22-independent-new-id-rollout-qr-code-verification-hurdle
@@ -322,11 +326,13 @@ UGA,National Identification Register,Uganda,idsystem,,NIRA,,2025-06-26-uga-over-
 UGA,National Identification Register,Uganda,idsystem,,National Identification and Registration Authority,,2026-12-18-uga-nilepost-why-nira-matters-op-ed
 UGA,National Identification Number (NIN),Uganda,idsystem,,NIRA,,2025-12-15-uga-why-registering-children-for-a-nin-early-matters-says-nira
 UGA,MOSIP,MOSIP,idsystem,MOSIP,,,2026-12-28-digital-public-infrastructure-is-india-s-quietest-export
+UGA,National ID,Uganda,idsystem,,NIRA,national,2026-11-21-uga-only-7-of-deaths-registered-nira-decries-low-birth-and-death-registrat
 ZAF,Smart ID card,South Africa,idsystem,,Department of Home Affairs,,2026-08-05-dha-smart-id-bank-branch-locator
 ZAF,Home Affairs National Identification System (HANIS),ZAF,idsystem,,Department of Home Affairs,,2026-07-21-zaf-question-nw3745-to-the-minister-of-home-affairs
 ZAF,National Population Register,ZAF,idsystem,,Department of Home Affairs,,2026-08-06-zaf-question-nw3221-to-the-minister-of-home-affairs
 ZAF,Smart ID Card,South Africa,idsystem,,Department of Home Affairs,,2026-12-10-zaf-home-affairs-extends-smart-id-card-hours-this-festive-season
 ZAF,Smart ID Card,South Africa,idsystem,,Department of Home Affairs,,2026-04-02-zaf-question-nw1208-to-the-minister-of-home-affairs
+ZAF,Smart ID Card,South Africa,idsystem,,Department of Home Affairs,national,2026-08-28-zaf-national-assembly-question-for-written-reply-no-4985
 ZMB,MOSIP-based digital ID,Zambia,idsystem,MOSIP,Smart Zambia Institute,,2026-03-24 Zambia looking for MOSIP system integrator to support digital ID project
 ZMB,national digital identification system,Zambia,idsystem,,Smart Zambia Institute,,2026-03-22-znbc-zambia-moves-ahead-digital-id-system
 ZMB,Foundational Digital ID and CRVS core modules,Zambia,idsystem,,Smart Zambia Institute,,2025-09-09-zambia-dzap-early-market-engagement

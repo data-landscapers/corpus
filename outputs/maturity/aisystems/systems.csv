@@ -8,6 +8,7 @@ AGO,Tech By Tech music AI model,AGO,localai,,Tech By Tech,,2026-05-17-ago-tech-b
 AGO,nllb-umbundu-pt,NganaNLP,localai,Hugging Face,Robson Paulo,,2026-01-01-ago-nllb-200-fine-tuned-for-portuguese-umbundu-translation
 AGO,TECH-GEST,TECH-GEST,localai,,GGPEN,,2026-12-15-angola-space-programme-spotlight
 AGO,GO4AI,Angola,localai,GPU-as-a-Service marketplace,Angola Cables,,2026-07-10-ago-estaremos-presentes-no-fnia-forum-nacional-de-inteligencia-artificial
+AGO,Anda Africa credit scoring models,Angola,localai,,Anda Africa,,2026-12-31-what-did-africa-do-with-ai-2026
 BDI,AgriHyphen AI,Burundi,localai,app,Hyphen Tech,,2026-02-27-global-south-world-ai-app-burundian-farmers-crop-diseases
 BDI,Kirundi Open Speech & Text Dataset / nllb-kirundi-multi,Ijwi ry'Ikirundi AI,localai,"GitHub, Hugging Face",Ijwi ry'Ikirundi AI (volunteer community),,2026-09-28-bdi-ijwi-ry-ikirundi-ai-kirundi-dataset
 BEN,Fon voice-to-voice AI model,Benin,localai,NVIDIA A100/H100 GPUs,IIDIA and ASIN,,2025-06-30-techafricanews-benin-fon-voice-ai-lab
@@ -188,6 +189,7 @@ EGY,AI Factory,Egypt,localai,NVIDIA,Cassava Technologies,,2026-12-18-xaf-orf-ai-
 EGY,DevisionX,Egypt,localai,"AI platform for computer vision, document intelligence and workflow automation",Mahmoud AbdelAziz,,2026-12-17-xaf-eca-innovation-cafe-afigf
 EGY,High-performance cloud computing platform for AI research,Egypt,localai,,Ministry of Higher Education and Scientific Research,,2026-12-22-egy-universites-intelligentes-forum-huawei
 EGY,Vodafone Business and Cassava Technologies sovereign AI data centre capacity,Egypt,localai,,Vodafone Business; Cassava Technologies,,2026-12-29-egy-vodafone-egypt-5g-sovereign-ai
+EGY,Public Prosecution AI data centre,Egypt,localai,,Public Prosecution,,2026-12-31-eg-public-prosecution-ai-data-centre
 ERI,Dahlak LMs,Eritrea,localai,research.geezlab.com,GeezLab (GLaRe),,2026-01-01-eri-geezlab-glare-eritrean-language-ai-research
 ERI,Tigrigna speech to text,Eritrea,localai,speech recognition model,EIT Mai-Nefhi graduates,,2021-11-06-eri-shabait-tigrigna-speech-to-text-ai
 ERI,DESTA-1B,DESTA-1B,localai,Hugging Face,mewaeltsegay,,2026-01-01-eri-desta-1b-dedicated-eritrean-semitic-text-autoregressor
@@ -405,6 +407,7 @@ MAR,Jazari institutes network,MAR,localai,,,,2026-12-22-mar-rahhou-startups-ia-a
 MAR,Toubkal,MAR,localai,supercomputer with A100 and H100 GPUs,UM6P,,2026-10-31-mar-hicham-el-habti-sept-fonctions-a-l-ocp-et-a-l-um6p
 MAR,plateforme nationale d'intelligence artificielle responsable,Morocco,other,,CNDP and digital transition ministry,,2026-12-28-projet-de-cyberdome-la-cndp-est-disposee-a-cooperer-avec-le-gouverneme
 MAR,CoAtt-SF,CoAtt-SF,localai,,Hassan II University of Casablanca,,2026-12-28-maroc-universite-hassan-ii-ia-retinopathie-coatt-sf
+MAR,MedSAM adaptation,Morocco,localai,MedSAM,Sidi Mohamed Ben Abdellah University,,2026-12-30-mar-fez-researchers-ai-medical-image-segmentation
 MDG,Technopole Madagascar,Madagascar,other,,Technopole Madagascar,,2026-01-01-mdg-technopole-madagascar-entrepreneuriat-numerique
 MDG,NVIDIA DGX Spark,MDG,localai,NVIDIA GB10 Grace Blackwell,Ingedata,,2025-11-06-mdg-ingedata-revolutionne-l-ia-a-madagascar-et-dans-l-ocean-indien
 MDG,ABIDI v1,MDG,localai,text-to-speech model,Artifisialy,,2025-11-04-mdg-lancement-dabidi-v1-alpha-publique
@@ -456,6 +459,7 @@ MUS,Emtel GPT,Emtel GPT,localai,ai.emtel.com,Emtel,,2026-12-08-mus-emtel-gpt-maa
 MUS,Neural machine translation system for Kreol Repiblik Moris and English (free online service and smartphone app),Mauritius,localai,"Transformer model trained on 50,000 parallel pairs",,,2024-01-01-mus-a-neural-machine-translation-system-for-kreol-repiblik-moris-and-engli
 MUS,Emtel local AI models,Mauritius,localai,,Emtel,,2026-12-10-mus-the-ai-frontier-l-afrique-appelee-a-produire-ses-propres-technologies
 MUS,MariDeal AI module,MariDeal,localai,,MariDeal,,2026-12-29-mauritius-achats-en-ligne-colis-redevance-mra
+MUS,Kevin,Mauritius,localai,,Mauritius Telecom,,2026-12-30-mus-personnalites-2026-technologies-de-linformation-et-de-la-communication
 MWI,UNDP country-hosted AI compute,Malawi,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 MWI,MlimiVoice Malawi,Malawi,localai,,AGRA,,2026-08-14-gates-foundation-xaf-2026-lingua-africa
 MWI,Bris AI weather prediction model (forecast-in-a-box),Malawi,localai,forecast-in-a-box at DCCMS,"MET Norway with DCCMS, implemented via WMO",,2025-07-01-mwi-crews-ai-ew4all-pilot-note
@@ -632,6 +636,7 @@ TCD,Data-Low,Tchad,localai,,,,2026-12-17-tcd-mouaz-mikail-ia-frugale-bac-tchadie
 TCD,infrastructure publique nationale de calcul pour l’IA,Tchad,localai,,,,2026-11-18-tcd-le-tchad-sollicite-lappui-de-luit-pour-accelerer-le-developpement-de-l
 TCD,AI for Good Lab-Tchad,Tchad,other,,,,2026-11-18-tcd-le-tchad-sollicite-lappui-de-luit-pour-accelerer-le-developpement-de-l
 TCD,"LIDIA laboratory, National Centre for Research for Development",Chad,other,,National Centre for Research for Development,,2026-12-28-tcd-strategie-nationale-intelligence-artificielle-atelier
+TCD,Moov Intelligence Artificielle (MIA),Chad,other,USSD and SMS,Moov Africa Tchad,,2026-12-31-tcd-moov-africa-ia-sans-internet
 TGO,Togo AI Lab,Togo,localai,,Ministry of Public Service Efficiency and Digital Transformation with CEGA,,2026-09-10-togofirst-togo-ai-lab-public-sector-ai-technical-lead
 TGO,Togo AI Lab,Togo,localai,open-source language data collection platform,Ministry of Public Service Efficiency and Digital Transformation,national,2026-07-14-togo-langues-nationales-ia
 TGO,Togo Data Lab,Togo,localai,high performance computer clusters at the Universities of Lomé and Kara,CEGA and the Ministry of Public Service Efficiency and Digital Transformation,,2025-12-03-togo-data-lab-expansion-google-org-cega
@@ -652,6 +657,7 @@ TGO,Yodi Score,Togo,localai,,Team Umbaji,,2026-12-24-tgo-cif-hackathon-inclusion
 TGO,Voix du Togo,Togo,localai,National Local Languages Challenge online platform,Ministry of Public Service Efficiency and Digital Transformation,,2026-12-15-tgo-togo-launches-national-effort-to-build-ai-data-in-local-languages
 TGO,Supercalculateur national,Togo,localai,Planned national supercomputer,,,2026-11-07-tgo-a-lome-le-reseau-africinnov-repense-laccompagnement-des-entrepreneurs
 TGO,Yawo AI,Yawo AI,localai,,Strive AI,,2026-07-21-tgo-yawo-ai-lintelligence-artificielle-creee-au-togo-qui-parle-et-comprend
+TGO,Voix du Togo,Togo,localai,,Togo AI Lab,,2026-12-31-what-did-africa-do-with-ai-2026
 TUN,"Supercalculateur HPC, Centre de Calcul El Khawarizmi",Tunisia,localai,"SOHO/ZTE/DSHELL installation, Chinese donation",Centre de Calcul El Khawarizmi,national,2026-07-23-inauguration-premier-supercalculateur-hpc-cck-el-khawarizmi
 TUN,Centre de calcul El Khawarizmi (CCK) HPC system,Tunisia,localai,,"Centre de calcul El Khawarizmi, hosted at the university",,2026-07-24-tun-tunisie-le-centre-de-calcul-el-khawarizmi-se-dote-d-un-supercalculateu
 TUN,DataXion Cloud GPU NVIDIA L40S,Tunisia,localai,"NVIDIA L40S, Tier IV datacentre",DataXion,Tier IV (stated),2026-04-01-tun-le-premier-cloud-gpu-nvidia-l40s-en-tunisie-dedie-a-l-ia
@@ -751,6 +757,7 @@ ZAF,UCT HPC,ZAF,localai,NVIDIA A-100 GPU cluster,University of Cape Town,,2025-0
 ZAF,Pixie,South Africa,localai,Sixty60 app,Shoprite Group,,2026-12-25-zaf-e-commerce-market-picks-up-speed
 ZAF,W.CHEF,South Africa,localai,,Woolworths,,2026-12-25-zaf-e-commerce-market-picks-up-speed
 ZAF,Africa Data Hub,South Africa,localai,,MTN Group and a UAE partner,,2026-12-28-africas-leverage-in-the-race-to-build-its-ai-infrastructure
+ZAF,MORENA,South Africa,localai,,Vambo AI,,2026-12-31-what-did-africa-do-with-ai-2026
 ZMB,UNDP country-hosted AI compute,Zambia,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 ZMB,AI/ML GPU-accelerated server platform,Zambia,localai,GPU-accelerated servers with 150TB storage engines,INFRATEL Corporation Limited,national,2026-06-01-infratel-150tb-storage-aiml-tender
 ZMB,"timbuktoo EDGE node, University of Zambia AI UniPod",Zambia,localai,sovereign AI compute node,"UNDP timbuktoo EDGE, University of Zambia",,2026-10-14-zmb-undp-lusaka-water-ai-non-revenue-water-pilot

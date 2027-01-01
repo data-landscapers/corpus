@@ -170,3 +170,9 @@
 {"n": 618, "slug": "2026-12-29-xwa-sikafinance-banques-mal-protegees-cyberattaques-banque-mondiale", "facts": [], "systems": [], "note": "No tax or fee payment is mentioned."}
 {"n": 619, "slug": "2026-12-30-sen-fidak-journee-dakar-digitalisation", "facts": [{"sub_indicator": "revenue", "aspect": "payment", "value": "inservice", "fact": "iGFM reports that users in Senegal can now carry out many procedures online, including paying flat-rate fines to the public treasury by digital payment.", "as_of": "2026-12-30", "date_precision": "day", "system": "digital payment of flat-rate fines to the public treasury", "class": "revenue"}], "systems": [], "note": ""}
 {"n": 620, "slug": "2026-12-30-sen-numerique-culture-artisanat-tourisme", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}
+{"n": 622, "slug": "2026-12-31-african-languages-ai-commercial-value", "facts": [], "systems": [], "note": "Nothing on payment of taxes or fees."}
+{"n": 623, "slug": "2026-12-31-sen-ofnac-sonko-plateforme-mobile-money", "facts": [], "systems": [], "note": "Mentions proposals to change money-transfer taxation; nothing on electronic payment of taxes or fees."}
+{"n": 624, "slug": "2026-12-29-sen-quickpay-agent-accounts-hack-complaint", "facts": [], "systems": [], "note": "No tax or fee payment."}
+{"n": 625, "slug": "2026-06-29-sen-licensed-institutions-list-senegal", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}
+{"n": 626, "slug": "2026-12-31-sle-ncra-ecowas-id-passport-free-travel", "facts": [], "systems": [], "note": "Nothing on electronic revenue payment."}
+{"n": 627, "slug": "2026-12-31-what-did-africa-do-with-ai-2026", "facts": [], "systems": [], "note": "No electronic tax payment is mentioned."}

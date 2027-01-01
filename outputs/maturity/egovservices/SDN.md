@@ -2,7 +2,7 @@
 
 ## Government services online
 
-**Services online.** In November 2026 the Baldna portal [listed 141 digital services](<https://baldna.gov.sd/>): 4 between government bodies, 102 for businesses and 35 for citizens. On 6 November 2026 the head of the Digital Transformation Authority [put them at 134 services from more than 46 bodies](<https://www.suna.sd/posts/alsodan-yokd-mn-km-alamm-almthd-llabtkar-fy-alhokm-an-althol-alrkmy-mhrk-asasy-laaaad-alaaamar>). On 1 October 2026 the ministry [added company registration and the renewal of lawyers' licences](<https://alghadalsudani.com/34214/>).
+**Services online.** In November 2026 the Baldna portal [listed 141 digital services](<https://baldna.gov.sd/>): 4 between government bodies, 102 for businesses and 35 for citizens. On 6 November 2026 the head of the Digital Transformation Authority [put them at 134 services from more than 46 bodies](<https://www.suna.sd/posts/alsodan-yokd-mn-km-alamm-almthd-llabtkar-fy-alhokm-an-althol-alrkmy-mhrk-asasy-laaaad-alaaamar>). On 1 October 2026 the ministry [added company registration and the renewal of lawyers' licences](<https://alghadalsudani.com/34214/>). In December 2026 the finance ministry [presented its Nazaha electronic procurement system to suppliers](<https://sadaaalbaladalan.net/news?id=2270>). Officials said it includes supplier registration, and they hoped 2027 would bring the full electronic changeover.
 
 **Single gateway.** In November 2026 [Baldna served more than 48 government bodies](<https://baldna.gov.sd/>). Users sign in with the national number or the Sudapass digital ID. Its services include [trade registration](<https://baldna.gov.sd/services/2/list/1>) and [lawyers' licences](<https://alghadalsudani.com/34214/>).
 

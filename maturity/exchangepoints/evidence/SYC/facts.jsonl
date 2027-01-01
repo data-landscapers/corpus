@@ -8,3 +8,4 @@
 {"n": 34, "slug": "2026-12-21-syc-pillay-r-group-starlink-kits", "facts": [], "systems": [], "note": "No exchange point is mentioned."}
 {"n": 35, "slug": "2026-10-01-2026-iiag-scorecard-seychelles", "facts": [], "systems": [], "note": "Internet index score only; no exchange point stated."}
 {"n": 36, "slug": "2026-12-21-syc-seychelles-sets-out-to-get-nearly-everyone-online-by-2031", "facts": [], "systems": [], "note": "No exchange point is mentioned."}
+{"n": 38, "slug": "2026-01-01-syc-ixp-tracker-seychelles", "facts": [{"sub_indicator": "exchange", "aspect": "exchange", "value": "none", "fact": "Internet Society Pulse states that there are no active Internet Exchange Points in Seychelles, counting those listed in PeeringDB with three or more member networks.", "as_of": "2026", "date_precision": "year", "system": "", "class": "exchange"}], "systems": [], "note": ""}

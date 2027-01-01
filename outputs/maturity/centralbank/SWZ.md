@@ -6,7 +6,7 @@
 
 **Overseeing a switch.** [The Central Bank of Eswatini says its Eswatini Payment Switch is fully active](<https://www.eswatiniobserver.com/eswatini-payment-system-enters-new-era/>). It connects banks and mobile money providers in real time, at all hours, as of September 2026. [The bank describes the switch as its payments infrastructure](<https://www.eswatiniobserver.com/standard-bank-eyes-integrated-banking-as-unayo-phased-out/>), carrying payments across account types and wallets.
 
-**Live on PAPSS.** No source found since October 2023 says the country takes part in PAPSS or a regional payment system. The nearest fact: [in September 2026 the Eswatini Payment Switch connected banks and mobile money providers in real time](<https://www.eswatiniobserver.com/eswatini-payment-system-enters-new-era/>).
+**Live on PAPSS.** Nothing found shows the country live on PAPSS. What has been found is a regional system, which does not count. The Times of Eswatini reports that the Common Monetary Area central bank governors [agreed a R100,000 item limit for the regional TCIB payment scheme](<https://times.co.sz/51400/business/sarb-cuts-e5m-cross-border-payments-threshold-to-e100-000/>). The limit was gazetted on 4 December 2026.
 
 ***Also on file***. [MTN Fintech Limited](<https://www.centralbank.org.sz/national-payment-systems/>); [E-Mali (Pty) Ltd](<https://www.centralbank.org.sz/national-payment-systems/>); [Instacash Services](<https://www.centralbank.org.sz/national-payment-systems/>); [Shoprite mobile Money Services](<https://www.centralbank.org.sz/national-payment-systems/>); [DeltaPay](<https://www.centralbank.org.sz/national-payment-systems/>); [SAECH](<https://www.centralbank.org.sz/national-payment-systems/>).
 

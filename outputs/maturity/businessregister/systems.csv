@@ -82,6 +82,8 @@ EGY,Commercial Registry,Egypt,business,bor.itda.gov.eg,Internal Trade Developmen
 EGY,GAFI electronic incorporation system,Egypt,business,,General Authority for Investment and Free Zones,,2026-11-01-egy-gafi-beneficial-owner-guide-for-legal-persons
 EGY,GAFI incorporation system,منظومة التأسيس,business,,General Authority for Investment and Free Zones,,2026-01-31-egy-gafi-new-incorporation-system-digital-identity
 EGY,السجل التجاري,Egypt,business,commercial registry database,Ministry of Supply and Internal Trade,registry offices,2024-03-05-egy-supply-minister-commercial-registry-unified-number
+EGY,commercial register,Egypt,business,Digital Egypt,Internal Trade Development Authority,,2026-12-31-eg-commercial-registry-individuals-digital-egypt-biometric
+EGY,Economic entities platform,Egypt,business,,Ministry of Investment and Foreign Trade,,2026-12-31-eg-investment-ministry-new-platforms-90-entities
 ETH,Integrated Company Creation Journey,Ethiopia,business,online business registration and licensing platform,Ministry of Trade and Regional Integration,,2025-09-08-motri-online-business-registration-licensing-platform
 ETH,Online Trade Registration and Licensing System (OTRLS),Ethiopia,business,,Ministry of Trade and Regional Integration,federal,2026-06-18-eth-import-export-licensing-centralized-as-government-targets-regional-loo
 ETH,Ministry of Trade and Regional Integration online services,Ethiopia,business,,Ministry of Trade and Regional Integration,,2026-10-26-eth-ethiopia-delivers-over-1-million-digital-business-registration-licensi
@@ -120,6 +122,7 @@ KEN,eCitizen,Kenya,business,,State Department for Immigration and Citizen Servic
 KEN,Business Registration Service,Kenya,business,,,,2026-06-17-ken-treasury-cs-defends-e-gp-rollout-citing-improved-transparency-efficien
 KEN,Business Registration Service,Kenya,business,,Government of Kenya,national,2026-12-25-ken-court-cancels-odpc-cctv-award
 KEN,Business Registration Service,Kenya,business,,Attorney-General,,2025-04-17-ken-half-of-firms-risks-assets-freeze-over-secret-owners
+KEN,Business Registration Service (BRS),Kenya,business,,Government of Kenya,,2026-12-31-ken-ai-cyberattacks-outlook-2027
 LBR,Liberia Business Registry,Liberia,business,,,,2026-08-27-liberianinvestigator-liberia-launches-digital-collateral-registry-to-curb-duplicate
 LBR,Enhanced Collateral Registry System,Liberia,other,,Central Bank of Liberia,,2026-08-27-liberianinvestigator-liberia-launches-digital-collateral-registry-to-curb-duplicate
 LBR,Liberia Business Registry,Liberia,business,,Ministry of Commerce and Industry,,2026-08-14-lbr-liberia-business-registry-launches-digitalization-and-decentralization
@@ -241,6 +244,8 @@ SEN,National register of enterprises and associations,Senegal,business,,National
 SEN,Registre du Commerce et du Crédit Mobilier (RCCM),Senegal,business,,Ministry of Justice,regional registries,2026-02-17-sen-senegal-scaling-up-beneficial-ownership-transparency-through-legal-ref
 SEN,e-BCE,e-BCE online business registration,business,,APIX,,2026-12-30-sen-apix-ebce-eagrement-platforms
 SEN,E-BCE,E-BCE online company creation,business,,APIX,,2026-12-29-sen-aps-apix-ebce-eagrement
+SEN,e-Bce,Senegal,business,,APIX,,2026-12-30-sen-apix-numerique-investissement-immatriculations
+SEN,e-Bce,Senegal,business,,APIX,,2026-12-30-sen-ebce-eagrement-dematerialisation-mor-seck
 SLE,One-Stop Digital Business Service Platform,Sierra Leone,business,online business platform,National Investment Board,,2026-10-07-sle-ayvnews-nib-one-stop-digital-business-platform
 SLE,Online Business Registration System (OBRS),Sierra Leone,business,,Government of Sierra Leone; Multi GIS E-Services SL Ltd as BOT concessionaire,,2026-05-31-sle-sierraloaded-parliament-obrs-concession
 SLE,WanGov,Sierra Leone,other,mobile app,"Ministry of Communication, Technology and Innovation",,2025-02-04-sle-sierraloaded-wangov-app-launch

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "ruralaccess",
-      "stage": "3",
+      "stage": "4",
       "programme": "delivering",
-      "measured": "",
+      "measured": "measured",
       "narrow": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BWA-003;BWA-005",
-      "gaps": "No source found since October 2023 gives internet use in rural and in urban areas.",
-      "note": "The Universal Access and Service Fund had connected 279 villages by March 2025, so a programme is delivering. No rural and urban internet use figures are held, so not 4.",
-      "as_at": "2026-10-30"
+      "stage_sources": "BWA-003;BWA-005;BWA-009",
+      "gaps": "No source found shows rural internet use at 80 per cent or more of the urban rate.",
+      "note": "A programme is delivering, and Internet Society Pulse gives 2024 internet penetration of 67 per cent urban and 37 per cent rural (BWA-009), so the gap is measured: 4. The rural rate is under 80 per cent of the urban, so not 5.",
+      "as_at": "2027-01-01"
     }
   ]
 }

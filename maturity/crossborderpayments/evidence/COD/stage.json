@@ -6,13 +6,13 @@
       "stage": "4",
       "corridor": "inservice",
       "regional": "regional",
-      "reported": "",
+      "reported": "reported",
       "cap": "",
       "flags": "",
-      "stage_sources": "COD-004;COD-006",
+      "stage_sources": "COD-004;COD-006;COD-008",
       "gaps": "No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.",
-      "note": "Orange Money RDC's outbound wallet transfers (June 2025) put a corridor in service. The central bank said in September 2026 that REPSS flows remain low (COD-006), so the country takes part in a regional system in service. No figure for the country has been found, so not 5.",
-      "as_at": "2026-12-01"
+      "note": "Orange Money RDC's outbound wallet transfers put a corridor in service, and REPSS and SADC-RTGS are regional systems in service. SADC-RTGS counts 7 transactions for the country in September 2026 (COD-008). No source shows half the banks sending or a year's volume, so not 5.",
+      "as_at": "2027-01-01"
     }
   ]
 }

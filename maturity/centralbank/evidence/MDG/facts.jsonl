@@ -68,3 +68,6 @@
 {"n": 265, "slug": "2026-12-18-mdg-tribune-cyberattaques-mef-cessation-travail", "facts": [], "systems": [], "note": "The central bank's warning on cyber threats states nothing about payment licensing or a switch."}
 {"n": 270, "slug": "2026-12-24-mdg-e-hetra-retablie-echeances-reportees", "facts": [], "systems": [], "note": "No central bank mentioned."}
 {"n": 271, "slug": "2026-09-01-mdg-ecosysteme-des-donnees-statistiques-de-l-artec-politique-du-numerique", "facts": [], "systems": [], "note": "No central bank role mentioned."}
+{"n": 272, "slug": "2026-12-30-africa-d2d-connectivity-ambitions-accelerating", "facts": [], "systems": [], "note": "Nothing on a central bank's payments role."}
+{"n": 273, "slug": "2026-12-30-africa-internet-subsea-cables-rest-of-world", "facts": [], "systems": [], "note": "Cable article; nothing on a central bank's payments role."}
+{"n": 276, "slug": "2026-09-01-zmb-sadc-rtgs-settlement-statistics-and-indicators-september-2026", "facts": [{"sub_indicator": "centralbank", "aspect": "regional", "value": "regional", "fact": "SADC-RTGS statistics list Banky Foiben'i Madagasikara as Madagascar's sole participant in the regional settlement system in September 2026.", "as_of": "2026-09", "date_precision": "month", "system": "SADC-RTGS", "class": "oversight"}], "systems": [], "note": ""}

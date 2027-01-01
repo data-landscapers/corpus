@@ -5,7 +5,10 @@ BEN,"SBEE SAIFI and SAIDI indices, Cotonou 2025",Cotonou only: 2025 SAIFI 3.35 a
 BEN,SBEE/SBPE national grid disruptions (February 2026),"weeks of nationwide supply disruptions to February 2026, no outage count",other,,SBEE; SBPE,,2026-02-10-beninintelligent-bj-sbpe-sbee-perturbations
 BWA,NGARi claim on grid,"""No load-shedding"", one of the continent's most reliable grids; no count given",other,,NGARi,,2026-08-01-bwa-ngari-botswana-the-setswana-ai-commons
 CAF,ENERCA national grid load shedding (2019 appraisal baseline),"load shedding and rolling blackouts up to 16-18 hours daily in 2019 (hours of load shedding, not an outage count)",other,,ENERCA,,2024-12-18-worldbank-icr-puracel-electricity-project
+CAF,Delestages at ICASEES premises in Bangui,"Load shedding at the ICASEES head office and annex, December 2026, no count",other,,,,2026-12-23-caf-icasees-atelier-collecte-donnees-prefectures
 CIV,"Temps moyen annuel de coupure (government, citing the energy minister, 2024)","29 hours a year in 2023, down from 47 hours in 2011 (duration, not a count of outages)",other,,"Ministere des Mines, du Petrole et de l'Energie",,2026-05-21-cote-divoire-coupures-electricite-politique-maillage-reseau-national
+CIV,CIE power grid,"Grid incident with power cuts, November 2026; no count",other,,CIE,,2026-11-23-civ-krakobit-internet-drop-power-outage
+CIV,nationwide power cuts reported by UNETEL,"3 nationwide blackouts in November 2026 (2, 14 and 23 November)",other,,,,2026-12-29-civ-unetel-power-cuts-telecom-disruption
 CMR,ARSEL SAIDI 2025,147.83 h per customer in 2025 per annual report; 125.77 h per minutes (Socadel 45.59 h),other,,ARSEL,,2026-10-29-cmr-cameroun-coupures-d-electricite-126-heures-par-client-en-2025-selon-l
 CMR,SAIDI/SAIFI 2025 (ARSEL and SOCADEL),values not fixed,other,,ARSEL,,2026-08-12-cmr-arsel-socadel-indicateurs-performance-2025
 CMR,Power outages in some regions,"recurring power outages in some regions, no count",other,,,,2026-12-08-cmr-connect-three-procurement-platforms
@@ -26,6 +29,7 @@ ETH,Ethiopia Socioeconomic Panel Survey,"outages down 50% in some regions 2019-2
 GAB,power cuts at Glass health centre,no count given,other,,,,2025-10-28-gab-identifiant-unique-vers-une-modernisation-numerique-des-soins-au-gabon
 GAB,Libreville region electricity supply,estimated deficit of about 220 MW (Gabonese officials),other,,,,2026-03-12-gab-gabon-courts-u-s-investors-to-finance-power-for-planned-ai-data-center
 GHA,"National grid outage, morning of 20 August 2026","a fairly major power outage across the country on the morning of 20 August 2026, per NITA's board chairperson; no count",other,,,,2026-08-21-myjoyonline-nita-power-outages-cost-of-digital-services
+GHA,"NCA telecom network incidents (795, January to November 2026)","Ghana: 795 telecom incidents, 85% from power problems and fibre cuts",other,,National Communications Authority,,2026-12-24-gha-nca-795-network-incidents
 GIN,EDG-SA SAIFI,23 interruptions in 2025; 39.8 in 2024,grid,,Electricité de Guinée (EDG-SA),,2026-05-01-edg-rapport-annuel-2025
 GIN,EDG-SA SAIDI,72.1 hours in 2025 (2024 not available),other,,Electricité de Guinée (EDG-SA),,2026-05-01-edg-rapport-annuel-2025
 GIN,EDG-SA load shedding for production deficit,none in 2025; 129797 hours in 2024,other,,Electricité de Guinée (EDG-SA),,2026-05-01-edg-rapport-annuel-2025
@@ -43,6 +47,8 @@ LSO,LEC network availability of supply,"Over 99% transmission and around 95% dis
 MAR,TCE (Temps de Coupure Equivalent),Equivalent interruption time in minutes on the national transmission grid; no value given,other,,ANRE approves; ONEE-BE reports,,2024-07-02-morocco-anre-decision-03-24-indicateurs-qualite-reseau
 MAR,END (Energie Non Desservie),Energy not served in MWh on the national transmission grid; no value given,other,,ANRE approves; ONEE-BE reports,,2024-07-02-morocco-anre-decision-03-24-indicateurs-qualite-reseau
 MAR,NDFTHT-HT / NDPTHT-HT (fugitive and permanent fault counts),Counts of fugitive and permanent faults on the THT-HT grid; no value given,other,,ANRE approves; ONEE-BE reports,,2024-07-02-morocco-anre-decision-03-24-indicateurs-qualite-reseau
+MAR,SRM Casablanca-Settat power supply,Major outage in Casablanca attributed to storms; no count,other,,SRM Casablanca-Settat,,2026-11-12-krakobit-casablanca-internet-power-outage
+MAR,ONEE very-high-voltage lines,"Storm-caused outage in Casablanca, 11 November 2026; no count",other,,ONEE,,2026-11-11-medias24-electricite-des-coupures-a-casa-suite-aux-intemperies-les-tr
 MDG,Rotating load-shedding on the Antananarivo Interconnected Network (RIA),Rotating load-shedding in Antananarivo from late August 2026 after the TAC 1 breaker failed; no outage count,other,,JIRAMA,,2026-08-29-newsmada-tac1-ambohimanambola-loadshedding
 MDG,Toamasina grid load-shedding after Cyclone Gezani,"About 4 MW offline causing continuing load-shedding in Toamasina (August 2026); one exporter, Jacarandas, reports an average of five outages a day (one customer, not the grid)",other,,JIRAMA,,2026-08-14-worldbank-toamasina-grid-recovery-cyclone-gezani
 MDG,Load-shedding on the Antananarivo Interconnected Network (RIA),"RIA short of 40 to 80 MW of generation (JIRAMA FAQ, published 2025-07-01); load-shedding expected to ease with first results by end 2026",other,,JIRAMA,,2025-07-01-jirama-faq-grid-reliability
@@ -86,6 +92,7 @@ TGO,ARSE SAIDI (national),"SAIDI 57 (2022), 53 (2023), 52 (2024)",other,,ARSE,,2
 TGO,ARSE CAIDI (national),"CAIDI 2.04 (2022), 2.04 (2023), 2.27 (2024)",other,,ARSE,,2026-02-13-arse-togo-rapport-activites-2024-complet
 TUN,STEG SAIDI (DLI1 Improved reliability of electricity supply),SAIDI 108 minutes at 31-Dec-2025 (133 at 30-Jun-2025; baseline 137 at Dec-2023; target 128 by Dec-2028),other,,STEG,,2026-06-12-tunisie-worldbank-isr-tereg-saidi
 TZA,National grid collapse of 27 June 2026,"One nationwide blackout, about 6:59 pm to midnight, 27 June 2026; no outage count or SAIFI given",other,TANESCO national grid,TANESCO,,2026-06-29-nationwide-blackout-investigation
+TZA,National electricity grid,"Nationwide blackout on 27 June 2026, one grid failure",other,,TANESCO,,2026-06-28-the-chanzo-national-power-grid-failure-plunges-nation-into-darkness-for
 UGA,EPRC Business Climate Index survey,42% of businesses had electricity instability Apr-Jun 2025,other,,Economic Policy Research Centre,,2026-08-03-uga-can-mission-300-close-uganda-s-electricity-access-gap
 ZAF,Eskom loadshedding hours,26 hours of loadshedding between 1 April and 18 September 2025; 126 consecutive days without loadshedding,other,,Eskom,,2025-09-19-eskom-unplanned-outages-eight-year-low
 ZAF,Eskom Unplanned Capability Loss Factor (UCLF),26.08% year to date to 18 September 2025; unplanned outages 5 989MW on 14 September 2025,other,,Eskom,,2025-09-19-eskom-unplanned-outages-eight-year-low
@@ -98,6 +105,7 @@ ZAF,Outages,"localised outages, no count",other,,,,2026-11-26-science-xaf-moving
 ZAF,Eskom power system update,South Africa: 560 consecutive days without load shedding since 16 May 2025; energy availability factor 68.04% financial year to date,other,,Eskom,,2026-12-05-zaf-sa-pitches-power-surplus-to-data-centre-investors
 ZAF,"Eskom interim results, six months to 30 September 2026",more than 550 consecutive days without loadshedding since May 2025; plant availability 67.68%,other,,Eskom,,2026-12-08-zaf-eskom-interim-results-5gw-surplus-data-centres
 ZAF,Operation Vulindlela load-shedding record,more than 500 days without load shedding by end September 2026,other,,National Treasury,,2026-12-04-zaf-dailymaverick-open-letter-ramaphosa-ai-plan
+ZAF,Daily Maverick,South Africa: dozens of outages in Ekurhuleni in one week; Eskom energy availability factor 68%,other,,,,2026-12-28-zaf-eskom-spare-power-data-centres
 ZMB,Zambia load shedding during the 2024 drought,"Blackouts of up to 72 consecutive hours; supply of as little as one to three hours a day (BBC, 3 October 2024); no outage count",other,,ZESCO,,2024-10-03-bbc-zambia-electricity-crisis-drought
 ZMB,Load-shedding schedules,"17-hour load-shedding schedules (hours, not outage count)",other,,,,2025-04-01-zambia-digital-health-case-study
 ZMB,Loadshedding,"20+ hours daily loadshedding during drought from January 2024 (hours, not outage count)",other,,,,2025-01-20 PID Appraisal Stage - Digital Zambia Acceleration Project (P505094)

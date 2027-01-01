@@ -18,11 +18,13 @@ BEN,RNPP,Benin,population,,ANIP,,2025-08-11-ben-electoral-file-audit-the-initial
 BEN,ANIP identification (NPI),Benin,other,eservices.anip.bj / ANIP BJ app,Agence nationale d'identification des personnes,,2026-11-03-ben-modernisation-des-services-d-identification-au-b-nin-l-anip-acc-l-re-s
 BEN,Registre National des Personnes Physiques (RNPP),Benin,population,,ANIP,,2023-11-09-ben-banouto-gouvernement-reponse-nomination-dg-anip
 BEN,Registre National des Personnes Physiques (RNPP),Benin,population,,,,2025-07-09-ben-modernisation-de-lidentification-des-personnes-le-projet-wuri-benin-ap
+BEN,National population register,Benin,population,,ANIP,national,2024-01-01-ben-online-public-services-the-national-portal
 BFA,fichier national des élèves,Burkina Faso,other,,Ministère de l'Enseignement de base / Ministère de la Transition digitale,,2025-06-27-numerisation-systeme-educatif-fichier-national-eleves
 BFA,registre national de l'identifiant unique de la personne physique,Burkina Faso,population,"central database, biometric",organisme en charge de l'identifiant unique (to be created by decree),,2024-10-11-bfa-alt-loi-027-2024-identification-unique
 BFA,Registre social unique (RSU),Burkina Faso,other,,Ministere de la famille et de la solidarite,,2026-10-27-bfa-burkina-faso-plus-de-433-000-menages-recenses-dans-le-registre-social
 BFA,Registre de l'identifiant unique électronique,Burkina Faso,other,biometric unique-ID register,Ministry of Digital Transition,,2026-11-11-bfa-operation-d-enregistrement-de-masse-de-l-identifiant-unique-le-capitaine-ibrah
 BFA,Registre de l'identifiant unique (IUE),Burkina Faso,population,,Ministry of Digital Transition,,2026-11-11-bfa-registre-identifiant-unique-lefaso
+BFA,VENEEM,Burkina Faso,population,,DGMEC,,2026-11-24-bfa-modernisation-de-letat-civil-a-koudougou-lalp-au-cur-des-realites-admi
 BWA,Unified Population Register,Botswana,population,,Registrar,,2025-03-23-bwa-national-registration-amendment-act-2025-no-7
 CIV,Registre national des personnes physiques (RNPP),Cote d'Ivoire,population,,ONECI,,2026-07-30-cote-divoire-digital-identity-connected-not-identified
 CIV,Registre National des Personnes Physiques (RNPP),Cote d'Ivoire,population,,ONECI,,2026-04-03-rsu-convention-bcpfs-oneci
@@ -58,6 +60,7 @@ COD,"Digital population register, commune of Kintambo (pilot)",DR Congo,populati
 COD,national population register,COD,population,,ONIP,,2026-12-08-cod-margins-id-group-15-year-identity-contract
 COD,fichier général de la population,COD,population,,ONIP,,2026-02-19-cod-rdc-la-ceni-remet-le-fichier-electoral-2022-a-lonip-pour-lancer-la-con
 COD,Fichier général de la population,Fichier général de la population,population,,ONIP,,2026-12-28-cod-fichier-general-population-onip-ceni
+COD,Population register digitalisation project,DR Congo,other,,,,2025-05-01-cod-synergie-etat-civil-sante-pour-l-enregistrement-de-naissances-et-de-de
 COM,Système d'Information Foncier,"Comoros land information system, in preparation",other,,Cellule de Cartographie,,2026-04-14-com-un-moment-historique-pour-les-comores-au-rcmrd-nairobi
 CPV,SNIAC,Sistema Nacional de Identificação e Autenticação Civil,population,central civil identification database with PKI,Conselho de Gestão (coordinated by the registry and identification ministry),,2013-09-17-cpv-bo-lei-43-viii-2013-sniac
 DJI,Registre national des personnes physiques,Djibouti,population,,Direction générale de la Population et de la Famille,,2026-07-23-lanation-carte-nationale-identite-biometrique
@@ -70,6 +73,7 @@ DZA,Registre national de l'état civil,National Civil Status Register,population
 EGY,National citizen database,Egypt,population,,"Civil Status Authority, Ministry of Interior",,2020-12-26-egy-almasryalyoum-qanun-ahwal-madaniya
 GAB,e.CNSS,Gabon,other,e.cnss.ga,CNSS,,2026-09-17-gab-gabonclic-cnss-revolution-numerique-service-public
 GAB,Registre biométrique des personnes physiques,Biometric register of natural persons,population,,,,2024-04-15-gab-cnie-le-president-de-la-republique-obtient-son-numero-d-identification
+GAB,Registre Biométrique des Personnes Physiques (RBPP),Gabon (proposed),other,,,national,2025-06-30-gab-identite-digitale-le-gabon-trace-sa-feuille-de-route
 GHA,GHS E-Tracker Population Register,Ghana,other,E-Tracker,Ghana Health Service,,2026-12-19-gha-nia-prepares-to-register-children-aged-05-for-ghana-card-pins-in-2027
 GIN,Registre national des personnes physiques (RNPP),RNPP,population,,ONECI and DGE under MATD,,2026-09-18-gin-guinee114-atelier-extension-rnpp
 GIN,registre national des personnes physiques,Guinea,population,,ONECI,,2026-01-22-mediaguinee-dge-oneci-convention-fichier-electoral
@@ -128,6 +132,10 @@ MRT,Houwiyeti,Mauritania,other,application,,,2026-11-20-mrt-mauritanie-quand-la-
 MRT,National population register (السجل الوطني للسكان),Mauritania,population,,,,2026-10-12-mrt-former-interior-minister-population-register-over-95-percent
 MRT,Registre national biométrique de la population,Mauritania,population,,Agence nationale du registre des populations et des titres sécurisés,,2026-12-29-mauritanie-ministre-interieur-visite-agence-registre-populations
 MRT,Registre national biométrique de la population,National biometric population register,population,,ANRPTS,,2026-12-30-mrt-anrpts-registre-population-extraits-numeriques
+MRT,National population register,Mauritania,population,,ANRPTS,,2026-10-11-mrt-sahara-medias-former-interior-minister-farewell
+MRT,registre de la population,MRT,population,,ANRPTS,,2026-12-30-mrt-wali-brakna-visite-registre-population-aleg
+MRT,Biometric population register,Mauritania,population,,ANRPTS,,2026-12-29-mrt-population-registry-agency-new-centres-digital-civil-status
+MRT,Registry held by ANRPTS (Agence nationale du registre des populations et des titres sécurisés),Mauritania,population,,ANRPTS,,2026-12-31-mrt-systeme-numerique-demandes-nationalite
 MUS,Central Population Database,Mauritius,population,,Civil Status Division,,2024-01-01-mus-civil-status-division
 MWI,biometric national registry,Malawi,population,,National Registration Bureau,,2024-11-25-mwi-malawi-unveils-measures-to-expedite-id-issuance-for-biometric-voter-re
 NAM,National Population Registration System (NPRS),Namibia,population,,Ministry of Home Affairs,,2026-07-18-namibia-crvs-social-protection-integration-san-outreach
@@ -157,6 +165,7 @@ SYC,National Population Database,Seychelles,population,,"Civil Status Division, 
 SYC,National Population Database (NPD),SYC,population,,,,2025-03-01-syc-dict-development-of-the-land-valuation-system-lvs
 SYC,Online Voter Registration system,Seychelles,other,www.ecs.sc,Electoral Commission of Seychelles,,2025-07-14-syc-nation-ecs-encourages-online-registration
 TCD,registre national biométrique des populations,Chad,population,,ANATS,,2026-03-10-atpe-finances-anats-protocole-consultation-donnees
+TCD,Registre national biométrique des populations,Chad,population,,ANATS,,2026-07-24-tcd-lancement-de-l-operation-un-enfant-un-acte-de-naissance
 TGO,base nationale d'identification,Togo,other,,ANID,,2026-11-10-tgo-politique-de-protection-des-donnees
 TGO,e-ID Togo,Togo,population,MOSIP,Agence Nationale d'Identification (ANID),,2025-01-13-anid-biometric-identification-togo-transformation-e-id
 TUN,Registre National Unifié de la Population,Tunisia,population,,INS / Ministry of the Interior,,2025-07-16-unfpa-atelier-registre-national-population
@@ -202,3 +211,4 @@ ZWE,Zimbabwe Population Registry System (ZPRS),Zimbabwe,population,,Civil Regist
 ZWE,Zimbabwe Population Registration System (ZPRS),Zimbabwe,population,,Registrar General,,2026-07-20-zwe-zim-s-digital-population-registry-sets-benchmark-for-africa
 ZWE,Online Border Management System (OBMS),Zimbabwe,other,,Department of Immigration,,2026-07-20-zwe-zim-s-digital-population-registry-sets-benchmark-for-africa
 ZWE,Zimbabwe Population Registry System (ZPPRS),Zimbabwe,population,,Registrar-General's Office,,2026-03-01-zwe-registrar-general-to-get-voters-roll-custody
+ZWE,Civil registration system (Civil Registry Department),Zimbabwe,other,,Civil Registry Department,,2026-06-17-zimstat-vital-statistics-report-2023-2024

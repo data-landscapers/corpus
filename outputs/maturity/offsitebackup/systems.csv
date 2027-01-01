@@ -5,8 +5,10 @@ AGO,centro de backup da cloud do Governo,Angola,backupsite,,INFOSI,,2026-08-25-p
 AGO,data center do Governo (Camama),Angola,other,,Government of Angola,,2026-08-25-pti-angola-centro-backup-cloud-governo-48-racks
 AGO,Backup Data Center do INFOSI,Angola,backupsite,,INFOSI,,2026-08-25-infosi-e-fadcom-firmam-parceria-para-estagios-no-data-center
 AGO,Centro Nacional de Dados,Angola,other,,INFOSI,,2021-05-31-decreto-presidencial-135-21-estatuto-organico-do-infosi
+AGO,government cloud backup centre,centro de salvaguarda (backup) do cloud governamental,other,,government,,2026-12-18-angola-cloud-offre-nationale
 BDI,"Site Alternatif de la Banque de la Republique du Burundi, Rumonge",BDI,other,,Banque de la Republique du Burundi (BRB),,2025-11-19-brb-appel-offres-maintenance-site-alternatif-rumonge
 BDI,SETIC virtualisation and backup equipment and licences (tender BI-PAFEN-PIU-2.1.1.1_3-GO-RFB),BDI,other,,"SETIC (Ministry of Finance, Budget and Digital Economy), financed by PAFEN",,2026-04-08-pafen-aao-equipements-additionnels-setic-virtualisation-backup
+BDI,SETIC hosting infrastructure,Burundi,other,,SETIC,,2026-12-07-bdi-wb-op00477452-pafen-setic-hosting-rfb
 BEN,"MTN-Bénin data center service (colocation, off-site backup, disaster recovery)",Benin,other,,MTN-Bénin,,2019-06-17-mtn-benin-lance-son-service-data-center-ciomag
 BEN,Abomey-Calavi Datacenter,Benin,other,,Government of Benin,,2026-02-16-world-bank-wardip2-pad
 BEN,"Redundancy site for existing datacenters (Benin, planned; studies financed at US$6.0 million, location to be determined)",Benin,backupsite,,Government of Benin,,2026-02-16-world-bank-wardip2-pad
@@ -37,6 +39,7 @@ DZA,Mohammadia data centre (national cloud),Algeria,other,national cloud,High Co
 DZA,Constantine data centre,Algeria,other,,,,2026-06-01-digital-leap-fibre-data-centres-feature-elmoudjahid
 DZA,disaster recovery center,Algeria,other,,,,2026-11-19-dza-dzwatch-crcc-huawei-290m-national-data-centre
 DZA,Centre national de reprise d'activité informatique,Algeria,other,,Haut-Commissariat à la Numérisation,,2026-12-14-dza-echo-souverainete-numerique-centres-de-donnees
+DZA,"space-telecommunications backup site, Boughezoul (due second half of 2027)",Algeria,other,,,,2026-12-22-dza-zerrouki-apn-couverture-3000-zones
 EGY,Government Data and Cloud Computing Center (P1),Egypt,backupsite,cloud computing,Ministry of Communications and IT,,2024-04-28-egypt-government-data-cloud-computing-center-p1-inauguration
 EGY,New Capital Data Center,Egypt,other,,,,2024-04-28-egypt-government-data-cloud-computing-center-p1-inauguration
 EGY,Central Bank of Egypt Disaster Recovery site,Egypt,other,,Central Bank of Egypt,,2024-12-15-egy-central-bank-of-egypt-completes-the-annual-drill-for-business-continui
@@ -130,6 +133,7 @@ SDN,"National disaster-recovery and business-continuity centre for the banking s
 SDN,national vehicle register (vehicle and driving licence database),Sudan,other,,"General Traffic Police, Ministry of Interior",,2026-07-20-sudantribune-shurtat-almurur-bayanat-marakib
 SDN,backup data centres inside the states and outside the country,Sudan,backupsite,,General Traffic Police,,2026-07-20-sudantribune-shurtat-almurur-bayanat-marakib
 SDN,Central Bank of Sudan Disaster Recovery Centre,Sudan,other,,Central Bank of Sudan,,2026-01-25-sdn-business-continuity-and-disaster-recovery-protocol-for-sudanese-banks
+SDN,"Disaster Recovery Center, Port Sudan",Sudan,other,,Sudani (government-owned),,2024-02-12-sdn-sudan-internet-partially-restored
 SEN,ORANA data center,Senegal,other,,Senegal Numerique SA (SENUM),,2025-01-01-senum-transformation-digitale-administration
 SEN,Technopole data center,Senegal,other,,Senegal Numerique SA (SENUM),,2025-01-01-senum-transformation-digitale-administration
 SEN,Diamniadio data center,Senegal,other,,Senegal Numerique SA (SENUM),,2025-01-01-senum-transformation-digitale-administration

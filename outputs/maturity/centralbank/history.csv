@@ -202,3 +202,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-31,UGA,dpi.pay--governance-role-of-central-bank,ladder,5,4,UGA-002;UGA-007,Stage 5 standard (R210): No count of non-bank providers connected to the national payment system on bank terms.
 2026-12-31,ZMB,dpi.pay--governance-role-of-central-bank,ladder,5,4,ZMB-002;ZMB-004,Stage 5 standard (R210): AfricaNenda (held): non-banks may connect to the switch directly but only banks settle at the Bank of Zambia; non-banks use sponsor banks.
 2026-12-31,ZWE,dpi.pay--governance-role-of-central-bank,ladder,5,4,ZWE-001;ZWE-004,Stage 5 standard (R210): Concerns the ZIPIT switch; no count of non-banks with direct access to ZETSS found.
+2027-01-01,LBR,dpi.pay--governance-role-of-central-bank,fact,4,4,LBR-009,"Nine fintechs signed agreements to join the instant payment system; signing is not yet connecting, so the stage is unchanged."

@@ -60,3 +60,5 @@
 {"n": 277, "slug": "2026-01-01-ebrd-yas-2026-kenya-senegal-network-expansion-bw15", "facts": [], "systems": [], "note": "Nothing on a national ID system."}
 {"n": 280, "slug": "2026-12-27-mus-bilan-ministere-tic-2026", "facts": [], "systems": [], "note": "Only a pending Identity Management Bill; nothing on the ID system itself."}
 {"n": 282, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No national ID system stated."}
+{"n": 288, "slug": "2026-02-19-mus-govmu-afcfta-digital-trade-protocol-validation-workshop", "facts": [], "systems": [], "note": "Digital identity named only as an area of opportunity."}
+{"n": 289, "slug": "2025-01-01-mus-civil-status-division-budget-estimates-2025-26-programme-0203-civil-st", "facts": [], "systems": [{"system": "Mauritius National Identity Card System", "country_label": "MUS", "class": "idsystem", "platform": "", "owner": "", "tiers": ""}], "note": "Only a budget line for revamping the system; nothing states issuance, biometrics or certification."}

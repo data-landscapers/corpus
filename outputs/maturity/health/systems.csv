@@ -623,6 +623,7 @@ ETH,national HMIS,Ethiopia HMIS,hmis,,Ministry of Health,,2023-11-08-crs-1601-20
 ETH,national HMIS,Ethiopia national HMIS,hmis,,Ministry of Health,,2023-11-08-iati-dac-1601-inv-046277-dup-2-0-workstream-2-2-digital-tools-and-data-use-capabiliti
 ETH,DHIS2,Ethiopia,hmis,DHIS2,Ministry of Health,,2026-01-01-eth-ethiopia-dhis2
 ETH,DHIS2,Ethiopia,hmis,DHIS2,Federal Ministry of Health,,2024-10-24-eth-strengthening-ethiopia-s-health-information-system-a-journey-to-unifie
+ETH,DHIS2,Ethiopia,hmis,DHIS2,,,2026-12-28-eth-untested-rules-ai-medical-care
 GAB,eGabon-SIS (dossier patient informatisé),eGabon-SIS,emr,,"ANINF with the ministries of Health and Defence (project partners, as stated)","several interconnected health facilities, including the military teaching hospitals (HIA); number and tier not stated",2026-06-24-agp-gabon-sante-cloture-projet-egabon-sis
 GAB,DHIS2 Tracker (hypertension and diabetes follow-up),DHIS2 Tracker,tracker,DHIS2 Tracker,"Ministry of Health, national non-communicable disease programme, with WHO technical support",pilot sites in several health structures; extension to four health districts planned by September 2026 and national generalisation in 2027,2026-06-18-gabon-premier-pays-afrique-francophone-dhis2-tracker
 GAB,télé-échographie (eGabon-SIS),eGabon-SIS,enabling,,"Ministry of Health, with World Bank financing and ANINF technical support","health centres in four pilot health departments of Ngounié (Mbigou, Malinga, Mimongo, Mandji-Ndoulou), read remotely at the Centre hospitalier régional de Mouila; installation from 15 April 2026",2026-04-16-ngounie-extension-egabon-sis-quatre-departements
@@ -1197,6 +1198,7 @@ MOZ,EPTS/SESP,Mozambique,tracker,,Ministry of Health,over 670 health facilities,
 MOZ,iDMED,Mozambique,single-function,,,over 370 pharmacies,2024-06-11-moz-health-information-systems
 MOZ,PEPFAR-supported EMR,PEPFAR-supported EMR,emr,,partner,,2025-11-01-moz-m-e-system-vulnerabilities-and-steps-towards-resiliency-mozambique
 MOZ,SIS-MA (national DHIS2),SIS-MA,hmis,DHIS2,ministry,,2025-11-01-moz-m-e-system-vulnerabilities-and-steps-towards-resiliency-mozambique
+MOZ,DHIS2,Mozambique,hmis,DHIS2,,,2025-06-01-moz-analysis-of-rmncah-indicators-2019-2024-mozambique
 MRT,registre de consultation électronique,registre de consultation électronique (système de gestion des données épidémiques),single-function,,"WHO with a CANADEM standby expert, for the Ministry of Health's outbreak response",Launched at Timbédra on 16 October 2025 and Amourj on 17 October 2025 (moughataas of Hodh El Chargui and Hodh El Gharbi); the mobile clinics' consultation register was also digitised,2026-07-17-oms-afro-registre-consultation-electronique-hodh-chargui-gharbi
 MRT,DHIS2,DHIS2,hmis,DHIS2,,Aggregate data entered at centres from health posts' paper summaries; reporting upward from district level,2026-03-31 Africa we have a data problem
 MRT,centre numérique du ministère,centre numérique pour le ministère,enabling,,Ministry of Health,Being created; to track emergency patient cases and provide remote consultation and diagnosis for health centres in the interior,2026-01-28-mrt-ministre-sante-assemblee-systemes-information-sanitaire-hopitaux
@@ -1356,6 +1358,7 @@ NER,projet national de télémédecine,projet national de télémédecine,enabli
 NER,DHIS2,Niger,hmis,DHIS2,Ministry of Public Health,,2026-09-30-ner-connecting-niger-s-health-information-systems
 NER,STELab,Niger,single-function,,,,2026-09-30-ner-connecting-niger-s-health-information-systems
 NER,CommCare/eCHIS,Niger,community,CommCare,,,2026-09-30-ner-connecting-niger-s-health-information-systems
+NER,DHIS2,Niger,hmis,DHIS2,,,2026-01-01-ner-niger-2026-cam-report-synthesis
 NGA,"electronic medical record systems (unnamed, several)",electronic medical record systems,emr,,,"health facilities, tier not stated",2026-09-16-nga-health-ministry-nhtdao-digital-health-data-office
 NGA,Last Mile Vaccine Stock Visibility (LMVSV),LMVSV,single-function,DHIS2,"National Primary Health Care Development Agency (NPHCDA), hosted on an NPHCDA server; technical assistance from VillageReach and Development Delivery Partners","primary health facilities: 13,634 enrolled across 36 states and the FCT by July 2026, 4,855 had reported at least once by 26 July 2026; stock entered at the facility by a focal person, viewed by LGA cold chain officers",2026-08-21-lmvsv-vaccine-last-mile-nigeria
 NGA,OpenLMIS,OpenLMIS,single-function,OpenLMIS,,"all 835 vaccine cold stores, down to LGA level",2026-08-21-lmvsv-vaccine-last-mile-nigeria
@@ -1478,6 +1481,7 @@ RWA,eBuzima,Rwanda,emr,,government,T1;T2;T3,2026-10-30-xss-path-digital-records-
 RWA,eIDSR,electronic Integrated Disease Surveillance and Response,single-function,DHIS2,,,2024-04-01-rwa-assessment-and-exploratory-analysis-of-indicator-based-surveillance-ib
 RWA,eFiche,Rwanda,emr,,Society for Family Health Rwanda,T4,2026-05-01-rwa-thematic-snapshot-rwanda-digitizing-rural-health-facilities
 RWA,eBuzima,Rwanda,emr,,government,T4,2026-05-01-rwa-thematic-snapshot-rwanda-digitizing-rural-health-facilities
+RWA,DHIS2,Rwanda,hmis,DHIS2,,,2025-01-01-rwa-analysis-of-rmncah-indicators-2019-2024-synthesis-report-rwanda
 SDN,Health Resources and Services Availability Monitoring System (HeRAMS),HeRAMS Sudan,single-function,HeRAMS,WHO with health sector actors,"health service delivery units, reported at state level across 18 states and Abyei",2026-06-02-herams-sudan-health-services-across-states-2026-01
 SDN,Hospital Management System (HMS),نظام إدارة المستشفيات HMS,emr,,Ministry of Health with Ministry of Digital Transformation and Communications,Al-Nao hospital (Khartoum state) and the diagnostic centre of Gedaref hospital; gradual expansion to other states intended,2026-05-11-sudan-health-sector-digitalization-hms-launch
 SDN,Laboratory information management (LIMS) component of the HMS,إدارة معلومات المختبرات (LIMS),single-function,,Ministry of Health with Ministry of Digital Transformation and Communications,the two phase-one hospital sites,2026-05-11-sudan-health-sector-digitalization-hms-launch
@@ -1592,6 +1596,7 @@ SEN,Dossier Patient Informatisé (DPI),Dossier Patient Informatisé,emr,,Ministr
 SEN,dossier patient software developed by Senegalese developers,Sénégal,emr,,,,2026-12-06-sen-cisis-health-interoperability-framework
 SEN,dossier patient informatisé (DPI),hôpital de niveau 3,emr,,,,2026-12-08-sen-hopital-matlaboul-fawzeyni-touba-dossier-patient-informatise
 SEN,Dossier patient unique partagé (DPUP),Dossier patient unique partagé,emr,Eyone,Ministry of Health and Public Hygiene,,2026-12-12-sen-eyone-shared-patient-record
+SEN,plateformes nationales,national health data platforms,hmis,,ministry of health (DPRS),T3;T4,2026-12-31-sen-donnees-sanitaires-retention-dialogue-kaly
 SLE,"Integrated National Digital Mortality Surveillance, Registration and Certification System","Integrated National Digital Mortality Surveillance, Registration and Certification System",single-function,,National Public Health Agency (NPHA),"not stated; planned, suppliers engaged and a prototype dashboard shown (August 2026)",2026-08-07-sierra-leone-npha-digital-mortality-surveillance-system
 SLE,National Health Information Hub,National Health Information Hub,exchange,,,"not stated; launched January 2026, integrates data streams",2026-08-07-sierra-leone-npha-digital-mortality-surveillance-system
 SLE,electronic Integrated Disease Surveillance and Response (eIDSR),eIDSR,single-function,,National Public Health Agency (NPHA),health facilities nationwide,2026-08-07-sierra-leone-npha-digital-mortality-surveillance-system
@@ -1671,6 +1676,7 @@ SLE,LMIS,Logistics Management Information System (LMIS); RR&IV,single-function,R
 SLE,IDSR,Integrated Disease Surveillance and Response (IDSR),single-function,,Directorate of Health Security and Emergency,not stated,2020-04-01-sle-standard-operating-procedures-for-the-health-management-information-sy
 SLE,Prex,Sierra Leone,tracker,,"Ministry of Health; Directorate of Science, Technology and Innovation",hospitals; community health centres,2026-12-13-sle-prex-pregnancy-tracking-mortality
 SLE,PReSTrack,Pregnancy Registration and Service Tracking application,tracker,"mobile app, offline capable",DSTI with Ministry of Health and UNFPA support,,2024-07-03-sle-prestrack-will-revolutionize-maternal-health-in-sierra-leone-dr-austin
+SLE,DHIS2,Sierra Leone,hmis,DHIS2,,,2025-01-01-sle-sierra-leone-rmncah-synthesis-report-2019-2024
 SOM,Master Health Facility List (MHFL),Master Health Facility List,exchange,,"Federal Ministry of Health, with WHO technical support","national registry of 1,455 health facilities; no tier of use stated",2026-08-23-who-emro-somalia-health-facility-registry
 SOM,HMIS (DHIS2-based reporting),HMIS,hmis,DHIS2,"Federal Ministry of Health and Human Services, HMIS Section, Department of Digital Health and Innovations; regional HMIS sections such as Banadir's","facility, district, regional and national levels named; implementation uneven",2026-08-21-dovepress-somalia-hmis-data-quality-commentary
 SOM,EMR,electronic medical record,emr,,,"45 Somali public health facilities in a 2026 multicentre study, tier not stated",2026-08-21-dovepress-somalia-hmis-data-quality-commentary

@@ -17,3 +17,4 @@
 {"n": 61, "slug": "2026-11-01-bwa-botswana-pp-26-policy-statement", "facts": [], "systems": [], "note": "Says nothing of an exchange point."}
 {"n": 62, "slug": "2026-12-23-bwa-ecofin-network-sharing-rules", "facts": [], "systems": [], "note": "Network-sharing rules only; no exchange point mentioned."}
 {"n": 65, "slug": "2026-12-28-bwa-mobile-money-leads-subscription-growth", "facts": [], "systems": [], "note": "Nothing on exchange points."}
+{"n": 66, "slug": "2026-01-01-bwa-country-report-for-botswana", "facts": [{"sub_indicator": "exchange", "aspect": "exchange", "value": "service", "fact": "Internet Society Pulse reports one active internet exchange point in Botswana, through which 72 per cent of 29 active local networks are reachable.", "as_of": "2026", "date_precision": "year", "system": "IXP in Botswana", "class": "exchange"}], "systems": [], "note": ""}

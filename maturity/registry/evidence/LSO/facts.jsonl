@@ -91,3 +91,4 @@
 {"n": 159, "slug": "2026-10-01-2026-iiag-scorecard-lesotho", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}
 {"n": 161, "slug": "2026-12-24-lso-zaf-passport-stamp-exemption-emcs", "facts": [], "systems": [], "note": "Nothing on civil registration offices."}
 {"n": 162, "slug": "2025-10-11-lso-business-registration-and-licensing", "facts": [], "systems": [], "note": "Nothing on civil registration offices."}
+{"n": 165, "slug": "2026-12-21-world-bank-reviews-lesothos-digital-transformation-progress-prioritise", "facts": [], "systems": [{"system": "Digital ID", "country_label": "Digital ID", "class": "identity", "platform": "", "owner": "", "tiers": ""}], "note": "Digital ID plans; nothing on civil registration of births or deaths."}

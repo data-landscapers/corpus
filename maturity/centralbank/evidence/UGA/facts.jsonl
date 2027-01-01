@@ -159,3 +159,9 @@
 {"n": 756, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No central bank role stated."}
 {"n": 760, "slug": "2026-12-29-the-star-equity-regional-payment-links", "facts": [{"sub_indicator": "centralbank", "aspect": "regional", "value": "live", "fact": "The Star reports that Equity Bank's update of 22 December 2026, for customers in Kenya, Uganda and South Sudan, introduced enhanced cross-border payments through PAPSS.", "as_of": "2026-12-22", "date_precision": "day", "system": "PAPSS", "class": "oversight"}], "systems": [], "note": ""}
 {"n": 761, "slug": "2026-12-27-xea-trendsnafrica-mpesa-cross-border-merchant-payments", "facts": [], "systems": [], "note": "No central bank role is mentioned."}
+{"n": 763, "slug": "2026-12-30-uga-ucc-suspends-airtel-uganda-sim-card-registration-services", "facts": [], "systems": [], "note": "Communications regulator action; no central bank role stated."}
+{"n": 764, "slug": "2026-12-30-africa-d2d-connectivity-ambitions-accelerating", "facts": [], "systems": [], "note": "Nothing on a central bank's payments role."}
+{"n": 765, "slug": "2026-12-30-africa-internet-subsea-cables-rest-of-world", "facts": [], "systems": [], "note": "Cable article; nothing on a central bank's payments role."}
+{"n": 772, "slug": "2026-12-31-rafiki-uganda-mtn-outage", "facts": [], "systems": [], "note": "Gateway incident notice; nothing on the central bank."}
+{"n": 773, "slug": "2026-12-31-african-languages-ai-commercial-value", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 774, "slug": "2026-12-31-what-did-africa-do-with-ai-2026", "facts": [], "systems": [], "note": "No central bank is mentioned."}

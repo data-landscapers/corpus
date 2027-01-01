@@ -6,7 +6,7 @@
 
 **Results published.** No source found reports preliminary or final results of a census counted since October 2016. The nearest fact found is that the fifth census [was in active preparation in October 2025](<https://www.lesahel.org/7e-congres-ordinaire-du-syndicat-national-du-personnel-de-linformation-statistique-synpis-le-recensement-general-de-la-population-le-bilan-du-mandat-ecoule-et-le-renouvellement-du-b/>).
 
-**A household survey published.** The INS data catalogue [lists the harmonised household living conditions survey of 2021/2022](<https://www.stat-niger.org/anado/index.php/catalog>), with entries created in February and December 2024. The INS [posted the final report of the national fertility survey on 30 March 2023](<https://www.stat-niger.org/?p=5392>).
+**A household survey published.** The INS data catalogue [lists the harmonised household living conditions survey of 2021/2022](<https://www.stat-niger.org/anado/index.php/catalog>), with entries created in February and December 2024. The INS [posted the final report of the national fertility survey on 30 March 2023](<https://www.stat-niger.org/?p=5392>). The Countdown to 2030 summary for Niger [uses results of the ENAFEME national survey of 2021](<https://www.countdown2030.org/wp-content/uploads/2026/09/Niger.pdf>).
 
 ***Also on file***. [ReGEN](<https://www.stat-niger.org/?p=5392>); [Agricultural surveys (50x2030)](<https://blogs.worldbank.org/en/opendata/can-today-s-agricultural-surveys-power-tomorrow-s-agricultural-a>).
 

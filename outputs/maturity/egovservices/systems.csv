@@ -54,6 +54,7 @@ BEN,Customs Webb,Customs Webb,eservices,,Direction générale des Douanes,,2026-
 BEN,eTBenin,eTBenin,other,Treasury platform,Direction generale du Tresor et de la Comptabilite publique,,2026-12-18-ben-panne-dans-la-delivrance-des-services-publics-etbenin-quand-une-platef
 BEN,MPRO-Finance,advances and cash management platform,other,,Ministry of Budget and Public Service,,2026-12-21-ben-gouv-mpro-finance-actualisee
 BEN,monentreprise.bj,MONENTREPRISE.BJ,eservices,monentreprise.bj,APIEx,,2025-01-30-ben-monentreprise-bj-une-revolution-numerique-pour-simplifier-la-creation
+BEN,National public service portal,Benin,eservices,Designed with the e-Governance Academy,ASIN,national,2024-01-01-ben-online-public-services-the-national-portal
 BFA,Service Public BF,Burkina Faso,eservices,service-public.gov.bf,Government of Burkina Faso,national,2026-05-07-burkina-faso-central-portal-e-services
 BFA,Lanaya and e-BDT,Burkina Faso,other,,Public treasury,national,2026-05-07-burkina-faso-central-portal-e-services
 BFA,Service Public BF,Burkina Faso,eservices,service-public.gov.bf,Government of Burkina Faso,national,2026-02-20-service-public-bf-lancement-portail-v2
@@ -264,6 +265,8 @@ EGY,Digital Egypt portal,Egypt,eservices,Digital Egypt,,,2026-12-24-egy-commerci
 EGY,Misr Services Centres,"About 150 services at four in-person centres; 630,698 transactions",other,,Ministry of Planning and Economic Development,,2026-12-28-egy-misr-services-centre-mokattam
 EGY,GAFI electronic company-incorporation system,Egypt,eservices,,General Authority for Investment and Free Zones (GAFI),,2026-12-29-eg-gafi-electronic-company-incorporation-system
 EGY,GAFI incorporation system,منظومة التأسيس,eservices,,General Authority for Investment and Free Zones,,2026-01-31-egy-gafi-new-incorporation-system-digital-identity
+EGY,GAFI electronic portal,Egypt,eservices,,General Authority for Investment and Free Zones,,2026-12-31-eg-investment-ministry-new-platforms-90-entities
+EGY,remote service for guardians and curators,Egypt,eservices,,Public Prosecution,,2026-12-31-eg-public-prosecution-ai-data-centre
 ERI,Consular Affairs Processing System (CAPS),Eritrea,eservices,,Ministry of Foreign Affairs,,2024-09-24-eri-embassy-us-launch-caps-online-consular
 ERI,Consular Affairs Processing System (CAPS) online portal,Eritrea,eservices,CAPS,"Consulate General of Eritrea, Frankfurt",consular,2026-12-07-eri-consulate-frankfurt-caps-notices-passport-id-card
 ETH,National Rural Land Administration Information System (NRLAIS),ETH,other,,Ministry of Agriculture,,2024-05-30-moa-e-services-nrlais
@@ -325,6 +328,7 @@ GHA,National Non-Tariff Barriers Reporting and Resolution Platform,National NTB 
 GHA,Ghana.gov,Ghana,,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 GHA,Citizens App,Ghana,,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 GHA,Ghana Tourism Information System (GTIS),Ghana,eservices,,Ghana Tourism Authority,,2026-12-27-gha-tourism-information-system-gtis-arrivals
+GHA,Integrated Tax Administration System (ITAS),Ghana,other,,Ghana Revenue Authority,,2026-12-30-more-revenue-no-new-taxes-what-ghana-achieved-together-in-2026
 GIN,e-Services,Guinea,eservices,national e-Services platform,Agence Nationale de Digitalisation de l'État (ANDE),national,2026-05-07-ande-deploiement-plateforme-nationale-e-services
 GIN,Ngaynaako,Guinea,eservices,,Ministry of Livestock,,2026-10-22-gin-guinee-le-ministere-de-lelevage-lance-ngaynaako-son-guichet-unique-num
 GIN,Konkoé (SIGPEM),Guinea,other,Konkoé,Ministry of Fisheries and Maritime Economy,,2026-10-27-gin-djiba-diakite-un-etat-moderne-se-mesure-a-la-qualite-du-service-qu-il-rend
@@ -398,6 +402,7 @@ KEN,Taifa One,Kenya,other,,ICTA shared service for the Ministry of ICT and the D
 KEN,"KDEAP marriage, divorce and adoption platform",KDEAP integrated platform,eservices,integrated digital platform,Office of the Attorney General,,2026-12-20-ken-digitise-marriage-divorce-adoption-world-bank-project
 KEN,e-Citizen,e-Citizen,eservices,,,,2026-12-20-ken-murkomen-cyber-attacks-interview
 KEN,e-Citizen,platform used to disburse HSNP cash transfers,other,e-Citizen,Government of Kenya,,2026-12-22-ken-hsnp-cash-transfers-ecitizen
+KEN,eCitizen,Kenya,other,,,national,2026-12-31-ken-cctv-national-id-facial-recognition-critique
 LBR,LRA eServices,Liberia,other,,Liberia Revenue Authority,,2026-04-07-liberia-lra-adjustment-goods-and-services-tax-rates
 LBR,LITAS,Liberia,other,,,,2025-11-06-liberia-great-project-implementation-status-results-report-seq3
 LBR,e-GP,Liberia,other,,PPCC,,2025-11-06-liberia-great-project-implementation-status-results-report-seq3
@@ -487,6 +492,7 @@ MAR,GID-Fournisseurs,GID-Fournisseurs,eservices,,Trésorerie Générale du Royau
 MAR,GID-Fournisseurs,Morocco,eservices,GID-Fournisseurs,General Treasury (TGR),,2026-12-26-mar-hnews-treasury-redal-suspected-cyberattacks
 MAR,www.alhalamadnia.ma,Morocco,eservices,web portal,Ministry of Interior,,2024-06-25-mar-afin-den-simplifier-lacces-linterieur-renforce-sa-data-de-letat-civil
 MAR,RCAR and CNRA electronic services,Morocco,eservices,,CDG,,2026-12-28-mar-hoyati-digital-id-lekjaa-answer
+MAR,Téléservices,منصة الخدمات عن بعد (vehicule.narsa.gov.ma),eservices,,NARSA,,2026-12-30-mar-narsa-w18-cards-teleservices-2027
 MDG,Torolalana,Madagascar,eservices,portal,Unite de Gouvernance Digitale,,2024-05-15-mdg-ugd-torolalana-portal-releases
 MDG,Torolalana,Torolalana,eservices,"multi-channel portal (digital, telephone, post-office counter)","Digital Governance Unit, Ministry of Digital Development","digital channel, telephone channel, physical channel (Mahatoky)",2024-02-16-mdg-publicdigital-mahatoky-one-stop-counter
 MDG,Mahatoky,Mahatoky,eservices,agent-operated helpdesk in post offices,Digital Governance Unit with Paositra Malagasy,pilot in 4 post offices,2024-02-16-mdg-publicdigital-mahatoky-one-stop-counter
@@ -546,6 +552,7 @@ MOZ,Centro Pronto,Mozambique,eservices,"digital channels, kiosks, assisted count
 MOZ,Portal do Cidadão,Mozambique,eservices,,,,2026-12-18-mozambique-digital-transformation-strategy-2027-2036
 MOZ,Portal do Cidadão,citizen portal,eservices,,,,2026-12-21-moz-plataforma-vistos-electronicos-receitas
 MOZ,Plataforma de Vistos Electrónicos,electronic visa platform,eservices,VFS Global,SENAMI,,2026-12-21-moz-plataforma-vistos-electronicos-receitas
+MOZ,Portal das Escolas de Condução,Portal das Escolas de Condução,eservices,,INATRO,,2026-12-30-moz-inatro-portal-escolas-conducao-migracao
 MRT,Houwiyeti,Mauritania,eservices,TECH5 / SmartMS,"Ministry of Digital Transition, Innovation and Public Sector Modernisation (MTNIMA)",,"2024-08-15 Mauritania Launches Digital ID for e-Services, Built on TECH5 Platform (Houwiyeti)"
 MRT,STT (Systeme de Teledeclaration et Telepaiement),Mauritania,eservices,,Direction Generale des Impots,,2026-09-16-dgi-mauritanie-teleservices
 MRT,Teleservices (tele-services.gov.mr),Mauritania,eservices,,Direction Generale des Impots,,2026-09-16-dgi-mauritanie-teleservices
@@ -568,6 +575,7 @@ MRT,Khidmati,خِدماتي national public services portal,eservices,,Ministry 
 MRT,Kitab,كتاب electronic administrative mail platform,other,,Ministry of Digital Transformation and Administration Modernisation,,2026-12-30-mrt-plateforme-kitab-courrier-administratif
 MRT,Khidmaty,MRT,eservices,,Ministry of Digital Transformation and Modernisation of the Administration,,2026-12-29-mrt-kitab-khidmaty-courrier-administratif
 MRT,Kitab,MRT,other,,Ministry of Digital Transformation and Modernisation of the Administration,,2026-12-29-mrt-kitab-khidmaty-courrier-administratif
+MRT,Système numérique de gestion des demandes de nationalité,Mauritania,eservices,,Ministry of Justice,,2026-12-31-mrt-systeme-numerique-demandes-nationalite
 MUS,Corporate and Business Registration Department online services portal,Mauritius,eservices,companies.govmu.org,"Corporate and Business Registration Department, Ministry of Finance",national,2026-01-01-corporate-and-business-registration-department-online-services-portal
 MUS,MRA e-Services,Mauritius,eservices,mra.mu,Mauritius Revenue Authority,national,2025-01-01-simplified-vat-registration-mra-e-services
 MUS,InfoHighway,Mauritius,other,Service Oriented Architecture publish-and-subscribe platform at the Government Online Centre,"Ministry of Technology, Communication and Innovation",national,2024-01-01-infohighway-leaflet-v12
@@ -681,6 +689,7 @@ SDN,Baladna,SDN,eservices,,,,2026-08-07-sdn-mof-state-minister-nazaha-launch-imm
 SDN,Baldna (بلدنا),SDN,eservices,Baldna,Ministry of Digital Transformation and Communications,,2026-12-15-sdn-baldna-platform-humanitarian-aid-commission-services
 SDN,إيصالي (electronic collection and payment system),السودان,other,,وزارة المالية,,2026-12-16-sdn-sudani-tax-chamber-bulk-sms
 SDN,Baladna,Sudan,eservices,Baladna,Ministry of Digital Transformation and Communications,,2026-01-15-sdn-baladna-platform-electronic-trade-promise-risks
+SDN,Nazaha,نظام نزاهة,eservices,,"General Administration of Procurement and Contracting, Ministry of Finance",,2026-12-17-sdn-nazaha-e-procurement-system
 SEN,e-Senegal,Senegal,eservices,web portal,Presidency / Prime Minister,national,2026-03-27-biometricupdate-e-senegal-portal
 SEN,ETAX,Senegal,other,web application,DGID,national,2026-09-03-dgid-e-dgid-plateformes-teleprocedures
 SEN,MON ESPACE PERSO,Senegal,other,web platform,DGID,national,2026-09-03-dgid-e-dgid-plateformes-teleprocedures
@@ -935,3 +944,4 @@ ZWE,e-passport system,Zimbabwe,other,,Civil Registry Department,,2026-03-02-zwe-
 ZWE,Smart Traffic Management System,Smart Traffic Management System,other,ANPR cameras,Zimbabwe Republic Police,,2026-11-10-zwe-zimbabwe-smart-traffic-database
 ZWE,ZLMIS,Zimbabwe,other,,"Ministry of Public Service, Labour and Social Welfare",,2026-11-25-zwe-government-launches-system-to-improve-labour-market-planning
 ZWE,ZMC online media accreditation system,Zimbabwe,eservices,,Zimbabwe Media Commission,,2026-11-26-zwe-zmc-pilots-online-media-accreditation-system-seeks-stakeholder-input
+ZWE,Online passport application platform,Zimbabwe (Registrar-General says it is fake; a real one is being worked towards),other,,Civil Registry Department,national,2026-12-30-zwe-online-passport-application-website-flagged

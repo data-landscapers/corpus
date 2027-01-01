@@ -7,3 +7,4 @@
 {"n": 39, "slug": "2026-02-02-au-malabo-convention-status-list", "facts": [], "systems": [], "note": "The list records Sudan's signature of the Malabo Convention only; it names no authority."}
 {"n": 43, "slug": "2026-10-01-2026-iiag-scorecard-sudan", "facts": [], "systems": [], "note": "No authority stated."}
 {"n": 45, "slug": "2026-12-25-sdn-cbos-extends-bank-customer-data-update-to-31-january-2027", "facts": [], "systems": [], "note": "A central bank deadline for updating bank customer records; no data protection authority is mentioned."}
+{"n": 47, "slug": "2026-12-20-altaghyeer-sdn-who-holds-banking-data", "facts": [{"sub_indicator": "body", "aspect": "standing", "value": "none", "fact": "An opinion writer in Altaghyeer says that, on published sources he found up to 2022, Sudan has no independent data protection authority.", "as_of": "2022", "date_precision": "year", "system": "data protection authority", "class": "authority"}], "systems": [], "note": ""}

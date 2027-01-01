@@ -1,5 +1,6 @@
 iso3,n,source_slug,sub_indicator,aspect,value,as_of,system,removed,rule,refused_on
 AGO,229,2025-08-01-ago-remittance-prices-worldwide-sending-money-from-south-africa-to-angola,crossborder,reported,reported,2025-09,South Africa to Angola corridor,AGO-011,unrecovered,2026-12-02
+AGO,271,2026-09-01-zmb-sadc-rtgs-settlement-statistics-and-indicators-september-2026,crossborder,reported,reported,2026-09,SADC-RTGS,AGO-011,unrecovered,2027-01-01
 COM,161,2025-01-01-com-sending-money-from-france-to-comoros,crossborder,reported,reported,2025,France to Comoros corridor,COM-007,unrecovered,2026-12-02
 CPV,169,2025-01-01-cpv-remittance-prices-worldwide-sending-money-from-portugal-to-cape-verde,crossborder,reported,reported,2025,Portugal to Cape Verde corridor,CPV-004,unrecovered,2026-12-02
 EGY,469,2026-12-12-egy-digital-trade-outlook-papss-status-still-not-live,crossborder,corridor,underway,2024-12,instant crediting of incoming international remittances,EGY-019,unrecovered,2026-12-14
@@ -10,7 +11,9 @@ KEN,989,2026-12-01-un-corridor-digital-africain-verra-bient-t-le-jour,crossborde
 RWA,577,2026-12-06-xaf-how-digital-infrastructure-is-holding-back-africas-cross-border-trade,crossborder,corridor,underway,2026-12-06,eKash - Tanzania Instant Payment System link,RWA-015,source,2026-12-08
 SLE,289,2025-01-01-sle-remittance-prices-worldwide-sending-money-from-united-kingdom-to-sierr,crossborder,reported,reported,2025-09,United Kingdom to Sierra Leone corridor,SLE-007,unrecovered,2026-12-02
 SWZ,242,2026-11-07-swz-emaswati-abroad-lose-16-4-when-sending-money-home,crossborder,reported,reported,2025,South Africa to Eswatini remittance corridor,SWZ-012,unrecovered,2026-12-02
+SWZ,281,2026-09-01-zmb-sadc-rtgs-settlement-statistics-and-indicators-september-2026,crossborder,reported,reported,2026-09,SADC-RTGS,SWZ-012,unrecovered,2027-01-01
 TUN,125,2025-08-30-tun-panafrican-payment-and-settlement-system-papss-une-necessaire-adhesion,crossborder,regional,regional,2025-08,PAPSS,TUN-001,system,2026-10-27
 TUN,218,2025-01-01-tun-remittance-prices-worldwide-sending-money-from-france-to-tunisia,crossborder,reported,reported,2025-09,France to Tunisia corridor,TUN-006,unrecovered,2026-12-02
 ZAF,726,2026-12-01-un-corridor-digital-africain-verra-bient-t-le-jour,crossborder,corridor,underway,2026-12-01,six-country fintech licensing and payments corridor,ZAF-023,unrecovered,2026-12-02
+ZAF,864,2026-12-04-zaf-gazette-55841-gn-8251-directive-1-of-2025-amendment,crossborder,corridor,underway,2026-12-04,Common Monetary Area low-value cross-border electronic funds transfers,ZAF-023,unrecovered,2027-01-01
 ZWE,194,2026-10-09-zwe-cbz-links-new-trade-venture-to-system,crossborder,regional,regional,2026-10-09,PAPSS,ZWE-003,system,2026-10-27

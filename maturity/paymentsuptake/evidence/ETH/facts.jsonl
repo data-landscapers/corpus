@@ -140,3 +140,8 @@
 {"n": 622, "slug": "2026-12-29-africabriefing-mobile-money-reshapes-commerce", "facts": [], "systems": [], "note": "Transaction and loan counts are not a survey share of adults."}
 {"n": 623, "slug": "2026-12-27-xea-trendsnafrica-mpesa-cross-border-merchant-payments", "facts": [], "systems": [], "note": "No survey figure on account holding."}
 {"n": 624, "slug": "2026-12-28-xinhua-booming-mobile-payments-africa", "facts": [], "systems": [], "note": "Only an operator's TeleBirr user count, not a survey of adults."}
+{"n": 625, "slug": "2026-12-30-eth-addis-smart-transport-payment-card", "facts": [], "systems": [], "note": "No survey of adults holding accounts."}
+{"n": 626, "slug": "2026-12-29-eth-ilo-digital-wage-horticulture-workers", "facts": [], "systems": [{"system": "Mobile money and mobile banking accounts", "country_label": "139.5 million mobile money and 54 million mobile banking accounts in 2025, National Bank of Ethiopia", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Counts of accounts, not a survey of adults."}
+{"n": 627, "slug": "2026-01-31-eth-statistics-service-reports-slight-drop-in-fertility-rate-rise-in-child", "facts": [], "systems": [], "note": "No account ownership figure."}
+{"n": 628, "slug": "2024-02-03-eth-statistics-service-unveils-pricey-plans-for-national-surveys", "facts": [], "systems": [], "note": "No survey of account ownership is stated."}
+{"n": 629, "slug": "2026-12-30-homegrown-reimagining-africas-ecommerce-landscape", "facts": [], "systems": [], "note": "No survey figure on accounts or digital payments."}

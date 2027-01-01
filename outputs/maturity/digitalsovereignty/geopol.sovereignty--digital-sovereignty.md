@@ -43,6 +43,7 @@ Government data or a core system was hosted in the country in 2026; contract ter
 
 - The article says the FasoSign keys, certificates and data stay hosted on national territory under the control of Burkinabe engineers ([source, 2026-09-15](https://cfinance.news/article/burkina-fasomodernisation-de-ladministration-publique-le-premier-ministre-lance-la-plateforme-fasosign-pour-boucler-la-boucle-de-la-dematerialisation/)).
 - The government cloud portal run by ANPTIC (Ministry of Digital Transition) states that the G-Cloud infrastructure, with 4 datacenters and 8 cloud nodes, hosts 139 websites and 622 virtual machines and runs government applications (state messaging, gov.bf directory, Oracle business applications such as SIGASPE and E-conseil des ministres); the page is undated, so as_of is its 2026-08-05 capture date ([source, 2026-08-05](https://www.cloud.gov.bf/)).
+- The Ministry of Digital Transition said more than 50% of Burkina Faso's data previously hosted abroad had been repatriated, thanks to two public administration data centres brought into service ([source, 2026-12-31](https://lefaso.net/Souverainete-numerique-Plus-de-50-des-donnees-hebergees-a-l-etranger-rapatriees)).
 
 ### DR Congo: 4 Operating
 

@@ -25,3 +25,6 @@ ZAF,SADC-RTGS,South Africa,other,regional RTGS,SADC,,2026-01-01-zaf-powering-pay
 ZAF,TCIB,South Africa,other,regional instant payment system,,,2026-01-01-zaf-powering-payments-reform
 ZAF,Mukuru Account and Card,South Africa,other,"app, WhatsApp, USSD, agents",Mukuru,,2026-12-11-zaf-mukuru-account-card-everyday-banking-south-africa
 ZAF,Capitec app on Mama Money cross-border rails,South Africa,crossborder,bank app on fintech payments network,Capitec; Mama Money,,2026-12-11-zaf-sa-s-capitec-mama-money-expand-cross-border-payments
+ZAF,SADC-RTGS,South Africa,crossborder,,South African Reserve Bank (operator),,2026-12-30-swz-sarb-cross-border-payments-threshold-cma-tcib
+ZAF,SADC-RTGS,ZAF,crossborder,regional settlement system,,,2026-12-04-zaf-sarb-notice-amendment-directive-1-of-2025-tcib-limit
+ZAF,Transactions Cleared on an Immediate Basis (TCIB),ZAF,crossborder,payment scheme,,,2026-12-04-zaf-sarb-notice-amendment-directive-1-of-2025-tcib-limit

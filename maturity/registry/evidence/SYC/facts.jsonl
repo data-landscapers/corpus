@@ -67,3 +67,4 @@
 {"n": 118, "slug": "2025-07-14-syc-nation-ecs-encourages-online-registration", "facts": [], "systems": [], "note": "Document is about online voter registration (electoral roll) only; no address, business, civil, land, population or tax register stated."}
 {"n": 121, "slug": "2026-10-01-2026-iiag-scorecard-seychelles", "facts": [], "systems": [], "note": "Civil registration index score only; no office system stated."}
 {"n": 123, "slug": "2026-04-01-nation-sc-ecs-certifies-2026-voters-register", "facts": [], "systems": [], "note": "Voters register only; no local civil registration office or digital entry mentioned."}
+{"n": 126, "slug": "2026-04-01-ecs-annual-report-2025", "facts": [], "systems": [{"system": "Online voter registration portal", "country_label": "online registration portal", "class": "land", "platform": "", "owner": "Electoral Commission of Seychelles", "tiers": ""}], "note": "Electoral register only, which is out of scope; no civil registration."}

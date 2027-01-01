@@ -118,3 +118,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-31,ZAF,data.statistics--censuses-and-surveys,ladder,5,5,ZAF-003;ZAF-004;ZAF-002;ZAF-008,Stage 5 standard (R210): 2022 census results October 2023; Quarterly Labour Force Survey published through November 2026.
 2026-12-31,ZMB,data.statistics--censuses-and-surveys,ladder,5,5,ZMB-003;ZMB-004;ZMB-002,"Stage 5 standard (R210): 2022 census, final figures June 2024; DHS 2024 final report November 2025."
 2026-12-31,ZWE,data.statistics--censuses-and-surveys,ladder,5,5,ZWE-006;ZWE-012;ZWE-001;ZWE-015,Stage 5 standard (R210): April 2022 census report published; DHS 2023-24 and quarterly labour force survey published 2025.
+2027-01-01,BWA,data.statistics--censuses-and-surveys,fact,5,5,BWA-002;BWA-004;BWA-001;BWA-012,"Analytical reports of the 2022 census were being published in March 2025, so its results are final."

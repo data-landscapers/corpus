@@ -38,3 +38,4 @@
 {"n": 112, "slug": "2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook", "facts": [], "systems": [], "note": "Only company counts; no data centre stated."}
 {"n": 114, "slug": "2025-09-19-lso-lesotho-holds-first-national-science-technology-and-innovation-forum", "facts": [], "systems": [{"system": "Data Centre in Mohale's Hoek", "country_label": "LSO", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "A government-built data centre in Mohale's Hoek is mentioned, but nothing says it rents space or computing to others."}
 {"n": 123, "slug": "2026-09-08-lso-lesotho-becomes-first-to-pilot-un-blueprint-for-national-ai-and-data-s", "facts": [], "systems": [], "note": "No data centre in service is stated."}
+{"n": 124, "slug": "2026-11-27-xaf-ida-letter-ratify-digital-trade-protocol", "facts": [], "systems": [], "note": "No data centre in the country is mentioned."}

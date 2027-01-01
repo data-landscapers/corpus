@@ -45,3 +45,7 @@
 {"n": 281, "slug": "2026-12-16-regional-atu-secretary-general-handover", "facts": [], "systems": [], "note": "The document states nothing this study asks for this country."}
 {"n": 282, "slug": "2026-12-18-xgl-opera-state-of-the-mobile-web-africa-2026", "facts": [], "systems": [], "note": "A vendor survey of its own users and an online panel; no share of the population using the internet."}
 {"n": 296, "slug": "2026-12-28-africas-leverage-in-the-race-to-build-its-ai-infrastructure", "facts": [], "systems": [], "note": "No internet use figure."}
+{"n": 300, "slug": "2026-12-30-starlink-nigeria-biggest-isp-ncc-data", "facts": [], "systems": [], "note": "Only ISP and satellite subscription counts, no share of people using the internet."}
+{"n": 301, "slug": "2026-12-28-nga-2026-in-review-digital-economy", "facts": [], "systems": [], "note": "Only subscriptions and traffic are given, not a share of people using the internet."}
+{"n": 303, "slug": "2026-01-01-nga-country-report-for-nigeria", "facts": [{"sub_indicator": "use", "aspect": "users", "value": "estimate:41", "fact": "Internet Society Pulse reports that 41% of Nigeria's population used the internet at least once over a three-month period in 2024.", "as_of": "2024", "date_precision": "year", "system": "", "class": "use"}], "systems": [], "note": ""}
+{"n": 304, "slug": "2026-12-31-nga-atcon-data-localisation-2026-assessment", "facts": [], "systems": [], "note": "Only lines, teledensity and data volumes, which are subscription or traffic figures."}

@@ -46,3 +46,5 @@
 {"n": 231, "slug": "2026-01-01-ebrd-yas-2026-kenya-senegal-network-expansion-bw15", "facts": [], "systems": [], "note": "Nothing on a national ID system."}
 {"n": 234, "slug": "2026-12-27-mus-bilan-ministere-tic-2026", "facts": [], "systems": [], "note": "Nothing on who runs the ID system."}
 {"n": 236, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "Nothing on who runs the ID system."}
+{"n": 242, "slug": "2026-02-19-mus-govmu-afcfta-digital-trade-protocol-validation-workshop", "facts": [], "systems": [], "note": "Nothing on the national ID system."}
+{"n": 243, "slug": "2025-01-01-mus-civil-status-division-budget-estimates-2025-26-programme-0203-civil-st", "facts": [], "systems": [{"system": "Mauritius National Identity Card System", "country_label": "MUS", "class": "idsystem", "platform": "", "owner": "", "tiers": ""}], "note": "A revamping budget line only; nothing on who operates, maintains or owns the system."}

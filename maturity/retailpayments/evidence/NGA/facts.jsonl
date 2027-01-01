@@ -289,3 +289,9 @@
 {"n": 1333, "slug": "2026-12-30-africa-d2d-connectivity-ambitions-accelerating", "facts": [], "systems": [], "note": "Nothing on retail digital payments."}
 {"n": 1334, "slug": "2026-12-30-africa-internet-subsea-cables-rest-of-world", "facts": [], "systems": [], "note": "Cable article; nothing on retail digital payments."}
 {"n": 1336, "slug": "2026-12-28-africa-startup-debt-boom", "facts": [], "systems": [], "note": "Nothing on a mobile money service or switch."}
+{"n": 1341, "slug": "2026-12-31-cbn-fintechs-gsi-loan-recovery", "facts": [{"sub_indicator": "retail", "aspect": "service", "value": "inservice", "fact": "TechCabal reports that more Nigerians borrow and transact through digital financial platforms, naming fintechs such as Kuda and OPay.", "as_of": "2026-12-31", "date_precision": "day", "system": "fintech accounts (Kuda, OPay)", "class": "retail"}], "systems": [], "note": ""}
+{"n": 1342, "slug": "2026-12-31-nga-cbn-localisation-deadline-september-2027", "facts": [], "systems": [], "note": "Electronic payments and mobile banking are mentioned only in general, with no mobile money service, interoperability or switch stated."}
+{"n": 1344, "slug": "2026-12-31-court-rules-uba-atm-indemnity-blind-customers", "facts": [], "systems": [], "note": "ATM cards only; no mobile money, interoperability or switch."}
+{"n": 1345, "slug": "2026-12-31-nga-cbn-keeps-local-data-deadline-readiness", "facts": [], "systems": [], "note": "No mobile money service, interoperability or switch is stated."}
+{"n": 1346, "slug": "2026-12-31-xaf-ictworks-afcfta-small-business-digital-sale", "facts": [], "systems": [], "note": "Nothing on mobile money or a wallet switch."}
+{"n": 1347, "slug": "2026-12-29-nga-policies-innovations-that-impacted-tech-ecosystem-in-2026", "facts": [], "systems": [], "note": "Digital payments are mentioned generally; no mobile money, interoperability or switch is stated."}

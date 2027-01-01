@@ -1,3 +1,5 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 GNB,eGIF-GW,Guinea-Bissau,other,,ITMA / MTTDE (WARDIP),,2024-07-31-gnb-wardip-egif-gw-interoperability-framework-v2
 GNB,KONTAKTU,Guinea-Bissau,other,,,,2024-07-31-gnb-wardip-egif-gw-interoperability-framework-v2
+GNB,ASYCUDAWorld,customs management system,other,ASYCUDAWorld,,,2026-01-26-unctad-guinea-bissau-launches-asycudaworld
+GNB,CFE-DGCI link,CFE business registration forwarding to the tax directorate,other,CFE,Centro de Formalização de Empresas,,2026-01-01-cfe-gw-numero-identificacao-fiscal

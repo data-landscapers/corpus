@@ -63,3 +63,6 @@
 {"n": 195, "slug": "2026-03-16-sudan-health-civil-registry-digitisation-committee", "facts": [], "systems": [{"system": "Civil Registry", "country_label": "السجل المدني", "class": "other", "platform": "", "owner": "Ministry of Interior", "tiers": ""}], "note": "Concerns civil registration of births and deaths; nothing on national ID issuance, biometrics or assurance."}
 {"n": 200, "slug": "2026-12-30-sdn-customer-data-update-part-3", "facts": [], "systems": [], "note": "Nothing stated about the national ID system itself."}
 {"n": 201, "slug": "2026-06-01-XM-DAC-47066-DX0227-sudan-multi-sector-needs-assessment-2026", "facts": [], "systems": [], "note": "Nothing on the ID system."}
+{"n": 202, "slug": "2026-10-24-sdn-khartoum-integrated-birth-death-registry", "facts": [], "systems": [], "note": "No national ID system stated."}
+{"n": 203, "slug": "2026-12-31-sdn-cinq-priorites-2027-registre-social-bayan", "facts": [], "systems": [], "note": "National number named only as a field on a requested card; nothing on issuance, biometrics or certification."}
+{"n": 204, "slug": "2026-12-31-sdn-ressources-humaines-bilan-2026-registre-social", "facts": [], "systems": [], "note": "The national number is named only in an understanding with Uganda to accept it as a travel document."}

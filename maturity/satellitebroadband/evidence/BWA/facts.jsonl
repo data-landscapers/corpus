@@ -35,3 +35,4 @@
 {"n": 67, "slug": "2026-12-23-bwa-ecofin-network-sharing-rules", "facts": [], "systems": [], "note": "No satellite broadband mentioned."}
 {"n": 69, "slug": "2026-12-28-high-hopes-advancing-africa-s-satellite-ambitions", "facts": [], "systems": [], "note": "Only an Earth observation satellite."}
 {"n": 72, "slug": "2026-12-28-bwa-mobile-money-leads-subscription-growth", "facts": [], "systems": [], "note": "Fixed wireless subscriptions only; nothing on satellite."}
+{"n": 73, "slug": "2026-01-01-bwa-country-report-for-botswana", "facts": [{"sub_indicator": "satellite", "aspect": "service", "value": "sale", "fact": "Internet Society Pulse lists SpaceX Starlink among Botswana's top internet service providers in 2026, with 12 per cent.", "as_of": "2026", "date_precision": "year", "system": "SpaceX Starlink", "class": "satellite"}], "systems": [], "note": ""}

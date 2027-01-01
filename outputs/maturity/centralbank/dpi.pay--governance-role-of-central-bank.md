@@ -142,7 +142,7 @@ The central bank oversaw a national payment switch in 2023; live participation i
 
 ### Eswatini: 4 Operating
 
-The central bank ran or oversaw a national payment switch in 2026; no source found reports a regional link.
+The central bank ran or oversaw a national payment switch in 2026; no source found shows Eswatini live on PAPSS.
 
 - The Central Bank of Eswatini says the Eswatini Payment Switch fast payments platform is fully active, connecting banks and mobile money providers in real time, 24/7 ([source, 2026-09-21](https://www.eswatiniobserver.com/eswatini-payment-system-enters-new-era/)).
 - The article says the Central Bank of Eswatini's Fast Payments system enables transactions across different account types and wallets, and the central bank describes the Eswatini Payment Switch as its payments infrastructure ([source, 2026-09-09](https://www.eswatiniobserver.com/standard-bank-eyes-integrated-banking-as-unayo-phased-out/)).
@@ -251,7 +251,7 @@ Bank Al-Maghrib licensed new payment institutions in 2025 and oversees the SIMT 
 
 ### Mozambique: 4 Operating
 
-The central bank ran or oversaw a national payment switch in 2026; no source found reports a regional link.
+The central bank ran or oversaw a national payment switch in 2026; no source found shows Mozambique live on PAPSS.
 
 - Bank of Mozambique launched the Metix instant payment system on 16 March 2026, run by SIMO, and reports its volume (over 11,000 transfers a day) in its Monetary Policy Committee communiqué ([source, 2026-07-30](https://360mozambique.com/economy/banking/metix-instant-payment-system-surpasses-11000-daily-transfers/)).
 - The National Single Network (National Switch) has been operated by SIMOrede since 2023 under the supervision and control of the Bank of Mozambique ([source, 2026-06-16](https://clubofmozambique.com/news/mozambique-financial-institutions-have-60-minutes-to-report-failures/)).

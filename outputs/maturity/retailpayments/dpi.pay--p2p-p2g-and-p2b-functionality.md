@@ -279,6 +279,8 @@ A national switch connected mobile money wallets and bank accounts in 2023.
 
 - AfricaNenda says GIMACPAY also provides domestic instant payment functionality connecting banks and mobile money wallets in each CEMAC state, including the Republic of Congo ([source, 2023-11](https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf)).
 - The CEMAC QR Code standard, launched 29 July 2026 across six states including Congo, lets a client with a bank account, mobile money wallet or microfinance account pay by scan whatever their institution ([source, 2026-07-29](https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac)).
+- GIMAC's members page lists both banks and the mobile money operators Airtel Money and MTN from Congo as members of its common regional payment infrastructure ([source, 2026](https://gimac-afr.com/nos-membres/)).
+- Mobile Money Congo says its interoperability via GIMAC carried more than 230,000 transactions over six months, though only four of ten banks are integrated for mobile-to-bank transfers ([source, 2026-06](https://www.vox.cg/le-gimac-presente-ses-services-digitaux-et-vise-le-zero-cash/)).
 
 ### DR Congo: 4 Operating
 

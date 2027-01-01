@@ -14,7 +14,7 @@ The norm is the African Union's Digital Transformation Strategy for Africa 2020-
 | 2 Preparing | `announced`, `drafting` or `validated`; or `adopted` | For an adopted policy: not public | Or ended, with a successor in preparation | Any | Any |
 | 3 Establishing | `adopted` | `public` | Not ended, or `open` | Any | Any |
 | 4 Operating | `adopted` | `public` | Not ended | `costed` or `actions` | `results` or `results-all`, published within three years |
-| 5 Mature | `adopted` | `public` | Not ended | `costed` | `results-all`, published within two years |
+| 5 Mature | An official or independent report shows half or more of the policy's targets met. *(R210)* |
 
 ## Countries by stage
 

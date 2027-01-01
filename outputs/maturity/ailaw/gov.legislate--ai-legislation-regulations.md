@@ -14,7 +14,7 @@ The African Union's Continental AI Strategy, adopted in 2024, asks member states
 | 2 Preparing | Yes to 1: a bill or draft text exists, whether a ministry is writing or holding it, it is published, or it is before cabinet or parliament, and no binding rule is in force |
 | 3 Establishing | Yes to 1 and 2: a binding rule on AI in force, for one sector or one use |
 | 4 Operating | Yes to 1, 2 and 3: a law on AI itself in force |
-| 5 Mature | Yes to all four: that law has been applied in the last three years |
+| 5 Mature | The law has been applied repeatedly in the past three years: four or more registrations, licences, decisions or penalties by the body it names, or an official count. *(R210)* |
 
 ## Countries by stage
 

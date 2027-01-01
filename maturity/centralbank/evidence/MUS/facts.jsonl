@@ -68,3 +68,6 @@
 {"n": 307, "slug": "2026-12-27-mus-bilan-ministere-tic-2026", "facts": [], "systems": [], "note": "Nothing on the central bank."}
 {"n": 308, "slug": "2026-10-30-mus-pmo-cabinet-highlights-2026-10-30", "facts": [], "systems": [], "note": "Nothing on the central bank's payments role; the AML/CFT items name no central bank power over payments."}
 {"n": 310, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 313, "slug": "2026-12-30-africa-internet-subsea-cables-rest-of-world", "facts": [], "systems": [], "note": "Cable article; nothing on a central bank's payments role."}
+{"n": 317, "slug": "2026-09-01-zmb-sadc-rtgs-settlement-statistics-and-indicators-september-2026", "facts": [{"sub_indicator": "centralbank", "aspect": "regional", "value": "regional", "fact": "SADC-RTGS statistics list three Mauritian commercial banks as participants in the regional settlement system in September 2026.", "as_of": "2026-09", "date_precision": "month", "system": "SADC-RTGS", "class": "oversight"}], "systems": [], "note": ""}
+{"n": 318, "slug": "2026-02-19-mus-govmu-afcfta-digital-trade-protocol-validation-workshop", "facts": [], "systems": [], "note": "Nothing on the central bank."}

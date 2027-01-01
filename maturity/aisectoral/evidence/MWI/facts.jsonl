@@ -75,3 +75,5 @@
 {"n": 246, "slug": "2026-08-30-mwi-malawi-advances-digital-transformation-and-national-ai-strategy", "facts": [], "systems": [], "note": "No AI tool in a public sector's system is mentioned."}
 {"n": 253, "slug": "2026-12-29-mwi-mutharikas-new-year-address-let-the-president-speak-before-the-digital", "facts": [], "systems": [], "note": "No sectoral AI tool stated."}
 {"n": 254, "slug": "2026-12-29-mwi-ictam-cybersecurity-investment", "facts": [], "systems": [], "note": "No AI tool in a public sector system stated."}
+{"n": 255, "slug": "2025-09-12-mwi-malawi-farmers-turn-to-ai-to-boost-their-yields", "facts": [], "systems": [{"system": "Opportunity International AI chatbot", "country_label": "Malawi", "class": "other", "platform": "", "owner": "Opportunity International", "tiers": ""}], "note": "The farming chatbot is an NGO's; the government is said only to have agreed to back it, with no public body using it."}
+{"n": 256, "slug": "2026-11-27-xaf-ida-letter-ratify-digital-trade-protocol", "facts": [], "systems": [], "note": "No sectoral AI tool is mentioned."}

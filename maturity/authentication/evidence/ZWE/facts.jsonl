@@ -42,3 +42,6 @@
 {"n": 254, "slug": "2026-12-23-zwe-zimbabwe-2027-digital-id-rollout", "facts": [], "systems": [], "note": "Digital ID for verification across government services is only announced for 2027; no service is authorised, contracted or piloted."}
 {"n": 256, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No authentication service stated."}
 {"n": 259, "slug": "2026-12-28-zwe-how-zimbabwe-government-is-using-a-massive-us-19-million-system-t", "facts": [], "systems": [], "note": "Story is about telecoms traffic monitoring; no authentication service stated."}
+{"n": 262, "slug": "2026-06-17-zimstat-vital-statistics-report-2023-2024", "facts": [], "systems": [], "note": "A vital statistics report; no identity authentication service is mentioned."}
+{"n": 263, "slug": "2026-12-30-zwe-online-passport-application-website-flagged", "facts": [], "systems": [], "note": "An emailed or texted login link for one disputed portal is not an authentication service."}
+{"n": 264, "slug": "2026-07-19-zwe-zimbabwe-digitises-birth-registration-through-health-facilities", "facts": [], "systems": [], "note": "Nothing on authentication."}

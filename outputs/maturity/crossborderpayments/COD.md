@@ -6,7 +6,7 @@
 
 **Regional system.** [In September 2026 the Banque Centrale du Congo and the COMESA Clearing House held a workshop for banks on the COMESA Regional Payment and Settlement System, REPSS](<https://www.linkedin.com/posts/comesa-clearing-house_comesa-repss-drpp-activity-7509181598395707392-_JWN>). The central bank's General Manager said REPSS flows remain low. The workshop sought wider use of it by Congolese banks.
 
-**Volumes reported.** No source found since October 2023 gives a figure for cross-border digital payments. The nearest fact: [in June 2025 Orange Money RDC set a USD 2,500 daily limit on outbound international transfers](<https://fr.linkedin.com/posts/eric-kashila-3804133a_orangemoney-transfertinternational-mobilemoney-activity-7343208213359550464-Y6YG>).
+**Volumes reported.** The operator's statistics show [7 settled SADC-RTGS transactions for DR Congo in September 2026](<https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/settlement-services/sadc-rtgs/2026-stats/SADC-RTGS%20Settlement%20Statistics%20and%20Indicators%20-%20September%202026.pdf>). Three participants from the country, among them the central bank, were in the system that month.
 
 ***Also on file***. [FlashApp](<https://techafricanews.com/2026/07/14/mastercard-and-flash-partner-to-expand-digital-financial-inclusion-in-drc/>).
 

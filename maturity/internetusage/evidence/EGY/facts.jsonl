@@ -26,3 +26,4 @@
 {"n": 128, "slug": "2026-12-22-egy-minister-fibre-towers-digital-services-targets", "facts": [], "systems": [], "note": "Fibre lines, towers, investment and service targets only; no share of people using the internet."}
 {"n": 129, "slug": "2026-12-03-egy-telecom-egypt-corporate-presentation-fiberisation", "facts": [], "systems": [], "note": "Only fibre-to-the-home penetration targets; no share of people using the internet."}
 {"n": 130, "slug": "2025-06-19-egy-cabinet-fibre-to-half-of-fixed-internet-users-in-five-years", "facts": [], "systems": [{"system": "fixed internet households", "country_label": "over 12.7 million households connected to fixed internet (Cabinet Media Center, 2025)", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "A count of households, not a share of people using the internet."}
+{"n": 135, "slug": "2026-12-08-egy-idsc-analysis-digital-payments", "facts": [], "systems": [], "note": "No internet use figure."}

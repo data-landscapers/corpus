@@ -21,8 +21,8 @@ The African Union's Digital Transformation Strategy and its interoperability fra
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 8 |
-| 3 Established | 8 |
+| 4 Operating | 9 |
+| 3 Established | 7 |
 | 2 Nascent | 26 |
 | 1 Absent | 3 |
 | Unplaced | 2 |
@@ -73,6 +73,14 @@ More than 180 public institutions were connected to the government data exchange
 
 - e-GA reports that more than 180 public institutions are connected to GovESB and more than 200 systems exchange data through it ([source, 2025-06-23](https://www.ega.go.tz/news/waziri-mkuu-azindua-mfumo-wa-govesb)).
 - Officials cite the Government Enterprise Service Bus (GovESB) as the backbone for secure data exchange across ministries, and the e-Government Authority's Director General urges institutions to ensure systems are connected through it; no count of connected systems or figure for its traffic is given ([source, 2026-01-26](https://www.monitor.co.ug/uganda/news/national/tanzania-s-govtech-success)).
+
+### Tunisia: 4 Operating
+
+Tunisia's interoperability portal counted 40 participating bodies in December 2026 and reported 362 million exchanges in a year.
+
+- The playbook names the Plateforme Nationale d'Interoperabilite, operated by the Centre National Informatique, carrying exchanges of citizen register data with state structures including civil status, schools, universities, vocational training and health, under decree-law 2020-31 and decree 2020-777 ([source, 2026-05](https://id4africa.com/2026/files/T1-3-2-Tunisia-FINAL.pdf)).
+- The national interoperability portal counts 40 participating bodies and 160 interoperability services ([source, 2026-12-31](https://interop.tunisia.gov.tn/)).
+- The national interoperability portal reports 362,820,963 exchange operations in the last year and 54,328,534 in the last month ([source, 2026-12-31](https://interop.tunisia.gov.tn/)).
 
 ### Uganda: 4 Operating
 
@@ -137,14 +145,6 @@ Rwanda's social registry shared data with other institutions through a governmen
 
 - The deck says some systems are already integrated with the government enterprise service bus, which the social registry uses to share data with NIDA, CRVS, RRA, LAND, SDMS, LODA and RSSB systems, with Kafka for real-time streaming ([source, 2025-03-18](https://spdci.org/wp-content/uploads/2025/03/Talking-Interoperability-18-Rwanda_vFinal_Updated.pdf)).
 - The government told the World Bank's GovTech survey (2025) that its Government Enterprise Service Bus (GESB) is a government service bus platform in use, dated 2023 by the survey and linked to the platform's own site ([source, 2023](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
-
-### Tunisia: 3 Established
-
-Tunisia's government data exchange platform linked five ministries in 2025; a count of ten or more connected bodies is not known.
-
-- The playbook names the Plateforme Nationale d'Interoperabilite, operated by the Centre National Informatique, carrying exchanges of citizen register data with state structures including civil status, schools, universities, vocational training and health, under decree-law 2020-31 and decree 2020-777 ([source, 2026-05](https://id4africa.com/2026/files/T1-3-2-Tunisia-FINAL.pdf)).
-- Le Quotidien reports the first phase of the national interoperability platform, UXP, was completed in 2025 in five ministries, with first applications deployed in 2024 ([source, 2025](https://www.lequotidien.com.tn/fr/nationale/10496-digitalisation-des-services-publics-en-tunisie-debut-du-deploiement-a-grande-echelle-de-l-interoperabilite)).
-- Cybernetica states phase 1 introduced UXP to five key ministries and institutions ([source, 2026-05](https://cyber.ee/resources/news/phase-2-tunisia-interoperability/)).
 
 ### Angola: 2 Nascent
 

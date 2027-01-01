@@ -69,6 +69,7 @@ BFA,2026-06-17-bfa-citadel-portail-national-donnees,,2026-10-19
 BFA,2026-07-15-sipen-uemoa-panel-ia-inclusion-souverainete,,2026-10-19
 BFA,2026-08-02-100-visages-du-burkina-digital-michael-folane,,2026-10-19
 BFA,2026-09-11-bfa-lefaso-conseil-national-statistique-session-2026,,2026-10-19
+BFA,2026-09-14-bfa-statistics-council-session-open-data-rank,,2027-01-01
 BFA,2026-10-01-2026-iiag-scorecard-burkina-faso,,2026-12-23
 BFA,2026-10-16-bfa-insd-licence-donnees-ouvertes,,2026-10-19
 BFA,2026-12-04-bfa-eiti-statement-burkina-faso-withdraws,,2026-12-08
@@ -256,7 +257,9 @@ DJI,2026-10-09-au-stc-cict-6th-ordinary-session-libreville,,2026-10-19
 DJI,2026-10-22-dji-dawan-djibouti-all-public-procurement-online,,2026-10-24
 DJI,2026-10-23-dji-portail-des-marches-publics-trois-ans-de-transparence-en-ligne-et-apre,,2026-11-30
 DJI,2026-12-10-dji-la-nation-enation-plateforme-archives,,2026-12-11
+DJI,2026-12-28-dji-cadre-continental-journaux-officiels,,2027-01-01
 DZA,2016-01-01-cerist-portail-open-data-algerien,,2026-10-19
+DZA,2024-12-01-dza-country-factsheet-the-situation-of-children-in-algeria,,2027-01-01
 DZA,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
 DZA,2026-01-01-decree-25-320-data-governance-technical-base-elmoudjahid,,2026-10-19
 DZA,2026-01-07-arpce-algeria-annual-report-2024,,2026-10-19
@@ -425,6 +428,8 @@ KEN,2026-12-06-ken-mzalendo-2026-parliamentary-scorecard,,2026-12-08
 KEN,2026-12-09-ken-national-access-to-information-policy-launch,,2026-12-11
 KEN,2026-12-16-ken-paris-to-nairobi-ai-people-first,,2026-12-18
 KEN,2026-12-18-xaf-community-data-governance-ai-bargaining-power,,2026-12-20
+KEN,2026-12-27-ken-access-to-information-policy,,2027-01-01
+KEN,2026-12-31-african-languages-ai-commercial-value,,2027-01-01
 LBR,2020-01-01-lbr-ogp-lr0036-open-data-citizen-portal,,2026-10-19
 LBR,2023-06-01-liberia-2022-population-and-housing-census-final-results,,2026-10-19
 LBR,2024-01-01 Liberia Mobile Money Regulations (Central Bank of Liberia),,2026-10-19
@@ -450,6 +455,7 @@ LBR,2026-11-12-lbr-lacc-anti-corruption-dashboard,,2026-11-13
 LBR,2026-11-18-lbr-iic-moves-to-strengthen-public-access-to-information,,2026-12-08
 LBR,2026-12-10-lbr-liberia-national-road-fund-public-contract-management-portal,,2026-12-12
 LBR,2026-12-14-lbr-largest-open-data-improvement-odin,,2026-12-16
+LBR,2026-12-20-lbr-iic-digital-foi-request-platform,,2027-01-01
 LBR,2026-12-22-lbr-iic-survey-bomi-freedom-of-information,,2026-12-25
 LBY,2025-01-01-lby-governance-of-artificial-intelligence-and-emerging-technologies,,2026-11-26
 LBY,2025-05-11-lby-enhancing-libya-s-digital-transformation-by-adapting-the-pix-platform,,2026-10-26
@@ -460,6 +466,7 @@ LBY,2025-08-02-lby-gia-policies-strategies-overview-workshop,,2026-12-28
 LBY,2025-11-27-gia-open-government-data-platform-launch,,2026-10-19
 LBY,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
 LBY,2025-12-18-lby-using-administrative-data-sources-to-produce-official-statistics-in-li,,2026-11-26
+LBY,2026-01-01-lby-organisations-on-the-libyan-open-data-platform,,2027-01-01
 LBY,2026-01-15-lby-advancing-the-national-cloud-computing-policy-in-libya,,2026-10-26
 LBY,2026-02-11-gia-open-data-platform-91-datasets,,2026-10-19
 LBY,2026-02-16 Libya's GIA presents Government Data Governance vision at cloud-computing workshop,,2026-10-19
@@ -515,6 +522,7 @@ MAR,2026-12-15-mar-hcp-forum-data-territoires-speech,,2026-12-18
 MAR,2026-12-16-mar-lematin-data-territoires-regions-finer-data,,2026-12-19
 MAR,2026-12-21-mar-rabat-3eme-hackathon-open-data,,2026-12-23
 MAR,2026-12-24-mar-add-experience-administration-electronique,,2026-12-25
+MAR,2026-12-30-mar-sante-education-transition-numerique-dco-navigator,,2027-01-01
 MDG,2024-11-01-mdg-madagascar-sdg-16-10-2-survey-2024,,2026-12-08
 MDG,2025-02-04-mdg-portes-transparence-des-donnees-et-informations-socioeconomiques-a-mad,,2026-11-12
 MDG,2025-08-06-mdg-presentation-de-la-plateforme-de-partage-des-microdonnees-issues-du-rg,,2026-11-30
@@ -553,6 +561,7 @@ MOZ,2024-10-29-iati-dac-1601-inv-080458-mozambique-strengthening-open-data-proce
 MOZ,2024-11-01-moz-section-i-adoption-of-access-to-information-laws-mozambique-sdg-16-10,,2026-12-08
 MOZ,2025-01-01-crs-1601-2024012167-01-2025-mozambique-strengthening-open-data-processing-meth,,2026-12-16
 MOZ,2025-11-01-mozambique-zero-draft-2-national-data-governance-policy,,2026-10-19
+MOZ,2025-11-07-moz-carta-provedor-justica-lei-direito-informacao-2024,,2027-01-01
 MOZ,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
 MOZ,2025-12-09-world-bank-data-governance-mozambique-final,,2026-10-19
 MOZ,2026-08-08-ipdp-portal-dados-infraestruturas-publicas-mocambique,,2026-10-19
@@ -757,6 +766,8 @@ SEN,2026-09-28-sen-acces-a-l-information-un-an-apres-la-loi-le-mur-du-silence-ad
 SEN,2026-10-01-2026-iiag-scorecard-senegal,,2026-12-23
 SEN,2026-11-11-sen-ansd-accord-licence-donnees-ouvertes,,2026-11-12
 SEN,2026-11-18-sen-ansd-uasz-statistical-data-access-centre-ziguinchor,,2026-11-21
+SEN,2026-12-29-xaf-frontiers-who-afro-sovereign-data-infrastructure,,2027-01-01
+SEN,2026-12-31-african-languages-ai-commercial-value,,2027-01-01
 SLE,2016-01-01-sierra-leone-sleiti-open-data-policy,,2026-10-19
 SLE,2016-01-01-sle-worldbank-open-data-readiness-assessment,,2026-10-19
 SLE,2017-01-18-sierra-leone-raic-open-data-programme,,2026-10-19
@@ -790,6 +801,7 @@ SOM,2025-03-28-som-somalia-open-data-day-2025-unlocking-transparency-for-a-bette
 SOM,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
 SOM,2026-01-01-som-datasets-somast,,2026-11-28
 SOM,2026-01-22-mdg-the-data-revolution-and-the-nsds-evolution-how-have-25-years-of-strate,,2026-11-15
+SOM,2026-01-22-som-tablet-handover-ceremony-for-the-population-and-housing-census-in-soma,,2027-01-01
 SOM,2026-04-07-som-somalia-s-road-to-a-startup-nation-building-a-national-innovation-ecos,,2026-11-15
 SOM,2026-09-01-xaf-ria-datacipation-data-policy-project,,2026-10-24
 SOM,2026-09-10-som-dawan-somaliren-datacite-national-consortium,,2026-10-19
@@ -938,6 +950,7 @@ UGA,2026-10-01-uga-uganda-public-procurement-and-disposal-of-public-assets-autho
 UGA,2026-10-30-xea-comesa-idea-national-consultations-least-cost-digital-infrastructure,,2026-11-06
 UGA,2026-11-09-uga-statistics-uganda-bureau-of-statistics,,2026-11-30
 UGA,2026-11-20-mwi-shaping-digital-horizons-together-ioi-at-ubuntunet-connect-2026-in-malawi,,2026-11-26
+UGA,2026-12-31-african-languages-ai-commercial-value,,2027-01-01
 ZAF,2024-01-17-popia-protection-personal-information-act,,2026-10-19
 ZAF,2024-04-01-zaf-theme-1-introduction-and-awareness-introduction-to-sa-sams-modernisati,,2026-11-15
 ZAF,2025-01-01-nga-transparency-and-accountability-as-trust-builders-in-the-african-data,,2026-11-12

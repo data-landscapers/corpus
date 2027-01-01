@@ -137,3 +137,7 @@
 {"n": 517, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No mobile money or switch stated."}
 {"n": 519, "slug": "2026-12-29-xwa-sikafinance-mobile-money-uemoa-inclusion-financiere", "facts": [], "systems": [], "note": "PI-SPI is stated as operational for the UEMOA, naming no member state."}
 {"n": 520, "slug": "2026-12-29-civ-unetel-power-cuts-telecom-disruption", "facts": [{"sub_indicator": "retail", "aspect": "service", "value": "inservice", "fact": "The operators' union UNETEL states that nationwide power cuts in Côte d'Ivoire in November 2026 affected the availability of services including mobile money.", "as_of": "2026-11", "date_precision": "month", "system": "Mobile Money", "class": "retail"}], "systems": [], "note": ""}
+{"n": 522, "slug": "2026-12-30-civ-communique-cinetpay-sas-exercice-illegal-services-de-paiement", "facts": [], "systems": [], "note": "Licensing of one payment institution only; no service, interoperability or switch described."}
+{"n": 523, "slug": "2026-06-29-civ-licensed-institutions-list-cote-divoire", "facts": [], "systems": [], "note": "E-money institutions are listed as licensed, but the list does not say whether any service is in service or interoperable."}
+{"n": 524, "slug": "2026-12-31-sle-ncra-ecowas-id-passport-free-travel", "facts": [], "systems": [], "note": "Nothing on retail payments."}
+{"n": 525, "slug": "2026-12-31-what-did-africa-do-with-ai-2026", "facts": [], "systems": [], "note": "No mobile money or switch is mentioned."}
