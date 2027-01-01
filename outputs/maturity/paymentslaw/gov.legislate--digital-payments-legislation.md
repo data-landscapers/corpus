@@ -20,8 +20,8 @@ Article 15 of the AfCFTA Digital Trade Protocol and its Annex on Cross-Border Di
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 14 |
-| 4 Operating | 35 |
+| 5 Mature | 15 |
+| 4 Operating | 34 |
 | 3 Established | 4 |
 | 2 Nascent | 0 |
 | 1 Absent | 0 |
@@ -146,6 +146,13 @@ Togo had three licensed payment institutions and one e-money institution in 2026
 - Citing the UMOA Banking Commission's 2025 annual report, the article says Tmoney in Togo was licensed as an e-money institution (EME) in September 2025, among 18 licensed EMEs in the union at end-2025 ([source, 2025-09](https://cadreco.media/finance/2026/umoa-les-transactions-mobiles-atteignent-164169-milliards-de-francs-cfa-en-2025)).
 - The Commission Bancaire de l'UMOA register at 29 June 2026 lists three registered payment institutions (InTouch Togo, Ollo Africa, Semoa) and one e-money institution (TMONEY) for Togo ([source, 2026-06-29](https://www.cb-umoa.org/sites/default/files/Liste%20EP%20ET%20EME%20Togo_2026.pdf)).
 - TechCabal reports Togolese fintech Semoa received the BCEAO level 3 full payment institution licence on 29 January 2026, and that INTOUCH Togo was licensed in June 2025 ([source, 2026-01-29](https://techcabal.com/2026/02/17/francophone-weekly-by-techcabal-012/)).
+
+### Uganda: 5 Mature
+
+Uganda's 2020 payment systems act is in force, with ten providers and operators licensed in 2025/26; no rule to connect providers is known.
+
+- The Bank of Uganda's Annual Report 2025/26 says the bank licensed ten institutions as payment service providers or payment system operators during the financial year to 30 June 2026, under the National Payment Systems Act, Cap 59 ([source, 2026-06-30](https://bou.or.ug/uploads/Bo_U_Annual_Report_2025_2026_83e022e02d.pdf)).
+- The document says Bank of Uganda licensed ten institutions as payment service providers or payment system operators during FY2025/26 ([source, 2026](https://www.ceo.co.ug/can-ugandas-national-payment-switch-bring-down-digital-transaction-costs/)).
 
 ### Algeria: 4 Operating
 
@@ -275,11 +282,12 @@ Guinea-Bissau is under the regional central bank's 2024 payment rules, with two 
 
 ### Liberia: 4 Operating
 
-Liberia's 2014 payment systems act is in force and licensed a non-bank provider by 2026; no rule requiring connection is known.
+Liberia licenses non-bank payment firms and since December 2026 requires providers to join the national payment system; routing dates are not yet known.
 
-- The Central Bank of Liberia's Mobile Money Regulations are described as the regulatory framework governing electronic money and mobile-money operators in Liberia, with more than 11 million mobile wallets operating; the document gives no date for the regulations, so its 2024 published date (a year-level proxy) is used ([source, 2024](https://www.cbl.org.lr/sites/default/files/documents/MobileMoneyRegulations.pdf)).
-- The Central Bank of Liberia enforced its November 2026 restrictions under the National Payment Systems Act of 2014 ([source, 2026-11](https://www.liberianobserver.com/business/cbl-cracks-down-on-cititrust-savings-loans-limited-tipme/article_966d9050-df7a-4885-beb0-670a432c862d.html)).
-- The Central Bank of Liberia describes TipMe Liberia Limited, a non-bank, as a licensed payment service provider subject to the National Payment Systems Act of 2014 ([source, 2026-11](https://www.liberianobserver.com/business/cbl-cracks-down-on-cititrust-savings-loans-limited-tipme/article_966d9050-df7a-4885-beb0-670a432c862d.html)).
+- Liberian Observer reports that the Central Bank of Liberia's 16 December 2026 agreements are expected to bring ten licensed commercial banks and nine licensed fintech institutions into the national payment network ([source, 2026-12-16](https://www.liberianobserver.com/business/cbl-moves-to-link-banks-fintechs-to-national-instant-payment-system/article_03a0d983-38c4-429f-ab69-97c7353dca6e.html)).
+- FrontPage Africa reports that the Central Bank of Liberia signed agreements on 16 December 2026 to bring nine licensed financial technology companies, with 10 commercial banks, into the National Electronic Payment System ([source, 2026-12-16](https://frontpageafricaonline.com/cbl-signs-digital-payment-agreements-with-19-financial-institutions-targets-january-2027-neps-launch/)).
+- The Central Bank of Liberia says it signed participation agreements for the National Electronic Payment Switch on 16 December 2026, covering commercial banks, mobile money operators and fintech companies ([source, 2026-12-16](https://cbl.org.lr/media/features-articles/liberia-takes-another-major-step-toward-more-connected-payment-system)).
+- The Central Bank of Liberia's directive, in force from 16 December 2026, makes participation in the National Electronic Payment System mandatory for banks, mobile money providers and other licensed payment service providers, with routing to start on dates set by later notice ([source, 2026-12-16](https://cbl.org.lr/sites/default/files/documents/Directive%20on%20Mandatory%20Participation%20-%20NEPS.pdf)).
 
 ### Libya: 4 Operating
 
@@ -317,9 +325,9 @@ Mauritania's 2021 electronic payments law and 2022 instruction license payment i
 
 Mauritius's 2018 payment systems act licenses non-bank payment providers, with new rules for aggregators in 2026; no rule to connect providers is known.
 
-- The Guideline says non-bank bodies corporate that want to act as payment aggregators must obtain a payment service provider licence from the Bank of Mauritius under the National Payment Systems Act 2018 (section 9) and the 2021 licensing regulations, and existing non-bank aggregators must apply by 31 August 2026 ([source, 2026-08-31](https://www.bom.mu/sites/default/files/guideline_for_payment_aggregators_0.pdf)).
 - Section 9(1) of the National Payment Systems Act 2018 (Act 17 of 2018) provides that no person other than the central bank or a bank may act as a payment service provider without a licence from the Bank of Mauritius, and s.2 and s.45 cover electronic money and mobile payment systems; the consolidated text runs through amendments to April 2026 ([source, 2026-04-18](https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web/?docnumber=&doctitle=TmF0aW9uYWwgUGF5bWVudCBTeXN0ZW1zIEFjdCAyMDE4&doctype=act)).
-- The Bank of Mauritius Guideline for Payment Aggregators, issued under section 17 of the National Payment Systems Act 2018, comes into effect on 31 August 2026 ([source, 2026-08-31](https://www.bom.mu/sites/default/files/guideline_for_payment_aggregators_0.pdf)).
+- The Guideline says non-bank bodies corporate that want to act as payment aggregators must obtain a payment service provider licence from the Bank of Mauritius under the National Payment Systems Act 2018 (section 9) and the 2021 licensing regulations, and existing non-bank aggregators must apply by 31 August 2026 ([source, 2026-08-31](https://www.bom.mu/sites/default/files/guideline_for_payment_aggregators_0.pdf)).
+- On 11 September 2025 the Bank of Mauritius issued a payment service provider licence to NanoSAIO Ltd under the National Payment Systems Act 2018 ([source, 2025-09-11](https://www.bom.mu/media/media-releases/public-notice-nanosaio-ltd)).
 
 ### Mozambique: 4 Operating
 
@@ -414,13 +422,6 @@ Tunisia's 2016 banking law licenses non-bank payment establishments, with new ce
 - Challenges reports that BCT circulaire n°2026-10 of September 2026 regulates payment institutions (établissements de paiement), which are not banks, setting audit and governance duties and ceilings on their accounts and transfers ([source, 2026-09](https://www.challenges.tn/high-tech/cybersecurite-en-tunisie-deux-circulaires-en-trois-semaines-les-entreprises-privees-sont-prevenues)).
 - Circular 2026-10 authorises payment establishments to open three tiers of client payment accounts, transfer funds and issue electronic payment instruments, and requires the BCT to keep a register and publish a list of licensed establishments (Articles 1, 16, 42) ([source, 2026-09-25](https://www.tunisienumerique.com/wp-content/uploads/2026/09/circulaire-25-septrembre.pdf)).
 - Challenges reports that BCT circulaire n°2026-10 imposes a mandatory annual cyber audit and stronger governance on payment institutions, keeps ceilings on accounts and transfers, and enters into force three months after its issue (published 2026-09-25 per the article's date context; the article gives no day) ([source, 2026-09](https://www.challenges.tn/high-tech/cybersecurite-en-tunisie-deux-circulaires-en-trois-semaines-les-entreprises-privees-sont-prevenues)).
-
-### Uganda: 4 Operating
-
-Uganda's 2020 National Payment Systems Act is in force, and the central bank licenses two mobile money operators; no rule to connect providers is known.
-
-- Bank of Uganda's payment systems director said on 2026-09-14 that the wallet providers it supervises and that it licenses are MTN and Airtel, non-bank mobile money operators, under the National Payment Systems Act, 2020 ([source, 2026-09-14](https://kikubolane.com/2026/09/15/ugandas-central-bank-to-probe-claims-mobile-money-users-are-paying-off-strangers-loans/)).
-- The Daily Monitor says Uganda currently relies on a regulatory framework including the National Payment Systems Act and guidelines issued by financial regulators ([source, 2026-10-16](https://www.monitor.co.ug/uganda/news/national/uganda-champions-au-single-digital-market-plan-to-boost-cross-border-trade-5634362)).
 
 ### Lesotho: 3 Established
 

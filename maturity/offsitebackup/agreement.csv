@@ -1,4 +1,4 @@
-iso3,indicator_id,second_stage
-MWI,infra.store--off-site-backup-capacity,3
-SDN,infra.store--off-site-backup-capacity,2
-SLE,infra.store--off-site-backup-capacity,1
+iso3,indicator_id,second_stage,drawn,gate
+MWI,infra.store--off-site-backup-capacity,3,2026-10-14,
+SDN,infra.store--off-site-backup-capacity,2,2026-10-14,
+SLE,infra.store--off-site-backup-capacity,1,2026-10-14,

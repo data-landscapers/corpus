@@ -1,16 +1,17 @@
 {
- "iso3": "MWI",
- "cells": [
-  {
-   "sub_indicator": "plan",
-   "stage": "2",
-   "standing": "ended",
-   "delivery": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MWI-001",
-   "gaps": "No source found says a national broadband plan is adopted and still running.",
-   "note": "Counted from the four questions by study-ladder-broadbandstrategy.py."
-  }
- ]
+  "iso3": "MWI",
+  "cells": [
+    {
+      "sub_indicator": "plan",
+      "stage": "3",
+      "standing": "adopted",
+      "delivery": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MWI-002;MWI-003",
+      "gaps": "No money committed to the plan in the last three years has been found.",
+      "note": "Cabinet approved a digitalisation policy running to 2028 that sets broadband targets. No money tied to it has been found.",
+      "as_at": "2027-01-01"
+    }
+  ]
 }

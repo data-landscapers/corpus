@@ -119,3 +119,6 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-31,ZMB,data.statistics--censuses-and-surveys,ladder,5,5,ZMB-003;ZMB-004;ZMB-002,"Stage 5 standard (R210): 2022 census, final figures June 2024; DHS 2024 final report November 2025."
 2026-12-31,ZWE,data.statistics--censuses-and-surveys,ladder,5,5,ZWE-006;ZWE-012;ZWE-001;ZWE-015,Stage 5 standard (R210): April 2022 census report published; DHS 2023-24 and quarterly labour force survey published 2025.
 2027-01-01,BWA,data.statistics--censuses-and-surveys,fact,5,5,BWA-002;BWA-004;BWA-001;BWA-012,"Analytical reports of the 2022 census were being published in March 2025, so its results are final."
+2027-01-01,GNB,data.statistics--censuses-and-surveys,review,4,5,GNB-003;GNB-002;GNB-018,"A catalogue entry of August 2024 shows the data of the 2021-22 household living conditions survey released, beside the 2026 census's preliminary results."
+2027-01-01,SEN,data.statistics--censuses-and-surveys,review,5,5,SEN-012;SEN-015;SEN-011,The statistics agency's July 2025 reports were read; they show the 2023 census has definitive results and was counted from May to June 2023.
+2027-01-01,RWA,data.statistics--censuses-and-surveys,review,5,5,RWA-002;RWA-001;RWA-003,The 2025 health survey's findings are now dated to the press release of 17 December 2025.

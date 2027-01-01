@@ -1,16 +1,17 @@
 {
- "iso3": "ZAF",
- "cells": [
-  {
-   "sub_indicator": "plan",
-   "stage": "3",
-   "standing": "adopted",
-   "delivery": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "ZAF-001;ZAF-002",
-   "gaps": "No budget line, universal service fund allocation or financed programme tied to the plan in the last three years is held.",
-   "note": "Counted from the four questions by study-ladder-broadbandstrategy.py."
-  }
- ]
+  "iso3": "ZAF",
+  "cells": [
+    {
+      "sub_indicator": "plan",
+      "stage": "4",
+      "standing": "adopted",
+      "delivery": "funded",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "ZAF-001;ZAF-002;ZAF-009",
+      "gaps": "No official or independent report found shows half or more of the plan's targets met.",
+      "note": "The 2026 budget sets money aside for South Africa Connect, the national broadband plan. No report found shows half or more of its targets met.",
+      "as_at": "2027-01-01"
+    }
+  ]
 }

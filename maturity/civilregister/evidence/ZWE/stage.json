@@ -9,10 +9,10 @@
       "coverage": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZWE-005;ZWE-004",
+      "stage_sources": "ZWE-005;ZWE-004;ZWE-013",
       "gaps": "No source found since October 2023 says births are registered digitally across the country that is not contradicted by a later one. The Herald's June 2026 account of all provincial, 63 district and 206 sub-offices computerised (ZWE-010) is older than the July, August and September 2026 accounts of sub-offices still being computerised.",
-      "note": "All provinces and districts are computerised, but the newest facts (July to September 2026) describe sub-office computerisation still under way, so stage 2. Question 2 needs its own evidence, so the death fact does not lift it.",
-      "as_at": "2026-11-15"
+      "note": "Sources from 2026 describe computerisation of civil registry offices as still under way. The statistics agency took birth data for eight of ten provinces from paper forms.",
+      "as_at": "2027-01-01"
     }
   ]
 }

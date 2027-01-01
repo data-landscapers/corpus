@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "4",
+      "stage": "5",
       "standing": "in-force",
       "reach": "non-bank",
       "cap": "",
       "flags": "",
-      "stage_sources": "UGA-002;UGA-003",
-      "gaps": "No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.",
-      "note": "Counted from the four questions by study-ladder-paymentslaw.py.",
-      "as_at": "2026-10-17"
+      "stage_sources": "UGA-015;UGA-009",
+      "gaps": "No rule that obliges payment systems to connect providers that are not banks has been found.",
+      "note": "The Bank of Uganda's annual report counts ten payment providers and operators licensed under the Act in the year to June 2026.",
+      "as_at": "2027-01-01"
     }
   ]
 }

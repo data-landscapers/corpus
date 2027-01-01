@@ -9,10 +9,10 @@
       "switch": "national",
       "cap": "",
       "flags": "",
-      "stage_sources": "GMB-002;GMB-009",
-      "gaps": "No source found shows that half or more of the country's banks and wallet providers are connected to one switch that moves money between wallets and bank accounts, or half or more of its adults, wallets or digital payments use it.",
-      "note": "Ladder reread: one switch in service joins wallets and bank accounts, so 5. On the stage 5 standard (R210) this is 4: Rests on the switch operator's own post, which shows bank-to-bank transfers only; wallets being connected is not shown.",
-      "as_at": "2026-12-31"
+      "stage_sources": "GMB-019;GMB-009",
+      "gaps": "No source found says how many wallet providers are connected to BANTABA, so it is not shown that half or more of banks and wallet providers are on it.",
+      "note": "The 2027 budget speech says BANTABA 2.0 has connected banks, mobile money operators and digital wallets, but gives no count of wallet providers. Gambia has more than a dozen listed providers, so the banks alone are not shown to make up half.",
+      "as_at": "2027-01-01"
     }
   ]
 }

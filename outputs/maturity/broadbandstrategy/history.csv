@@ -40,3 +40,9 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-28,ETH,gov.policy--broadband-strategy,fact,3,3,ETH-002;ETH-001,"CIO Africa (January 2026): Digital Ethiopia 2030 launched with universal connectivity targets; no money tied to it found, stage unchanged."
 2026-12-28,SEN,gov.policy--broadband-strategy,fact,2,3,SEN-002;SEN-003,"New Deal Technologique, launched February 2025 with a 95% connectivity target for 2034, is an adopted and running plan; no money tied to it found."
 2026-12-31,MAR,gov.policy--broadband-strategy,ladder,5,4,MAR-007;MAR-004;MAR-005;MAR-003,Stage 5 standard (R210): First phase coverage target met; no report on the share of all plan targets met.
+2027-01-01,MWI,gov.policy--broadband-strategy,review,2,3,MWI-002;MWI-003,"The National Digitalisation Policy 2023-2028 sets broadband targets, and a government progress report says Cabinet approved it."
+2027-01-01,GIN,gov.policy--broadband-strategy,review,no evidence,3,GIN-001;GIN-002,"The 2023-2027 digital strategy, published by the ministry, sets broadband aims; no adopting act or committed money has been found."
+2027-01-01,LBY,gov.policy--broadband-strategy,review,no evidence,3,LBY-001;LBY-002,"The prime minister approved the 2023-2027 communications strategy in May 2023, and its text sets broadband targets."
+2027-01-01,ZAF,gov.policy--broadband-strategy,review,3,4,ZAF-001;ZAF-002;ZAF-009,"The 2026 national estimates set money aside for South Africa Connect, the national broadband plan, over 2026/27 to 2028/29."
+2027-01-01,BDI,gov.policy--broadband-strategy,review,3,2,BDI-001;BDI-002;BDI-003,The regulator's 2017 report and a 2022 World Bank document show the broadband strategy still awaiting adoption.
+2027-01-01,DJI,gov.policy--broadband-strategy,review,4,2,DJI-001;DJI-002,"The ministry's account of the October 2024 workshop calls the broadband strategy a draft, and no adoption has been found."

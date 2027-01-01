@@ -1,4 +1,4 @@
-iso3,indicator_id,second_stage
-ETH,dpi.exchange--use-of-digital-id-in-other-systems,5
-GHA,dpi.exchange--use-of-digital-id-in-other-systems,5
-SOM,dpi.exchange--use-of-digital-id-in-other-systems,5
+iso3,indicator_id,second_stage,drawn,gate
+ETH,dpi.exchange--use-of-digital-id-in-other-systems,5,2026-12-31,yes
+GHA,dpi.exchange--use-of-digital-id-in-other-systems,5,2026-12-31,yes
+SOM,dpi.exchange--use-of-digital-id-in-other-systems,5,2026-12-31,yes

@@ -5,14 +5,14 @@
       "sub_indicator": "civil",
       "stage": "2",
       "births": "underway",
-      "deaths": "",
+      "deaths": "digital",
       "coverage": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "NER-001;NER-003",
-      "gaps": "No source found since October 2023 says births are registered digitally across the country.",
-      "note": "Civil registration is computerised in 68% of communes and a digital platform runs in 100 (2026).",
-      "as_at": "2026-10-24"
+      "stage_sources": "NER-003;NER-013",
+      "gaps": "No source found since October 2023 says births are registered digitally across the country; 85 of 266 main centres were not computerised in early 2026.",
+      "note": "In early 2026 the central civil-status system recorded births and deaths, but only 181 of 266 main centres were computerised. That is short of national service.",
+      "as_at": "2027-01-01"
     }
   ]
 }

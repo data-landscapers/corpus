@@ -1,9 +1,20 @@
 {
   "iso3": "SYC",
   "cells": [
-    {"sub_indicator": "emis", "stage": "2", "governance": "owner:ministry", "levels": "", "kept": "routine",
-     "last12": "advancing", "schools": "", "cap": "", "flags": "advancing", "stage_sources": "SYC-001;SYC-003",
-     "gaps": "No row reports a school entering attendance or results: SYC-003 is the helpdesk's instruction for taking attendance, not a report that schools do it, and SYC-001 is training of school leadership teams on Mahé only. No level in use, no count or share of primary schools, and no plan or finance have been found.",
-     "note": "Stage 2 on preparation: the ministry trained primary and secondary school leadership teams on its OpenEMIS platform and publishes the attendance procedure. Not stage 3, because no admissible row shows the system live past a pilot in any primary school."}
+    {
+      "sub_indicator": "emis",
+      "stage": "2",
+      "governance": "owner:ministry",
+      "levels": "",
+      "kept": "",
+      "last12": "advancing",
+      "schools": "",
+      "cap": "",
+      "flags": "advancing",
+      "stage_sources": "SYC-001",
+      "gaps": "No source found reports a school entering attendance or results. Training reached school leadership teams on Mahé. No level in use, count or share of primary schools, plan or finance has been found.",
+      "note": "The ministry trained primary and secondary school leadership teams on its OpenEMIS platform. No source found shows it in live use in any primary school.",
+      "as_at": "2027-01-01"
+    }
   ]
 }

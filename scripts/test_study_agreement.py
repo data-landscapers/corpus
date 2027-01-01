@@ -55,6 +55,16 @@ def main() -> int:
     if got != {IND: "100"} or drawn != "2026-10-20":
         fails.append(f"scored against the draw day: want 100 on 2026-10-20, got {got} {drawn}")
 
+    # housekeeping 329: a row appended for the stage 5 gate neither re-dates the draw nor is scored
+    gated = os.path.join(root, "gated.csv")
+    write(gated, ["iso3", "indicator_id", "second_stage", "drawn", "gate"],
+          [{"iso3": "AAA", "indicator_id": IND, "second_stage": "3", "drawn": "2026-10-20", "gate": ""},
+           {"iso3": "BBB", "indicator_id": IND, "second_stage": "4", "drawn": "2026-10-20", "gate": ""},
+           {"iso3": "CCC", "indicator_id": IND, "second_stage": "5", "drawn": "2026-12-31", "gate": "yes"}])
+    got, drawn = su.agreement(sid, root, path=gated)
+    if got != {IND: "100"} or drawn != "2026-10-20":
+        fails.append(f"a gate row: want 100 on 2026-10-20, got {got} {drawn}")
+
     filed = su.filed_on(sid, "2026-10-19", root)
     if filed[("BBB", IND)] != "3" or filed[("AAA", IND)] != "3":
         fails.append(f"filed_on the day before: want AAA 3, BBB 3, got {filed}")
@@ -65,7 +75,7 @@ def main() -> int:
 
     for f in fails:
         print("FAIL -", f)
-    print("test_study_agreement:", "FAIL" if fails else "ok - 3 cases")
+    print("test_study_agreement:", "FAIL" if fails else "ok - 4 cases")
     return 1 if fails else 0
 
 

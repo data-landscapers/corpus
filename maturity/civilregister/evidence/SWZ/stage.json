@@ -9,10 +9,10 @@
       "coverage": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SWZ-003;SWZ-004",
+      "stage_sources": "SWZ-003;SWZ-004;SWZ-007;SWZ-008",
       "gaps": "No source found since October 2023 puts the share of births registered in the digital system at 90% or more; the 61% for 2025 is a national rate not tied to it.",
-      "note": "The 2023 AfDB and COMESA assessment says every office enters births and deaths electronically into the National Population Register, so births and deaths are digital nationally. The 61% completeness for 2025 is not tied to the digital system, so not 5.",
-      "as_at": "2026-11-30"
+      "note": "The 2023 assessment and the government's report for 2022 both show births and deaths entered in the National Population Register. No share of births registered in the digital system is published; the 61% for 2025 is a national rate.",
+      "as_at": "2027-01-01"
     }
   ]
 }

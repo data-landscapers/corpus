@@ -6,8 +6,8 @@
 
 **Results published.** [INE released preliminary results of RGPH4 on 23 July 2026](<https://ang.gw/ivo-rgph4-guine-bissau-conta-atualmente-com-2-191-300-habitantes-segundo-dados-preliminares-divulgados-hoje-pelo-ine/>). They gave 2,191,300 residents, 304,939 households and 559,303 dwellings. Final results have not been found.
 
-**A household survey published.** No source found reports results of a national household survey published since October 2023. The nearest fact: [on 23 July 2026 preliminary results of the fourth population and housing census were presented](<https://ang.gw/ivo-rgph4-banco-mundial-diz-que-guine-bissau-acaba-de-reforcar-a-sua-capacidade-de-tomar-decisoes-com-a-realizacao-do-novo-recenseamento/>). Named in what was read, with no results dated: [IHCVF 2018](<https://paris21.org/sites/default/files/2018-10/Guine-Bissau_ENDE_Resumo_PT_print_final.pdf>); [MICS-6 2018](<https://paris21.org/sites/default/files/2018-10/Guine-Bissau_ENDE_Resumo_PT_print_final.pdf>).
+**A household survey published.** [A World Bank catalogue entry dated 2 August 2024 lists the statistics institute's 2021-22 household living conditions survey](<https://microdata.worldbank.org/catalog/6274>). Anonymised data are available under licensed access. Named in what was read, with no results dated: [IHCVF 2018](<https://paris21.org/sites/default/files/2018-10/Guine-Bissau_ENDE_Resumo_PT_print_final.pdf>); [MICS-6 2018](<https://paris21.org/sites/default/files/2018-10/Guine-Bissau_ENDE_Resumo_PT_print_final.pdf>).
 
 ***Also on file***. [RGAP 2019](<https://paris21.org/sites/default/files/2018-10/Guine-Bissau_ENDE_Resumo_PT_print_final.pdf>).
 
-***Not found***. No source found reports results of a national household survey published since October 2023.
+***Not found***. No final census results, and no results report from the 2021-22 household survey, have been found.

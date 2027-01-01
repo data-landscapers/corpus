@@ -21,8 +21,8 @@ The African Union's Digital Transformation Strategy and the Africa Programme on 
 | Stage | Countries |
 |---|---|
 | 5 Mature | 1 |
-| 4 Operating | 14 |
-| 3 Established | 4 |
+| 4 Operating | 15 |
+| 3 Established | 3 |
 | 2 Nascent | 30 |
 | 1 Absent | 1 |
 | Unplaced | 3 |
@@ -83,6 +83,17 @@ Every office enters births and deaths electronically into the national register 
 
 - The AfDB and COMESA assessment (answers collected October 2022 to April 2023) says entry of vital events in Eswatini is electronic in every office, with records passed electronically from local offices to regional offices and a central office ([source, 2023](https://apai-crvs.uneca.org/sites/default/files/resourcefiles/Digitalization%20of%20Civil%20Registration%20and%20Vital%20Statistics%20in%20Africa.pdf)).
 - The same assessment says the electronic entry and transfer covers death records as well as births ([source, 2023](https://apai-crvs.uneca.org/sites/default/files/resourcefiles/Digitalization%20of%20Civil%20Registration%20and%20Vital%20Statistics%20in%20Africa.pdf)).
+- The Central Statistical Office's report for 2022 says births are typed into the National Population Register, the registration is complete only once in the system, and the software is maintained in all civil registration centres; 47,524 births were registered in 2022 ([source, 2022](https://www.afro.who.int/sites/default/files/2023-10/Vital%20Statistics%20Report%202022%20%281%29.pdf)).
+- The same report says death registrations are typed into the National Population Register and are complete only once in the system; 5,968 deaths were registered there in 2022 ([source, 2022](https://www.afro.who.int/sites/default/files/2023-10/Vital%20Statistics%20Report%202022%20%281%29.pdf)).
+
+### Ghana: 4 Operating
+
+Births and deaths are registered on a national portal used in all 16 regions (2026); 90% birth registration is not on record.
+
+- The Births and Deaths Registry's reform project head said in June 2025 that interventions include a centralised digital database and district-level deployments in 261 areas ([source, 2025-06-17](https://www.newsghana.com.gh/bdr-at-the-centre-of-reform-push-as-minister-for-public-sector-reforms-charts-path-for-improved-data-systems/)).
+- Vice President Bawumia said the Births and Deaths Registry has moved to an automated platform allowing real-time birth registration across all regions, with certificates issued within two hours ([source, 2024-03-14](https://www.myjoyonline.com/bawumia-launches-ghana-card-number-at-birth/)).
+- A 2026 research forum paper by Boatemaa-Yeboah and co-authors says the Harmonised Births and Deaths Registration Portal was rolled out to all 16 regions in January 2024 and is the primary system for birth registrations nationwide ([source, 2026-03-30](https://crvs.unescap.org/system/files/sites/default/files/C2_Session%204.3_29_Boatemaa-Yeboah_Paper.pdf)).
+- The same paper says the portal, rolled out to all 16 regions in January 2024, is the primary system for death registrations nationwide, though death notification has no electronic link and is partly manual ([source, 2026-03-30](https://crvs.unescap.org/system/files/sites/default/files/C2_Session%204.3_29_Boatemaa-Yeboah_Paper.pdf)).
 
 ### Libya: 4 Operating
 
@@ -140,6 +151,8 @@ Births and deaths were registered digitally in 2026; 90% birth registration is n
 - RITA says eRITA is a single digital platform and the only system used for CRVS, registering births, deaths, marriages, divorces and adoptions, with registration ongoing across all 26 regions ([source, 2025-06](https://www.child-identity.org/wp-content/uploads/2025/06/Patricia-Tanzania-PPT-RITA-presentation.pdf)).
 - RITA says deaths are among the vital events registered on the eRITA single digital platform ([source, 2025-06](https://www.child-identity.org/wp-content/uploads/2025/06/Patricia-Tanzania-PPT-RITA-presentation.pdf)).
 - ZCSRA says a web-based eCRVS platform and Sheha Mobile App, redeveloped from 2022, now carry birth registration in all 11 Zanzibar districts down to Sheha level ([source, 2026-07-18](https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-decentralisation-tanzania_0.pdf)).
+- The Controller and Auditor General's March 2025 audit says RITA rolled out its Civil Registration System to all mainland districts in October 2024, but under-five centres also used manual registration and some births were still registered outside the system ([source, 2024-10](https://www.nao.go.tz/uploads/Performance_Audit_Report_on_the_Identification__Registration_and_Issuance_of_Birth_and_Death_Certificates.pdf)).
+- The same audit says deaths are registered in the Civil Registration System, 977,761 cumulatively by September 2024, while death notification was still manual and many death events were missed ([source, 2024-09](https://www.nao.go.tz/uploads/Performance_Audit_Report_on_the_Identification__Registration_and_Issuance_of_Birth_and_Death_Certificates.pdf)).
 
 ### Gambia: 3 Established
 
@@ -147,13 +160,6 @@ Births were registered digitally across the country in 2025; no source found rep
 
 - The Registrar General's slides report 1,238,662 births in the eCRVS digital cumulative registration from August 2022 to March 2025, shown for every local government area, equal to 53% of a 2.4m population ([source, 2025-03](https://www.id4africa.com/2025/files/T2-P2-S1-3-Gambia_FINAL.pdf)).
 - The Registrar General CRVS says an eCRVS system was deployed in August 2022 and that over 1.4 million people were registered and issued a birth certificate as of June 2026 ([source, 2026-06](https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-interoperability-gambia.pdf)).
-
-### Ghana: 3 Established
-
-Births have been registered in a central digital database across Ghana's districts since 2024; no source found says whether deaths are.
-
-- The Births and Deaths Registry's reform project head said in June 2025 that interventions include a centralised digital database and district-level deployments in 261 areas ([source, 2025-06-17](https://www.newsghana.com.gh/bdr-at-the-centre-of-reform-push-as-minister-for-public-sector-reforms-charts-path-for-improved-data-systems/)).
-- Vice President Bawumia said the Births and Deaths Registry has moved to an automated platform allowing real-time birth registration across all regions, with certificates issued within two hours ([source, 2024-03-14](https://www.myjoyonline.com/bawumia-launches-ghana-card-number-at-birth/)).
 
 ### Liberia: 3 Established
 
@@ -299,6 +305,7 @@ Digital civil registration was under way in 2026; national digital birth registr
 
 - Law 2025-011 of 24 February 2025 provides that, through the adopted information systems, digital civil-status acts can be issued and civil-status acts are signed electronically, with the Centres d'Accueil des Citoyens receiving declarations ([source, 2025-02-24](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/117696/MRT-117696.pdf)).
 - A Justice Ministry official says the national population register agency has developed a modern biometric civil-status system ([source, 2025-03](https://ami.mr/fr/archives/267622)).
+- ANSADE's 2025 yearbook, citing the population register agency, counts 124 centres connected in 2025, up from 117 in 2024 ([source, 2025](https://admin.ansade.mr/wp-content/uploads/2026/09/%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%B3%D9%86%D9%88%D9%8A-%D9%84%D9%84%D8%A5%D8%AD%D8%B5%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D9%8A%D9%85%D9%88%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-2025.pdf)).
 
 ### Mozambique: 2 Nascent
 
@@ -309,10 +316,10 @@ Digital civil registration was under way in 2026; national digital birth registr
 
 ### Niger: 2 Nascent
 
-Digital civil registration was under way in 2026; national digital birth registration is not on record.
+In early 2026, 181 of 266 main civil-status centres were computerised, so digital birth registration was not yet national.
 
-- UNICEF's Tahoua office chief said UNICEF contributed to computerising 68% of communes nationwide, and the ministry cited introduction of digital technologies with computerisation of civil registration ([source, 2026-08-10](https://anp.ne/tahoua-lancement-des-activites-commemoratives-de-la-journee-africaine-de-letat-civil-et-des-statistiques-de-letat/)).
 - WURI-Niger states a digital platform for managing civil status events is in service in 100 communes, with extension planned to 166 more communes and 38 diplomatic missions, and 244,310 birth certificates digitised ([source, 2026](https://www.wuri.ne/etat-civil/)).
+- The national statistics institute's first-quarter 2026 bulletin says the centralised INCI system is fed in real time by 129 active main centres across all 8 regions, and 181 of 266 main centres (68%) are computerised ([source, 2026-03](https://stat-niger.org/wp-content/uploads/etat_civil/bts_etat_civil_1T2026.pdf)).
 
 ### Senegal: 2 Nascent
 
@@ -369,6 +376,7 @@ Digital civil registration was under way in 2025; national digital birth registr
 
 - INRIS, the civil registration and legal identity information management system, has been rolled out in 79 districts, covering all city and municipal councils, with some district councils pending, per the INRIS deputy project manager ([source, 2023-10](https://web.archive.org/web/20231028180019/https://dailynationzambia.com/2023/10/govt-digitises-nrcs/)).
 - The Smart Zambia Institute issued a request for proposals on 3 December 2025, financed by IDA under the Digital Zambia Acceleration Project, to procure a system integrator for the CRVS core modules, backend infrastructure and enrolment kits ([source, 2025-12-03](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00412626)).
+- A Global Health Action study says the national registration department relies on a manual paper-based system for civil registration, and that mobile electronic death notification was tried at 16 sites in four provinces between July 2024 and June 2025, not yet fully integrated with INRIS ([source, 2025-06](https://pmc.ncbi.nlm.nih.gov/articles/PMC13629807/)).
 
 ### Zimbabwe: 2 Nascent
 
@@ -376,6 +384,7 @@ Digital civil registration was under way in 2026; national digital birth registr
 
 - Home affairs minister Kazembe Kazembe said ongoing efforts to digitalise civil registration systems are complemented by improved mobility, with 30 vehicles commissioned for the Civil Registry Department ([source, 2026-09-18](https://www.heraldonline.co.zw/30-new-vehicles-boost-civil-registry-services/)).
 - The Deputy Registrar General for Systems Development says all 10 provinces and 63 districts are computerised and more than 20 of 209 sub-offices have been computerised under the decentralisation programme ([source, 2026-07-24](https://www.zbcnews.co.zw/african-registrars-look-to-replicate-zimbabwes-e-passport-success/)).
+- ZIMSTAT's 2023-2024 vital statistics report says birth data for eight provinces were extracted from paper forms at district offices, with only Harare and Bulawayo data taken from the Zimbabwe Population Registration System ([source, 2025-12-31](https://www.zimstat.co.zw/wp-content/uploads/demography/vital/2023_2024_Vital_Statistics_Report.pdf)).
 
 ### Comoros: 1 Absent
 
@@ -383,6 +392,7 @@ A 2026 source says civil registration is on paper with no digital register.
 
 - La Gazette des Comores reports that AMECC aims to modernise a civil registration system still largely dependent on old paper registers, with people in rural areas still holding no birth extract in 2026 ([source, 2026-08-28](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/%C3%A9tat-civil-l%E2%80%99amecc-veut-enterrer-les-registres-sur-papier-.html)).
 - Comores Droit states that for decades births, marriages and deaths in Comoros have been recorded in paper registers, with only one in five of 37 surveyed civil-status centres having internet access (preliminary study, March 2026) ([source, 2026-03](http://comoresdroit.centerblog.net/2912-une-revolution-numerique-se-prepare-pour-l-etat-civil)).
+- Al-Watwan reports that the AMECC 2 project had mapped civil-status centres and finished the study that precedes digitising the system, which it still aims to digitise ([source, 2026-10-12](https://alwatwan.net/societe/%C3%A9tat-civil-%C2%AB84-du-projet-amecc-2-r%C3%A9alis%C3%A9s%C2%BB.html)).
 
 ### Equatorial Guinea: Unplaced
 

@@ -21,9 +21,9 @@ The African Union's interoperability framework and the AfCFTA Digital Trade Prot
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 29 |
+| 4 Operating | 28 |
 | 3 Established | 8 |
-| 2 Nascent | 11 |
+| 2 Nascent | 12 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
 | No evidence | 5 |
@@ -77,12 +77,6 @@ Authentication was used across services in 2026; state ID apps exist, but no sou
 - ANSSI CI announced on 24 July 2026 that the national public key infrastructure (PKI) is in service, at the top of the issuing tree for electronic certificates ([source, 2026-07-24](https://www.anssi.ci/)).
 - ANSSI CI states the national PKI is the trust base for all certification authorities operating in Cote d'Ivoire and supports the national electronic trust service providers ([source, 2026-07-24](https://www.anssi.ci/)).
 - ONECI says MyONECI+ allows secure sharing of information with administrations and public services (police, town halls) and lets businesses and service providers verify customers' identity ([source, 2025-04-23](https://www.oneci.ci/actualites/1745532937)).
-
-### Djibouti: 4 Operating
-
-A state mobile ID app let residents use online services in 2026; no figure for its users has been found.
-
-- The Interior Ministry says partner administrations use Mobile ID's authentication services, without direct access to the databases ([source, 2026-02-10](https://interieur.gouv.dj/forum-sur-lidentite-numerique-et-lancement-du-projet-mobile-id/)).
 
 ### Egypt: 4 Operating
 
@@ -334,6 +328,13 @@ A state digital ID app appeared in 2026; no source shows anyone yet authenticate
 - RDCPASS's app store listing says it is the official digital identity of DRC citizens, a service of the Ministry of Digital Economy, with face recognition login verified by its servers and Face ID or fingerprint approval of sign-ins to online services ([source, 2026](https://apps.apple.com/us/app/rdcpass/id6812831990)).
 - The environment ministry states that RDC-Pass, the official digital identifier, is enrolling ministry staff, and quotes the minister saying the project is now operational ([source, 2026-12-10](https://medd.gouv.cd/identification-numerique-la-ministre-marie-nyange-ndambo-recoit-des-agents-de-rdc-pass/)).
 - ANCE, the national electronic certification authority, signed an MoU on 3 December 2026 making Tridentity-RDC, operator of the RDC-PASS platform launched 13 June 2026, the principal registration authority and a subordinate certification authority in the national digital trust chain, with audits and service levels; ANCE says the next phase is operation, audits and scale-up ([source, 2026-12-03](https://acp.cd/economie/numerique-signature-dun-protocole-daccord-entre-une-agence-nationale-et-la-societe-tridentity-rdc/)).
+
+### Djibouti: 2 Nascent
+
+A state mobile ID app was launched in 2026 and is in pilot; no service or body is named as using it.
+
+- Digital Partners, the vendor, says the Mobile ID credential, launched nationally by the President on 9 February 2026, has been delivered and tested and is in its pilot phase ahead of full national rollout ([source, 2026](https://digitalpartners.tech/projects/republic-of-djibouti-mobile-id/)).
+- La Nation reports the Interior Ministry launched the Mobile ID project with TO7 Network, giving citizens a secure digital identifier and an electronic certificate, led jointly by the National Cybersecurity Authority and the population directorate, with pilot phases planned before wide rollout ([source, 2025-12](https://www.lanation.dj/le-ministere-de-linterieur-accelere-le-virage-de-lidentite-numerique/)).
 
 ### Gabon: 2 Nascent
 

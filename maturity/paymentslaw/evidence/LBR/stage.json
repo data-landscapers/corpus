@@ -5,13 +5,13 @@
       "sub_indicator": "law",
       "stage": "4",
       "standing": "in-force",
-      "reach": "non-bank",
+      "reach": "connect",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBR-001;LBR-003;LBR-004",
-      "gaps": "No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.",
-      "note": "The National Payment Systems Act of 2014 is in force and the Central Bank of Liberia described TipMe Liberia Limited, a non-bank, as a licensed payment service provider in November 2026 (LBR-004), so stage 4. Stage 5 needs a rule requiring connection, and none is held.",
-      "as_at": "2026-12-01"
+      "stage_sources": "LBR-009;LBR-006;LBR-007;LBR-008",
+      "gaps": "Only one licence held is dated inside the past three years. The count of nine licensed fintechs comes from two newspapers, not a central bank text.",
+      "note": "Providers that are not banks are licensed, and a December 2026 directive makes joining the national switch mandatory. Two newspapers report nine licensed fintechs; no official count has been found.",
+      "as_at": "2027-01-01"
     }
   ]
 }

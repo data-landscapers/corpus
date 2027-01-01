@@ -125,9 +125,12 @@ def search_due(root: str | None = None, today: dt.date | None = None) -> list[st
     return out
 
 
-def _drawn(path: str) -> str:
-    """The day `agreement.csv` was drawn: its last commit, else its file date."""
+def _drawn(path: str, rows: list[dict] = ()) -> str:
+    """The day `agreement.csv` was drawn: its rows' `drawn`, else its last commit, else its file date."""
     import subprocess
+    days = [r["drawn"] for r in rows if r.get("drawn")]
+    if days:
+        return max(days)
     try:
         out = subprocess.run(["git", "log", "-1", "--format=%cs", "--", os.path.basename(path)],
                              cwd=os.path.dirname(path), capture_output=True, text=True, timeout=30).stdout.strip()
@@ -154,13 +157,15 @@ def agreement(sid: str, root: str | None = None, path: str | None = None,
 
     The second drafter's stage in `maturity/{id}/agreement.csv` against the stage filed on the
     day it was drawn (`filed_on`), over the cells the second drafter staged: a cell moved since
-    by a new fact or a ruling is not a disagreement (housekeeping 107). Empty where nothing was
-    drawn. `path` and `drawn` score an older draw, as `git show` keeps it."""
+    by a new fact or a ruling is not a disagreement (housekeeping 107). A row appended for the
+    stage 5 gate (`gate` is `yes`) is no part of the draw: it is neither scored nor dates it
+    (housekeeping 329). Empty where nothing was drawn. `path` and `drawn` score an older draw, as `git show` keeps it."""
     path = path or os.path.join(study_lib.study_dir(sid, root), "agreement.csv")
-    rows = [r for r in study_lib.read_csv(path) if r.get("second_stage", "").strip()]
+    rows = [r for r in study_lib.read_csv(path) if r.get("second_stage", "").strip()
+            and not (r.get("gate") or "").strip()]
     if not rows:
         return {}, ""
-    drawn = drawn or _drawn(path)
+    drawn = drawn or _drawn(path, rows)
     filed = filed_on(sid, drawn, root)
     n, agree = {}, {}
     for r in rows:

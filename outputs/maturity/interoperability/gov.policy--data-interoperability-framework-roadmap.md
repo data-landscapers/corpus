@@ -21,8 +21,8 @@ The African Union's Digital Transformation Strategy asks for a framework, with i
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 5 |
-| 3 Established | 17 |
+| 4 Operating | 6 |
+| 3 Established | 16 |
 | 2 Nascent | 19 |
 | 1 Absent | 1 |
 | Unplaced | 4 |
@@ -44,6 +44,13 @@ Benin's interoperability framework, instituted by decree in 2020 and supervised 
 - Benin's deck shows the PNI governed under an 'XROAD Interoperability Framework' with a National Interoperability Committee, and reports more than 120 systems integrated through it ([source, 2025-05](https://www.id4africa.com/2025/files/T1-P2-S1-1_BENIN-final.pdf)).
 - ASIN's July 2026 legal note treats Benin's interoperability framework as in place, setting registration, technical and contractual conditions for connecting to the Xroad-BJ exchange platform, with the Comité national d'interopérabilité supervising; the note's date is the published date, 2026-07-28, no event date being given ([source, 2026-07-28](https://asin.bj/doc/142/download)).
 - Benin's Cadre d'interopérabilité, published by ASIN, is instituted by décret n° 2020-209 of 18 March 2020 and sets four levels (juridical, organisational, semantic, technical) and five common infrastructure components; the document carries no publication date, so 2020-03-18 is the instituting decree's date ([source, 2020-03-18](https://api.xroad.bj/documents/10/download)).
+
+### Guinea-Bissau: 4 Operating
+
+A 2025 decree makes a national interoperability framework binding on public bodies; no source found shows any body yet exchanging data under it.
+
+- Decreto n.º 27/2025, published in the Boletim Oficial on 31 October 2025 and in force from that day, approves a national regulation setting the principles and rules of an interoperability framework for the electronic services of state institutions ([source, 2025-10-31](https://wardip.gw/wp-content/uploads/2026/08/DECRETO-N27_2025-Regulamento-Nacional-Interoperabi_260807_135117.pdf)).
+- The regulation applies the framework to all public administration institutions of the executive, legislature and judiciary (Article 3), and gives the Directorate-General for Administrative Modernisation the power to supervise compliance and sanction breaches (Article 17) ([source, 2025-10-31](https://wardip.gw/wp-content/uploads/2026/08/DECRETO-N27_2025-Regulamento-Nacional-Interoperabi_260807_135117.pdf)).
 
 ### Kenya: 4 Operating
 
@@ -110,13 +117,6 @@ Ethiopia approved a government interoperability framework by 2019; a 2023 assess
 Ghana adopted an e-government interoperability framework in 2008; a 2022 draft update calls its implementation ineffectual.
 
 - The document states the first Government of Ghana eGIF, with the Government of Ghana Enterprise Architecture, was adopted in 2008 ([source, 2008](https://web.archive.org/web/20260619003509/https://nita.gov.gh/wp-content/uploads/2022/02/Ghana-eGovernment-Interoperability-Framework-eGIF-Version-2.0_v.Draft-for-Stakeholder-Review-1.pdf)).
-
-### Guinea-Bissau: 3 Established
-
-Guinea-Bissau approved a national interoperability regulation by decree in October 2025; no source found says who enforces it.
-
-- A WARDIP Guinea-Bissau post says the government approved the national interoperability regulation (quadro nacional de interoperabilidade), tied to the World Bank-backed WARDIP programme; the post gives no event date, so the published date 2026-08-08 is used ([source, 2026-08-08](https://pt.linkedin.com/posts/wardip-guin%C3%A9-bissau_governo-aprova-regulamento-nacional-de-interoperabilidade-activity-7491768929355194368-Vk5Q)).
-- WARDIP reports that the government approved the National Regulation on Interoperability of Digital Systems and Platforms of public and private services through Decree 27/2025, published in the Boletim Oficial of 31 October 2025, setting common technical standards so systems can exchange data ([source, 2025-10-31](https://wardip.gw/governo-aprova-regulamento-nacional-de-interoperabilidade-para-acelerar-a-transformacao-digital-na-guine-bissau/)).
 
 ### Madagascar: 3 Established
 

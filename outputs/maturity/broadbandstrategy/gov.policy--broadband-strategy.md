@@ -22,11 +22,11 @@ The Broadband Commission's first target is a funded national broadband plan in e
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 4 |
-| 3 Established | 32 |
-| 2 Nascent | 12 |
+| 3 Established | 33 |
+| 2 Nascent | 13 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
-| No evidence | 5 |
+| No evidence | 3 |
 
 ## Countries
 
@@ -36,14 +36,6 @@ Cabo Verde approved a 5G strategy for 2026-2036 in February 2026, saying its fin
 
 - Vice Prime Minister Olavo Correia says the financing to carry out the 5G strategy is already mobilised, with pilots to start in 2026 ([source, 2026-02-11](https://www.inforpress.cv/en/article-7705)).
 - The document's editorial note says the government presented the National Strategy for the Implementation of 5G on 11 Feb 2026 and that Resolution No. 33/2026 of 20 Feb 2026 formally approved it; it gives no plan period and names no successor ([source, 2026-02-20](https://techafricanews.com/2026/02/16/cape-verde-launches-national-5g-strategy-to-accelerate-digital-nation-vision/)).
-
-### Djibouti: 4 Operating
-
-Djibouti launched a national broadband strategy in October 2024 under a World Bank-financed project; no source found reports government figures against its targets.
-
-- Djibouti launched its national broadband development strategy on 16 October 2024 at a Ministry of Communication workshop, presented by Minister Radwan Abdillahi Bahdon; no end date is given ([source, 2024-10-16](https://www.wearetech.africa/en/fils-uk/news/telecom/djibouti-unveils-plan-to-boost-internet-connectivity-and-affordability)).
-- We are Tech says the strategy is part of the World Bank-supported Djibouti Digital Foundation project, with early results of 250 km of fibre in the north and over 100 administrative buildings connected ([source, 2024-10-16](https://www.wearetech.africa/en/fils-uk/news/telecom/djibouti-unveils-plan-to-boost-internet-connectivity-and-affordability)).
-- La Nation's editorial says the Stratégie Nationale du Haut-Débit (SNHD), aligned with Vision Djibouti 2035, was recently unveiled, with two scenarios to connect ten or seven cities by 2027; it gives no plan period, and the date is the document's published date ([source, 2024-10-17](https://www.lanation.dj/editorial-linclusion-numerique-comme-nouvel-horizon-par-ibrahim-miyir-ali/)).
 
 ### Kenya: 4 Operating
 
@@ -61,6 +53,14 @@ Morocco's national broadband plan reached about 99% of its first-phase target by
 - The minister reported that PNHD phase one covered over 10,640 rural zones between 2018 and 2024, about 99 per cent of its target ([source, 2024-12-23](https://www.lavieeco.com/au-royaume/plan-national-du-haut-debit-un-taux-de-realisation-de-99-pour-la-premiere-phase/)).
 - The minister said PNHD phase two is carried out with the support of the Universal Telecommunications Service Fund ([source, 2024-12-23](https://www.lavieeco.com/au-royaume/plan-national-du-haut-debit-un-taux-de-realisation-de-99-pour-la-premiere-phase/)).
 - Minister Amal El Fallah Seghrouchni told parliament that a second phase of the national broadband plan (PNHD) has been launched to serve 1,800 rural zones by 2026 ([source, 2024-12-23](https://www.lavieeco.com/au-royaume/plan-national-du-haut-debit-un-taux-de-realisation-de-99-pour-la-premiere-phase/)).
+
+### South Africa: 4 Operating
+
+South Africa's SA Connect broadband plan has money set aside to 2028/29; rollout was delayed in 2025/26, and results against its targets are not known.
+
+- The article says telecoms licensees' spectrum obligations align with the government's SA Connect target of universal broadband access with an average user experience of 100Mbps by 2030, a period not ended; the document gives no event date, so its published date 2026-08-03 is used ([source, 2026-08-03](https://www.dailymaverick.co.za/article/2026-08-03-sas-radio-spectrum-revolution-answers-mobile-network-operators-prayers/)).
+- ICASA says its IMT Roadmap supports national broadband objectives as outlined in the SA Connect Broadband Policy, which it treats as in force and cites for broadband access; the document gives no period for the policy and no event date, so its published date 2026-07-28 is used ([source, 2026-07-28](https://www.itweb.co.za/article/icasa-unveils-roadmap-for-south-africas-6g-future/JBwEr7n3WXOM6Db2)).
+- The 2026 Estimates of National Expenditure set aside R888.8 million over 2026/27 to 2028/29 in the Broadband subprogramme for South Africa Connect, to keep 948 government facilities connected ([source, 2026-02-25](https://archive.treasury.gov.za/documents/National%20Budget/2026/ene/Vote%2030%20Communications%20and%20Digital%20Technologies.pdf)).
 
 ### Algeria: 3 Established
 
@@ -95,12 +95,6 @@ Burkina Faso adopted its digital infrastructure plan in 2019 and a revision to 2
 
 - Wearetech reports that the SDAN, the framework for digital infrastructure and services, was adopted in 2019; the document gives no period for it and names no successor ([source, 2019](https://www.wearetech.africa/fr/fils/actualites/telecom/le-burkina-faso-repense-l-amenagement-numerique-de-son-territoire-a-l-horizon-2030)).
 - Sidwaya reports the minister saying at the 24 October 2025 launch of the OAN platform that the SDAN was adopted in 2019; no period or successor is given ([source, 2019](https://www.sidwaya.info/ministere-en-charge-de-la-transition-digitale-lobservatoire-de-lamenagement-numerique-lance/)).
-
-### Burundi: 3 Established
-
-Burundi has a Stratégie Large Bande 2025, reported in October 2025, but no targets, period dates, funding or results are known.
-
-- The ITU report on the October 2025 Africa-BB-Maps national event says Burundi's legal and regulatory framework includes a 'Stratégie Large Bande 2025' (broadband strategy 2025) and a Universal Service Fund, with ARCT and SETIC as the lead bodies; the document gives no period dates and states no broadband targets, and names no successor ([source, 2025-10](https://africabbmaps.itu.int/wp-content/uploads/2025/12/Bdi-Rapport_Evenement-National-Africa-BB-Maps_28-30-Octobre-2025.pdf)).
 
 ### Cameroon: 3 Established
 
@@ -164,6 +158,13 @@ The Ministry of Communications issued a national broadband policy in 2012 with t
 
 - The Ministry of Communications issued the National Broadband Policy and Implementation Strategy as Final Version 1.0 in October 2012, setting targets of 40% household and 40% national broadband penetration by 2015 and 90% by 2020; the passages do not state a cabinet adoption date, so the document's published date is used ([source, 2012-10](https://nca.org.gh/wp-content/uploads/2020/09/National-Broadband-Policy-and-Implementation-Strategy.pdf)).
 
+### Guinea: 3 Established
+
+Guinea published a 2023-2027 digital strategy with broadband aims in 2024; no money committed to it has been found.
+
+- The ministry's 2023-2027 digital strategy, version 1.2 of 11 June 2024, aims for broadband across the whole territory at affordable cost and for household internet access to rise from 1 in 10 to 5 in 10 by 2027 ([source, 2024-06-11](https://ande.gov.gn/file/2025/01/Strategie-Numerique_Guinee-2027_v1.2.pdf)).
+- Guineematin reports a December 2024 round table on the national digitalisation strategy and quotes the minister saying it had been in implementation since 2022 ([source, 2024-12-05](https://guineematin.com/2024/12/05/conakry-fin-de-la-table-ronde-sur-la-strategie-nationale-de-digitalisation-de-letat-en-guinee/)).
+
 ### Lesotho: 3 Established
 
 Lesotho signed a Broadband Infrastructure Sharing Policy in June 2026, but no budget or delivery results are known, so the main unknown is funding.
@@ -176,11 +177,25 @@ In 2024 the government told ITU's regulatory tracker that Liberia has a national
 
 - ITU's regulatory tracker records, for its 2024 round, a yes to Liberia having a national plan that involves broadband, self-reported and unnamed; the line gives no date within the round, so 2024 is used ([source, 2024](https://app.gen5.digital/tracker/metrics)).
 
+### Libya: 3 Established
+
+Libya's prime minister approved a 2023-2027 communications strategy with broadband targets; no money committed to it has been found.
+
+- Libya's prime minister approved the National Strategy for the Communications and Informatics Sector 2023-2027, Libya Herald reported ([source, 2023-05-03](https://libyaherald.com/2023/05/adopting-libyas-national-strategy-for-the-communications-and-informatics-sector-2023-2027)).
+- The 2023-2027 strategy text targets broadband for all government offices, schools and health centres, and basic broadband priced below 2% of gross national income per person by 2025 ([source, 2023](https://technology.ly/logacec/2023/05/%E2%80%8E%E2%81%A8%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA%D9%8A%D8%A9-2023-2027-%E2%81%A9.pdf)).
+
 ### Madagascar: 3 Established
 
 In 2024 the government told ITU's regulatory tracker that Madagascar has a national plan involving broadband; it names no plan, funding or targets.
 
 - ITU's regulatory tracker records that Madagascar has a national plan that involves broadband, self-reported in the 2024 round; the line names no plan and gives no year, so the round's year is used ([source, 2024](https://app.gen5.digital/tracker/metrics)).
+
+### Malawi: 3 Established
+
+Malawi's Cabinet approved a 2023-2028 digitalisation policy with broadband targets; no money committed to it has been found.
+
+- The Malawi 2063 implementation plan's 2023/24 progress report says Cabinet approved the National Digitalisation Policy (2023-2028), which awaited its launch in 2024/25; the report's published date is used ([source, 2024-07](https://npc.mw/wp-content/uploads/2024/07/2023-2024-MIP-1-ANNUAL-PROGRESS-REPORT_final_version-1.pdf)).
+- The National Digitalisation Policy 2023-2028 sets targets to raise broadband or internet penetration from 43% to 80% and households with dedicated broadband from 2% to 50% ([source, 2023](https://api.pppc.mw/api/download/791)).
 
 ### Namibia: 3 Established
 
@@ -221,13 +236,6 @@ In 2024 the government told ITU's regulatory tracker that Somalia has a national
 
 - ITU's regulatory tracker records that Somalia self-reported 'Yes' to a national plan that involves broadband in its 2024 round; it names no plan and no period, and 2024 is the survey round's year, taken as year end ([source, 2024](https://app.gen5.digital/tracker/metrics)).
 
-### South Africa: 3 Established
-
-South Africa's SA Connect broadband policy, adopted in 2013, is cited as current in 2026; whether money is committed to it is not known.
-
-- The article says telecoms licensees' spectrum obligations align with the government's SA Connect target of universal broadband access with an average user experience of 100Mbps by 2030, a period not ended; the document gives no event date, so its published date 2026-08-03 is used ([source, 2026-08-03](https://www.dailymaverick.co.za/article/2026-08-03-sas-radio-spectrum-revolution-answers-mobile-network-operators-prayers/)).
-- ICASA says its IMT Roadmap supports national broadband objectives as outlined in the SA Connect Broadband Policy, which it treats as in force and cites for broadband access; the document gives no period for the policy and no event date, so its published date 2026-07-28 is used ([source, 2026-07-28](https://www.itweb.co.za/article/icasa-unveils-roadmap-for-south-africas-6g-future/JBwEr7n3WXOM6Db2)).
-
 ### South Sudan: 3 Established
 
 South Sudan launched a National Broadband Roadmap, reported in 2025; no money or results against it are known.
@@ -264,11 +272,26 @@ Zimbabwe launched a National Broadband Plan covering 2020 to 2030 in March 2024;
 
 - The ICT minister, Dr Tatenda Mavetera, said Potraz had been in sync with Government in implementing the National Broadband Plan, which Government 'came up with' to provide broadband access at government, business, household and individual levels; the document gives no adoption date or plan period, so as_of is the article's published date ([source, 2023-10-12](https://www.heraldonline.co.zw/govt-develops-new-ict-policy/)).
 
+### Burundi: 2 Nascent
+
+Burundi drafted a broadband strategy, validated by stakeholders in 2017; no source found says the government has adopted it.
+
+- The ITU report on the October 2025 Africa-BB-Maps national event says Burundi's legal and regulatory framework includes a 'Stratégie Large Bande 2025' (broadband strategy 2025) and a Universal Service Fund, with ARCT and SETIC as the lead bodies; the document gives no period dates and states no broadband targets, and names no successor ([source, 2025-10](https://africabbmaps.itu.int/wp-content/uploads/2025/12/Bdi-Rapport_Evenement-National-Africa-BB-Maps_28-30-Octobre-2025.pdf)).
+- The regulator ARCT's 2017 annual report says the Burundi Large Bande 2025 strategy was validated by stakeholders on 6 December 2017 and was still awaiting adoption by the government ([source, 2017-12-06](https://web.archive.org/web/20240629191947/https://arct.gov.bi/wp-content/uploads/2022/10/rapportannuel2017.pdf)).
+- The World Bank's 2022 project document calls the ministry's broadband policy a draft, and says the project will improve and finalise it with a view to adoption ([source, 2022-05-31](https://documents1.worldbank.org/curated/en/207441655916156350/pdf/Burundi-Digital-Foundations-Project.pdf)).
+
 ### DR Congo: 2 Nascent
 
 The Universal Service Development Fund unveiled a 2026-2035 connectivity strategy in August 2026; no source found says whether the government has adopted it.
 
 - The FDSU's own microsite, dated by proxy to 2026-08 (published date used), says the FDSU is implementing a national universal-connectivity strategy, with a 40-site phase 0 and a phase 1 of about 300 sites in five zones; the page gives no period ([source, 2026-08](https://www.fdsu.cd/strategie-nationale-connectivite)).
+
+### Djibouti: 2 Nascent
+
+Djibouti presented a broadband strategy in October 2024 under a World Bank-financed project; no government adoption of it has been found.
+
+- La Nation's editorial says the Stratégie Nationale du Haut-Débit (SNHD), aligned with Vision Djibouti 2035, was recently unveiled, with two scenarios to connect ten or seven cities by 2027; it gives no plan period, and the date is the document's published date ([source, 2024-10-17](https://www.lanation.dj/editorial-linclusion-numerique-comme-nouvel-horizon-par-ibrahim-miyir-ali/)).
+- Djibouti launched its national broadband development strategy on 16 October 2024 at a Ministry of Communication workshop, presented by Minister Radwan Abdillahi Bahdon; no end date is given ([source, 2024-10-16](https://www.wearetech.africa/en/fils-uk/news/telecom/djibouti-unveils-plan-to-boost-internet-connectivity-and-affordability)).
 
 ### Equatorial Guinea: 2 Nascent
 
@@ -294,12 +317,6 @@ A national broadband policy and strategy ran 2020 to 2024 with coverage targets;
 A draft universal-service plan with 2031 coverage targets was dated November 2025; no source found says whether a broadband plan is adopted and running.
 
 - The Strategic Plan of the Access and Universal Service Fund (FASU) for 2026-2031, a consultancy final report dated 24 November 2025 prepared for the regulator ARN, states it is still to be disseminated and validated in public stakeholder consultation, and sets coverage targets before 2031 of 99% of the population for 2G, 98% for 3G and 96% for 4G broadband (dated 2025-11-24 by the document's own date, as it gives no other date for the draft status) ([source, 2025-11-24](https://wardip.gw/wp-content/uploads/2026/05/Plano-Estrategico-do-UASF.pdf)).
-
-### Malawi: 2 Nascent
-
-Malawi's National Broadband Strategy ran 2019-2023 and no successor is on record as of 2025; no source found says whether a new plan is adopted.
-
-- The article refers to Malawi's National Broadband Strategy for 2019-2023, a period that had ended, and names no successor plan ([source, 2023](https://www.ecofinagency.com/news-digital/0810-49382-malawi-launches-broadband-mapping-system-to-bridge-coverage-gaps)).
 
 ### Mali: 2 Nascent
 
@@ -345,18 +362,6 @@ Togo Digital 2025 set fibre and 4G targets and its period has ended; no successo
 A 2019 listing shows no national broadband plan; nothing newer is known, so no stage is set.
 
 Not established: No plan or draft is on record, and no source dated in the last three years says the country has neither.
-
-### Guinea: No evidence
-
-Nothing found names a national broadband plan or says there is none, so no stage is set.
-
-Not established: Nothing found names a national broadband plan, or says there is none.
-
-### Libya: No evidence
-
-Nothing found names a national broadband plan or says there is none, so no stage is set.
-
-Not established: Nothing found names a national broadband plan, or says there is none.
 
 ### Niger: No evidence
 

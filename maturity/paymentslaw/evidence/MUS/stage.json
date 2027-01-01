@@ -8,9 +8,10 @@
       "reach": "non-bank",
       "cap": "",
       "flags": "",
-      "stage_sources": "MUS-003;MUS-006;MUS-002",
-      "gaps": "No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.",
-      "note": "Counted from the four questions by study-ladder-paymentslaw.py."
+      "stage_sources": "MUS-006;MUS-003;MUS-013",
+      "gaps": "The three licences issued or widened in the past three years are short of the four cases asked for, and no official count of cases in that time is held.",
+      "note": "Five firms that are not banks hold payment licences, but the central bank's list dates only two new licences and one widened licence in the past three years. The top stage asks for four cases or an official count of them.",
+      "as_at": "2027-01-01"
     }
   ]
 }

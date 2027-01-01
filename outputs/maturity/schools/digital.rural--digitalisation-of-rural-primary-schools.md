@@ -399,7 +399,6 @@ The ministry trained school leadership teams on its pupil record platform in 202
 *Advancing.*
 
 - A member of the Ministry of Education team states that it ran the OpenEMIS Core Schools Training for the leadership teams of primary and secondary schools across Mahé (headteachers, deputies and office managers), covering student admissions, promotions and transfers, classes and subjects, and staff records; the post gives no date for the training, so its published date is used ([source, 2026-03](https://www.linkedin.com/posts/david-dogley-3838a8140_educationseychelles-openemis-dataineducation-activity-7435535437164699648-Wdcy)).
-- The ministry's EMIS helpdesk gives the procedure for recording student attendance in OpenEMIS on the web: under the institution, by academic period, week, day, class and grade, each student is present by default and is changed to an excused or unexcused absence; it is an instruction, not a report that schools do it, and the page is undated, so its published date is used ([source, 2025-10](https://moesyi-emis.freshdesk.com/support/solutions/articles/501000295774-taking-students-attendance-web-version-)).
 
 ### Somalia: 2 Nascent
 

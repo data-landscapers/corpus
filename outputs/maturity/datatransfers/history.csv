@@ -132,3 +132,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-19,MOZ,gov.regional--cross-border-data-transfers,fact,2,2,MOZ-001;MOZ-007,"The Assembly passed the data protection bill in detail on 18 December 2026; the final overall vote is to come, so it remains a draft."
 2026-12-31,MRT,gov.regional--cross-border-data-transfers,ladder,5,4,MRT-007;MRT-001;MRT-006;MRT-008,Stage 5 standard (R210): Adequacy list names African states; no figures or cases of data moving.
 2027-01-01,SSD,gov.regional--cross-border-data-transfers,fact,unplaced,1,SSD-002,A September 2026 account says South Sudan has no data protection law and no rules on sending data abroad.
+2027-01-01,NAM,gov.regional--cross-border-data-transfers,review,2,2,NAM-006;NAM-008,"The 2008 core banking rule was repealed in 2024; banking rules do not change the cell, which rests on the draft bill."

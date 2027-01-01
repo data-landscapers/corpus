@@ -20,8 +20,8 @@ The African Union's Digital Transformation Strategy asks for interoperable e-mon
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 25 |
-| 4 Operating | 21 |
+| 5 Mature | 26 |
+| 4 Operating | 20 |
 | 3 Established | 8 |
 | 2 Nascent | 0 |
 | 1 Absent | 0 |
@@ -55,6 +55,14 @@ Sixteen banks and Orange Money were authorised in 2026 on PI-SPI, the regional s
 - The BCEAO's representative Jacques Gansinhounde said about 175 institutions take part in PI-SPI, with more than 90% of the WAEMU zone's banks connected, 15 payment institutions and 14 microfinance institutions; he gave no figure by country ([source, 2026-11-26](https://www.linfodrome.com/economie/128062-nff-cotonou-avec-le-pi-spi-les-fintechs-de-l-uemoa-visent-un-portefeuille-electronique-a-valeur-ajoutee)).
 - The BCEAO reports that its regional PI-SPI platform, linking banks, e-money, payment and microfinance institutions in UEMOA countries including Burkina Faso, carried about 250,000 interoperable transactions a day worth over FCFA 13 billion as at 2 December 2026 ([source, 2026-12-02](https://www.bceao.int/fr/communique-presse/communique-du-4-decembre-2026-sur-levolution-de-lactivite-de-pi-spi-suite-lentree)).
 - Le Geek.net reports that the BCEAO's PI-SPI, mandatory since 2 November for all banks and e-money institutions of the UEMOA, connects bank accounts and mobile money wallets across its eight countries ([source, 2026-12-02](https://le-geek.net/pi-spi-luemoa-a-construit-son-autoroute-de-paiement-personne-na-installe-les-ceintures-de-securite/)).
+
+### Burundi: 5 Mature
+
+BurundiPay joined mobile wallets and bank accounts in 2026, with 40 of 78 institutions connected; use by share of adults is not known.
+
+- BurundiPay, an instant-payment platform launched on 23 April, connects eight banks, four payment institutions and 21 microfinance institutions, the committee report said ([source, 2026-04-23](https://www.burunditimes.com/regional-lawmakers-flag-unfinished-burundi-payment-systems-work-as-grant-closes/)).
+- The central bank-run BurundiPay hub validates instant transactions between bank accounts and mobile wallets nationwide, with 40 of 78 banks, microfinance institutions and payment providers connected so far ([source, 2026-12-04](https://www.connectingafrica.com/financial-inclusion/burundi-connects-payment-institutions-via-burundipay)).
+- The central bank's 2025 payment systems report counts 80 licensed institutions meant to join the national switch: 15 commercial banks, the postal administration, four payment institutions and 60 microfinance institutions, with three e-money issuers licensed ([source, 2025](https://www.brb.bi/sites/default/files/2026-11/RAPPORT%20ANNUEL%20SUR%20LES%20SYSTEMES%20ET%20MOYENS%20DE%20PAIEMENT%20ET%20LEUR%20SURVEILLANCE%202025.pdf)).
 
 ### Cameroon: 5 Mature
 
@@ -259,13 +267,6 @@ Payments between mobile money providers or with banks were in service in 2025; n
 
 - The article states mobile money in Botswana is now interoperable with traditional bank accounts ([source, 2025-03-13](https://thevoicebw.com/mobile-money-madness/)).
 
-### Burundi: 4 Operating
-
-A national switch connected mobile money wallets and bank accounts in 2026.
-
-- BurundiPay is described as the national instant payment system run by the BRB, live since 5 March 2026 and launched publicly on 23 April 2026 ([source, 2026-08-04](https://www.jimberemag.org/une-revolution-de-leconomie-digitale-au-burundi/)).
-- BurundiPay is described as the national instant payment system connecting commercial banks, microfinance institutions and payment service providers in a single network, also reachable by USSD ([source, 2026-04-23](https://www.wearetech.africa/en/fils-uk/news/tech/burundi-launches-real-time-payments-platform-backed-by-world-bank)).
-
 ### Comoros: 4 Operating
 
 A national switch connected mobile money wallets and bank accounts in 2026.
@@ -293,7 +294,7 @@ Payments between mobile money providers or with banks were in service in 2026; n
 
 A national switch connected mobile money wallets and bank accounts in 2025.
 
-- The Point says BANTABA 2.0 is a national backbone connecting banks, mobile money operators, MFIs, fintechs and PSPs through a single interoperable switch with real-time clearing and settlement, operated by Gamswitch after a pilot ([source, 2025-12-15](https://thepoint.gm/africa/gambia/headlines/gambia-launches-bantaba-2-0-first-real-time-interoperable-payment-system)).
+- The 2027 budget speech says the Ministry deployed the BANTABA 2.0 instant payment platform, which has interconnected commercial banks, mobile money operators and digital wallets ([source, 2026-10-23](https://assembly.gm/news/2027-budget-speech)).
 - The release says BANTABA 2.0 connects banks, mobile money operators, microfinance institutions, fintechs and PSPs through a single interoperable switch, live after a pilot, with further institutions to join ([source, 2025-12-15](https://www.gamswitch.com/press-release/the-gambia-launches-bantaba-2-0-its-first-real-time-interoperable-payment-system)).
 
 ### Guinea: 4 Operating
@@ -382,7 +383,8 @@ Mobile money wallets could send money to and from bank accounts in 2025; whether
 
 Wallet users could send money to and from all banks in 2026, over a national switch joining wallets and banks.
 
-- Cashi's blog describes EBS as Sudan's national payment switch through which bank accounts and Cashi wallets exchange transfers, with Omdurman National Bank connected to Cashi directly ([source, 2026-10-06](https://getcashi.com/en/blog/what-is-ebs-and-bban)).
+- The Central Bank of Sudan announced an upgrade of the BBAN platform run by EBS, the only national platform for interbank transfers, which connects 26 banks, Sudan Horizon reports ([source, 2026-07-18](https://sudanhorizon.com/sudanese-central-bank-completed-a-strategic-upgrade-to-the-basic-banking-transfers-platform-bban/)).
+- An expert writing in Sudan Horizon says the Central Bank of Sudan lists 37 operating banks and that EBS reports its infrastructure connects 26 banks ([source, 2026-10-06](https://sudanhorizon.com/sudanese-banks-and-the-post-war-opportunity-can-we-turn-a-cash-based-economy-into-a-digital-economy/)).
 - Cashi's blog says customers of Bank of Khartoum (Bankak) and Faisal Islamic Bank (Fawry) top up Cashi wallets by interbank transfer routed over the EBS switch using a 14-digit BBAN ([source, 2026-10-06](https://getcashi.com/en/blog/what-is-ebs-and-bban)).
 - Sudani Fintech says Sah users can transfer to and from all banks in Sudan using the BBAN ([source, 2026-04-14](https://www.sudatel.sd/en/news-and-announcement/sudani-fintech-launches-sah-platform/)).
 

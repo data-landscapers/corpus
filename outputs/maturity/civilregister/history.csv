@@ -124,3 +124,11 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-31,RWA,dpi.registry--civil-register,ladder,5,5,RWA-007;RWA-010;RWA-011;RWA-009,Stage 5 standard (R210): Births and deaths registered in the national digital system; statistics institute puts completeness at 92.9% in 2025.
 2027-01-01,MOZ,dpi.registry--civil-register,fact,2,2,MOZ-003;MOZ-001,"A 2025 return to the UN shows births and deaths recorded digitally, without showing every office does so."
 2027-01-01,NGA,dpi.registry--civil-register,fact,4,4,NGA-009;NGA-010,"Digital registration had reached about 4,000 of 8,809 wards by August 2026, after the national launch in July."
+2027-01-01,GHA,dpi.registry--civil-register,review,3,4,GHA-006;GHA-005;GHA-009;GHA-010,"A research paper on death registration showed the national portal, in all 16 regions, registers deaths as well as births."
+2027-01-01,MRT,dpi.registry--civil-register,review,2,2,MRT-002;MRT-003;MRT-008,The statistics yearbook added a count of connected registration centres; it does not show national digital birth registration.
+2027-01-01,NER,dpi.registry--civil-register,review,2,2,NER-003;NER-013,"The first quarterly civil-status bulletin showed births and deaths in the central system, with 181 of 266 main centres computerised."
+2027-01-01,SWZ,dpi.registry--civil-register,review,4,4,SWZ-003;SWZ-004;SWZ-007;SWZ-008,The government's 2022 vital statistics report confirmed births and deaths are entered in the National Population Register.
+2027-01-01,TZA,dpi.registry--civil-register,review,4,4,TZA-005;TZA-006;TZA-002;TZA-012;TZA-013,"The national audit confirmed the system reached all mainland districts, with manual registration still running alongside."
+2027-01-01,ZWE,dpi.registry--civil-register,review,2,2,ZWE-005;ZWE-004;ZWE-013,The 2023-2024 vital statistics report showed birth data for eight provinces still taken from paper forms.
+2027-01-01,ZMB,dpi.registry--civil-register,review,2,2,ZMB-003;ZMB-004;ZMB-009,"A journal study described civil registration as still paper-based, with electronic death notification only piloted."
+2027-01-01,COM,dpi.registry--civil-register,review,1,1,COM-002;COM-003;COM-006,A press report showed the modernisation project had finished only the study that precedes digitisation.

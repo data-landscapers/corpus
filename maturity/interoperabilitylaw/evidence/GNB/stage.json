@@ -1,16 +1,17 @@
 {
- "iso3": "GNB",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "3",
-   "standing": "in-force",
-   "duty": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "GNB-001;GNB-003",
-   "gaps": "No source found says the law in force requires public bodies to share data, to connect to the government's exchange platform, or not to ask a person for what another public body already holds.",
-   "note": "Counted from the four questions by study-ladder-interoperabilitylaw.py."
-  }
- ]
+  "iso3": "GNB",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "4",
+      "standing": "in-force",
+      "duty": "required",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "GNB-004;GNB-005",
+      "gaps": "No source found shows orders, agreements or exchanges made under the decree.",
+      "note": "The decree in force obliges public bodies to share data and to reuse what citizens have already given. No application of it has been found.",
+      "as_at": "2027-01-01"
+    }
+  ]
 }

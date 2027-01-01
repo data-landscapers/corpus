@@ -257,6 +257,7 @@ Mozambique's Assembly passed a data protection bill with transfer rules in detai
 A 2022 draft Data Protection Bill would restrict transfers abroad, but no law is in force as of 2026, so only a draft rule exists.
 
 - PHOENIX states that the 2022 draft Data Protection Bill restricted transfers of personal data to other countries unless the recipient offers an adequate level of protection or another exception such as consent applies ([source, 2022-11](https://www.phoenix-tech.net/blog/namibia-data-protection-bill/)).
+- The ICT minister said on 2 December 2026 that the Data Protection Bill had been certified by the Attorney General and tabled in the National Assembly, to be motivated in February 2027 ([source, 2026-12-02](https://thebrief.com.na/2026/12/namibias-data-protection-bill-to-advance-in-parliament-in-february-2027/)).
 
 ### Rwanda: 2 Nascent
 

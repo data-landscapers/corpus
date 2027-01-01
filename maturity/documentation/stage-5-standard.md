@@ -43,5 +43,5 @@ last_reviewed: 2026-12-31
 **Done: 373 cells moved, and stage 5 went from 489 cells to 184.** 333 fell from 5 to 4 and 34 rose. Six in `revenuecollection` fell to 3, since its `later_yes` had let a figure stand in for stage 4.
 
 - **A script never counts to 5.** In a study with `adopted` set, `study_lib.write_stage` writes a count of 4 or 5 as 4, and `lint-study.py` reads the two as agreeing.
-- **A new 5 is a judgement**: the note says what shows it, `stage_sources` names two addresses, the `second-drafter` puts it at 5 blind, and that goes in `agreement.csv`. Until then the cell is 4.
+- **A new 5 is a judgement**: the note says what shows it, `stage_sources` names two addresses, the `second-drafter` puts it at 5 blind, and that goes in `agreement.csv` with the day in `drawn` and `yes` in `gate`. Until then the cell is 4.
 - **The blind reader refused 24 of 138**, and three more had only the press behind an official figure. Eight came back when a reader searched `raw/` for cases nobody had filed. Look there before failing a law.

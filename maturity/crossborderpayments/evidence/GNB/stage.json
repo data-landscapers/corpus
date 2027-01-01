@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GNB-008;GNB-007;GNB-002;GNB-010",
-      "gaps": "No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.",
-      "note": "Revolut has sent to Orange Money and MTN wallets in Guinea-Bissau since May 2024, a named corridor in service, and the country is on PI-SPI. The BCEAO gives Guinea-Bissau's 2024 intra-UEMOA transfers as 1.8 million operations worth CFA 80 billion (GNB-010), a figure for the country. On the stage 5 standard (R210) this is 4: list shows banks authorised for the instant service, not sending abroad; the year's value is the whole union's, not the country's.",
-      "as_at": "2026-12-31"
+      "gaps": "No source found shows Guinea-Bissau's banks sending payments to other countries through a regional system; the 2024 country figure is for mobile money transfers made before PI-SPI opened.",
+      "note": "All six commercial banks are reported to be on PI-SPI, the regional instant payment system, but no source shows how many send payments to other countries through it. The country figure published is for mobile money transfers in 2024, before that system opened.",
+      "as_at": "2027-01-01"
     }
   ]
 }

@@ -21,8 +21,8 @@ The African Union's Digital Transformation Strategy asks for technical standards
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 3 |
-| 3 Established | 10 |
+| 4 Operating | 4 |
+| 3 Established | 9 |
 | 2 Nascent | 9 |
 | 1 Absent | 1 |
 | Unplaced | 2 |
@@ -44,6 +44,13 @@ Côte d'Ivoire's 2021 decree adopts a list of technical standards and binds publ
 - Article 3 of Decree 2021-913 states that public bodies are bound to conform to the RGI, making its technical, syntactic and semantic interoperability standards compulsory for their information systems ([source, 2021-12-22](https://anssi.gouv.ci/documents/28/décret_2021-913_du_22_décembre_2021_adoption_référentiel_général_dinteropérabilité_systèmes_dinformation.pdf)).
 - Decree 2021-913 of 22 December 2021 adopts the Referentiel General d'Interoperabilite (RGI), annexed to it, a list of reference standards for e-administration systems covering technical protocols (IP, TCP, HTTP, SMTP, SOAP/REST web services), data formats and encodings (XML, JSON, XSD, PDF/A, UTF-8, geospatial formats), pivot data formats, and semantic key terms ([source, 2021-12-22](https://anssi.gouv.ci/documents/28/décret_2021-913_du_22_décembre_2021_adoption_référentiel_général_dinteropérabilité_systèmes_dinformation.pdf)).
 
+### Guinea-Bissau: 4 Operating
+
+A 2025 decree publishes technical standards and binds public bodies to them; no source found shows any system checked against them.
+
+- The regulation published with Decreto n.º 27/2025 annexes, as an integral part, appendices of standards for metadata, service channels, networks, security, web services and data formats ([source, 2025-10-31](https://wardip.gw/wp-content/uploads/2026/08/DECRETO-N27_2025-Regulamento-Nacional-Interoperabi_260807_135117.pdf)).
+- The decree's regulation applies the interoperability framework, defined to include standards, to all public administration institutions and to private developers contracted to build public service systems (Articles 2 and 3), obliges institutions to follow the platform's specifications (Article 18), and provides for sanctions for breaches (Article 17) ([source, 2025-10-31](https://wardip.gw/wp-content/uploads/2026/08/DECRETO-N27_2025-Regulamento-Nacional-Interoperabi_260807_135117.pdf)).
+
 ### Sao Tome and Principe: 4 Operating
 
 A 2024 law publishes interoperability standards for government systems and makes the mandatory ones compulsory; no system is known to have been checked.
@@ -57,12 +64,6 @@ Benin published technical standards in its interoperability framework of 2020; n
 
 - ASIN's July 2026 legal note treats Benin's interoperability framework as in place, setting registration, technical and contractual conditions for connecting to the Xroad-BJ exchange platform, with the Comité national d'interopérabilité supervising; the note's date is the published date, 2026-07-28, no event date being given ([source, 2026-07-28](https://asin.bj/doc/142/download)).
 - Benin's Cadre d'interopérabilité, a 32-page framework published by ASIN and instituted by décret n° 2020-209 of 18 March 2020, sets recommendations and referenced technical standards for interoperable government information systems (W3C SOAP/WSDL/XML/XSL/SVG/WCAG 2.0/CSS2/PNG, ISO 10918 JPEG, ISO/IEC 26300 ODF, MPEG4, RFC 1952, RFC 2306) and a catalogue of interoperability solutions; the PDF carries no publication date, so the decree date is a floor ([source, 2020-03-18](https://api.xroad.bj/documents/10/download)).
-
-### Guinea-Bissau: 3 Established
-
-Guinea-Bissau's 2025 decree on interoperability sets out to establish technical standards; no source found says whether public bodies must use them.
-
-- WARDIP reports that Decreto n.º 27/2025, the National Regulation on Interoperability of Digital Systems and Platforms of public and private services, was published in the Boletim Oficial on 31 October 2025, and lists among its objectives to establish technical standards for developing interoperable digital solutions and to harmonise communication between systems; the page gives no list or content of the standards ([source, 2025-10-31](https://wardip.gw/governo-aprova-regulamento-nacional-de-interoperabilidade-para-acelerar-a-transformacao-digital-na-guine-bissau/)).
 
 ### Mauritius: 3 Established
 

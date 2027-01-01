@@ -74,10 +74,10 @@ A 2003 central bank notice requires data centres to be in Mozambique, and a 2025
 
 ### Namibia: 4 Operating
 
-Since 2008 Namibia's central bank requires banks to keep core banking systems in the country and may sanction breaches; no recent case is known.
+The 2008 core banking rule was repealed in 2024; a 2022 determination still has banks host core systems locally. No recent case is known.
 
-- The determination, issued by the Bank of Namibia under section 71(3) of the Banking Institutions Act 1998 for the banking institutions it authorises, says that on non-compliance the Bank may pursue any remedial measure under that Act, and it refers to dispensations already granted to individual institutions ([source, 2008-08-11](https://www.lac.org.na/laws/2008/4109.pdf)).
-- The Bank of Namibia's Determination on Localization of Core Banking Systems (BID 19), signed 5 August 2008 and effective 11 August 2008, requires all authorised banking institutions to locate and maintain their core banking systems, where accounting and other banking records are kept, in Namibia ([source, 2008-08-11](https://www.lac.org.na/laws/2008/4109.pdf)).
+- The Bank of Namibia issued BID-34 for the banking institutions it authorises, does not permit them to outsource the data centres hosting production core banking systems, and considers local cloud infrastructure for them only on its written approval ([source, 2022-06-23](https://www.lac.org.na/laws/2022/7835.pdf)).
+- The Bank of Namibia's Determination on Outsourcing and Cloud Computing (BID-34), gazetted on 23 June 2022, requires banking institutions to locate the data centres hosting their production core banking systems on local infrastructure, with local cloud infrastructure considered case by case on the Bank's written approval; the 2024 cloud determination still requires compliance with BID-34 ([source, 2022-06-23](https://www.lac.org.na/laws/2022/7835.pdf)).
 
 ### Nigeria: 4 Operating
 

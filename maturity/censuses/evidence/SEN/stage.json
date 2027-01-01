@@ -5,14 +5,14 @@
       "sub_indicator": "census",
       "stage": "5",
       "census": "taken",
-      "results": "preliminary",
+      "results": "final",
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "SEN-012;SEN-013;SEN-011",
+      "stage_sources": "SEN-012;SEN-015;SEN-011",
       "gaps": "",
-      "note": "Stage 5 standard (R210): 2023 census, provisional results July 2024; national employment survey Q4 2025 published. The blind second reader puts it at 5 too.",
-      "as_at": "2026-12-31"
+      "note": "The 2023 census has definitive results, in reports dated July 2025. A national employment survey published results for late 2025.",
+      "as_at": "2027-01-01"
     }
   ]
 }

@@ -9,10 +9,10 @@
       "coverage": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZMB-003;ZMB-004",
+      "stage_sources": "ZMB-003;ZMB-004;ZMB-009",
       "gaps": "No source found since October 2023 says births are registered digitally across the country.",
-      "note": "INRIS reached 79 districts with some councils pending (2023), and the CRVS core is being procured (2025).",
-      "as_at": "2026-11-13"
+      "note": "A registration system reached 79 districts in 2023 and new core modules were being procured in 2025. A 2026 study still calls civil registration manual and paper-based, with electronic death notification only piloted.",
+      "as_at": "2027-01-01"
     }
   ]
 }

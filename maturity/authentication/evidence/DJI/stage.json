@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "authentication",
-      "stage": "4",
-      "service": "inservice",
-      "reach": "several",
+      "stage": "2",
+      "service": "underway",
+      "reach": "",
       "remote": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "DJI-003",
-      "gaps": "No source found shows that half or more of the government's online services check the user through the national authentication service.",
-      "note": "Authentication is used across services. The digital ID app in service has no published figure for use, and an app in service is not volume, so not 5.",
-      "as_at": "2026-12-31"
+      "stage_sources": "DJI-016;DJI-009",
+      "gaps": "No source found shows the service past its pilot, or names an online service or body that checks users with it.",
+      "note": "The mobile ID app was launched in February 2026, and its supplier says it is in a pilot phase. No service or body is named as using it, so it is not shown in service.",
+      "as_at": "2027-01-01"
     }
   ]
 }

@@ -1,5 +1,5 @@
-iso3,indicator_id,second_stage
-BEN,dpi.registry--electoral-register,5
-GHA,dpi.registry--electoral-register,5
-STP,dpi.registry--electoral-register,5
-UGA,dpi.registry--electoral-register,5
+iso3,indicator_id,second_stage,drawn,gate
+BEN,dpi.registry--electoral-register,5,2026-12-31,yes
+GHA,dpi.registry--electoral-register,5,2026-12-31,yes
+STP,dpi.registry--electoral-register,5,2026-12-31,yes
+UGA,dpi.registry--electoral-register,5,2026-12-31,yes

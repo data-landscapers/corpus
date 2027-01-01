@@ -1,16 +1,17 @@
 {
- "iso3": "GNB",
- "cells": [
-  {
-   "sub_indicator": "framework",
-   "stage": "3",
-   "standing": "adopted",
-   "use": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "GNB-001;GNB-003",
-   "gaps": "No source found says public bodies are required to follow the framework: a decree, law, regulation or circular that makes it compulsory and names the body that enforces it.",
-   "note": "Counted from the four questions by study-ladder-interoperability.py."
-  }
- ]
+  "iso3": "GNB",
+  "cells": [
+    {
+      "sub_indicator": "framework",
+      "stage": "4",
+      "standing": "adopted",
+      "use": "required",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "GNB-005;GNB-006",
+      "gaps": "No source found since the decree names or counts ministries, agencies or systems exchanging data under the framework.",
+      "note": "The decree applies the framework to all public bodies and names a directorate to supervise and sanction. No body is yet shown exchanging data under it.",
+      "as_at": "2027-01-01"
+    }
+  ]
 }

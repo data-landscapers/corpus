@@ -10,10 +10,10 @@
       "africa": "ratified",
       "cap": "",
       "flags": "",
-      "stage_sources": "NAM-006",
-      "gaps": "No data protection law is in force and the Bill has not been introduced to Parliament; no source found says what a rule in force would allow without permission, or of a published list, model terms or general authorisation.",
-      "note": "Rescored under Bill's ruling of 2026-10-31 (messages-for-bill 58): [NAM-006] says the latest published draft Data Protection Bill (2022) restricts transfers unless the recipient offers adequate protection or another exception applies, which answers question 1 as a draft; [NAM-001] confirms no statute is in force. A draft is stage 2. [NAM-004] shows ratification of Malabo, which sits above the break.",
-      "as_at": "2026-12-02"
+      "stage_sources": "NAM-006;NAM-008",
+      "gaps": "No data protection law is in force; the Bill was tabled and is to be motivated in February 2027. No source found says what a rule in force would allow without permission, or of a published list, model terms or general authorisation.",
+      "note": "A draft Data Protection Bill would set conditions on transfers, and no law is yet in force. The central bank repealed its 2008 core banking localisation rule in 2024; banking rules are noted, not counted.",
+      "as_at": "2027-01-01"
     }
   ]
 }

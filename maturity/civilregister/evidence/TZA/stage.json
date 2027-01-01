@@ -9,10 +9,10 @@
       "coverage": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TZA-005;TZA-006;TZA-002",
-      "gaps": "No source found since October 2023 puts birth registration at 90% or more.",
-      "note": "RITA says eRITA is the only CRVS system, registering births and deaths across all 26 mainland regions (2025), and Zanzibar's eCRVS covers all 11 districts. No coverage share has been found.",
-      "as_at": "2026-10-24"
+      "stage_sources": "TZA-005;TZA-006;TZA-002;TZA-012;TZA-013",
+      "gaps": "No source found since October 2023 puts birth registration at 90% or more. A 2025 audit found some registration still done by hand, with about 13.7 million birth and death records not yet in the system.",
+      "note": "Births and deaths are registered digitally in all mainland districts and in Zanzibar, though a 2025 audit found manual registration running alongside. No source puts the share of births registered in the system at 90% or more.",
+      "as_at": "2027-01-01"
     }
   ]
 }

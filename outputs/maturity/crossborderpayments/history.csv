@@ -159,3 +159,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2027-01-01,ZAF,dpi.pay--cross-border-functionality,fact,4,4,ZAF-012;ZAF-015;ZAF-017;ZAF-028,"Settlement statistics show 57,123 SADC-RTGS transactions for the country in September 2026, so a national figure is now reported. Stage unchanged."
 2027-01-01,GHA,dpi.pay--cross-border-functionality,fact,4,4,GHA-003;GHA-005;GHA-026,"A World Bank price check of August 2025 measured costs on the Ghana to Nigeria route, so a figure is now reported. Stage unchanged."
 2027-01-01,MOZ,dpi.pay--cross-border-functionality,fact,4,4,MOZ-004;MOZ-005;MOZ-006,October 2026 settlement statistics replace the June 2026 figures the cell rested on. Stage unchanged.
+2027-01-01,GNB,dpi.pay--cross-border-functionality,review,4,4,GNB-008;GNB-007;GNB-002;GNB-010,"All six banks are on the regional instant payment system, but no source shows them sending payments abroad through it."

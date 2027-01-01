@@ -216,7 +216,7 @@ ETH,local-language datasets (five languages),Ethiopia,localai,,Ethiopian Artific
 ETH,Hasab AI,Ethiopia,localai,,Hasab AI,,2026-12-18-xaf-orf-ai-diffusion-india-africa
 ETH,Hohe,Ethiopia,localai,"Speech, voice, translation and script models; open speech datasets",Dataset.ET,,2026-12-01-eth-impact-and-results-dataset-et
 ETH,Tier-3 Cloud Modular Datacenter,Ethiopia,localai,"12,200 CPUs, 800 GPUs",Ethiopian Artificial Intelligence Institute,Tier 3,2024-05-10-eth-visit-to-the-ethiopian-artificial-intelligence-institute
-ETH,Azemari,Ethiopia,localai,text-to-speech model,lab.et,,2026-01-01-eth-azemari-ethiopian-multilingual-voice-tts
+ETH,Azemari,Ethiopia,localai,text-to-speech model,lab.et,,2026-10-04-eth-azemari-ethiopian-multilingual-voice-tts
 GAB,Obone AI,Obone AI,localai,,CSGR-IA,,2026-07-07-gab-institutions-consultatives-le-csgr-ia-recu-en-audience-par-le-2eme-vic
 GAB,ST Digital Nkok sovereign data centre,Gabon,localai,data centre,ST Digital,"Tier III design, certification pending",2026-07-01-gab-jean-francis-ahanda-la-souverainete-numerique-et-l-etat
 GAB,OBONE AI,Gabon,localai,Fang-language AI with translation from French and English,CSGR-IA,,2026-11-09-gab-diplomatie-culturelle-obone-ai-valorise-la-langue-fang-a-loif
@@ -617,8 +617,8 @@ SSD,Life-link,South Sudan,localai,AI-assisted screening app (prototype),bootcamp
 SSD,Nexora,South Sudan,localai,predictive analytics app (prototype),bootcamp team,,2026-06-10-ssd-silicon-resilience-inside-juba-s-first-all-female-ai-revolution
 SSD,Pathway AI,South Sudan,localai,career guidance app (prototype),bootcamp team,,2026-06-10-ssd-silicon-resilience-inside-juba-s-first-all-female-ai-revolution
 SSD,Truth Bot (TruthSentry),SSD,localai,"Make.com, CustomGPT, Google Fact Check API",The ClarityDesk,,2026-04-27-ssd-scaling-truth-at-the-speed-of-social-media-introducing-south-sudans-fi
-SSD,South Sudanese Sign Language recognition and translation system,South Sudan,localai,,University of Juba student,,2025-01-01-ssd-aiday-program
-SSD,Tuberculosis detection from chest X-rays,South Sudan,localai,,University of Juba students,,2025-01-01-ssd-aiday-program
+SSD,South Sudanese Sign Language recognition and translation system,South Sudan,localai,,University of Juba student,,2025-08-20-ssd-aiday-program
+SSD,Tuberculosis detection from chest X-rays,South Sudan,localai,,University of Juba students,,2025-08-20-ssd-aiday-program
 STP,DireitosAoPovo,DireitosAoPovo,localai,AI-augmented access-to-justice platform,UNODC,,2026-06-26-stp-un-convenes-sao-tome-and-principe-s-justice-and-security-leaders-on-cy
 STP,AI Factory,STP,localai,OPN Chain,,,2025-10-01-stp-sao-tome-and-principe-s-dubai-based-ciu-partners-with-atlas-sovereign
 SWZ,siSwati language models and generative AI,Eswatini,localai,,Royal Science and Technology Park of Eswatini; University of Eswatini; Institute for AI of Serbia,,2024-10-19-swz-ivi-serbia-siswati-ai-mou

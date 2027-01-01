@@ -8,10 +8,10 @@
       "use": "enforcer",
       "cap": "",
       "flags": "",
-      "stage_sources": "NAM-002;NAM-001",
-      "gaps": "No source found shows that the rule has been applied repeatedly in the past three years: four or more organisations ordered, penalised, exempted or moved under it, or an official count.",
-      "note": "Counted from the four questions by study-ladder-datalocalisation.py.",
-      "as_at": "2026-10-13"
+      "stage_sources": "NAM-004;NAM-003",
+      "gaps": "The 2008 core banking rule was repealed in 2024. No source found says whether the 2024 cloud determination displaces the 2022 local hosting requirement, or that either has been applied to four or more organisations.",
+      "note": "The 2008 rule was repealed in 2024, but the central bank's 2022 outsourcing determination still requires banks to host core banking data centres locally. No repeated application of it has been found.",
+      "as_at": "2027-01-01"
     }
   ]
 }

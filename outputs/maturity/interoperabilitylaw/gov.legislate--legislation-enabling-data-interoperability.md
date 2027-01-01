@@ -21,8 +21,8 @@ The African Union's Digital Transformation Strategy asks for a framework, with i
 | Stage | Countries |
 |---|---|
 | 5 Mature | 1 |
-| 4 Operating | 6 |
-| 3 Established | 10 |
+| 4 Operating | 7 |
+| 3 Established | 9 |
 | 2 Nascent | 10 |
 | 1 Absent | 1 |
 | Unplaced | 2 |
@@ -68,6 +68,13 @@ A 2025 ordinance makes it compulsory for administrations to interconnect and exc
 - GabonReview reports that the ordinance on digitalisation establishes mandatory interconnection between administrations to ease exchange of information and simplify procedures, and makes interoperability of information systems a central axis; it also requires public administrations to digitise their services ([source, 2025-09-07](https://www.gabonreview.com/e-gouvernement-le-gabon-se-dote-dun-cadre-juridique-pour-accelerer-la-digitalisation-de-son-administration/)).
 - WeAreTech Africa reports that the government recently issued an ordinance on digitalisation (an ordinance made by the Head of State, an executive instrument with legal force); the article gives no ordinance number and no date of issue, so as_of is the article's published date ([source, 2025-10-24](https://www.wearetech.africa/en/fils-uk/news/public-management/gabon-s-2026-digital-budget-soars-by-156-to-fund-tech-overhaul)).
 
+### Guinea-Bissau: 4 Operating
+
+A 2025 decree obliges public bodies to share data and not collect it twice; no source found shows it applied yet.
+
+- Decreto n.º 27/2025, published in the Boletim Oficial on 31 October 2025, entered into force on publication and approves the National Regulation on Interoperability of Digital Systems and Platforms ([source, 2025-10-31](https://wardip.gw/wp-content/uploads/2026/08/DECRETO-N27_2025-Regulamento-Nacional-Interoperabi_260807_135117.pdf)).
+- The regulation obliges public administration bodies to share the data they hold and reuse data collected by other state bodies, save where special legislation provides otherwise (Article 11), and to locate and reuse data citizens have already given, through the interoperability platform (Article 12) ([source, 2025-10-31](https://wardip.gw/wp-content/uploads/2026/08/DECRETO-N27_2025-Regulamento-Nacional-Interoperabi_260807_135117.pdf)).
+
 ### Mozambique: 4 Operating
 
 A 2017 decree obliged public bodies to share data; cabinet approved a replacement regulation in December 2026, text not known, and no application is known.
@@ -99,13 +106,6 @@ A 2020 decree sets up the national data exchange platform; no source found says 
 A 2018 order of the Prime Minister sets interoperability rules for public administrations; no source found says whether it requires them to share data.
 
 - Burkina 24 reports that the Referentiel general d'interoperabilite (RGI), a normative document fixing the rules that make the information systems of the different public administrations compatible, was adopted by an order (arrete) of the Prime Minister dated 23 May 2018, and was the subject of a training seminar for IT directorates on 15-17 October 2019; it is an arrete, not an act or decree, and some of its communication protocols are described as mandatory and others as recommended ([source, 2018-05-23](https://burkina24.com/2019/10/15/burkina-un-referentiel-pour-moderniser-ladministration-publique/)).
-
-### Guinea-Bissau: 3 Established
-
-A decree of October 2025 approved a national interoperability regulation; no source found says whether it requires public bodies to share data.
-
-- A WARDIP Guinea-Bissau post of 8 August 2026 announces that the government approved the national interoperability regulation (regulamento nacional de interoperabilidade), giving no number or year and no gazette date; an appended note in the document says only a draft decree is independently confirmed. Dated by the post's published date ([source, 2026-08-08](https://pt.linkedin.com/posts/wardip-guin%C3%A9-bissau_governo-aprova-regulamento-nacional-de-interoperabilidade-activity-7491768929355194368-Vk5Q)).
-- WARDIP reports the government approved the Regulamento Nacional de Interoperabilidade de Sistemas e Plataformas Digitais dos Servicos Publicos e Privados by Decreto n.o 27/2025 (a decree), published in the Boletim Oficial of 31 October 2025; it states the regulation lets public entities share information securely, without saying they are obliged to ([source, 2025-10-31](https://wardip.gw/governo-aprova-regulamento-nacional-de-interoperabilidade-para-acelerar-a-transformacao-digital-na-guine-bissau/)).
 
 ### Mauritania: 3 Established
 

@@ -64,7 +64,9 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import study_lib  # noqa: E402
 
-AGREEMENT_FIELDS = ["iso3", "indicator_id", "second_stage"]
+# `drawn` is the day the row was drawn; `gate` is `yes` on a row appended for the stage 5 gate, which is
+# no part of the draw (housekeeping 329).
+AGREEMENT_FIELDS = ["iso3", "indicator_id", "second_stage", "drawn", "gate"]
 AGREE_BAR = 0.8    # 16 of 20
 MERGED_FIELDS = ["iso3", "source_slug", "read", "merged_on"]
 
@@ -457,15 +459,19 @@ def main(argv=None) -> int:
             return 2
         seed = a.seed if a.seed is not None else as_at.toordinal()
         picked = draw(staged, a.draw, seed)
+        day = dt.date.today().isoformat()
+        kept = [r for r in study_lib.read_csv(agreement)  # a 5 the gate rests on outlives a redraw
+                if r.get("gate") and (r["iso3"], r["indicator_id"]) not in picked]
         study_lib.write_csv(agreement, AGREEMENT_FIELDS,
-                            [{"iso3": i, "indicator_id": c, "second_stage": ""} for i, c in picked])
+                            [{"iso3": i, "indicator_id": c, "second_stage": "", "drawn": day, "gate": ""}
+                             for i, c in picked] + kept)
         print(f"study-profile: drew {len(picked)} of {len(staged)} staged cells, seed {seed}, "
               f"to {os.path.relpath(agreement, study_lib.CORPUS)}.")
         return 0
 
     if a.score:
         first = {(r["iso3"], r["indicator_id"]): r["stage"] for r in assessment}
-        rows = study_lib.read_csv(agreement)
+        rows = [r for r in study_lib.read_csv(agreement) if not r.get("gate")]
         blank = [r for r in rows if not r["second_stage"].strip()]
         if not rows or blank:
             print(f"study-profile: agreement.csv has {len(blank)} of {len(rows)} cells unstaged.")

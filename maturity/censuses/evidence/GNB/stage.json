@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "census",
-      "stage": "4",
+      "stage": "5",
       "census": "taken",
       "results": "preliminary",
-      "survey": "",
+      "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "GNB-003;GNB-002",
-      "gaps": "No source found reports results of a national household survey published since October 2023.",
-      "note": "Restaged on the widened rung 4 (Bill, 2026-10-25): preliminary results published answer it as well as final ones.",
-      "as_at": "2026-10-25"
+      "stage_sources": "GNB-003;GNB-002;GNB-018",
+      "gaps": "No results report from the 2021-22 household survey, and no final census results, have been found.",
+      "note": "Preliminary results of the 2026 census were published in July 2026. Data from the 2021-22 household living conditions survey have been released.",
+      "as_at": "2027-01-01"
     }
   ]
 }

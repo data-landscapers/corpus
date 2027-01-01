@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "standards",
-      "stage": "3",
+      "stage": "4",
       "standing": "published",
-      "use": "",
+      "use": "required",
       "cap": "",
       "flags": "",
-      "stage_sources": "GNB-001",
-      "gaps": "No source found says a law, decree, regulation or circular requires public bodies to use the standards.",
-      "note": "Decree 27/2025, published in the Boletim Oficial, is reported as the regulation establishing technical standards for interoperable digital solutions (GNB-001), a yes to question 2 under the study's rule for a regulation said to set standards. Stage 4 needs a source saying public bodies must use them, and the page gives no such duty.",
-      "as_at": "2026-11-10"
+      "stage_sources": "GNB-002;GNB-003",
+      "gaps": "No source found shows a system checked against the standards.",
+      "note": "The decree publishes standards in its annex and binds public bodies and their developers to the framework that includes them. No system is shown checked against them.",
+      "as_at": "2027-01-01"
     }
   ]
 }

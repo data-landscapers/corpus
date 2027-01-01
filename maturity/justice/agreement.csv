@@ -1,4 +1,4 @@
-iso3,indicator_id,second_stage
-KEN,dpi.mis--justice,5
-RWA,dpi.mis--justice,5
-ZWE,dpi.mis--justice,5
+iso3,indicator_id,second_stage,drawn,gate
+KEN,dpi.mis--justice,5,2026-12-31,yes
+RWA,dpi.mis--justice,5,2026-12-31,yes
+ZWE,dpi.mis--justice,5,2026-12-31,yes

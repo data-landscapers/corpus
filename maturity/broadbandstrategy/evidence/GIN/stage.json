@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "plan",
-      "stage": "no evidence",
-      "standing": "",
+      "stage": "3",
+      "standing": "adopted",
       "delivery": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found names a national broadband plan, or says there is none.",
-      "note": "Counted from the four questions by study-ladder-broadbandstrategy.py.",
-      "as_at": "2026-10-13"
+      "stage_sources": "GIN-001;GIN-002",
+      "gaps": "No money committed to the plan in the last three years has been found. No act adopting the strategy is named.",
+      "note": "The ministry published a digital strategy running to 2027 with broadband aims, and no source calls it a draft. Its costs are set out, but no money committed to it has been found.",
+      "as_at": "2027-01-01"
     }
   ]
 }

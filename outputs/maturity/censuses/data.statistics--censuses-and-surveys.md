@@ -20,8 +20,8 @@ The African Charter on Statistics (2009) and SHaSA 2 ask each country to produce
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 26 |
-| 4 Operating | 10 |
+| 5 Mature | 27 |
+| 4 Operating | 9 |
 | 3 Established | 7 |
 | 2 Nascent | 9 |
 | 1 Absent | 1 |
@@ -108,6 +108,14 @@ Preliminary census results were published in February 2026, and the report of a 
 - The National Institute of Statistics published the final report of the sixth Demographic and Health Survey (EDS-G 2024-2025), dated September 2026 ([source, 2026-09](https://www.stat-guinee.org/images/Documents/Publications/INS/rapports_enquetes/Rapport_final_EDS_Guinee%202024_2025_Web_20Oct2026.pdf)).
 - Guinea's Ministry of Planning reports that the National Statistics Institute officially published the results of the sixth Demographic and Health Survey (EDS-VI), covering 7,779 households ([source, 2026-07-02](https://mpcid.gov.gn/index.php/publication-des-resultats-de-leds-vi-la-guinee-fait-de-la-donnee-statistique-le-socle-de-sa-transformation-et-du-developpement-humain/)).
 
+### Guinea-Bissau: 5 Mature
+
+The census was counted and preliminary results published in July 2026; data from a 2021-22 household survey were catalogued in 2024.
+
+- UNFPA states the first fully digital (CAPI) census, RGPH-4, was completed and its preliminary results presented on 23 July 2026 (2,191,202 residents); the enumeration date is not given ([source, 2026-07-23](https://guinea-bissau.unfpa.org/en/news/guinea-bissaus-future-numbers-preliminary-results-first-ever-fully-digital-census-unveiled)).
+- INE released preliminary results of RGPH4 on 23 July 2026 after data collection closed: 2,191,300 residents (raw base 2,246,300), 304,939 households, 559,303 dwellings and 376,258 buildings; the enumeration date is not given ([source, 2026-07-23](https://ang.gw/ivo-rgph4-guine-bissau-conta-atualmente-com-2-191-300-habitantes-segundo-dados-preliminares-divulgados-hoje-pelo-ine/)).
+- A World Bank Microdata Library entry dated 2 August 2024 lists INE's harmonised household living conditions survey (EHCVM 2021/22), with anonymised data available under licensed access ([source, 2024-08-02](https://microdata.worldbank.org/catalog/6274)).
+
 ### Kenya: 5 Mature
 
 Kenya's 2019 census data were on its open data portal in 2025, and its 2022 household health survey was published in 2024.
@@ -185,18 +193,18 @@ The 2017 census counted just over 26 million people, and results of a 2024 house
 
 ### Rwanda: 5 Mature
 
-The 2022 census was counted and its main results published in 2023, and a demographic and health survey published results in 2026.
+The 2022 census was counted and its main results published in 2023, and a demographic and health survey released findings in 2025.
 
 - NISR states the Fifth Rwanda Population and Housing Census was enumerated in fieldwork from 16 to 30 August 2022; a Main Indicators Report followed in February 2023 ([source, 2022-08-30](http://alpha.statistics.gov.rw/sites/default/files/documents/2025-02/RPHC5_MainIndicatorsReport_Final.pdf)).
-- NISR announced on 6 January 2026 by press release that the seventh Rwanda Demographic and Health Survey, 2025 RDHS, was released ([source, 2026-01-06](https://web.archive.org/web/20260113222955/https://statistics.gov.rw/node/805)).
+- NISR announced by press release dated 17 December 2025 that the seventh Rwanda Demographic and Health Survey, 2025 RDHS, was released ([source, 2025-12-17](https://web.archive.org/web/20260113222955/https://statistics.gov.rw/node/805)).
 - The final report of the 2025 Rwanda Demographic and Health Survey (seventh round), run by NISR with the Ministry of Health and ICF and covering over 14,000 households nationwide, was published; the document gives its date as August 2026 (cover reads June 2026) ([source, 2026-08](https://dhsprogram.com/pubs/pdf/FR401/FR401.pdf)).
 
 ### Senegal: 5 Mature
 
-Figures from the 2023 census have been published, and a 2025 employment survey is in the statistics agency's archive.
+Definitive results of the 2023 census were published in July 2025, and a national employment survey published results in 2026.
 
 - ANSD reports that its fifth population and housing census (RGPH-5) counted a resident population of 18,126,390 in Senegal in 2023 ([source, 2023](https://www.ansd.sn/actualite/les-principaux-resultats-du-5e-recensement-general-de-la-population-et-de-lhabitat-du)).
-- ANSD published the provisional results of RGPH-5 at a ceremony chaired by the Minister of Economy, Planning and Cooperation ([source, 2024-07-09](https://www.ansd.sn/actualite/les-principaux-resultats-du-5e-recensement-general-de-la-population-et-de-lhabitat-du)).
+- ANSD's definitive RGPH-5 report on population size and structure, dated July 2025, gives a resident population of 18,126,390 in 2023 ([source, 2025-07](https://www.vie-publique.sn/documents/10517/etat-structure-urbanisation-caracteristiques-socioculturelles-population-rgph-5-2023-ansd)).
 - ANSD published results of its National Employment Survey (ENES) for the fourth quarter of 2025, based on 3,700 households surveyed, with broad unemployment at 23.3% ([source, 2026-03](https://www.vie-publique.sn/docs/63de5039-b39d-4bc0-b0fa-cfe2a37fea8d/enquete-nationale-sur-lemploi-au-senegal-enes-quatrieme-trimestre-2025-ansd.pdf)).
 
 ### South Africa: 5 Mature
@@ -290,13 +298,6 @@ Final results of the 2021 census were published in 2022; no household survey res
 - Ghana Statistical Service released the final five volumes of the 2021 Population and Housing Census general reports on 24 February 2022 ([source, 2022-02-24](https://census2021.statsghana.gov.gh/newspage.php?GSS-completes-release-of-2021-PHC-General-Reports=&readmorenews=MjM0ODgzNjQxMy41MDg1)).
 - Ghana Statistical Service released a Preliminary Report with provisional results of the 2021 Population and Housing Census on 22 September 2021, giving a population of 30.8 million ([source, 2021-09-22](https://census2021.statsghana.gov.gh/presspage.php?Press-Release-on-Provisional-Results=&readmorenews=MTQ1MTUyODEyMC43MDc1)).
 - The Ghana Statistical Service's census page gives the 2021 Population and Housing Census as the latest national census and projects the next for 2030, with planning under way ([source, 2026-10-24](https://www.statsghana.gov.gh/census-surveys/population-housing-census)).
-
-### Guinea-Bissau: 4 Operating
-
-The RGPH-4 was counted and its preliminary results published in July 2026; no recent household survey is on record.
-
-- UNFPA states the first fully digital (CAPI) census, RGPH-4, was completed and its preliminary results presented on 23 July 2026 (2,191,202 residents); the enumeration date is not given ([source, 2026-07-23](https://guinea-bissau.unfpa.org/en/news/guinea-bissaus-future-numbers-preliminary-results-first-ever-fully-digital-census-unveiled)).
-- INE released preliminary results of RGPH4 on 23 July 2026 after data collection closed: 2,191,300 residents (raw base 2,246,300), 304,939 households, 559,303 dwellings and 376,258 buildings; the enumeration date is not given ([source, 2026-07-23](https://ang.gw/ivo-rgph4-guine-bissau-conta-atualmente-com-2-191-300-habitantes-segundo-dados-preliminares-divulgados-hoje-pelo-ine/)).
 
 ### Liberia: 4 Operating
 

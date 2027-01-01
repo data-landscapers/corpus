@@ -1,6 +1,6 @@
 # Interoperability of education systems: interoperability of education systems
 
-*As at 2026-12-31.*
+*As at 2027-01-01.*
 
 ## The norm
 
