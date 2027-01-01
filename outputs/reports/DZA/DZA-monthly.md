@@ -3,9 +3,9 @@ title: Algeria — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: DZA
-ledger_rows: 79
+ledger_rows: 83
 not_held: 6
-record: 6d72f87f7de6
+record: 6ded9d745dd6
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -14,6 +14,8 @@ record: 6d72f87f7de6
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -152,6 +154,14 @@ Algeria's post and telecommunications minister set out 17 workstreams for 2027 t
 
 <div class="bulletin-item" markdown="1">
 
+**[Journal officiel n° 91 du 30 décembre 2026 : Loi n° 26-15 du 20 décembre 2026 portant loi de finances pour 2027](https://www.joradp.dz/FTP/jo-francais/2026/F2026091.pdf)** — Secrétariat général du Gouvernement — Journal officiel de la République algérienne démocratique et populaire, 30 December 2026
+
+Algeria's 2027 finance law, Loi n° 26-15 of 20 December 2026, published in Journal officiel n° 91.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[تخفيض ضريبي بنسبة 10 بالمئة مقابل استغلال وسائل الدفع الإلكترونية](https://www.echoroukonline.com/%d8%aa%d8%ae%d9%81%d9%8a%d8%b6-%d8%b6%d8%b1%d9%8a%d8%a8%d9%8a-%d8%a8%d9%86%d8%b3%d8%a8%d8%a9-10-%d8%a8%d8%a7%d9%84%d9%85%d8%a6%d8%a9-%d9%85%d9%82%d8%a7%d8%a8%d9%84-%d8%a7%d8%b3%d8%aa%d8%ba%d9%84%d8%a7)** — Echorouk El Yawmi, 31 December 2026
 
 Algeria's 2027 finance law cuts flat-rate and non-commercial-profit income tax by 10% for taxpayers who collect at least half their turnover electronically. It applies to operations from 2027 to the end of 2028.
@@ -227,6 +237,28 @@ Algeria's High Commission for Digitalisation and High Council of the Arabic Lang
 **[Algeria: Securing civic space in the digital age](https://www.article19.org/resources/algeria-securing-civic-space-in-the-digital-age/)** — ARTICLE 19, 18 December 2026
 
 Algeria is building digital institutions without matching rights safeguards, ARTICLE 19 said in December 2026. It cites prosecutions for online posts. It also points to broad state exemptions from data protection and no full AI framework.
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+</nav>
+
+### Domestic budget appropriations and expenditure
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State budget allocation to digitalisation and ICT</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Journal officiel n° 91 du 30 décembre 2026 : Loi n° 26-15 du 20 décembre 2026 portant loi de finances pour 2027](https://www.joradp.dz/FTP/jo-francais/2026/F2026091.pdf)** — Secrétariat général du Gouvernement — Journal officiel de la République algérienne démocratique et populaire, 30 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -361,6 +393,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Téléphonie mobile : lancement d'un projet visant à couvrir 3 000 zones supplémentaires à travers le territoire national](https://news.radioalgerie.dz/fr/node/102127)** — Radio Algérienne, 22 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les opérateurs nationaux des télécommunications réalisent des progrès majeurs dans la 5G et l'expansion du réseau de fibre optique](https://dzwatch.dz/fr/algerie/les-operateurs-nationaux-des-telecommunications-realisent-des-progres-majeurs)** — DZ Watch, 31 December 2026
+
+Mobilis 5G said to reach over 40% of population in 69 wilayas; fibre to 4.4m homes.
 
 </div>
 
@@ -700,6 +740,48 @@ Algeria said in December 2026 that remote biometric passport renewal has run sin
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic tax declaration and payment</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Journal officiel n° 91 du 30 décembre 2026 : Loi n° 26-15 du 20 décembre 2026 portant loi de finances pour 2027](https://www.joradp.dz/FTP/jo-francais/2026/F2026091.pdf)** — Secrétariat général du Gouvernement — Journal officiel de la République algérienne démocratique et populaire, 30 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CIB deferred-debit interbank card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La numérisation accélère la transformation du paysage bancaire et des services financiers](https://lavoiedalgerie.dz/la-numerisation-accelere-la-transformation-du-paysage-bancaire-et-des-services-financiers/2026/31/00/)** — La Voie d'Algérie, 31 December 2026
+
+DZ Mob Pay near DZD 430bn over ten months; 8m-plus terminal transactions worth DZD 82bn.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Composition of electronic payments by channel and sector</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[La numérisation accélère la transformation du paysage bancaire et des services financiers](https://lavoiedalgerie.dz/la-numerisation-accelere-la-transformation-du-paysage-bancaire-et-des-services-financiers/2026/31/00/)** — La Voie d'Algérie, 31 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -874,6 +956,14 @@ Algeria added Higher Youth Council elections to its government services portal i
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Des centres de données souverains à la refonte des services publics : La grande transformation numérique](https://www.jeune-independant.net/des-centres-de-donnees-souverains-a-la-refonte-des-services-publics-la-grande-transformation-numerique/)** — Le Jeune Indépendant, 30 December 2026
+
+2026 review: two-site national data centre, near 2m portal sign-ups, 2,355 health facilities on fibre.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1005,6 +1095,14 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 **[Chaib : le ministère des Affaires étrangères œuvre à concrétiser plusieurs projets pour mieux prendre en charge les préoccupations de la diaspora](https://news.radioalgerie.dz/fr/node/102633)** — Radio Algérienne, 29 December 2026
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[L'apostille généralisée aux documents délivrés par tous les départements ministériels à compter du 1er janvier 2027](https://news.radioalgerie.dz/fr/node/102803)** — Radio Algérienne, 1 January 2027
+
+All ministries' public documents now eligible; requests via national platform or the issuing authority.
 
 </div>
 
