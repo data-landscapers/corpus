@@ -1,14 +1,14 @@
 ---
-title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Mauritania — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: MRT
-ledger_rows: 59
+ledger_rows: 42
 not_held: 2
-record: 4e7943e240ad
+record: 54f2be3cf80b
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -41,40 +41,10 @@ record: 4e7943e240ad
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#standards">Standards</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National electronic commerce strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Launch of the National E-commerce Strategy of Mauritania](https://unctad.org/meeting/launch-national-e-commerce-strategy-mauritania-0)** — UNCTAD, 12 November 2026
-
-UNCTAD says Mauritania's digital transformation ministry was to launch its National E-commerce Strategy 2026-2030 on 12 November 2026. The strategy builds on a 2023 eTrade Readiness Assessment and was funded by GIZ and UNCTAD's core donors (Australia, Switzerland and the Netherlands). A development partners' roundtable was set for 13 November.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Electronic Participation Policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[On Mauritania's Independence Day, ESCWA Executive Secretary Reaffirms Support for Digital Transformation, Social Protection and Sustainable Development](https://www.unescwa.org/news/mauritania%E2%80%99s-independence-day-escwa-executive-secretary-reaffirms-support-digital)** — United Nations Economic and Social Commission for Western Asia (ESCWA), 28 November 2026
-
-On 28 November 2026, Mauritania's independence day, the ESCWA Executive Secretary restated the commission's support for the country. She said ESCWA is helping the digital transformation ministry with frameworks for classifying AI systems and guidelines on generative AI. It has also supported a review of the 2025-2028 digital strategy and the 2025-2029 AI strategy. The statement also covers financing, renewable energy and social protection.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -120,6 +90,20 @@ Mauritania's government said in December 2026 that the President ordered its blo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National strategy of the environment and coast observatory, with a 2026-2030 action plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ouverture des travaux de l’atelier de validation de la stratégie nationale de l’Observatoire national de l’environnement et du littoral](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209854-Ouverture-des-travaux-de-l%E2%80%99atelier-de-validation-de-la-strat%C3%A9gie-nationale-de-l%E2%80%99)** — Agence Mauritanienne d'Information (AMI), 29 December 2026
+
+Draft 2026-2030 strategy under validation sets up a national environmental and coastal information system.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -147,22 +131,6 @@ Mauritania's advertising regulator approved a draft agreement with the personal 
 **[La Mauritanie et le Maroc renforcent leur coopération dans les domaines de l'éducation, de la formation et de la transformation numérique](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209573-La-Mauritanie-et-le-Maroc-renforcent-leur-coop%C3%A9ration-dans-les-domaines-de-l'%C3%A9du)** — Agence Mauritanienne d'Information (AMI), 21 December 2026
 
 The heads of the Mauritanian and Moroccan education councils met in Rabat on 21 December 2026. Morocco presented its council's information system, AI platforms, databases and e-Majlis digital platform.
-
-</div>
-
-</div>
-
-### Standards
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National framework for public digital service standards</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[“Build Once, Use Across Government”: Mauritania’s GovStack Journey](https://govstack.global/news/build-once-use-across-government-mauritanias-govstack-journey/)** — GovStack, 9 November 2026
-
-GovStack reported on 9 November 2026 on two years of work with Mauritania, ITU, GIZ and the digital transformation ministry. In 2025 more than 30 officials from four ministries prototyped a company-registration service for the social security fund. In March 2026, 118 officials from 34 departments agreed a reference framework for shared architecture and service design.
 
 </div>
 
@@ -209,28 +177,6 @@ The minister for digital transformation and administrative modernisation present
 </div>
 
 ### New investments
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">WARDIP digital transformation programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[La commission des affaires économiques de l’Assemblée nationale examine deux projets de loi](https://ami.mr/fr/archives/306260)** — Agence mauritanienne d'information (AMI), 13 November 2026
-
-A National Assembly committee examined ratification of additional WARDIP financing. It also examined an IDA credit for social resilience.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[الجمعية الوطنية تصادق على مشروعي قانونين يتعلقان باتفاقيتي تمويل للصمود وشبكات الأمان والتحول الرقمي](https://web.archive.org/web/20261116235219/https://www.ami.mr/archives/273211)** — Agence Mauritanienne d'Information (AMI), 16 November 2026
-
-Mauritania's National Assembly adopted two bills on 16 November 2026 ratifying financing agreements with the International Development Association. One covers a social safety-net and resilience operation. The other is additional financing, signed on 16 September 2026, for the Digital Transformation in Africa project under the West Africa Regional Digital Integration Programme.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -292,77 +238,9 @@ Mauritania's public procurement regulator launched a three-year, US$2.11 million
 <a href="#data-storage">Data Storage</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#energy">Energy</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile service quality against licence obligations</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Télécommunications : L'Autorité de Régulation inflige plus de 421 millions MRU d'amendes aux trois opérateurs nationaux - Le Quotidien](https://lequotidien.mr/?p=42474)** — Le Quotidien (Mauritania), 6 November 2026
-
-Mauritania's regulator ARE fined Mauritel, Mattel and Chinguitel a combined MRU 421,259,757 on 5 November 2026 for poor voice and data service quality. Each fine is 3% of turnover: Mauritel MRU 262.1 million, Mattel 108.8 million and Chinguitel 50.4 million. ARE also ordered a technical and financial network audit and a permanent performance-monitoring platform.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’Autorité de régulation confirme des amendes de plus de 421 millions MRU à l’encontre de Mauritel, Mattel et Chinguitel](https://lequotidien.mr/?p=43284)** — Le Quotidien de Nouakchott, 18 November 2026
-
-Mauritania's regulator ARE rejected appeals by Mauritel, Mattel and Chinguitel and confirmed their MRU 421.2 million quality-of-service fines on or about 16 November 2026. It refused their offer of extra network investment in exchange for cutting the fines. Each fine is 3 per cent of turnover: about MRU 262.1 million, 108.8 million and 50.4 million respectively.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’ARE met en demeure les opérateurs mobiles (Communiqué)](https://www.cridem.org/C_Info.php?article=799627)** — Autorité de Régulation (Mauritania), communiqué via CRIDEM, 21 December 2026
-
-Mauritania's regulator gave Mauritel, Mattel and Chinguitel 30 days to fix shortfalls in mobile voice and data quality. Its checks ran from 9 November to 15 December 2026 in Nouakchott, Nouadhibou and along the road between them.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[سلطة التنظيم تنذر شركات الاتصالات الثلاث وتُمهلها 30 يوماً لتصحيح اختلالات الجودة](https://lequotidien.mr/ar/%d8%b3%d9%84%d8%b7%d8%a9-%d8%a7%d9%84%d8%aa%d9%86%d8%b8%d9%8a%d9%85-%d8%aa%d9%86%d8%b0%d8%b1-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%ab/)** — Le Quotidien de Nouakchott, 21 December 2026
-
-Mauritania's telecoms regulator gave Mauritel, Mattel and Chinguitel 30 days on 21 December 2026 to fix service quality failures. It may impose legal penalties if they do not comply.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">5G licences</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MATTEL lance commercialement la 5G et dévoile sa filiale de paiement mobile MATTEL MONEY - Le Quotidien](https://lequotidien.mr/?p=42746)** — Le Quotidien, 9 November 2026
-
-Mattel launched commercial 5G in Mauritania on 9 November 2026, starting in Nouakchott and Nouadhibou. It also opened a Tier III redundancy and network-supervision centre. The operator presented its e-money subsidiary Mattel Money and the Mechili wallet.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Universal-access agreement for the far north (Chinguitel)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Chinguitel et l'Autorité de Régulation renouvellent l'accord d'accès universel pour le grand Nord mauritanien](https://lequotidien.mr/?p=43393)** — Le Quotidien de Nouakchott, 20 November 2026
-
-Mauritania's regulator ARE and the operator Chinguitel renewed their universal-access agreement for the far north on 19 November 2026. It covers the Zouerate, Bir Moghrein and Ain Ben Tili border axis. The terms and duration have not been published.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -386,21 +264,43 @@ Algeria's telecommunications minister reported progress on the trans-Saharan fib
 
 </div>
 
-### Data Storage
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile service quality against licence obligations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’ARE met en demeure les opérateurs mobiles (Communiqué)](https://www.cridem.org/C_Info.php?article=799627)** — Autorité de Régulation (Mauritania), communiqué via CRIDEM, 21 December 2026
+
+Mauritania's regulator gave Mauritel, Mattel and Chinguitel 30 days to fix shortfalls in mobile voice and data quality. Its checks ran from 9 November to 15 December 2026 in Nouakchott, Nouadhibou and along the road between them.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[سلطة التنظيم تنذر شركات الاتصالات الثلاث وتُمهلها 30 يوماً لتصحيح اختلالات الجودة](https://lequotidien.mr/ar/%d8%b3%d9%84%d8%b7%d8%a9-%d8%a7%d9%84%d8%aa%d9%86%d8%b8%d9%8a%d9%85-%d8%aa%d9%86%d8%b0%d8%b1-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%a7%d9%84%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%ab/)** — Le Quotidien de Nouakchott, 21 December 2026
+
+Mauritania's telecoms regulator gave Mauritel, Mattel and Chinguitel 30 days on 21 December 2026 to fix service quality failures. It may impose legal penalties if they do not comply.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Mattel Tier III redundancy and network-supervision centre</p>
+<p class="monthly-story__name">Radio Mauritania network development programme 2026-2029</p>
 
-<div class="bulletin-item bulletin-item--xref" markdown="1">
+<div class="bulletin-item" markdown="1">
 
-**[MATTEL lance commercialement la 5G et dévoile sa filiale de paiement mobile MATTEL MONEY - Le Quotidien](https://lequotidien.mr/?p=42746)** — Le Quotidien, 9 November 2026
+**[Minister of Culture Inaugurates Rehabilitated Regional Station of Radio Mauritania in Zouérate](https://ami.mr/category/Government-activities/article/209920-Minister-of-Culture-Inaugurates-Rehabilitated-Regional-Station-of-Radio-Mauritan)** — Agence Mauritanienne d'Information (AMI), 31 December 2026
 
-Summarised under [Connectivity](#connectivity).
+Rehabilitated Zouérate station opens; antenna range about 90 km, network now 40 radio channels.
+
+</div>
 
 </div>
 
-</div>
+### Data Storage
 
 <div class="monthly-story" markdown="1">
 
@@ -420,20 +320,6 @@ Mauritania's central bank reported that a 17-project modernisation programme for
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">PROREV rural electrification programme, first phase</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mauritania: African Development Bank Group approves financing to connect 154,500 rural residents to electricity](https://www.afdb.org/en/news-and-events/press-releases/mauritania-african-development-bank-group-approves-98987)** — African Development Bank, 27 November 2026
-
-The African Development Bank Group approved the first phase of a rural electrification programme in Mauritania on 25 November 2026. It aims to connect about 154,500 people in 55 localities, with SOMELEC carrying out the work.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Nouakchott-Néma high-voltage transmission line</p>
 
 <div class="bulletin-item" markdown="1">
@@ -446,28 +332,10 @@ A news agency tally counted 18 external loans to Mauritania in cabinet statement
 
 </div>
 
-### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybersecurity memorandum with a US firm</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[موريتانيا توقع مذكرة تفاهم مع شركة أمريكية لتعزيز الأمن السيبراني - صحيفة تقدمي الألكترونية](https://ar.taqadoumy.mr/archives/89284)** — Taqadoumy, 10 November 2026
-
-Mauritania's Ministry of Digital Transformation signed a memorandum of understanding with the US company Cybashon in Nouakchott on 10 November 2026. It covers protection of state systems and networks, digitisation of administrative procedures, and public services in remote areas. It also covers skills training through the Africa Digi Empower programme, with Cisco Networking Academy certification, Taqadoumy reports.
-
-</div>
-
-</div>
-
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -477,20 +345,6 @@ Mauritania's Ministry of Digital Transformation signed a memorandum of understan
 </nav>
 
 ### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Refugee registration and biometric identity card</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Economic inclusion in Mauritania](https://reliefweb.int/attachments/2f094836-9a8d-55f7-ada8-d40d22df0fcd/UNHCR%20Mauritania%20-%20Economic%20Inclusion%20Factsheet.pdf)** — UNHCR, 1 November 2026
-
-A UNHCR factsheet of November 2026 says 68% of refugees in Mauritania use no formal financial service. Without a national identification number they cannot open a bank or mobile money account, or obtain a SIM card. The central bank first cited the refugee card as acceptable identification in December 2025.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -515,22 +369,6 @@ Mauritania's population registry agency told the interior minister that civil-st
 **[Le ministre de l’Intérieur effectue une visite d’information à l’Agence nationale du registre des populations et des titres sécurisés](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209872-Le-ministre-de-l%E2%80%99Int%C3%A9rieur-effectue-une-visite-d%E2%80%99information-%C3%A0-l%E2%80%99Agence-national)** — Agence Mauritanienne d'Information (AMI), 29 December 2026
 
 Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
-
-</div>
-
-</div>
-
-### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">International remittances into Masrvi accounts (BMCI)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[شراكة بين "مصرفي" و"Remitly" لتسهيل تحويل الأموال لموريتانيا](https://alakhbar.info/6b08886e43e3f40001c8fdf0/)** — Alakhbar (الأخبار), 26 November 2026
-
-Alakhbar reported on 26 November 2026 that a Mauritanian bank's Masrvi app has partnered with Remitly. The partnership lets people send money from the United States to Mauritania.
 
 </div>
 
@@ -567,34 +405,6 @@ Mauritania has launched Laagoud, a set of ten digital property services on the K
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">University of Nouakchott blockchain diploma verification platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’Université de Nouakchott lance une plateforme numérique de certification et d’authentification des diplômes et attestations basée sur la technologie blockchain](https://ami.mr/fr/archives/305997)** — AMI, 10 November 2026
-
-Université de Nouakchott launched a blockchain-based platform on 10 November 2026 to issue and verify its diplomas and certificates electronically. It was built with UNDP support and the Tunisian firm Kalis. AMI reports that it is meant to curb forgery and let employers and institutions in Mauritania and abroad check qualifications.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Siraj (SIRAGE) education platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[تيكنت تحتضن ورشة لتقييم نتائج مسابقة دخول الإعدادية ومراجعة التسجيل عبر منصة «سراج»](https://ainmauritanie.net/archives/4884)** — عين موريتانيا, 11 November 2026
-
-Mauritania's education ministry opened a workshop in Tekant on 11 November 2026. It reviews the 2026 results of the entrance competition for first-year lower secondary school. It also assesses candidate registration for national exams on the Siraj platform, ahead of the 2027 round. The workshop runs until 15 November.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -686,42 +496,6 @@ Mauritania's rural development company, SONADER, signed a memorandum with the Di
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">E-Government Development Index position</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[United Nations E-Government Survey 2026: From Digital Government to Agentic Government (25th Anniversary Edition)](https://desapublications.un.org/file/23141/download)** — United Nations Department of Economic and Social Affairs, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-The UN Department of Economic and Social Affairs published the full 2026 E-Government Survey report on 19 November 2026. It finds 151 of 194 countries in the high or very high groups of the E-Government Development Index and 1.95 billion people in countries below the global average. It has a chapter on agentic government.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[مشاورات مع القطاع الخاص لإعداد الميثاق الرقمي وتحديد الأولويات الوطنية](https://mtnima.gov.mr/%d9%85%d8%b4%d8%a7%d9%88%d8%b1%d8%a7%d8%aa-%d9%85%d8%b9-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5-%d9%84%d8%a5%d8%b9%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d8%ab%d8%a7/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 3 December 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital zakat management platform on Khidmati</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[الزكاة عبر الهاتف: إطلاق منصة رقمية لإدارتها على بوابة «خدماتي»](https://madar.mr/mauritanie/mauritania-digital-zakat-platform-launch-khidmati-20261127)** — Madar, 27 November 2026
-
-Mauritania launched a digital zakat management platform on its Khidmati portal on 27 November 2026. Payers can settle zakat by mobile phone and e-wallet. The platform links to the civil register and the social registry to identify beneficiaries. No user or collection figures were given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Khdamati remote transactions platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -729,6 +503,20 @@ Mauritania launched a digital zakat management platform on its Khidmati portal o
 **[إطلاق بوابة الوظيفة العمومية والعمل على منصة «خدماتي» بثماني خدمات رقمية](https://mtnima.gov.mr/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%88%d8%b8%d9%8a%d9%81%d8%a9-%d8%a7%d9%84%d8%b9%d9%85%d9%88%d9%85%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%b9/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 2 December 2026
 
 Two Mauritanian ministers launched a public service and labour portal in Nouakchott on 2 December 2026. The portal sits on the national Khidmati e-services platform. It offers eight digital services. These include career records and service certificates for civil servants, and declarations by employers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Government Development Index position</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[مشاورات مع القطاع الخاص لإعداد الميثاق الرقمي وتحديد الأولويات الوطنية](https://mtnima.gov.mr/%d9%85%d8%b4%d8%a7%d9%88%d8%b1%d8%a7%d8%aa-%d9%85%d8%b9-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5-%d9%84%d8%a5%d8%b9%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d8%ab%d8%a7/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 3 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -834,6 +622,20 @@ Mauritania's digital transformation ministry has opened Kitab, an electronic pla
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital system for nationality applications</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Réunion technique consacrée à la présentation du système numérique de gestion des demandes de nationalité mauritanienne](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209926-R%C3%A9union-technique-consacr%C3%A9e-%C3%A0-la-pr%C3%A9sentation-du-syst%C3%A8me-num%C3%A9rique-de-gestion-de)** — Agence Mauritanienne d'Information (AMI), 31 December 2026
+
+Web platform for naturalisation, reintegration and renunciation files; ANRPTS link planned for later phases.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -862,53 +664,9 @@ Mauritania's digital transformation ministry has opened a digital centre in Kiff
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Employment agency AI job-matching platforms</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[وكالة «تشغيل»: 3 منصات بالذكاء الاصطناعي و4 برامج للإدماج المهني](https://madar.mr/mauritanie/mauritania-techghil-employment-agency-launches-ai-job-platforms-four-integration-programmes-20261126)** — Madar, 26 November 2026
-
-Mauritania's employment agency Techghil launched three AI-based job-matching platforms on 26 November 2026. It also launched a skills-assessment platform and four professional-integration programmes. The employment minister said human oversight stays in assessment and selection.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Frameworks for classifying AI systems and governing their ethical use</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[On Mauritania's Independence Day, ESCWA Executive Secretary Reaffirms Support for Digital Transformation, Social Protection and Sustainable Development](https://www.unescwa.org/news/mauritania%E2%80%99s-independence-day-escwa-executive-secretary-reaffirms-support-digital)** — United Nations Economic and Social Commission for Western Asia (ESCWA), 28 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Guidelines for the safe and responsible use of generative AI</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[On Mauritania's Independence Day, ESCWA Executive Secretary Reaffirms Support for Digital Transformation, Social Protection and Sustainable Development](https://www.unescwa.org/news/mauritania%E2%80%99s-independence-day-escwa-executive-secretary-reaffirms-support-digital)** — United Nations Economic and Social Commission for Western Asia (ESCWA), 28 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -940,28 +698,10 @@ ELDMA Groupe opened Soko, a multi-shop online marketplace, in Nouakchott on 26 D
 
 </div>
 
-### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">BCM Fintech Program</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[البنك المركزي الموريتاني يختتم هاكاثون التكنولوجيا المالية ويكرّم الفرق الفائزة](https://web.archive.org/web/20261120215413/https://www.ami.mr/archives/273515)** — Agence mauritanienne d’information (AMI), 20 November 2026
-
-The Central Bank of Mauritania closed its fintech hackathon in Nouakchott on 20 November 2026. About 100 entrants competed in an ideas track and a sandbox track. Six teams won, in digital credit, buy-now-pay-later and crowdfunding, with support from the PAFIID programme and GIZ.
-
-</div>
-
-</div>
-
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#training-and-skills">Training and skills</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#research-institutions">Research institutions</a>
 </nav>
 
 ### Training and skills
@@ -1016,22 +756,6 @@ Mauritania's vocational training and digital transformation ministries formed a 
 
 </div>
 
-### Research institutions
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">University of Nouakchott and Moov Mauritel partnership agreement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mauritanie : l’enseignement supérieur accélère sa transformation numérique](https://www.agenceecofin.com/actualites-numerique/1611-143447-mauritanie-l-enseignement-superieur-accelere-sa-transformation-numerique)** — Agence Ecofin, 16 November 2026
-
-The University of Nouakchott and the operator Moov Mauritel signed a framework partnership agreement on 12 November 2026. It covers very-high-speed internet and fibre on campus, 5G, a smart campus with IoT services, and support for doctoral research and internships. No cost or timeline was reported.
-
-</div>
-
-</div>
-
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -1063,20 +787,6 @@ Mauritania's digital transformation ministry opened a GIZ-supported digital spac
 </nav>
 
 ### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Household living conditions survey 2025-2026 (EPCV)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ouverture d’un atelier de présentation des résultats définitifs de l’Enquête permanente sur les conditions de vie des ménages 2025-2026](https://ami.mr/fr/archives/305446)** — Agence mauritanienne d'information, 2 November 2026
-
-Mauritania's statistics agency ANSADE has its final 2025-2026 household survey results. The economy minister said monetary poverty fell from 28.2% in 2019 to 25.7% in 2025. Extreme poverty fell from 12.8% to 11.2%.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
