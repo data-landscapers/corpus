@@ -42,11 +42,7 @@ How far each African country has got towards ratifying the AfCFTA Protocol on Di
 
 ## index-sector-systems
 
-The information systems that run public health in each African country: what each does, where it is in use, and who owns, supplies and pays for it.
-
-## index-sector-systems-education
-
-The information systems that run public education in each African country: which have a working education management information system (EMIS), which only a yearly school census, and who runs, supplies and pays for each system.
+The information systems that run public health and education in each African country: what each does, where it is in use, and who runs, supplies and pays for it. Other sectors will follow.
 
 ## index-catalogue
 
@@ -116,11 +112,7 @@ The position of all 54 African countries on the AfCFTA Protocol on Digital Trade
 
 ## dataset-sector-systems
 
-The management information systems that run public health in 54 African countries, one row per system: what it does, whether it is in use, how widely, the software it is built on, where the data is held, and who owns, runs, supplies and funds it, with sources.
-
-## dataset-sector-systems-education
-
-The management information systems that run public education in 54 African countries, one row per system: what it does, whether it is in use, how often it is updated, what data it holds, the software it is built on, and who owns, runs, supplies and funds it, with sources.
+The management information systems that run public health and education in 54 African countries, one row per system: its sector, what it does, whether it is in use, how widely, the software it is built on, what data it holds and where, and who owns, runs, supplies and funds it, with sources.
 
 ## finance-slides-intro
 
@@ -140,11 +132,7 @@ Charts of the [shutdowns and outages table](../), redrawn whenever it changes. T
 
 ## sector-systems-charts-intro
 
-Charts of the [health systems table](../), redrawn whenever it changes. They count the systems our sources name, not every system there is, and some countries publish far more than others. Each image keeps its address, so a link to one always shows the latest data, and its footer gives the date. Reuse them freely under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Data Landscapers.
-
-## sector-systems-education-charts-intro
-
-Charts of the [education systems table](../), redrawn whenever it changes. They count the systems our sources name, not every system there is, and some countries publish far more than others. Each image keeps its address, so a link to one always shows the latest data, and its footer gives the date. Reuse them freely under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Data Landscapers.
+Charts of the [sector systems table](../), redrawn whenever it changes. They count the systems our sources name, not every system there is, and some countries publish far more than others. Each image keeps its address, so a link to one always shows the latest data, and its footer gives the date. Reuse them freely under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Data Landscapers.
 
 ## digital-trade-protocol-charts-intro
 

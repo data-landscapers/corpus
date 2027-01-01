@@ -2,13 +2,13 @@
 type: design-note
 reader: cc
 title: sector-systems-education.md — the system types for education
-last_reviewed: 2026-12-31
-status: published 31 December 2026, 526 systems in 54 countries
+last_reviewed: 2027-01-01
+status: published 31 December 2026; in the one sector systems table since 1 January 2027
 ---
 
 # Sector systems: education types
 
-Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. This note settles what is different about education. It has its own master, `outputs/datasets/sector-systems-education/`, and its own page, Education systems, because its columns differ from health's. IDs run on from health's in each country, so the two files can be joined.
+Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. This note settles what is different about education. Its rows sit in the one master with health's (`sector-systems.md` → *One table*).
 
 ## An EMIS is not a census
 
@@ -55,18 +55,18 @@ Anything else is typed by what it does: a yearly count is `Annual education cens
 
 **Higher and technical education are levels, not types.** A higher education management system passes or fails the same test as a school one, and an annual university count is a census. `education_level` tells them apart.
 
-## Four new columns
+## Four columns that are evidence for the type
 
-Education's file only. Each is evidence for the type, so a reader can apply a stricter or looser test than ours.
+Collected for education first; shared by every sector since the tables joined. Each is evidence for the type, so a reader can apply a stricter or looser test than ours.
 
 | Column | Values |
 |---|---|
-| education_level | Pre-primary; Primary; Secondary; Technical and vocational; Higher |
-| update_frequency | Once a year; Twice a year; Each term; Monthly or more often |
+| service_level | Pre-primary; Primary; Secondary; Technical and vocational; Higher |
+| update_frequency | Once a year; Twice a year; Each term or quarter; Monthly or more often |
 | data_held | Administration; Attendance; Learning outcomes; Pupil movement |
-| record_level | School totals; Named individuals |
+| record_level | Site totals; Named individuals |
 
-`dataset-systems.py` then enforces the test: a running system typed EMIS needs `update_frequency` of Each term or more often and two values in `data_held`, each with a quote in the evidence file. `record_reach` stays for patient records only.
+`dataset-systems.py` then enforces the test: a running system typed EMIS needs `update_frequency` of Each term or quarter, or more often, and two values in `data_held`, each with a quote in the evidence file. `record_reach` stays for patient records only.
 
 ## What was found
 

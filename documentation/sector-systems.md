@@ -2,17 +2,28 @@
 type: design-note
 reader: cc
 title: sector-systems.md — the sector management information systems dataset
-last_reviewed: 2026-12-31
-status: health published 31 December 2026, 54 countries and 926 rows, at /datasets/sector-systems/
+last_reviewed: 2027-01-01
+status: health and education published in one table since 1 January 2027, at /datasets/sector-systems/
 ---
 
 # Sector systems
 
-**Question it answers:** which management information systems run public sectors in Africa, where is each in use, and who owns, supplies, runs and pays for them? Health first; other sectors follow in the same structure.
+**Question it answers:** which management information systems run public sectors in Africa, where is each in use, and who owns, supplies, runs and pays for them? Health and education; other sectors follow in the same structure.
 
-**One sector at a time, published only when all 54 countries are collected** *(Bill, 2026-12-31, R204)*. Once health is live, the next sector is built in files of its own beside the published ones, and moves in when its 54 are complete: the nightly update and the page read the published files alone.
+**One sector at a time, published only when all 54 countries are collected** *(Bill, 2026-12-31, R204)*. The next sector is built in `outputs/datasets/sector-systems-{sector}/`, with a copy of the metadata, and joins when its 54 are complete (*One table*, below).
 
-Fields: `outputs/datasets/sector-systems/metadata.csv`. Types: `lookups/system-types.csv`. Education, which has its own types, columns, file and page: `sector-systems-education.md`. Products: `lookups/system-products.csv`. Rows are checked and applied by `scripts/dataset-systems.py`. The preparatory work, and its unread first-pass country lists, are in `C:\Research\projects\sector-mis`.
+Fields: `outputs/datasets/sector-systems/metadata.csv`. Types: `lookups/system-types.csv`. Education's types and EMIS test: `sector-systems-education.md`. Products: `lookups/system-products.csv`. Rows are checked and applied by `scripts/dataset-systems.py`. The preparatory work, and its unread first-pass country lists, are in `C:\Research\projects\sector-mis`.
+
+## One table
+
+*(Bill, 2027-01-01.)* One master, one page and one charts page for every published sector, with a `sector` column.
+
+- **No column belongs to one sector.** Where values differ by sector (`service_level`, `data_held`), metadata lists them as `Health: A; B. Education: C`, which the scripts read. A new sector adds its values there, never a column.
+- **Not yet collected is not blank.** A field nobody has looked for in a sector says so in its definition. Service level, update frequency, data held and record level are education's so far; record reach is health's.
+- **`function`** is what a system does in terms every sector shares. It follows from `system_type` through `lookups/system-types.csv`; `--refill` fills it.
+- **`last_updated`, `update_reason`, `revision_details`** are read from the change log at publication and are not in the master.
+- **One system, one row**, even where two sectors use it: it goes to the sector it serves. The check fails on a name two sectors share with a source in common.
+- **Joining a sector**: append its rows; move its pieces and considered files in, named for the sector; re-key its log rows; add it to `PUBLISHED` (`dataset-systems.py`), `SECTORS` (`dataset-sector-systems.py`, `incident-charts-pptx.py`) and the sections in `incident-slides.py`, whose anchor must be the sector's id.
 
 ## Rows
 
@@ -60,7 +71,7 @@ A lookup, not a dataset: a product joins it when a second country uses it, is co
 
 ## Pieces
 
-A **piece** is one system named in one held record, with whatever else that record says of it. `scripts/system-pieces.py` finds them, tests each quote against the record, and joins a piece to a row by country and name; `lookups/system-aliases.csv` adds names a row does not carry. A joined piece fills only blank cells. All pieces stay in `outputs/datasets/sector-systems/pieces.csv`, so each filled cell keeps its own source. The quotes stay in `prep/`, since this repository is public.
+A **piece** is one system named in one held record, with whatever else that record says of it. `scripts/system-pieces.py` finds them, tests each quote against the record, and joins a piece to a row by country and name; `lookups/system-aliases.csv` adds names a row does not carry. A joined piece fills only blank cells. All pieces stay in `outputs/datasets/sector-systems/pieces-{sector}.csv`, so each filled cell keeps its own source. The quotes stay in `prep/`, since this repository is public.
 
 **Haiku reads, a session confirms.** What a Haiku piece could fill waits in `offered` until a session has opened the record and set `reader` to `confirmed` or `refused`.
 

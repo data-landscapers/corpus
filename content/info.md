@@ -171,54 +171,35 @@ We found no other country-by-country list of this protocol's status. The African
 Click a row to see the full record and its sources. The Charts button opens a map, the steps taken so far, and a comparison with how fast the main agreement was ratified.
 
 
-## Health systems
+## Sector systems
 
-Public health runs on information systems: software that counts cases, holds patient records, orders medicines, registers health workers and pays claims. This table lists them by name, one row per system in each country. It says what each does, whether it is in use, how widely, and who is behind it.
+Public services run on information systems: software that counts cases and pupils, keeps records, orders medicines, registers exam candidates, manages staff and pays claims and grants. This table lists them by name, one row per system in each country. It says what each does, whether it is in use, and who is behind it. It covers health and education. Other sectors will follow, each once all 54 countries are done.
 
-It covers national systems, and others that a public programme relies on across several facilities. The software of a single private hospital is left out. So are birth and death registration, vaccination registries, blood banks and telemedicine.
+It covers national systems, and others that a public programme relies on across several sites. The software of a single hospital, school or university is left out. So are birth and death registration, vaccination registries, blood banks, telemedicine, learning platforms and online teaching.
 
-**What a system does.** Each has one or more of twelve types. Some are easily confused:
+**What a system does.** `function` says it in terms both sectors share, such as workforce or supplies, so they can be compared. `system_type` says it in the sector's own terms. Some types are easily confused:
 
 - **Routine health statistics** are the totals each facility reports. **Patient records** follow one person.
 - **Disease programme case management** also follows named patients, but for one programme, such as HIV or tuberculosis.
 - **Hospital administration** runs a hospital's beds, bills and stock. A system that also holds patient records is listed under both only if other facilities can open them.
-- **Disease surveillance** raises the alarm about outbreaks. It is separate from the monthly totals.
-
-**Whether it is in use.** "In use" and "Rolling out" need evidence from 2020 or later that the system works with real data. "Pilot" is a trial, however many sites it has. "Planned" includes systems ordered or launched without proof of use. "Unconfirmed" means it once ran and nothing since 2020 shows that it still does. "Discontinued" needs a source saying that it stopped.
-
-**Who is behind it.** The owner has the stated right to the system, and the manager runs it day to day. The supplier provides the software, the implementer installs it and trains staff, and the funder pays. We fill each only where a source says so. A ministry that uses a system is not assumed to own it. The product is the software underneath: many systems with local names are built on the same one, such as DHIS2.
-
-**A blank means we found no source, not "no".** A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a health service is. State funding is probably undercounted, because donors tend to publish what they pay for.
-
-Confidence says how well the row is supported. High needs two independent sources, one of them from 2024 or later. Low means one source, or only the supplier's word.
-
-Click a row to see the full record and its sources. The Charts button opens charts of what the systems do, which countries have them, the software they share and who has paid. [Education systems](/datasets/sector-systems-education/) has a table of its own; other sectors will follow.
-
-
-## Education systems
-
-Public education runs on information systems: software that counts schools and pupils, keeps their records, registers exam candidates, allocates places, manages teachers and pays grants. This table lists them by name, one row per system in each country. It says what each does, whether it is in use, and who is behind it.
-
-It covers national systems, and others that a public programme relies on across several schools. One school's or university's own software is left out. So are learning platforms, digital textbooks and online teaching.
+- **Learner and school records** are a register of pupils or an attendance tool standing alone. Inside an EMIS these get no row of their own.
 
 **Many systems called an EMIS are only a yearly school census.** We list a system as an education management information system only if sources show two things, whatever its name:
 
 - **It is updated regularly**: schools or local offices put data in at least once a term. A ministry's standing order to do so counts, and the row says when that is all we found.
 - **It holds two or more kinds of data**: administration, attendance, learning outcomes, and pupil movement such as transfers and dropping out.
 
-A system that fails is listed by what it does, usually as an **annual education census**. A register of pupils or an attendance tool standing alone is **learner and school records**. Inside an EMIS these get no row of their own. Some systems pass the test without being called an EMIS.
+A system that fails is listed by what it does, usually as an **annual education census**.
 
-An EMIS may reach only some schools, or one state of a federal country. The full record gives its scale where a source does.
+**Whether it is in use.** "In use" and "Rolling out" need evidence from 2020 or later that the system works with real data. "Pilot" is a trial, however many sites it has. "Planned" includes systems ordered or launched without proof of use. "Unconfirmed" means it once ran and nothing since 2020 shows that it still does. "Discontinued" needs a source saying that it stopped.
 
-**Whether it is in use.** "In use" and "Rolling out" need evidence from 2020 or later that the system works with real data. "Pilot" is a trial, however many schools it has. "Planned" includes systems ordered or launched without proof of use. "Unconfirmed" means it once ran and nothing since 2020 shows that it still does. "Discontinued" needs a source saying that it stopped.
+**Who is behind it.** The owner has the stated right to the system, and the manager runs it day to day. The supplier provides the software, the implementer installs it and trains staff, and the funder pays. We fill each only where a source says so. A ministry that uses a system is not assumed to own it. The product is the software underneath: many systems with local names are built on the same one, such as DHIS2.
 
-**Who is behind it.** The owner has the stated right to the system, and the manager runs it day to day. The supplier provides the software, the implementer installs it and trains staff, and the funder pays. We fill each only where a source says so.
-
-**A blank means we found no source, not "no".** A missing row does not mean the country has no such system, and a country may update its system more often than our sources say. Some countries publish far more than others, so the number of rows is a poor guide to how digital a school service is.
+**A blank means we found no source, not "no".** A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a service is. State funding is probably undercounted, because donors tend to publish what they pay for. Service level, how often a system is updated, the data it holds and its record level have been collected for education only so far.
 
 Confidence says how well the row is supported. High needs two independent sources, one of them from 2024 or later. Low means one source, or only the supplier's word.
 
-Click a row to see the full record and its sources. The Charts button opens a map of which countries have a working EMIS, and charts of what the systems hold and do.
+Click a row to see the full record and its sources. The Charts button opens charts of each sector, and goes straight to a sector's own when the table is filtered to it.
 
 
 ## Institution hosting

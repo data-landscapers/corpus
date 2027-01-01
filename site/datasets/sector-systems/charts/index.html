@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Health systems: charts — Data Landscapers</title>
-<meta name="description" content="Charts of the information systems that run public health in 54 African countries: what they do, which are in use, the software they share and who pays.">
-<meta name="source-digest" content="72473b6450ff222f">
+<title>Sector systems: charts — Data Landscapers</title>
+<meta name="description" content="Charts of the information systems that run public health and education in 54 African countries: what they do, which are in use, the software they share and who pays.">
+<meta name="source-digest" content="6f8dc14f1246569d">
 <link rel="canonical" href="https://corpus.data-landscapers.io/datasets/sector-systems/charts/">
 <link rel="stylesheet" href="../../../assets/css/main.css?v=c7777c77">
 <link rel="stylesheet" href="../../../assets/css/corpus.css?v=592d7d90">
@@ -77,8 +77,7 @@
                 <li><a href="https://corpus.data-landscapers.io/datasets/cyber-incidents/">Cyber incidents</a></li>
                 <li><a href="https://corpus.data-landscapers.io/datasets/internet-shutdowns/">Shutdowns &amp; Outages</a></li>
                 <li><a href="https://corpus.data-landscapers.io/datasets/digital-trade-protocol/">Digital trade protocol</a></li>
-                <li><a href="https://corpus.data-landscapers.io/datasets/sector-systems/">Health systems</a></li>
-                <li><a href="https://corpus.data-landscapers.io/datasets/sector-systems-education/">Education systems</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/sector-systems/">Sector systems</a></li>
               </ul>
             </li>
             <li><a href="https://corpus.data-landscapers.io/whos-who/">Who&#x27;s Who</a></li>
@@ -131,62 +130,113 @@
     <p class="ds-kicker">Datasets</p>
     <div class="mat-head">
       <div class="mat-titlebar">
-        <h1 class="mat-title">Health systems<button type="button" class="info-btn" popovertarget="info-health-systems" aria-label="About this page">i</button></h1>
-        <nav class="mat-tabs" aria-label="Datasets"><a href="https://corpus.data-landscapers.io/finance/">Finance</a> <a href="https://corpus.data-landscapers.io/datasets/data-centres/">Data centres</a> <a href="https://corpus.data-landscapers.io/datasets/institution-hosting/">Institution hosting</a> <a href="https://corpus.data-landscapers.io/datasets/cyber-incidents/">Cyber incidents</a> <a href="https://corpus.data-landscapers.io/datasets/internet-shutdowns/">Shutdowns &amp; Outages</a> <a href="https://corpus.data-landscapers.io/datasets/digital-trade-protocol/">Digital trade protocol</a> <a href="https://corpus.data-landscapers.io/datasets/sector-systems-education/">Education systems</a></nav>
+        <h1 class="mat-title">Sector systems<button type="button" class="info-btn" popovertarget="info-sector-systems" aria-label="About this page">i</button></h1>
+        <nav class="mat-tabs" aria-label="Datasets"><a href="https://corpus.data-landscapers.io/finance/">Finance</a> <a href="https://corpus.data-landscapers.io/datasets/data-centres/">Data centres</a> <a href="https://corpus.data-landscapers.io/datasets/institution-hosting/">Institution hosting</a> <a href="https://corpus.data-landscapers.io/datasets/cyber-incidents/">Cyber incidents</a> <a href="https://corpus.data-landscapers.io/datasets/internet-shutdowns/">Shutdowns &amp; Outages</a> <a href="https://corpus.data-landscapers.io/datasets/digital-trade-protocol/">Digital trade protocol</a></nav>
       </div>
       <div class="mat-buttons">
-        <a class="feedback-ask" href="mailto:info@data-landscapers.io?subject=Corpus%20feedback%20%E2%80%94%20Health%20systems&amp;body=Page%3A%20https%3A//corpus.data-landscapers.io/datasets/sector-systems/charts/%0A%0AWrong%2C%20missing%2C%20or%20useful%20%E2%80%94%20and%20if%20you%20used%20it%2C%20what%20for%3A%0A%0A">Useful? Wrong? Tell us</a>
+        <a class="feedback-ask" href="mailto:info@data-landscapers.io?subject=Corpus%20feedback%20%E2%80%94%20Sector%20systems&amp;body=Page%3A%20https%3A//corpus.data-landscapers.io/datasets/sector-systems/charts/%0A%0AWrong%2C%20missing%2C%20or%20useful%20%E2%80%94%20and%20if%20you%20used%20it%2C%20what%20for%3A%0A%0A">Useful? Wrong? Tell us</a>
       </div>
     </div>
     </div>
-    <div class="info-pop" id="info-health-systems" popover>
-<button type="button" class="info-pop__close" popovertarget="info-health-systems" popovertargetaction="hide" aria-label="Close">&times;</button>
-<p>Public health runs on information systems: software that counts cases, holds patient records, orders medicines, registers health workers and pays claims. This table lists them by name, one row per system in each country. It says what each does, whether it is in use, how widely, and who is behind it.</p>
-<p>It covers national systems, and others that a public programme relies on across several facilities. The software of a single private hospital is left out. So are birth and death registration, vaccination registries, blood banks and telemedicine.</p>
-<p><strong>What a system does.</strong> Each has one or more of twelve types. Some are easily confused:</p>
+    <div class="info-pop" id="info-sector-systems" popover>
+<button type="button" class="info-pop__close" popovertarget="info-sector-systems" popovertargetaction="hide" aria-label="Close">&times;</button>
+<p>Public services run on information systems: software that counts cases and pupils, keeps records, orders medicines, registers exam candidates, manages staff and pays claims and grants. This table lists them by name, one row per system in each country. It says what each does, whether it is in use, and who is behind it. It covers health and education. Other sectors will follow, each once all 54 countries are done.</p>
+<p>It covers national systems, and others that a public programme relies on across several sites. The software of a single hospital, school or university is left out. So are birth and death registration, vaccination registries, blood banks, telemedicine, learning platforms and online teaching.</p>
+<p><strong>What a system does.</strong> <code>function</code> says it in terms both sectors share, such as workforce or supplies, so they can be compared. <code>system_type</code> says it in the sector's own terms. Some types are easily confused:</p>
 <ul>
 <li><strong>Routine health statistics</strong> are the totals each facility reports. <strong>Patient records</strong> follow one person.</li>
 <li><strong>Disease programme case management</strong> also follows named patients, but for one programme, such as HIV or tuberculosis.</li>
 <li><strong>Hospital administration</strong> runs a hospital's beds, bills and stock. A system that also holds patient records is listed under both only if other facilities can open them.</li>
-<li><strong>Disease surveillance</strong> raises the alarm about outbreaks. It is separate from the monthly totals.</li>
+<li><strong>Learner and school records</strong> are a register of pupils or an attendance tool standing alone. Inside an EMIS these get no row of their own.</li>
 </ul>
+<p><strong>Many systems called an EMIS are only a yearly school census.</strong> We list a system as an education management information system only if sources show two things, whatever its name:</p>
+<ul>
+<li><strong>It is updated regularly</strong>: schools or local offices put data in at least once a term. A ministry's standing order to do so counts, and the row says when that is all we found.</li>
+<li><strong>It holds two or more kinds of data</strong>: administration, attendance, learning outcomes, and pupil movement such as transfers and dropping out.</li>
+</ul>
+<p>A system that fails is listed by what it does, usually as an <strong>annual education census</strong>.</p>
 <p><strong>Whether it is in use.</strong> "In use" and "Rolling out" need evidence from 2020 or later that the system works with real data. "Pilot" is a trial, however many sites it has. "Planned" includes systems ordered or launched without proof of use. "Unconfirmed" means it once ran and nothing since 2020 shows that it still does. "Discontinued" needs a source saying that it stopped.</p>
 <p><strong>Who is behind it.</strong> The owner has the stated right to the system, and the manager runs it day to day. The supplier provides the software, the implementer installs it and trains staff, and the funder pays. We fill each only where a source says so. A ministry that uses a system is not assumed to own it. The product is the software underneath: many systems with local names are built on the same one, such as DHIS2.</p>
-<p><strong>A blank means we found no source, not "no".</strong> A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a health service is. State funding is probably undercounted, because donors tend to publish what they pay for.</p>
+<p><strong>A blank means we found no source, not "no".</strong> A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a service is. State funding is probably undercounted, because donors tend to publish what they pay for. Service level, how often a system is updated, the data it holds and its record level have been collected for education only so far.</p>
 <p>Confidence says how well the row is supported. High needs two independent sources, one of them from 2024 or later. Low means one source, or only the supplier's word.</p>
-<p>Click a row to see the full record and its sources. The Charts button opens charts of what the systems do, which countries have them, the software they share and who has paid. <a target="_blank" rel="noopener" href="/datasets/sector-systems-education/">Education systems</a> has a table of its own; other sectors will follow.</p>
+<p>Click a row to see the full record and its sources. The Charts button opens charts of each sector, and goes straight to a sector's own when the table is filtered to it.</p>
 </div>
 
-    <div class="byline">5 charts &nbsp;·&nbsp; data to 1 January 2027</div>
+    <nav class="article-toc" aria-label="Charts by sector">
+    <a href="#all">All sectors</a>
+    <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+    <a href="#health">Health</a>
+    <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+    <a href="#education">Education</a>
+    </nav>
+
+    <div class="byline">12 charts &nbsp;·&nbsp; data to 1 January 2027</div>
 
     <div class="fs-intro">
-<p>Charts of the <a href="../">health systems table</a>, redrawn whenever it changes. They count the systems our sources name, not every system there is, and some countries publish far more than others. Each image keeps its address, so a link to one always shows the latest data, and its footer gives the date. Reuse them freely under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, crediting Data Landscapers.</p>
+<p>Charts of the <a href="../">sector systems table</a>, redrawn whenever it changes. They count the systems our sources name, not every system there is, and some countries publish far more than others. Each image keeps its address, so a link to one always shows the latest data, and its footer gives the date. Reuse them freely under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, crediting Data Landscapers.</p>
     </div>
 
     <div class="fs-bar">
-      <a class="btn btn--sm" href="../">&larr; Health systems</a>
+      <a class="btn btn--sm" href="../">&larr; Sector systems</a>
     </div>
 
+    <h2 class="section-heading" id="all">All sectors</h2>
+    <div class="fs-grid">
+      <figure id="sectors">
+        <a href="sectors.png"><img src="sectors.png?v=6f8dc14f1246569d" width="1960" height="1103" loading="lazy" alt="What each sector has running. The widest difference is in supplies: in use or rolling out in 49 countries for health and 8 for education."></a>
+        <figcaption><span>What each sector has running</span><a class="dl" href="sectors.png" download>&darr; PNG</a></figcaption>
+      </figure>
+    </div>
+
+    <h2 class="section-heading" id="health">Health</h2>
     <div class="fs-grid">
       <figure id="types-and-status">
-        <a href="types-and-status.png"><img src="types-and-status.png?v=72473b6450ff222f" width="1960" height="1103" loading="lazy" alt="What the systems do, and which are in use. 657 of 926 systems are in use or rolling out. The most still only planned are for patient records: 26 of 116."></a>
-        <figcaption><span>What the systems do, and which are in use</span><a class="dl" href="types-and-status.png" download>&darr; PNG</a></figcaption>
+        <a href="types-and-status.png"><img src="types-and-status.png?v=6f8dc14f1246569d" width="1960" height="1103" loading="lazy" alt="What health systems do, and which are in use. 657 of 926 systems are in use or rolling out. The most still only planned are for patient records: 26 of 116."></a>
+        <figcaption><span>What health systems do, and which are in use</span><a class="dl" href="types-and-status.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="country-by-type">
-        <a href="country-by-type.png"><img src="country-by-type.png?v=72473b6450ff222f" width="1960" height="1103" loading="lazy" alt="Which kinds of system each country has. Most widespread: routine health statistics, in use or rolling out in 52 of 54 countries. Least: facility registry, in 24."></a>
-        <figcaption><span>Which kinds of system each country has</span><a class="dl" href="country-by-type.png" download>&darr; PNG</a></figcaption>
+        <a href="country-by-type.png"><img src="country-by-type.png?v=6f8dc14f1246569d" width="1960" height="1103" loading="lazy" alt="Which kinds of health system each country has. Most widespread: routine health statistics, in use or rolling out in 52 of 54 countries. Least: facility registry, in 24."></a>
+        <figcaption><span>Which kinds of health system each country has</span><a class="dl" href="country-by-type.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="products">
-        <a href="products.png"><img src="products.png?v=72473b6450ff222f" width="1960" height="1103" loading="lazy" alt="The software many countries share. DHIS2 is in use or rolling out in 53 of 54 countries. The next most widespread, VigiFlow, is in 16."></a>
-        <figcaption><span>The software many countries share</span><a class="dl" href="products.png" download>&darr; PNG</a></figcaption>
+        <a href="products.png"><img src="products.png?v=6f8dc14f1246569d" width="1960" height="1103" loading="lazy" alt="The health software many countries share. DHIS2 is in use or rolling out in 53 of 54 countries. The next most widespread, VigiFlow, is in 16."></a>
+        <figcaption><span>The health software many countries share</span><a class="dl" href="products.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="dhis2">
-        <a href="dhis2.png"><img src="dhis2.png?v=72473b6450ff222f" width="1960" height="1103" loading="lazy" alt="What countries use DHIS2 for. Free software from the University of Oslo, built to compile routine statistics. 43 countries use it for something else."></a>
+        <a href="dhis2.png"><img src="dhis2.png?v=6f8dc14f1246569d" width="1960" height="1103" loading="lazy" alt="What countries use DHIS2 for. Free software from the University of Oslo, built to compile routine statistics. 43 countries use it for something else."></a>
         <figcaption><span>What countries use DHIS2 for</span><a class="dl" href="dhis2.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="funders">
-        <a href="funders.png"><img src="funders.png?v=72473b6450ff222f" width="1960" height="1103" loading="lazy" alt="Who has paid for the systems. US government money is behind 128 of the 260 systems whose funder is known. The country’s own state is named for 26."></a>
-        <figcaption><span>Who has paid for the systems</span><a class="dl" href="funders.png" download>&darr; PNG</a></figcaption>
+        <a href="funders.png"><img src="funders.png?v=6f8dc14f1246569d" width="1960" height="1103" loading="lazy" alt="Who has paid for health systems. US government money is behind 128 of the 260 systems whose funder is known. The country’s own state is named for 26."></a>
+        <figcaption><span>Who has paid for health systems</span><a class="dl" href="funders.png" download>&darr; PNG</a></figcaption>
+      </figure>
+    </div>
+
+    <h2 class="section-heading" id="education">Education</h2>
+    <div class="fs-grid">
+      <figure id="education-emis">
+        <a href="education-emis.png"><img src="education-emis.png?v=6f8dc14f1246569d" width="1960" height="1103" loading="lazy" alt="Which countries have a working EMIS. 26 of 54 countries have one in use or rolling out. In 27 we found only a yearly school census, often called an EMIS."></a>
+        <figcaption><span>Which countries have a working EMIS</span><a class="dl" href="education-emis.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="education-data-held">
+        <a href="education-data-held.png"><img src="education-data-held.png?v=6f8dc14f1246569d" width="1960" height="1103" loading="lazy" alt="What a working EMIS holds. 17 of 36 systems are shown holding all four kinds of data. The least common is learning outcomes: 24."></a>
+        <figcaption><span>What a working EMIS holds</span><a class="dl" href="education-data-held.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="education-types-and-status">
+        <a href="education-types-and-status.png"><img src="education-types-and-status.png?v=6f8dc14f1246569d" width="1960" height="1103" loading="lazy" alt="What education systems do, and which are in use. 398 of 525 systems are in use or rolling out. The most still only planned are for learner and school records: 18 of 82."></a>
+        <figcaption><span>What education systems do, and which are in use</span><a class="dl" href="education-types-and-status.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="education-country-by-type">
+        <a href="education-country-by-type.png"><img src="education-country-by-type.png?v=6f8dc14f1246569d" width="1960" height="1103" loading="lazy" alt="Which kinds of education system each country has. Most widespread: annual education census, in use or rolling out in 52 of 54 countries. Least: school supplies and meals, in 8."></a>
+        <figcaption><span>Which kinds of education system each country has</span><a class="dl" href="education-country-by-type.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="education-products">
+        <a href="education-products.png"><img src="education-products.png?v=6f8dc14f1246569d" width="1960" height="1103" loading="lazy" alt="The education software many countries share. StatEduc is in use or rolling out in 9 of 54 countries. The next most widespread, DHIS2, is in 8."></a>
+        <figcaption><span>The education software many countries share</span><a class="dl" href="education-products.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="education-funders">
+        <a href="education-funders.png"><img src="education-funders.png?v=6f8dc14f1246569d" width="1960" height="1103" loading="lazy" alt="Who has paid for education systems. World Bank money is behind 40 of the 88 systems whose funder is known. The country’s own state is named for 4."></a>
+        <figcaption><span>Who has paid for education systems</span><a class="dl" href="education-funders.png" download>&darr; PNG</a></figcaption>
       </figure>
     </div>
 

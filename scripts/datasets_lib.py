@@ -37,6 +37,12 @@ def columns(name):
     return [m["column"] for m in metadata(name)]
 
 
+def sector_values(name, column):
+    """A list column whose values differ by sector, written "Health: A; B. Education: C": {sector: {values}}."""
+    text = next(m["values"] for m in metadata(name) if m["column"] == column)
+    return {s.lower(): {v.strip() for v in vs.split(";")} for s, vs in re.findall(r"([A-Z][a-z ]+): ([^.]+)", text)}
+
+
 def read(name):
     with open(master_path(name), encoding="utf-8", newline="") as f:
         return list(csv.DictReader(f))

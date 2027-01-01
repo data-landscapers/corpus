@@ -4,7 +4,7 @@
     python scripts/incident-charts-pptx.py NAME [--src CSV] [--out PPTX]
 
 NAME: cyber-incidents, internet-shutdowns (Bill, 2026-12-21), sector-systems, digital-trade-protocol
-(Bill, 2026-12-31), sector-systems-education. `incident-slides.py` publishes each
+(Bill, 2026-12-31). `incident-slides.py` publishes each
 as its dataset's charts page. Reads `outputs/datasets/{name}/{name}.csv` and, for the maps,
 `site/maturity/data/africa.json`.
 
@@ -12,8 +12,9 @@ Cyber incidents: where; what happened to whom (sector by type); what was harmed;
 South Africa against the rest; what officials did.
 Shutdowns & Outages: where; every deliberate cut and platform block on a 2026 timeline; the causes;
 how long losses lasted; which services stopped.
-Health systems: types by status; countries by type; shared products; what DHIS2 does; funders.
-Education systems: a map of which countries have a working EMIS and which only a yearly census; what each running
+Sector systems: what each sector has running, by function; then, sector by sector, the slides below.
+Health: types by status; countries by type; shared products; what DHIS2 does; funders.
+Education: a map of which countries have a working EMIS and which only a yearly census; what each running
 EMIS holds; then types by status, countries by type, shared products and funders, as for health.
 Digital trade protocol: a map by stage; the steps each country has taken; deposits since adoption,
 against the main agreement's.
@@ -32,7 +33,7 @@ from pptx.enum.text import PP_ALIGN, MSO_ANCHOR  # noqa: E402
 from pptx.enum.shapes import MSO_SHAPE  # noqa: E402
 
 ap = argparse.ArgumentParser()
-ap.add_argument("name", choices=("cyber-incidents", "internet-shutdowns", "sector-systems", "sector-systems-education", "digital-trade-protocol"))
+ap.add_argument("name", choices=("cyber-incidents", "internet-shutdowns", "sector-systems", "digital-trade-protocol"))
 ap.add_argument("--src")
 ap.add_argument("--out")
 a = ap.parse_args()
@@ -383,12 +384,54 @@ def dhis2(src, seen, fair, LEVEL):
     bars(s, 0.6, 2.5, 12.1, min(0.5, 4.0 / len(every)), [(t, [len(jobs[t]), len(pil[t] - jobs[t])]) for t in every], [RED, SHADES[1]], 3.6, 14)
 
 
-def health():
-    systems("Health systems table", f"Public health systems recorded to {TODAY.day} {TODAY:%B %Y}.", 4)
+SECTORS = [("health", "Health", RED), ("education", "Education", BLUE)]
 
 
-def education():
-    src = "Education systems table"
+def sectors():
+    """The sectors side by side, then each sector's own slides with the rows narrowed to it."""
+    global rows, N, by_country
+    every, src = rows, "Sector systems table"
+    s = slide()
+    held, kinds = collections.defaultdict(set), collections.defaultdict(set)
+    for r in every:
+        for f in vals(r, "function"):
+            kinds[f].add(r["sector"])
+            if r["status"] in ("In use", "Rolling out"): held[f, r["sector"]].add(r["country"])
+    def n(f, k): return len(held[f, k])
+    order = sorted(kinds, key=lambda f: (-sum(n(f, k) for k, _, _ in SECTORS), f))
+    both = [f for f in order if len(kinds[f]) == len(SECTORS)]
+    (h, _, _), (e, _, _) = SECTORS[:2]
+    gap = max(both, key=lambda f: abs(n(f, h) - n(f, e)))
+    frame(s, "What each sector has running",
+          f"The widest difference is in {low(gap)}: in use or rolling out in {n(gap, h)} countries for health and {n(gap, e)} for education.",
+          f"Public systems recorded to {TODAY.day} {TODAY:%B %Y}. A gap means no source was found, not that there is no system. "
+          "Administration is running hospitals, or an education management information system. Registers are official lists of sites or qualifications. "
+          "Service delivery is work of the sector’s own, such as laboratory tests or examinations.", src)
+    legend(s, 0.6, 1.85, [(lbl, c) for _, lbl, c in SECTORS])
+    head(s, 11.7, 1.9, "Countries", 1.1)
+    y, x, rh = 2.3, 3.6, 4.2 / len(order)
+    bh = rh * 0.8 / len(SECTORS)
+    for i, f in enumerate(order):
+        text(s, 0.6, y + i * rh, x - 0.72, rh, f, 14, align=RIGHT, anchor=MID)
+        for j, (k, lbl, c) in enumerate(SECTORS):
+            yy = y + i * rh + rh * 0.1 + j * bh
+            if k not in kinds[f]:
+                text(s, x, yy, 3.5, bh, f"{lbl}: not a type we record", 10, color=FAINT, anchor=MID)
+                continue
+            w = 8.3 * n(f, k) / 54
+            if w: box(s, x, yy, w, bh, c, line=PAPER)
+            text(s, x + w + 0.08, yy, 0.6, bh, str(n(f, k)), 11, color=INK2, bold=True, anchor=MID)
+    for key, _, _ in SECTORS:
+        rows = [r for r in every if r["sector"] == key]
+        N, by_country = len(rows), collections.Counter(r["country"] for r in rows)
+        {"health": health, "education": education}[key](src)
+
+
+def health(src):
+    systems(src, f"Public health systems recorded to {TODAY.day} {TODAY:%B %Y}.", 4, "health")
+
+
+def education(src):
     seen = f"Public education systems recorded to {TODAY.day} {TODAY:%B %Y}."
     EMIS, CENSUS, RUN = "Education management (EMIS)", "Annual education census", ("In use", "Rolling out")
     WIDE = ("Most sites nationally", "All intended sites")
@@ -438,10 +481,10 @@ def education():
           "Pupil movement: transfers, repetition, dropping out.", src)
     head(s, 11.7, 2.03, "Systems", 1.1)
     bars(s, 0.6, 2.5, 12.1, 0.9, [(k, [holds[k]]) for k in order], [RED], 3.0, 16)
-    systems(src, seen, 2)
+    systems(src, seen, 2, "education")
 
 
-def systems(src, seen, fewest):
+def systems(src, seen, fewest, sector):
     """The slides the sectors share; `fewest` is how many countries a product needs to be shown."""
     fair = "A gap means no source was found, not that there is no system."
     live = [r for r in rows if r["status"] in ("In use", "Rolling out")]
@@ -456,7 +499,7 @@ def systems(src, seen, fewest):
         for t in vals(r, "system_type"): kinds[t][r["status"]] += 1
     order = sorted(kinds, key=lambda k: (-sum(kinds[k].values()), k))
     plan = max(order, key=lambda k: kinds[k]["Planned"])
-    frame(s, "What the systems do, and which are in use",
+    frame(s, f"What {sector} systems do, and which are in use",
           f"{len(live)} of {N} systems are in use or rolling out. The most still only planned are for {low(plan)}: "
           f"{kinds[plan]['Planned']} of {sum(kinds[plan].values())}.",
           f"{seen} A system that does two jobs is counted in both. In use and rolling out need evidence from 2020 or later. "
@@ -474,7 +517,7 @@ def systems(src, seen, fewest):
     def level(t, k): return next((i for i, (_, ss, _) in enumerate(LEVEL) if held[(t, k)] & set(ss)), None)
     run = {t: sum(level(t, k) == 0 for k in by_country) for t in kinds}
     order = sorted(kinds, key=lambda t: (-run[t], t))
-    frame(s, "Which kinds of system each country has",
+    frame(s, f"Which kinds of {sector} system each country has",
           f"Most widespread: {low(order[0])}, in use or rolling out in {run[order[0]]} of {places} countries. "
           f"Least: {low(order[-1])}, in {run[order[-1]]}.",
           f"{seen} {fair} Some countries publish far more than others. Pale: none found, or only a system that has stopped or cannot be confirmed.", src)
@@ -502,7 +545,7 @@ def systems(src, seen, fewest):
         if len(vals(r, "product")) == 1 and r["licence_type"]: free[vals(r, "product")[0]] = r["licence_type"]
     top = sorted((p for p in where if len(where[p]) >= fewest), key=lambda p: (-len(where[p]), p.lower()))[:16]
     named = sum(bool(r["product"]) for r in live)
-    frame(s, "The software many countries share",
+    frame(s, f"The {sector} software many countries share",
           f"{top[0]} is in use or rolling out in {len(where[top[0]])} of {places} countries. "
           f"The next most widespread, {top[1]}, is in {len(where[top[1]])}.",
           f"{seen} Products in {"four" if fewest == 4 else "two"} or more countries. A source names the product for {named} of the {len(live)} systems "
@@ -513,7 +556,7 @@ def systems(src, seen, fewest):
     bars(s, 0.6, 2.4, 12.1, min(0.6, 4.1 / len(top)), [(p, [len(where[p]), 0] if not lic(p) else [0, len(where[p])]) for p in top], [RED, "A8A79E"], 3.0, 14, inside=False)
 
     # what DHIS2 does: health's question
-    if a.name == "sector-systems":
+    if sector == "health":
         dhis2(src, seen, fair, LEVEL)
 
     # funders
@@ -524,7 +567,7 @@ def systems(src, seen, fewest):
         for g in {funder_group(v) for v in vals(r, "funder")}: sysn[g] += 1; ctry[g].add(r["country"])
     order = sorted(sysn, key=lambda g: (g == "Other", -sysn[g], g))
     own = "The country’s own state"
-    frame(s, "Who has paid for the systems",
+    frame(s, f"Who has paid for {sector} systems",
           f"{order[0]} money is behind {sysn[order[0]]} of the {len(paid)} systems whose funder is known. "
           f"The country’s own state is named for {sysn[own]}.",
           f"{seen} Systems in use or rolling out. No funder was found for {len(live) - len(paid)} of {len(live)}. Donors tend to publish what they pay for, "
@@ -661,6 +704,6 @@ def trade():
     text(s, ax + 0.08, Y(0) - 0.42, 1.5, 0.36, "Annexes adopted", 11, color=RED, anchor=MID)
 
 
-{"cyber-incidents": cyber, "internet-shutdowns": shutdowns, "sector-systems": health, "sector-systems-education": education, "digital-trade-protocol": trade}[a.name]()
+{"cyber-incidents": cyber, "internet-shutdowns": shutdowns, "sector-systems": sectors, "digital-trade-protocol": trade}[a.name]()
 prs.save(out)
 print(f"{len(prs.slides)} charts -> {out}")

@@ -1,3 +1,7 @@
+## 1 January 2027
+
+- [Sector systems](/datasets/sector-systems/) joins the health and education systems tables in one, with filters for sector and for what a system does in terms both sectors share, and the date and nature of each row's last update. The [charts](/datasets/sector-systems/charts/) are on one page, with a new one comparing the two sectors; old links still work.
+
 ## 31 December 2026
 
 - [Education systems](/datasets/sector-systems-education/) is a new dataset: 526 information systems that run public education in the 54 countries, with [six charts](/datasets/sector-systems-education/charts/). It shows which countries have a working education management information system (26) and where we found only a yearly school census, often under the same name (27).

@@ -18,11 +18,11 @@ What each column in the downloadable datasets means. Each table can be downloade
 ## Digital trade protocol
 <!-- table: site/metadata/digital-trade-protocol-metadata.csv | column, label, values, definition -->
 
-## Health systems
-<!-- table: site/metadata/sector-systems-metadata.csv | column, label, values, definition -->
+## Sector systems
 
-## Education systems
-<!-- table: site/metadata/sector-systems-education-metadata.csv | column, label, values, definition -->
+One dictionary serves every sector. Where a field's values differ by sector, they are listed sector by sector. A field marked as not yet collected for a sector is blank there because nobody has looked, not because no source was found.
+
+<!-- table: site/metadata/sector-systems-metadata.csv | column, label, values, definition -->
 
 ## Non-state finance
 

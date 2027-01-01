@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """incident-slides.py — the charts pages of the small datasets, each at `/datasets/{name}/charts/`:
-cyber-incidents, internet-shutdowns, sector-systems (Health systems), sector-systems-education and digital-trade-protocol.
+cyber-incidents, internet-shutdowns, sector-systems and digital-trade-protocol.
 
     python scripts/incident-slides.py [--force]
 
@@ -14,7 +14,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from gallery_lib import CORPUS, SCRIPTS, publish  # noqa: E402
 
 DECK = SCRIPTS / "incident-charts-pptx.py"
-# name -> (log label, page title, description, chart title prefix -> file name)
+# name -> (log label, page title, description, chart title prefix -> file name). Sector systems' charts are in
+# sections, (anchor, heading, charts), and the anchor is the sector's id: the table's Charts button links to it.
 PAGES = {
     "cyber-incidents": ("CYBER-CHARTS", "Cyber incidents",
                         "Charts of cyber incidents in African countries in 2026: where, what happened, who was harmed and what officials did.",
@@ -24,18 +25,22 @@ PAGES = {
                            "Charts of internet shutdowns, blocked platforms and network outages in African countries in 2026: where, when, why and for how long.",
                            [("Where service was lost", "where"), ("Shutdowns and blocked platforms", "shutdown-timeline"),
                             ("What caused them", "causes"), ("How long", "how-long"), ("What stopped working", "services")]),
-    "sector-systems": ("HEALTH-CHARTS", "Health systems",
-                       "Charts of the information systems that run public health in 54 African countries: what they do, which are in use, the software they share and who pays.",
-                       [("What the systems do", "types-and-status"), ("Which kinds of system", "country-by-type"),
-                        ("The software many", "products"), ("What countries use DHIS2", "dhis2"), ("Who has paid", "funders")]),
-    "sector-systems-education": ("EDUCATION-CHARTS", "Education systems",
-                                 "Charts of the information systems that run public education in 54 African countries: which have a working EMIS, which only a yearly census, and who pays.",
-                                 [("Which countries have", "emis"), ("What a working EMIS", "data-held"), ("What the systems do", "types-and-status"),
-                                  ("Which kinds of system", "country-by-type"), ("The software many", "products"), ("Who has paid", "funders")]),
+    "sector-systems": ("SYSTEMS-CHARTS", "Sector systems",
+                       "Charts of the information systems that run public health and education in 54 African countries: what they do, which are in use, the software they share and who pays.",
+                       [("all", "All sectors", [("What each sector has running", "sectors")]),
+                        ("health", "Health", [("What health systems do", "types-and-status"), ("Which kinds of health system", "country-by-type"),
+                                              ("The health software many", "products"), ("What countries use DHIS2", "dhis2"), ("Who has paid for health", "funders")]),
+                        ("education", "Education", [("Which countries have", "education-emis"), ("What a working EMIS", "education-data-held"),
+                                                    ("What education systems do", "education-types-and-status"), ("Which kinds of education system", "education-country-by-type"),
+                                                    ("The education software many", "education-products"), ("Who has paid for education", "education-funders")])]),
     "digital-trade-protocol": ("TRADE-CHARTS", "Digital trade protocol",
                                "Charts of how far African countries have got towards ratifying the AfCFTA Protocol on Digital Trade, and how that compares with the main agreement.",
                                [("How far each country", "where"), ("The steps taken", "steps"), ("Deposits since adoption", "deposits")]),
 }
+
+# Education had a page of its own until 1 January 2027; a link to one of its images must go on showing the latest data.
+COPIES = {"sector-systems": {f"education-{s}": f"datasets/sector-systems-education/charts/{s}.png"
+                             for s in ("emis", "data-held", "types-and-status", "country-by-type", "products", "funders")}}
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
@@ -46,7 +51,9 @@ if __name__ == "__main__":
         if len(src.read_text(encoding="utf-8").splitlines()) < 2:
             print(f"{label}: nothing collected yet")
             continue
+        sections = slugs if len(slugs[0]) == 3 else None
         code |= publish(label=label, path=f"datasets/{name}/charts", title=title, description=desc,
                         intro=f"{name}-charts-intro", slugs=slugs, command=[str(DECK), name, "--src", str(src)],
-                        inputs=[src, DECK, Path(__file__)], force=force)
+                        inputs=[src, DECK, Path(__file__)], force=force,
+                        sections=sections, copies=COPIES.get(name))
     sys.exit(code)

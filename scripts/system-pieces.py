@@ -19,14 +19,14 @@ with the words that say so. The words stay in `prep/system-pieces/`: this reposi
 `system_name`, `other_names`, or an alias in `lookups/system-aliases.csv`. A joined piece fills only
 cells that are blank; where it disagrees with a filled cell the disagreement is recorded and the cell
 stands. The holding file keeps every piece, joined or not, so each filled cell has its own source:
-`outputs/datasets/sector-systems/pieces.csv`, `system_id` blank until it joins, `filled` naming the cells.
+`outputs/datasets/sector-systems/pieces-{sector}.csv`, `system_id` blank until it joins, `filled` naming the cells.
 
 **A piece Haiku read fills nothing** (R202): what it could fill is named in `offered`. A session that has
 read the record changes its `reader` from `haiku` to `confirmed`, and the next `--join` fills the row, or
 to `refused`, and the offer is dropped.
 
 A record is a candidate if it carries `dpi.mis` and its title or summary is about the sector: health, or
-`--sector education`, which has its own dataset folder, brief and holding file until it is published (R204). It is read once: `considered.txt` holds what has been read.
+`--sector education`. Each sector has its own brief and holding file, and joins only its own rows. A record is read once a sector: `considered-{sector}.txt` holds what has been read.
 """
 import argparse, collections, csv, datetime, json, os, pathlib, random, re, sys
 
@@ -42,7 +42,7 @@ REGISTERS = dl.ROOT / "lookups" / "system-registers.csv"
 WORK = dl.ROOT / "prep" / "system-pieces"
 FACTS = ["system_type", "status", "sites_connected", "sites_date", "product", "owner", "manager", "supplier",
          "implementer", "funder", "start_year"]
-EDUCATION_FACTS = ["education_level", "update_frequency", "data_held", "record_level"]
+EDUCATION_FACTS = ["service_level", "update_frequency", "data_held", "record_level"]
 HEALTH = re.compile(r"health|hospital|clinic|patient|dhis|openmrs|\bhmis|santé|sanitaire|saúde|sanitári|medical|medicin|"
                     r"médic|pharma|vaccin|disease|maladie|\bhiv|\be[mh]r\b|e-?health|esanté|صح", re.I)
 EDUCATION = re.compile(r"\beducation|\bschools?\b|pupil|student|learner|teacher|universit|\bexams?\b|examination|scolaire|éducation|élève|"
@@ -54,12 +54,12 @@ WHOLE, WINDOW = 9000, 450
 
 
 def use(sector):
-    """A sector's own files, brief and record pattern: it is built apart from the published ones (R204)."""
+    """A sector's own files, brief and record pattern. The rows are the one master's."""
     global SECTOR, NAME, BASE, HELD, SEEN, BRIEF, FACTS, HEAD, SUBJECT, NIGHTLY, PREP
     health = sector == "health"
-    SECTOR, NAME = sector, "sector-systems" if health else f"sector-systems-{sector}"
-    BASE, PREP = dl.DATASETS / NAME, dl.ROOT / "prep" / NAME
-    HELD, SEEN = BASE / "pieces.csv", BASE / "considered.txt"
+    SECTOR, NAME = sector, "sector-systems"
+    BASE, PREP = dl.DATASETS / NAME, dl.ROOT / "prep" / (NAME if health else f"{NAME}-{sector}")
+    HELD, SEEN = BASE / f"pieces-{sector}.csv", BASE / f"considered-{sector}.txt"
     BRIEF = dl.ROOT / "lookups" / ("system-pieces-brief.md" if health else f"system-pieces-brief-{sector}.md")
     SUBJECT, NIGHTLY = (HEALTH, "nightly-") if health else (EDUCATION, f"{sector}-nightly-")
     FACTS = FACTS + ([] if health else EDUCATION_FACTS)
@@ -202,10 +202,14 @@ def checked(name):
         isos = {r["iso-3"] for r in csv.DictReader(f)}
     types = {r["system_type"] for r in rows_of(dl.ROOT / "lookups" / "system-types.csv") if r["sector"] == SECTOR}
     values = {m["column"]: {v.strip() for v in m["values"].split(";")} for m in dl.metadata(NAME)}
+    values.update({c: dl.sector_values(NAME, c).get(SECTOR, set()) for c in ("service_level", "data_held")})
     status = values["status"]
     good, bad, bodies = [], [], {}
     for p in load(name):
         s, who = p.get("slug", ""), f"{p.get('slug')} | {p.get('system_name')}"
+        if "education_level" in p:      # a set sent before 2 January 2027, under the old names
+            p = dict(p, service_level=p["education_level"], record_level=str(p.get("record_level") or "").replace("School totals", "Site totals"),
+                     update_frequency="Each term or quarter" if p.get("update_frequency") == "Each term" else p.get("update_frequency"))
         p = {k: str(p.get(k) or "").strip() for k in HEAD + ["quote"]}
         p["system_type"] = "|".join(x for x in p["system_type"].split("|") if x in types)
         for c in EDUCATION_FACTS if SECTOR == "education" else []:
@@ -243,7 +247,7 @@ def matcher(rows):
 
 def join(held, dry):
     rows = dl.read(NAME)
-    by, key = {r["system_id"]: r for r in rows}, matcher(rows)
+    by, key = {r["system_id"]: r for r in rows}, matcher([r for r in rows if r["sector"] == SECTOR])
     joined, fills = 0, collections.defaultdict(list)
     for p in sorted(held, key=lambda p: p["published"], reverse=True):      # the newest record fills a blank first
         if p["reader"] == "refused":

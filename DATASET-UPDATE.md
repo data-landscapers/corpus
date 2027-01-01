@@ -60,4 +60,4 @@ python scripts/system-pieces.py --sector education --nightly
 python scripts/system-pieces.py --sector education --offers
 ```
 
-For each offer, open the record and set `reader` in `pieces.csv` to `confirmed` or `refused`; then `--join`, with `--sector education` for education's. Commit the folder and the log; the build renders the page.
+For each offer, open the record and set `reader` in `pieces-health.csv` or `pieces-education.csv` to `confirmed` or `refused`; then `--join`, with `--sector education` for education's. Commit the folder and the log; the build renders the page.

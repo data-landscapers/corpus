@@ -8,9 +8,9 @@ Rules:
 - Every field is present; give an empty string unless **this record says it**. Never fill from your own knowledge. Never infer the owner from the user, or the supplier from the product's developer.
 - `system_type`, one or more with |: Annual education census; Education management (EMIS); Learner and school records; Examinations and assessment; Admissions and placement; Teacher management; Student finance; Qualifications and certificates; School registry and mapping; Inspection and licensing; School supplies and meals. **A system called an EMIS or SIGE is often only a yearly school census.** Give `Education management (EMIS)` only if the record says it is updated during the school year; give `Annual education census` if the record says it collects once a year; otherwise leave the type empty.
 - `status`: Planned; Pilot; Rolling out; In use; Discontinued. In use and Rolling out need words saying it is working. Empty if unclear.
-- `update_frequency`: Once a year; Twice a year; Each term; Monthly or more often. How often data is put in, as routine. Not what is promised, and not how often a dashboard is read.
+- `update_frequency`: Once a year; Twice a year; Each term or quarter; Monthly or more often. How often data is put in, as routine. Not what is promised, and not how often a dashboard is read.
 - `data_held`, one or more with |: Administration (enrolment, staff, buildings, money); Attendance; Learning outcomes (marks, assessments, examination results); Pupil movement (transfers, repetition, dropping out).
-- `record_level`: School totals; Named individuals. `education_level`, one or more with |: Pre-primary; Primary; Secondary; Technical and vocational; Higher.
+- `record_level`: Site totals; Named individuals. `service_level`, one or more with |: Pre-primary; Primary; Secondary; Technical and vocational; Higher.
 - `sites_connected`: a plain number of schools or institutions using it now, not a target. `sites_date`: YYYY, YYYY-MM or YYYY-MM-DD, as the record gives it.
 - `supplier`: who sold or built it. `implementer`: who installs or supports it. `manager`: the public body that runs it. `owner`: only where the record calls it the owner. `funder`: who pays.
 - `product`: the software under a local name (DHIS2, OpenEMIS, StatEduc ...), if the record says so.

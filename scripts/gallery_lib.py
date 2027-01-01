@@ -90,7 +90,7 @@ PAGE = """<!DOCTYPE html>
 
 {head}
 
-    <div class="byline">{n} charts &nbsp;·&nbsp; data to {day}</div>
+{nav}    <div class="byline">{n} charts &nbsp;·&nbsp; data to {day}</div>
 
     <div class="fs-intro">
 {intro}
@@ -100,9 +100,7 @@ PAGE = """<!DOCTYPE html>
       <a class="btn btn--sm" href="../">&larr; {title}</a>
     </div>
 
-    <div class="fs-grid">
 {figures}
-    </div>
 
   </div>
   </main>
@@ -121,9 +119,14 @@ FIGURE = """      <figure id="{slug}">
 
 
 def publish(*, label: str, path: str, title: str, description: str, intro: str, slugs: list,
-            command: list[str], inputs: list[Path], title_slide: str | None = None, force: bool = False) -> int:
+            command: list[str], inputs: list[Path], title_slide: str | None = None, force: bool = False,
+            sections: list | None = None, copies: dict | None = None) -> int:
     """`path` is the page's address under the site, `intro` its key in content/datasets.md, `command`
-    the deck script and its arguments (`--out` is added), `inputs` what a redraw depends on."""
+    the deck script and its arguments (`--out` is added), `inputs` what a redraw depends on.
+    `sections`, [(anchor, heading, slugs)], parts one page under a jump bar and replaces `slugs`.
+    `copies`, {slug: address under the site}, redraws an image at an address it used to have."""
+    if sections:
+        slugs = [p for _, _, ss in sections for p in ss]
     intro_html = copy("datasets", intro)                       # a missing key fails before PowerPoint opens
     out = CORPUS / "site" / path
     dg = digest(inputs)
@@ -166,13 +169,24 @@ def publish(*, label: str, path: str, title: str, description: str, intro: str, 
                 old.unlink()
         for s, _, _ in named:
             (out / f"{s}.png").write_bytes((pngs / f"{s}.png").read_bytes())
+            if s in (copies or {}):
+                (CORPUS / "site" / copies[s]).write_bytes((pngs / f"{s}.png").read_bytes())
     today, url = date.today(), f"{SITE_BASE}/{path}/"
-    figs = "\n".join(FIGURE.format(slug=s, v=dg, w=PNG_W, h=PNG_H, title=html.escape(t), alt=html.escape(f"{t}. {sub}"))
-                     for s, t, sub in named)
+    def grid(part):
+        figs = "\n".join(FIGURE.format(slug=s, v=dg, w=PNG_W, h=PNG_H, title=html.escape(t), alt=html.escape(f"{t}. {sub}"))
+                         for s, t, sub in part)
+        return f'    <div class="fs-grid">\n{figs}\n    </div>'
+    nav, figs = "", grid(named)
+    if sections:
+        sep = '\n    <span class="article-toc__sep" aria-hidden="true">&middot;</span>\n'
+        nav = ('    <nav class="article-toc" aria-label="Charts by sector">\n'
+               + sep.join(f'    <a href="#{i}">{html.escape(h)}</a>' for i, h, _ in sections) + "\n    </nav>\n\n")
+        figs = "\n\n".join(f'    <h2 class="section-heading" id="{i}">{html.escape(h)}</h2>\n'
+                           + grid([r for r in named if r[0] in {g for _, g in ss}]) for i, h, ss in sections)
     (out / "index.html").write_text(external_links(PAGE.format(
         digest=dg, url=url, main=MAIN_SITE, ga=ga(), title=html.escape(title), description=html.escape(description),
         styles=styles(3, "country.css", "maturity.css"), chrome=chrome("datasets", depth=3), foot=foot(depth=3),
-        head=title_head(title, url), n=len(named), day=f"{today.day} {today:%B %Y}", intro=intro_html, figures=figs)),
+        head=title_head(title, url), n=len(named), day=f"{today.day} {today:%B %Y}", intro=intro_html, figures=figs, nav=nav)),
         encoding="utf-8")
     print(f"{label}: built {len(named)} charts ({dg}) -> site/{path}/")
     return 0

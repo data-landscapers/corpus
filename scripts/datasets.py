@@ -212,17 +212,19 @@ def dc_csv(rows: list[dict], changes: list[dict]) -> bytes:
                                           for r in rows]).encode("utf-8"))
 
 
-def publish_metadata(name: str, src: Path | None = None, facets: bool = False) -> Path:
+def publish_metadata(name: str, src: Path | None = None, facets: bool = False, meta: list[dict] | None = None) -> Path:
     """The field dictionary beside the other two in `site/metadata/`, undated like them: it
     describes columns, not findings. A build product — the master is `outputs/datasets/`, or
     `src` for a dataset kept elsewhere. `facets` adds sub-topic and sector after `primary_topic`,
     from the all-finance dictionary: the budget download carries them *(Bill, 2026-11-02)*, and
-    its master dictionary is held to the schema, which does not."""
+    its master dictionary is held to the schema, which does not. `meta` is the dictionary itself,
+    for a table that publishes columns its master does not hold."""
     dst = SITE / "metadata" / f"{name}-metadata.csv"
     body = (src or dl.DATASETS / name / "metadata.csv").read_bytes().replace(b"\r\n", b"\n")
     if name == NAME:
-        body = dl._csv_text(list(dl.metadata(NAME)[0]),
-                            [{"v2_name": "", **m} for m in dc_metadata()]).encode("utf-8")
+        meta = dc_metadata()
+    if meta:
+        body = dl._csv_text(list(dl.metadata(name)[0]), [{"v2_name": "", **m} for m in meta]).encode("utf-8")
     if facets:
         lines = body.split(b"\n")
         extra = [ln for ln in (CORPUS / "lookups" / "all-finance-metadata.csv").read_bytes()
@@ -463,11 +465,8 @@ INDEX_PAGE = """<!DOCTYPE html>
     <h2 class="section-heading"><a href="digital-trade-protocol/">Digital trade protocol</a></h2>
 {digital_trade}
 
-    <h2 class="section-heading"><a href="sector-systems/">Health systems</a></h2>
+    <h2 class="section-heading"><a href="sector-systems/">Sector systems</a></h2>
 {systems}
-
-    <h2 class="section-heading"><a href="sector-systems-education/">Education systems</a></h2>
-{education}
 
     <h2 class="section-heading"><a href="../catalogue/">Catalogue</a></h2>
 {catalogue}
@@ -678,7 +677,6 @@ def main() -> int:
         shutdowns=indent(copy("datasets", "index-internet-shutdowns")),
         digital_trade=indent(copy("datasets", "index-digital-trade-protocol")),
         systems=indent(copy("datasets", "index-sector-systems")),
-        education=indent(copy("datasets", "index-sector-systems-education")),
         catalogue=indent(copy("datasets", "index-catalogue")),
         edition=edition, **counts)), encoding="utf-8")
     print(f"datasets: {NAME} {len(rows)} rows, edition {edition} -> site/datasets/")

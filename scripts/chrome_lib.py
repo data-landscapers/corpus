@@ -339,8 +339,7 @@ DATASET_TABS = (("finance/", "Finance"), ("datasets/data-centres/", "Data centre
                 ("datasets/cyber-incidents/", "Cyber incidents"),
                 ("datasets/internet-shutdowns/", "Shutdowns &amp; Outages"),
                 ("datasets/digital-trade-protocol/", "Digital trade protocol"),
-                ("datasets/sector-systems/", "Health systems"),
-                ("datasets/sector-systems-education/", "Education systems"))
+                ("datasets/sector-systems/", "Sector systems"))
 
 
 def title_head(title: str, url: str, buttons: str = "") -> str:

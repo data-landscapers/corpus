@@ -84,18 +84,21 @@ def template() -> str:
 
 def publish(name: str, title: str, key: str, head: str, cols: tuple, filters: tuple, detail: tuple,
             page_template: str, keywords: tuple, caption: str = "Incidents per month",
-            id_col: str = "incident_id", chart: str = "") -> None:
+            id_col: str = "incident_id", chart: str = "", labels: dict | None = None,
+            body: bytes | None = None, meta: list[dict] | None = None) -> None:
     """Check, cut and write one incident dataset. `key` is the column that names a row in the
     change log and `head` its heading there. dataset-shutdowns.py publishes through this too,
-    and dataset-digital-trade.py, which names its own ID column and brings its own chart."""
+    and dataset-digital-trade.py, which names its own ID column and brings its own chart.
+    `body` and `meta` are the download and its dictionary where they carry more than the master."""
     rows = d.dl.read(name)
     problems = d.dl.check(name, rows)
     if problems:
         raise SystemExit("\n".join(problems))
     out = d.OUT / name
     out.mkdir(parents=True, exist_ok=True)
-    d.publish_metadata(name)
-    body = d.dl.master_path(name).read_bytes().replace(b"\r\n", b"\n")
+    d.publish_metadata(name, meta=meta)
+    meta = meta or d.dl.metadata(name)
+    body = body or d.dl.master_path(name).read_bytes().replace(b"\r\n", b"\n")
     page = out / "index.html"
     csv_path, _ = d.editions.publish(body, out, name, ".csv", page=page)
     edition = d.editions.edition_of(csv_path.stem) or ""
@@ -118,7 +121,7 @@ def publish(name: str, title: str, key: str, head: str, cols: tuple, filters: tu
     jsonld = d.structured_data.dataset(
         name=f"Data Landscapers {title[0].lower() + title[1:]} — Africa", description=d.copy_md("datasets", f"dataset-{name}"),
         url=url, csv_url=url + csv_path.name, csv_bytes=d.structured_data.bytes_of(out / csv_path.name),
-        records=len(rows), fields=d.fields(name), entity={"@type": "Place", "name": "Africa"},
+        records=len(rows), fields=d.fields(name, meta), entity={"@type": "Place", "name": "Africa"},
         modified=edition or None, version=edition or None, extra_keywords=keywords)
     page.write_text(d.table_page(page.parent, page_template.format(
         feedback=d.feedback(title, url), base=d.SITE_BASE, main=d.MAIN_SITE, chrome=d.CHROME,
@@ -127,7 +130,7 @@ def publish(name: str, title: str, key: str, head: str, cols: tuple, filters: tu
         jsonld=jsonld, status="", head=d.title_head(title, url), chart=chart or month_chart(rows, date.today(), caption),
         csv_name=csv_path.name, metadata=f"{name}-metadata.csv", cols=", ".join(cols), filters=", ".join(filters),
         numeric="", detail=", ".join(detail), badges=d.attr({}),
-        labels=d.attr({"country": {c: countries.get(c, c) for c in used}}), tips=d.tips(d.dl.metadata(name)),
+        labels=d.attr({"country": {c: countries.get(c, c) for c in used}, **(labels or {})}), tips=d.tips(meta),
         changes=d.indent(table), changes_csv=c_path.name, recent=min(d.RECENT, len(changes)),
         n_changes=f"{len(changes):,}", changes_s="" if len(changes) == 1 else "s",
         built=date.today().isoformat(), edition=edition, records=f"{len(rows):,}", countries=len(used))),

@@ -6,6 +6,9 @@
     python scripts/dataset-systems.py --refill               # refill the derived columns
     python scripts/dataset-systems.py --counts               # countries by type, in use and piloted
 
+One master holds every published sector. `--sector NAME`, for a sector not yet published, works on
+outputs/datasets/sector-systems-NAME/ instead: it is built apart and joins when its 54 countries are done (R204).
+
 A draft is a JSON list of rows keyed by metadata column. It leaves out `system_id` and the derived
 columns, which the script fills, and gives `replaced_by` as a system_name in the draft or a held ID.
 A row naming a held system_name in its country is refused: change a held row by hand and refill.
@@ -15,16 +18,16 @@ import argparse, collections, csv, json, pathlib, re, sys
 
 import datasets_lib as D
 
-NAME = "sector-systems"          # `--sector education` works on sector-systems-education, built apart (R204)
+NAME = "sector-systems"
+PUBLISHED = ("health", "education")     # the sectors the master holds
 LOOK = D.ROOT / "lookups"
 REQUIRED = ["country", "sector", "system_name", "system_type", "status", "latest_evidence", "confidence",
             "source_urls", "last_checked"]
-DERIVED = ["country_name", "developer", "developer_country", "licence_type"]
+DERIVED = ["country_name", "function", "developer", "developer_country", "licence_type"]
 LIST_COLS = {"hosting_type": {"Government data centre", "Facility servers", "Commercial, in country",
-                              "Commercial, abroad", "Unknown"},
-             "education_level": {"Pre-primary", "Primary", "Secondary", "Technical and vocational", "Higher"},
-             "data_held": {"Administration", "Attendance", "Learning outcomes", "Pupil movement"}}
-EMIS, REGULAR = "Education management (EMIS)", {"Each term", "Monthly or more often"}
+                              "Commercial, abroad", "Unknown"}}
+BY_SECTOR = ("service_level", "data_held")      # their values differ by sector: metadata.csv lists them
+EMIS, REGULAR = "Education management (EMIS)", {"Each term or quarter", "Monthly or more often"}
 DATES = ["latest_evidence", "sites_date", "last_checked"]
 COUNTED = {"In use", "Rolling out"}
 
@@ -38,8 +41,9 @@ def parts(v):
     return [p.strip() for p in v.split("|")] if v else []
 
 
-def fill(rows, countries, products):
+def fill(rows, countries, products, types):
     for r in rows:
+        r["function"] = "|".join(dict.fromkeys(types[r["sector"], t] for t in parts(r["system_type"]) if (r["sector"], t) in types))
         r["country_name"] = countries.get(r["country"], "")
         known = [products[p] for p in parts(r.get("product", "")) if p in products]
         r["developer"] = "|".join(k["developer"] for k in known)
@@ -53,6 +57,7 @@ def fill(rows, countries, products):
 
 def check(rows, countries, products, types, sectors):
     out = D.check(NAME, rows)
+    values = {c: D.sector_values(NAME, c) for c in BY_SECTOR}
     ids = {r["system_id"]: r for r in rows}
     seen = {}
     for r in rows:
@@ -77,6 +82,12 @@ def check(rows, countries, products, types, sectors):
             for v in parts(r.get(c, "")):
                 if v not in allowed:
                     bad(f"{c} {v!r}")
+        for c in BY_SECTOR:
+            for v in parts(r.get(c, "")):
+                if v not in values[c].get(r["sector"], ()):
+                    bad(f"{c} {v!r} is not a value for {r['sector']}")
+        if r.get("function", "") != "|".join(dict.fromkeys(types.get((r["sector"], t), "") for t in parts(r["system_type"]))):
+            bad("function does not follow from system_type: run --refill")
         for c in DATES:
             if r.get(c) and not re.fullmatch(r"\d{4}(-\d{2}(-\d{2})?)?", r[c]):
                 bad(f"{c} {r[c]!r}")
@@ -113,9 +124,10 @@ def check(rows, countries, products, types, sectors):
         if r["confidence"] == "High" and len(parts(r["source_urls"])) < 2:
             bad("High confidence on one source")
         key = (r["country"], r["system_name"].casefold())
-        if key in seen:
-            bad(f"same name as {seen[key]}")
-        seen[key] = r["system_id"]
+        for o in seen.get(key, ()):       # two sectors may each have a SIGRH; one source for both is one system
+            if o["sector"] == r["sector"] or set(parts(o["source_urls"])) & set(parts(r["source_urls"])):
+                bad(f"same name as {o['system_id']}")
+        seen.setdefault(key, []).append(r)
     held = collections.defaultdict(set)
     for r in rows:
         for p in parts(r.get("product", "")):
@@ -129,25 +141,24 @@ def check(rows, countries, products, types, sectors):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
-    ap.add_argument("--sector", choices=["health", "education"], default="health")
+    ap.add_argument("--sector", help="a sector built apart; with --counts, the sector to count")
     ap.add_argument("--apply")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--refill", action="store_true")
     ap.add_argument("--counts", action="store_true")
     a = ap.parse_args()
     global NAME
-    if a.sector != "health":
+    if a.sector and a.sector not in PUBLISHED:
         NAME = f"sector-systems-{a.sector}"
     with open(LOOK / "countries.csv", encoding="utf-8-sig", newline="") as f:
         countries = {r["iso-3"]: r["country-name"] for r in csv.DictReader(f)}
     products = lookup("system-products.csv", "product")
     with open(LOOK / "system-types.csv", encoding="utf-8-sig", newline="") as f:
-        types = {(r["sector"], r["system_type"]) for r in csv.DictReader(f)}
-    types = {t for t in types if t[0] == a.sector}
+        types = {(r["sector"], r["system_type"]): r["function"] for r in csv.DictReader(f)}
     sectors = lookup("finance-sectors.csv", "sector_id")
     rows = D.read(NAME) if D.master_path(NAME).exists() else []
     # One run of numbers a country across the sectors' files, so an ID names one system wherever it is read.
-    others = [r for n in ("sector-systems", "sector-systems-education") if n != NAME for r in D.read(n) + D.retired(n)]
+    others = [r for n in sorted(p.name for p in D.DATASETS.glob("sector-systems*")) if n != NAME for r in D.read(n) + D.retired(n)]
     new = []
     if a.apply:
         cols = set(D.columns(NAME))
@@ -163,7 +174,7 @@ def main():
             r["replaced_by"] = by_name.get((r["country"], r["replaced_by"]), r["replaced_by"])
     rows = sorted(rows + new, key=lambda r: r["system_id"])
     if a.apply or a.refill:
-        fill(rows, countries, products)
+        fill(rows, countries, products, types)
     faults = check(rows, countries, products, types, sectors)
     print("\n".join(faults) or "clean")
     if a.counts:
@@ -171,7 +182,7 @@ def main():
         for r in rows:
             for t in parts(r["system_type"]):
                 (used if r["status"] in COUNTED else pilot if r["status"] == "Pilot" else {t: set()})[t].add(r["country"])
-        for _, t in sorted(types):
+        for _, t in sorted(k for k in types if a.sector in (None, k[0])):
             print(f"{t:36} in use {len(used[t]):2} {' '.join(sorted(used[t]))}   pilot only {' '.join(sorted(pilot[t] - used[t]))}")
     print(f"{len(rows)} rows, {len(new)} new")
     if faults:
