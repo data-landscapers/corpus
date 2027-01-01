@@ -1,14 +1,14 @@
 ---
-title: Central African Republic — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Central African Republic — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: CAF
-ledger_rows: 28
+ledger_rows: 22
 not_held: 5
-record: 28818e9d8098
+record: ff2b1a07f2d4
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -24,8 +24,6 @@ record: 28818e9d8098
 <a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -242,36 +240,6 @@ Orange Centrafrique and the finance company FICA now let customers move money be
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Civil-status management software (MbetiNet, formerly LGEC)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Training of civil registrars in CAR to protect civil status](https://yacanews.com/2026/11/rca-forme-agents-detat-civil-a-la-gestion-des-archives-et-protection?lang=en)** — Ya Ça News, 17 November 2026
-
-The European MODERO project, run by CIVIPOL, trained 28 officers in Bangui from 11 to 13 November 2026. They came from civil registration centres, the National Archives and the courts. Topics were registry archiving and digitising records in the civil status management software.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Modernisation de l’état civil en RCA : des avancées significatives malgré des défis persistants - Oubangui Médias](https://oubanguimedias.com/2026/11/19/modernisation-de-letat-civil-en-rca-des-avancees-significatives-malgre-des-defis-persistants/)** — Oubangui Médias, 19 November 2026
-
-The steering committee of the EU-funded MODERO civil-registration project in the Central African Republic met in Bangui on 17 November 2026. The project reported 184,563 births registered and 130,000 acts digitised between January and September 2026. The committee adopted a new roadmap and named the civil-status software MbetiNet.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Modernisation de l’état civil : MbetiNet expérimenté en phase pilote dans la commune de Bimbo - LES AUTRES NOUVELLES DE CENTRAFRIQUE](https://journallanoca.com/modernisation-de-letat-civil-mbetinet-experimente-en-phase-pilote-dans-la-commune-de-bimbo/)** — Les Autres Nouvelles de Centrafrique, 23 November 2026
-
-The Central African Republic began piloting MbetiNet, its new civil-registration software, in Bimbo commune from 16 November 2026. Teams are sorting and digitising more than 2,500 registers before any national extension. The EU-funded MODERO project, run by CIVIPOL, supports the work.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Cadastre and land-registry digitisation</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -309,26 +277,8 @@ The Central African Republic's statistics institute is training its prefectural 
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
-<a href="#ai">AI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
-
-### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Umuganda Sango speech-data collection</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RCA AI Pioneers : collecte de données en sango pour l'inclusion numérique](https://www.linkedin.com/feed/update/urn:li:activity:7528074036770336769)** — RCA AI Pioneers, 16 November 2026
-
-In November 2026, RCA AI Pioneers invited Central African speakers of Sango to record, check and transcribe speech for a project run with Digital Umuganda. The contributions are paid, and participants need only a smartphone and an internet connection.
-
-</div>
-
-</div>
 
 ### Innovation ecosystem
 
@@ -346,28 +296,6 @@ Louma Technologies has given 25 December 2026 as the public release date for its
 
 </div>
 
-## Capacity
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
-<a href="#research-institutions">Research institutions</a>
-</nav>
-
-### Research institutions
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">University of Bangui data, AI and cybersecurity laboratory</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Contribution à la discussion thématique de haut niveau : Technologies émergentes](https://pp.itu.int/2026/wp-content/uploads/sites/3/2026/11/CENTRAL-AFRICAN-REPUBLIC_Roger-ANDJALANDJI-Technologies.pdf)** — Ministère de l’Économie numérique, des Postes et Télécommunications (République centrafricaine), 11 November 2026
-
-The minister spoke at the ITU conference in Doha on 11 November 2026. He called for pooled regional computing capacity and AI in African languages. He also asked the ITU to fund one expert from each least developed country in its AI standards groups.
-
-</div>
-
-</div>
-
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -377,28 +305,6 @@ The minister spoke at the ITU conference in Doha on 11 November 2026. He called 
 </nav>
 
 ### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Refugee registration and feedback systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mise à jour opérationnelle, juillet - septembre 2026](https://reliefweb.int/attachments/d84bd20e-ae66-5d3f-859f-27fd708d527d/2026_HCR_RCA_Mise_a_jour_operationnelle_septembre_FINAL.pdf)** — HCR RCA, 1 November 2026
-
-UNHCR counted 62,634 refugees and asylum seekers in the Central African Republic at 30 September 2026, most of them Sudanese. It reported that 3,602 Chadian refugees were registered biometrically at Betoko between July and September.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -486,20 +392,6 @@ The Central African Republic's statistics institute is creating a data administr
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Statistics institute data-dissemination policy and anonymisation procedure</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ICASEES : la Politique de diffusion des données et la procédure d’anonymisation soumises à la validation des acteurs du Système Statistique National](https://icasees.org/actualites/438-icasees-politique-de-diffusion-des-donnees-et-procedure-d-anonymisation-soumises-a-la-validation-du-ssn)** — Institut Centrafricain des Statistiques et des Études Économiques et Sociales (ICASEES), 24 November 2026
-
-The Central African Republic's statistics institute ICASEES sought validation of two draft data texts on 24-25 November 2026. A dissemination policy offers free aggregates and controlled access to microdata; a second text sets anonymisation rules. A ministerial instrument is to adopt them; the World Bank's HISWACA project funded the workshop.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National open government data portal or catalogue</p>
 
 <div class="bulletin-item" markdown="1">
@@ -546,8 +438,6 @@ The Central African Republic scored 78 out of 100 on Open Data Watch's ODIN 2026
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
 <a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#eu-activities">EU activities</a>
 </nav>
 
 ### US / hyperscaler activities
@@ -561,22 +451,6 @@ The Central African Republic scored 78 out of 100 on Open Data Watch's ODIN 2026
 **[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
 Congress has passed an export bill that would require firms from eight African countries under US arms embargoes to hold a licence to rent advanced AI chips. President Trump said on 24 December that he would sign it. Commerce Department rules would follow within 60 days of enactment.
-
-</div>
-
-</div>
-
-### EU activities
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Civil-status modernisation programme</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Modernisation de l’état civil en RCA : des avancées significatives malgré des défis persistants - Oubangui Médias](https://oubanguimedias.com/2026/11/19/modernisation-de-letat-civil-en-rca-des-avancees-significatives-malgre-des-defis-persistants/)** — Oubangui Médias, 19 November 2026
-
-Summarised under [Registries](#registries).
 
 </div>
 
