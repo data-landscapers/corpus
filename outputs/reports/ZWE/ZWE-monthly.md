@@ -3,9 +3,9 @@ title: Zimbabwe — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: ZWE
-ledger_rows: 59
+ledger_rows: 60
 not_held: 5
-record: ba6339e6a8b6
+record: 194a66284f6a
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -94,13 +94,35 @@ Zimbabwe's president appointed the first National Digital Regulatory Committee, 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Finance Bill 2026</p>
+<p class="monthly-story__name">Finance Act No. 11 of 2026 (Finance Bill 2026)</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Finance Minister defends Finance Bill 2026, says govt cannot afford further tax cuts](https://www.newzimbabwe.com/finance-minister-defends-finance-bill-2026-says-govt-cannot-afford-further-tax-cuts/)** — NewZimbabwe, 10 December 2026
 
 Zimbabwe's Finance Minister Mthuli Ncube defended the Finance Bill 2026 at its Second Reading on 8 December 2026. The bill extends tax to the digital economy and keeps the tax-free threshold at US$150. He said the government cannot afford further tax cuts after the cut in the Intermediated Money Transfer Tax, which costs US$120 million.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[A VPN won’t hide your ChatGPT subscription from Zimra](https://www.theindependent.co.zw/article/a-vpn-wont-hide-your-chatgpt-subscription-from-zimra)** — Zimbabwe Independent, 31 December 2026
+
+Finance Act No.11 of 2026 names AI, cloud and satellite services; VPN use does not avoid it for local cards.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital services withholding tax</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[A VPN won’t hide your ChatGPT subscription from Zimra](https://www.theindependent.co.zw/article/a-vpn-wont-hide-your-chatgpt-subscription-from-zimra)** — Zimbabwe Independent, 31 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
