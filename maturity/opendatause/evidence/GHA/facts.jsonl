@@ -23,3 +23,4 @@
 {"n": 128, "slug": "2026-10-01-2026-iiag-scorecard-ghana", "facts": [], "systems": [], "note": "Index scores only; no published datasets mentioned."}
 {"n": 129, "slug": "2026-12-24-gha-epa-air-quality-data-hub", "facts": [], "systems": [{"system": "Ghana Air Quality Data Hub", "country_label": "Ghana (aqdatahub.epa.gov.gh)", "class": "other", "platform": "aqdatahub.epa.gov.gh", "owner": "Environmental Protection Authority", "tiers": ""}], "note": "The hub is said to make data more accessible, but not to offer datasets for download."}
 {"n": 133, "slug": "2026-12-27-what-the-november-cyber-attacks-mean-for-ghanas-fintech-ecosystem-ii", "facts": [], "systems": [], "note": "Open data is only recommended."}
+{"n": 138, "slug": "2026-08-06-gha-ghana-fact-sheet-january-june-2026", "facts": [], "systems": [], "note": "No public body publishing data for download."}
