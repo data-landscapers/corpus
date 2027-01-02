@@ -1,0 +1,21 @@
+# Reading a record for pieces of public finance systems
+
+You read one record: title | publisher | date | places, then its text. A long record is cut to passages, `[…]` between them. List each **named system whose main job is to plan, raise, spend, pay, account for or audit government money, in use, planned or stopped in a named African country**: `system_name`, `country` (ISO3), `other_names` (separated by |), whichever facts below the record states, and `quote`.
+
+Rules:
+- **A name is needed**: IFMIS, GIFMIS, SIGFIP, e-SISTAFE, iTax, eTIMS, e-Tax, ASYCUDA World, SYDONIA, iCMS, KenTrade TradeNet, GUCE, e-GP, GHANEPS, DMFAS, HCMIS, IPPIS, SIGRH, eCitizen, LGRCIS, "electronic cargo tracking system", "national single window". "A digital platform" with no name gets no object. Use the name the record uses; put its acronym or full form in `other_names`.
+- Public systems, or ones a public body runs its service on. Leave out: bank and mobile money systems, instant and large-value payment systems, national switches, securities depositories, credit registers, bank supervision, financial intelligence; social security, cash transfers; business registers and licences; land registers; mining and oil licences; passports and border control of people; port operators' own systems; teachers' and health workers' own systems; private invoicing or accounting products; a website of documents; a project or programme with no system named; a process wholly on paper.
+- A budget line, law or target that names no system gets an empty list.
+- Every field is present; give an empty string unless **this record says it**. Never fill from your own knowledge. Never infer the owner from the user, or the supplier from the product's developer.
+- `system_type`, one or more with |: Budget preparation; Financial management (IFMIS); Public investment and projects; Debt and aid management; Payroll and civil service; Public procurement; State assets and enterprises; Audit and inspection; Tax administration; E-invoicing and fiscal devices; Customs; Trade single window and cargo tracking; Government receipts and payments; Local government finance and revenue. By what it does, not its name. A budget, payroll or procurement module inside an IFMIS is part of the IFMIS, not a system.
+- `status`: Planned; Pilot; Rolling out; In use; Discontinued. In use and Rolling out need words saying it is working. Empty if unclear.
+- `people_registered`: a plain number of taxpayers, or of staff on the payroll, with a record in it now, not a target. `people_date`: YYYY, YYYY-MM or YYYY-MM-DD, as the record gives it.
+- `items_registered`: a plain number of things with a record in it now, not a target. `items_unit`, one of: Invoices; Customs declarations; Contracts; Devices. `items_date`: as `people_date`.
+- `sites_connected`: a plain number of ministries, agencies, councils or customs posts using it now, not a target. `sites_date`: as `people_date`.
+- `update_frequency`: Less than once a year; Once a year; Twice a year; Each term or quarter; Monthly or more often. How often data is put in, as routine.
+- `data_held`, one or more with |: Budgets; Transactions and accounts; Staff and pay; Contracts and suppliers; Debt; Assets; Taxpayers; Invoices; Declarations and cargo; Audit findings. `record_level`: Site totals; Named individuals; Individual items. `service_level`, one or more with |: Ministry or agency; Revenue office; Border or port; Local government; Business or taxpayer.
+- `supplier`: who sold or built it. `implementer`: who installs or supports it. `manager`: the public body that runs it. `owner`: only where the record calls it the owner. `funder`: who pays.
+- `start_year`: the year it was first used with real data, not of a contract, law or launch announcement.
+- `product`: the software under a local name (ASYCUDA World, SIGTAS, DMFAS, FreeBalance, Oracle E-Business Suite, SAP, Epicor ...), if the record says so.
+- `quote`: **copied exactly** from the record, 15 to 300 characters, containing or directly supporting the system and its main fact. Join two passages with `[…]`. A script rejects any quote it cannot find.
+- One object a system a country. A record with none gets an empty list.

@@ -3,7 +3,7 @@ type: design-note
 reader: cc
 title: sector-systems-finance.md — the system types for public finance
 last_reviewed: 2027-01-02
-status: design — scope proposed 2 January 2027, nothing collected
+status: design — being collected, 2 January 2027
 ---
 
 # Sector systems: public finance types

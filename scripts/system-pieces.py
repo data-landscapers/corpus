@@ -26,7 +26,7 @@ read the record changes its `reader` from `haiku` to `confirmed`, and the next `
 to `refused`, and the offer is dropped.
 
 A record is a candidate if it carries `dpi.mis` and its title or summary is about the sector: health, or
-`--sector education`. For `--sector identity` every `dpi.id` record is one, and any other whose title or summary is about it; for `--sector agriculture`, any record about it, whatever its class. Each sector has its own brief and holding file, and joins only its own rows. A record is read once a sector: `considered-{sector}.txt` holds what has been read.
+`--sector education`. For `--sector identity` every `dpi.id` record is one, and any other whose title or summary is about it; for `--sector agriculture` and `--sector finance`, any record about it, whatever its class. Each sector has its own brief and holding file, and joins only its own rows. A record is read once a sector: `considered-{sector}.txt` holds what has been read.
 """
 import argparse, collections, csv, datetime, json, os, pathlib, random, re, sys
 
@@ -61,9 +61,16 @@ AGRICULTURE = re.compile(r"agricultur|\bagri-?(?!gator)\w*|agropec|agropast|agro
                          r"\blands? (regist|admin|titl|record|inform|govern|tenure|manage|use plan|commission|bank|survey|alloc|transact|reform|right|deed|owner|certif|authority|portal|digit|polic|cadast|sector|servic)\w*|"
                          r"\b(titles?|deeds?) (regist|office|bureau)\w*|title deeds?|ministry of lands?|cadast\w+|foncier\w*|foncière\w*|registr?o predial|\bterras\b|\bland parcels?\b|parcellaire|parcelles?\b|"
                          r"\be-?lands?\b|ardhi|زراع|فلاح|مزارع|ثروة حيوانية|بيطر|سمك|أسماك|عقاري|أراضي|الأراضي|المساحة", re.I)
+# public money: planning, raising, spending, paying, accounting for it, and auditing it
+FINANCE = re.compile(r"\bcustoms\b|douan|aduan|alf[âa]nd|asycuda|sydonia|\bsigtas\b|\bifmi?s\b|\bsigfip\b|\bgifmis\b|\be-?sistafe\b|\bsysbudget\b|free ?balance|\bdmfas\b|\bsygade\b|meridian|single window|guichet unique|janela [úu]nica|cargo track|\bectn\b|\bbesc\b|"
+                     r"\btax(es|ation|payers?)?\b|\bvat\b|fiscal\w*|\bimp[ôo]ts?\b|impostos?|tribut[áa]ri|\btva\b|contribuable|contribuinte|revenue (auth|admin|collect|mobili|service|assur|department|board)\w*|e-?invoic\w*|factur\w+ [ée]lectroni\w+|fatura\w* eletr\w+|e-?filing|excise|"
+                     r"(e-?|electronic |public |government )procur\w*|march[ée]s publics|contrata[çc][ãa]o p[úu]blica|passation|\btenders?\b|treasury|tr[ée]sor\b|tesouro|single account|public financ\w*|financial management|finances publiques|finan[çc]as p[úu]blicas|\bbudget\w*|or[çc]ament\w*|"
+                     r"payroll|civil serv(ice|ants?)|public servants?|ghost workers?|fonction publique|fonctionnaires?|fun[çc][ãa]o p[úu]blica|\bsolde\b|public invest\w*|investissements? publics?|public debt|debt manag\w*|dette publique|d[íi]vida p[úu]blica|aid manag\w*|state (assets?|property|owned)|patrimoine de l|"
+                     r"supreme audit|auditor.general|audit office|court of (audit|account)s?|cour des comptes|tribunal de contas|internal audit|inspection g[ée]n[ée]rale|government (payment|receipt)s?|non-tax|e-?citizen|property (tax|rate)\w*|municipal (financ|revenue)\w*|county revenue|local (government )?revenue|"
+                     r"جمارك|الجمركي|ضريب|ضرائب|الفاتورة|فوترة|الميزانية|الموازنة|الخزينة|الصفقات|المشتريات|المالية العامة|الأجور|النافذة الواحدة|ديوان المحاسبة", re.I)
 NEAR = re.compile(r"\b(systems?|système|sistema|platforms?|plateforme|plataforma|software|logiciel|DHIS ?2?|OpenMRS|"
                   r"e-?ID|CRVS|PKI|ABIS|AFIS|BVAS|proGres|MIDAS|PISCES|e-?[Vv]isa|e-?KYC|database|base de données|fichier|"
-                  r"e?LMIS|HMIS|EMR|EHR|\w*[AL]IMS?|cadastr\w*|e-?[Vv]oucher|ePhyto|\w*EMIS|SIGE|StatEduc|registry|registre|dashboard|portal|digiti[sz]ed|module|interoperab\w+|نظام|منصة)\b")
+                  r"I?FMI?S|GIFMIS|ASYCUDA|SYDONIA\w*|SIGTAS|DMFAS|SYGADE|e-?SISTAFE|SIG\w{2,6}|single window|guichet unique|e?LMIS|HMIS|EMR|EHR|\w*[AL]IMS?|cadastr\w*|e-?[Vv]oucher|ePhyto|\w*EMIS|SIGE|StatEduc|registry|registre|dashboard|portal|digiti[sz]ed|module|interoperab\w+|نظام|منصة)\b")
 WHOLE, WINDOW = 9000, 450
 
 
@@ -75,9 +82,9 @@ def use(sector):
     BASE, PREP = dl.DATASETS / NAME, dl.ROOT / "prep" / ("sector-systems" if health else f"sector-systems-{sector}")
     HELD, SEEN = BASE / f"pieces-{sector}.csv", BASE / f"considered-{sector}.txt"
     BRIEF = dl.ROOT / "lookups" / ("system-pieces-brief.md" if health else f"system-pieces-brief-{sector}.md")
-    SUBJECT, NIGHTLY = {"health": HEALTH, "education": EDUCATION, "identity": IDENTITY, "agriculture": AGRICULTURE}[sector], "nightly-" if health else f"{sector}-nightly-"
-    if sector in ("identity", "agriculture") and "people_registered" not in FACTS:
-        FACTS = FACTS + ["people_registered", "people_date"] + (["items_registered", "items_unit", "items_date"] if sector == "agriculture" else [])
+    SUBJECT, NIGHTLY = {"health": HEALTH, "education": EDUCATION, "identity": IDENTITY, "agriculture": AGRICULTURE, "finance": FINANCE}[sector], "nightly-" if health else f"{sector}-nightly-"
+    if sector in ("identity", "agriculture", "finance") and "people_registered" not in FACTS:
+        FACTS = FACTS + ["people_registered", "people_date"] + (["items_registered", "items_unit", "items_date"] if sector in ("agriculture", "finance") else [])
     HEAD = ["slug", "published", "country", "system_name", "other_names"] + FACTS + ["reader", "system_id", "filled", "offered", "differs"]
 
 
@@ -406,7 +413,7 @@ def country(isos):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--sector", choices=["health", "education", "identity", "agriculture"], default="health")
+    ap.add_argument("--sector", choices=["health", "education", "identity", "agriculture", "finance"], default="health")
     ap.add_argument("--packet", action="store_true")
     ap.add_argument("--sample", type=int)
     ap.add_argument("--size", type=int, default=50)
