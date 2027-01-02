@@ -152,3 +152,7 @@
 {"n": 637, "slug": "2024-02-03-eth-statistics-service-unveils-pricey-plans-for-national-surveys", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}
 {"n": 638, "slug": "2026-12-30-homegrown-reimagining-africas-ecommerce-landscape", "facts": [], "systems": [], "note": "Nothing on electronic tax or fee payment."}
 {"n": 639, "slug": "2026-12-13-eth-wb-isr-governance-modernization-egp", "facts": [{"sub_indicator": "revenue", "aspect": "payment", "value": "underway", "fact": "The World Bank reported that 69.87% of registered VAT taxpayers in Ethiopia were filing e-tax returns on time.", "as_of": "2026-11", "date_precision": "month", "system": "e-tax", "class": "revenue"}], "systems": [{"system": "e-tax", "country_label": "Ethiopia", "class": "revenue", "platform": "", "owner": "", "tiers": ""}], "note": ""}
+{"n": 644, "slug": "2025-03-21-ken-m-pesa-s-impact-on-digital-payments-beyond-borders", "facts": [], "systems": [], "note": "No tax, duty or fee payment is mentioned."}
+{"n": 645, "slug": "2026-06-10-eth-access-to-the-fayda-national-id-a-gateway-to-visibility-dignity-and-du", "facts": [], "systems": [], "note": "Nothing on paying taxes or fees."}
+{"n": 646, "slug": "2025-01-01-gates-reg-186-gudina-tumsa-foundation-to-engage-local", "facts": [], "systems": [], "note": "No electronic tax or fee payment stated."}
+{"n": 647, "slug": "2026-12-31-cipesa-continental-ai-strategy-national-safeguards", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}

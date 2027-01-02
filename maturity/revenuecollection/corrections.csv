@@ -18,3 +18,5 @@ BEN,013,payment,inservice,removed,stage 4c 2026-11-29: a payment company's speak
 MAR,014,payment,underway,removed,"an annual electronic information declaration in a finance bill, not a tax payment (stage 4c 2026-12-14)"
 ETH,015,reported,reported,removed,"Stage 4c 2026-12-18: the story says 75 to 80 percent of tax payments were made, for the federal ministry, without saying they were made electronically or giving a share of revenue"
 ETH,014,payment,inservice,revalued: main:main,"Stage 4c 2026-12-18: the Ministry of Revenue says all federal taxpayers file and pay through the electronic system; with ETH-006, customs payment, the rung-4 pair"
+TCD,024,payment,underway,removed,"Stage 4c: a new filing duty from 2027, not electronic payment"
+NGA,012,reported,reported,removed,"Stage 4c: an amount raised through one channel, not a share of revenue paid electronically"
