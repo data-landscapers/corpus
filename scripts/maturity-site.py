@@ -872,6 +872,7 @@ MOVEMENT_FIELDS = ["Date", "Map", "Country", "Chapter", "Topic", "Indicator", "F
                    "Evidence", "Source type", "URL"]
 # `Direction` is in the CSV and not shown: it marks a fall's row red (Bill, 2026-11-25).
 MOVEMENT_SHOWN = [f for f in MOVEMENT_FIELDS if f != "Direction"]
+# The row panel carries every field: the table clamps `Evidence` to three lines (Bill, 2027-01-02).
 MOVEMENT_ALL = {"Chapter": "All chapters", "Topic": "All topics", "Indicator": "All indicators",
                 "Country": "All countries", "From": "From any stage", "To": "To any stage",
                 "Source type": "All source types"}
@@ -954,6 +955,7 @@ def movement_page(csv_name: str, n: int, artefacts: str) -> str:
     <div class="dl-datatable"
       data-src="{name}"
       data-cols="{", ".join(MOVEMENT_SHOWN)}"
+      data-detail="{", ".join(MOVEMENT_FIELDS)}"
       data-row-class="Direction"
       data-filters="Country, Chapter, Topic, Indicator, From, To, Source type"
       data-filter-all="{html.escape(json.dumps(MOVEMENT_ALL), quote=True)}"
