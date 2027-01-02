@@ -67,3 +67,7 @@
 {"n": 291, "slug": "2026-12-28-digital-public-infrastructure-is-india-s-quietest-export", "facts": [{"sub_indicator": "maintenance", "aspect": "ownership", "value": "owned", "fact": "A Governance Now column states that Morocco is among the users of MOSIP, an open-source platform for building a national ID system.", "as_of": "2026-12-28", "date_precision": "day", "system": "MOSIP", "class": "idsystem"}], "systems": [{"system": "MOSIP national ID system", "country_label": "MOSIP", "class": "idsystem", "platform": "MOSIP", "owner": "", "tiers": ""}], "note": ""}
 {"n": 292, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "Nothing on who runs the ID system."}
 {"n": 294, "slug": "2026-12-31-xna-telquel-tribune-diplomatie-arabe-ia", "facts": [], "systems": [], "note": "Nothing on the ID system."}
+{"n": 301, "slug": "2026-12-30-mar-douane-fournisseurs-etrangers-documents-ledesk", "facts": [], "systems": [], "note": "Says nothing about the national ID system."}
+{"n": 302, "slug": "2026-12-30-mar-douane-plateforme-fournisseurs-etrangers-medias24", "facts": [], "systems": [], "note": "Nothing on who operates or owns the national ID system."}
+{"n": 303, "slug": "2026-12-29-mar-adii-circulaire-6801-312-fournisseurs-etrangers", "facts": [], "systems": [], "note": "Nothing on the national ID system."}
+{"n": 304, "slug": "2025-11-04-xaf-world-bank-and-google-activate-partnership-to-reach-100-million-with-a", "facts": [], "systems": [], "note": "Nothing on who runs the ID system."}

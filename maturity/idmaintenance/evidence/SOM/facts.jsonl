@@ -70,3 +70,7 @@
 {"n": 283, "slug": "2026-12-31-som-imtixaanada-nidaam-dijitaal-aqoonsi-qaran", "facts": [], "systems": [], "note": "Nothing on who operates or maintains the ID system."}
 {"n": 284, "slug": "2026-12-31-som-clan-third-republic-nira-database-opinion", "facts": [], "systems": [], "note": "Nothing on who operates or maintains the ID system."}
 {"n": 285, "slug": "2026-12-31-som-mogadishu-youth-digital-id-eprocurement", "facts": [], "systems": [], "note": "Nothing on who runs or owns the ID system."}
+{"n": 290, "slug": "2026-11-30-som-nira-iyo-unhcr-oo-ka-wada-hadlay-fududeynta-aqoonsiga-qaranka-ee-barak", "facts": [], "systems": [], "note": "Says nothing about who operates, maintains or owns the system."}
+{"n": 291, "slug": "2026-12-31-som-balcad-national-id-collection-drive", "facts": [], "systems": [{"system": "NIRA national ID", "country_label": "Somalia", "class": "idsystem", "platform": "", "owner": "National Identification and Registration Authority", "tiers": ""}], "note": "Says NIRA issues the national ID, but nothing on who operates, maintains or owns the underlying system."}
+{"n": 292, "slug": "2026-01-01-som-do-domestic-laws-and-policies-allow-forcibly-displaced-and-stateless-p", "facts": [], "systems": [], "note": "Nothing on who operates an ID system."}
+{"n": 293, "slug": "2025-05-14-xaf-eac-hosts-leaders-forum-on-digital-public-infrastructure", "facts": [], "systems": [], "note": "Nothing on who operates the ID system."}

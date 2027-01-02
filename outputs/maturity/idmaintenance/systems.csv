@@ -7,6 +7,7 @@ BEN,CNIB,BEN,idsystem,,ANIP,,2026-09-18-ben-beninwebtv-cnib-renouvellement-en-li
 BEN,ANIP identity system,Benin,idsystem,,ANIP,,2026-05-12-biometricupdate-id4africa-2026-benin-anip-governance
 BEN,Carte Nationale d'Identite Biometrique (CNIB),Benin,idsystem,,ANIP,,2025-03-01-ben-anip-carte-identite-biometrique-prestations
 BEN,RNPP,Benin,idsystem,,ANIP,,2025-01-08-cybersecuritymag-rnpp-benin-securite-donnees-personnelles
+BEN,ANIP identification system (NPI),BEN,idsystem,,ANIP,national,2026-12-30-ben-anip-retards-correction-donnees
 BFA,CNIB,Burkina Faso,idsystem,,Office Nationale d'Identification (ONI),,2026-08-25-cnib-carte-nationale-identite-burkinabe
 BFA,Carte d'identité biométrique AES (CIB-AES),Burkina Faso,idsystem,,Office national d'identification (ONI),card,2025-12-02-cib-aes-lancement-traore-enrolement
 BFA,CIB-AES,Burkina Faso,idsystem,,ONI,,2026-09-15-fasoamazone-oni-cib-aes-enrolment
@@ -20,6 +21,7 @@ BFA,Identifiant unique électronique de la personne physique,Burkina Faso,idsyst
 BFA,Carte d'Identité Biométrique de l'AES (CIB-AES),BFA,idsystem,,Office National d'Identification (ONI),,2026-04-17-bfa-les-references-de-la-cib-aes
 BFA,Carte Nationale d'Identité Burkinabè (CNIB),Burkina Faso,idsystem,,Office national d'identification (ONI),,2025-01-02-bfa-bilan-2024-de-loni-plus-de-1-4-million-de-cnib-et-96-000-passeports-de
 BFA,Carte d'identité biométrique de l'Alliance des États du Sahel (CIB-AES),Burkina Faso,idsystem,,Office national d'identification (ONI),,2026-12-26-tuy-les-populations-de-bereba-fortement-mobilisees-pour-lenrolement-a
+BFA,Carte d'Identité Biométrique AES (CIB-AES),Burkina Faso,idsystem,,Office National d'Identification (ONI),,2026-07-30-bfa-goulmou-1-400-cib-aes-au-profit-des-personnes-deplacees-internes-des-c
 BWA,Omang,Botswana,idsystem,,Ministry of Labour and Home Affairs,,2026-07-29-botswana-national-id-replacement-delays
 BWA,Public Key Infrastructure,Botswana,other,,Directorate of Intelligence and Security,,2026-07-30-botswana-p423m-pki-project-collapse
 BWA,Omang,BWA,idsystem,,Ministry of Labour and Home Affairs,,2026-03-02 Botswana - Minister envisions reforms to boost service delivery (digital Omang)
@@ -94,6 +96,7 @@ ETH,Fayda,National Fayda ID,idsystem,,FaydaVerse (under Ethiopian Investment Hol
 ETH,Fayda ID,Ethiopia,idsystem,,,,2026-12-19-eth-ethiopia-opens-startup-designation-to-foreign-players-under-tighter-ru
 ETH,MOSIP national ID system,MOSIP,idsystem,MOSIP,,,2026-12-28-digital-public-infrastructure-is-india-s-quietest-export
 ETH,Fayda,Ethiopia,idsystem,,,,2026-12-27-eth-digital-transformation-anti-corruption
+ETH,Fayda,Ethiopia,idsystem,,National ID,,2027-01-01-eth-authentication
 GAB,ID card and passport in Gabon,GAB,idsystem,,,,2024-01-01-in-groupe-insight-report-2023-24
 GAB,Registre biometrique des personnes physiques (RBPP),Gabon,idsystem,,Government of Gabon (Ministry of Interior),,2025-06-23-gabon-legal-digital-id-three-projects
 GAB,Systeme national d'identite digitale (SNID),Gabon,idsystem,,ANINF / Government of Gabon,,2025-06-23-gabon-legal-digital-id-three-projects
@@ -232,6 +235,7 @@ RWA,Single Digital ID (SDID),Rwanda,idsystem,,,,2026-05-26-new-digital-id-you-co
 RWA,Single Digital ID (SDID),Rwanda,idsystem,,National Identification Agency (NIDA),"SDIN, token, SDID card",2026-03-26-govt-sets-2027-deadline-digital-id-newtimes
 RWA,Single Digital ID Card Printing and Personalisation System,Rwanda,idsystem,,RISA / NIDA,,2026-03-23-rwa-rwanda-issues-tender-for-id-system
 RWA,Indangamuntu (national ID),Rwanda,idsystem,,NIDA,,2025-08-20-rwa-indangamuntu-zikoranabuhanga-abasaga-ibihumbi-20-bamaze-kugaragaraho-a
+RWA,single digital ID,single digital ID,idsystem,,National Identification Agency,,2026-03-18-rwa-what-to-know-about-digital-id-for-foreign-nationals
 SDN,Civil fingerprint system,Sudan,idsystem,Dermalog,"Dermalog, state licences",,2024-08-26-sdn-awalalnahar-police-spokesman-civil-registry-fingerprint-systems-recovered
 SDN,SUDAPASS,Sudan,idsystem,National Digital Identity Platform,Sudanese Cybersecurity Authority; keys and certificates with NADC,,2026-05-29-sdn-press-statement-sudanese-cybersecurity-authority-sca
 SDN,National number (الرقم الوطني),SDN,idsystem,,,,2026-12-05-sdn-west-kordofan-displaced-registration-programme-khartoum
@@ -267,6 +271,7 @@ SOM,Somali National ID system,Somalia,idsystem,,NIRA,,2026-01-15-som-from-exclus
 SOM,National ID system (NIRA),SOM,idsystem,,NIRA,,2026-09-01-som-somalia-to-link-government-payroll-to-national-id-system-in-bid-to-tig
 SOM,Hubiye,Somalia,idsystem,,National Identification and Registration Authority,,2026-12-21-som-dawan-somalia-payment-rails-papss
 SOM,National Identification System,SOM,idsystem,,NIRA,,2026-10-07-som-nira-participates-in-world-bank-scaled-up-project-closing-ceremony
+SOM,NIRA national ID,Somalia,idsystem,,National Identification and Registration Authority,,2026-12-31-som-balcad-national-id-collection-drive
 SSD,Personal identity card (Butaka Shakhsia),South Sudan,idsystem,,"Directorate of Civil Registry, Nationality, Passport and Immigration (DNPI)",,"2026-01-16 Juba - Passport, ID card issuance resumes"
 SSD,National ID,South Sudan,idsystem,,"Directorate of Civil Registry, Nationality, Passports and Immigration",,2026-08-04-immigration-directorate-launches-school-based-national-id-registration
 SSD,National ID,South Sudan,idsystem,,"Directorate of Civil Registry, Nationality, Passport and Immigration",,2026-08-04-school-based-national-id-registration-launched
@@ -310,6 +315,7 @@ TZA,NIDA national ID,Tanzania,idsystem,,National Identification Authority (NIDA)
 TZA,NIDA national ID,Tanzania,idsystem,,National Identification Authority,,2026-10-12-tza-6-308-nida-cards-remain-uncollected-in-zanzibar
 TZA,National ID project (NIN and national ID card),Tanzania,idsystem,,National Identification Authority (NIDA),,2024-03-16-tza-nida-yapongezwa-kumaliza-kero-ya-vitambulisho
 TZA,Zanzibar Resident Identification System (Zan ID),Zanzibar,other,,Zanzibar Civil Status Registration Agency,,2024-08-10-tza-connecting-social-events-registration-systems-and-people-identificatio
+TZA,National Person Identification System,TZA,idsystem,,NIDA,,2025-10-23-tza-wananchi-wanufaika-na-fursa-zilizoko-nchini-kwa-kuwa-na-vitambulisho-v
 UGA,National Identification Register / national ID card,Uganda,idsystem,,NIRA,,2026-09-09-uga-independent-nira-staffing-crisis-uncollected-ids
 UGA,NIRA new national ID system,Uganda,idsystem,,NIRA,,2026-09-11-business-focus-nira-new-national-ids-fail-services
 UGA,National Identification Register / national ID card,UGA,idsystem,,NIRA,,2026-08-22-independent-new-id-rollout-qr-code-verification-hurdle

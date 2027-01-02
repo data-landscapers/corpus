@@ -81,3 +81,7 @@
 {"n": 516, "slug": "2026-12-27-rwa-irembogov-status-incidents", "facts": [], "systems": [], "note": "Who operates or maintains the ID system is not stated."}
 {"n": 517, "slug": "2026-12-28-africas-leverage-in-the-race-to-build-its-ai-infrastructure", "facts": [], "systems": [], "note": "Nothing on the ID system."}
 {"n": 519, "slug": "2026-12-29-rwa-risa-biometric-verification-endpoints-rfb", "facts": [], "systems": [], "note": "A tender for verification equipment says nothing of who operates or maintains the ID system."}
+{"n": 529, "slug": "2026-03-18-rwa-what-to-know-about-digital-id-for-foreign-nationals", "facts": [], "systems": [{"system": "single digital ID", "country_label": "single digital ID", "class": "idsystem", "platform": "", "owner": "National Identification Agency", "tiers": ""}], "note": "Nothing says who operates, maintains or owns the platform."}
+{"n": 530, "slug": "2026-12-31-rwa-igihe-2026-technology-year-review", "facts": [], "systems": [], "note": "Nothing on who operates, maintains or owns the ID system."}
+{"n": 531, "slug": "2025-07-16-xaf-digital-public-infrastructure-in-east-africa-charting-a-policy-pathway", "facts": [], "systems": [], "note": "Nothing on who operates Rwanda's ID system."}
+{"n": 532, "slug": "2025-05-14-xaf-eac-hosts-leaders-forum-on-digital-public-infrastructure", "facts": [], "systems": [], "note": "Nothing on who operates the ID system."}

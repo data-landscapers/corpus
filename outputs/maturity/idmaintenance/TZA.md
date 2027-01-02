@@ -6,7 +6,7 @@
 
 **Maintained nationally.** [NIDA said in early 2024 that its in-house experts had built 24 of 42 planned systems](<https://nida.go.tz/Habari-Maelezo?value=1>). [They provide technical support, ending dependence on foreign contractors](<https://nida.go.tz/Habari-Maelezo?value=1>). [Its 2026 deck lists in-house technical capacity among the system's supports](<https://id4africa.com/2026/files/T1-3-4-Tanzania-FINAL.pdf>).
 
-**Platform owned.** [NIDA says that by building in-house it owns the program copies of the national ID system](<https://nida.go.tz/Habari-Maelezo?value=1>). [It is free of foreign contractors' licence limits](<https://nida.go.tz/Habari-Maelezo?value=1>).
+**Platform owned.** [NIDA says that by building in-house it owns the program copies of the national ID system](<https://nida.go.tz/Habari-Maelezo?value=1>). [It is free of foreign contractors' licence limits](<https://nida.go.tz/Habari-Maelezo?value=1>). [In October 2025 NIDA said it had built the national identification system itself and manages it](<https://nida.go.tz/Habari-Maelezo?value=44>).
 
 ***Also on file***. None found.
 

@@ -206,3 +206,8 @@
 {"n": 957, "slug": "2026-12-29-nga-verification-costs-financial-inclusion", "facts": [], "systems": [], "note": "Nothing on who operates the ID system."}
 {"n": 958, "slug": "2026-12-28-nga-2026-in-review-digital-economy", "facts": [], "systems": [], "note": "Nothing on who operates, maintains or owns the ID system."}
 {"n": 966, "slug": "2026-08-12-nga-only-40-of-births-registered-in-nigeria-npc", "facts": [], "systems": [], "note": "Nothing on who runs or maintains the national ID system."}
+{"n": 973, "slug": "2025-07-26-nga-nigeria-unveils-new-multi-purpose-digital-id-card-to-boost-access-to-s", "facts": [], "systems": [], "note": "Nothing on who operates, maintains or owns the system."}
+{"n": 976, "slug": "2026-12-30-nga-customs-scads-e-commerce-platform", "facts": [], "systems": [], "note": "Nothing on who operates or owns the ID system."}
+{"n": 977, "slug": "2026-11-05-nga-punch-26-education-initiatives-alausa", "facts": [], "systems": [], "note": "Nothing on the national ID system."}
+{"n": 978, "slug": "2026-10-21-nga-for-nigeria-s-displaced-people-the-problem-isn-t-access-it-s-whether-m", "facts": [], "systems": [], "note": "Nothing on who operates or owns the NIN system."}
+{"n": 979, "slug": "2024-03-12-nga-joint-statement-urgent-call-to-the-nigerian-communications-commission", "facts": [{"sub_indicator": "maintenance", "aspect": "operation", "value": "national", "fact": "Rights groups describe the National Identity Management Commission as the body coordinating registration and issuing National Identity Numbers, and say its capacity to do so has been a major challenge.", "as_of": "2024-03-12", "date_precision": "day", "system": "National Identity Number System (NIN)", "class": "idsystem"}], "systems": [], "note": ""}
