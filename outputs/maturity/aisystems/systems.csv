@@ -408,6 +408,7 @@ MAR,Toubkal,MAR,localai,supercomputer with A100 and H100 GPUs,UM6P,,2026-10-31-m
 MAR,plateforme nationale d'intelligence artificielle responsable,Morocco,other,,CNDP and digital transition ministry,,2026-12-28-projet-de-cyberdome-la-cndp-est-disposee-a-cooperer-avec-le-gouverneme
 MAR,CoAtt-SF,CoAtt-SF,localai,,Hassan II University of Casablanca,,2026-12-28-maroc-universite-hassan-ii-ia-retinopathie-coatt-sf
 MAR,MedSAM adaptation,Morocco,localai,MedSAM,Sidi Mohamed Ben Abdellah University,,2026-12-30-mar-fez-researchers-ai-medical-image-segmentation
+MAR,national open language model,Morocco,localai,,Government of Morocco,,2026-12-31-mar-loi-ia-qui-repondra-de-la-decision
 MDG,Technopole Madagascar,Madagascar,other,,Technopole Madagascar,,2026-01-01-mdg-technopole-madagascar-entrepreneuriat-numerique
 MDG,NVIDIA DGX Spark,MDG,localai,NVIDIA GB10 Grace Blackwell,Ingedata,,2025-11-06-mdg-ingedata-revolutionne-l-ia-a-madagascar-et-dans-l-ocean-indien
 MDG,ABIDI v1,MDG,localai,text-to-speech model,Artifisialy,,2025-11-04-mdg-lancement-dabidi-v1-alpha-publique
@@ -536,6 +537,7 @@ NGA,Ubenwa Health infant-cry analysis,Nigeria,localai,,Ubenwa Health,,2026-12-26
 NGA,Sorveo AI video surveillance,,other,"AI alerts on existing CCTV, piloted in two Abuja supermarkets",Sorveo Solutions Ltd (UK-based),,2026-12-26-nga-valuemart-ai-retail-theft
 NGA,open multilingual language model,,localai,,Federal Government,,2026-12-25-nga-crowwe-multilingual-ai-assistant
 NGA,Inna SI,,other,AI business assistant in six Nigerian languages,Crowwe,,2026-12-25-nga-crowwe-multilingual-ai-assistant
+NGA,CultureSEEDS Hausa AI evaluation datasets,NGA,localai,,Bayero University Kano,,2027-01-01-nga-buk-google-org-cultureseeds
 RWA,NISR survey coding model,Rwanda,localai,machine learning model trained on NISR coded survey data since 2017; Android app for enumerators exists,National Institute of Statistics of Rwanda (NISR),national,2026-10-01-cenfri-award-winner-ngirinshuti-ai-model-rwanda-statistical-analysis
 RWA,UNDP country-hosted AI compute,Rwanda,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 RWA,Kinyarwanda voice dataset on Common Voice,Rwanda,localai,Mozilla Common Voice,Digital Umuganda; Mozilla Foundation,,2024-05-24-rwa-voice-technology-infrastructure-for-artificial-intelligence-engine-in
@@ -588,6 +590,7 @@ SEN,Santé IA,Santé IA,localai,,Niani Tech,,2026-12-15-sen-village-genie-digita
 SEN,SENEGAL-AI,Senegal,localai,CINERI Taouey supercomputer,"LITA, ESP-UCAD",,2026-08-12-sen-governance-sovereign-infrastructure-and-skills-development-an-integrat
 SEN,Senegal AI Transformation Center,Senegal,other,,KOICA / MESRI,,2026-12-23-sen-yonhap-koica-ai-transformation-center
 SEN,Awa,Senegal,localai,,Andakia,,2026-09-01-sen-senegal-une-start-up-rend-accessible-l-intelligence-artificielle-aux-l
+SEN,DandéPlay,Senegal,localai,generative AI,Abdoulaye Latsouck Faye,,2026-12-31-sen-aps-2026-technology-retrospective
 SLE,"Krio language model, Darli AI and Krio AI Agronomist",Sierra Leone,other,IVR and WhatsApp,Farmerline Group,,2024-07-01-sle-farmerline-mocti-mou-krio-language-model
 SLE,AI-EVA,Sierra Leone,localai,voice assistant,Africell,,2025-06-01-sle-africell-unveils-ai-eva-and-afrogpt-at-summit
 SLE,AfroGPT,Sierra Leone,localai,offline language model,Africell,,2025-06-01-sle-africell-unveils-ai-eva-and-afrogpt-at-summit
@@ -758,6 +761,7 @@ ZAF,Pixie,South Africa,localai,Sixty60 app,Shoprite Group,,2026-12-25-zaf-e-comm
 ZAF,W.CHEF,South Africa,localai,,Woolworths,,2026-12-25-zaf-e-commerce-market-picks-up-speed
 ZAF,Africa Data Hub,South Africa,localai,,MTN Group and a UAE partner,,2026-12-28-africas-leverage-in-the-race-to-build-its-ai-infrastructure
 ZAF,MORENA,South Africa,localai,,Vambo AI,,2026-12-31-what-did-africa-do-with-ai-2026
+ZAF,Sue Perfast AI voice assistant,ZAF,other,,MetroFibre,,2026-12-31-zaf-south-africas-fibre-networks-are-growing-up
 ZMB,UNDP country-hosted AI compute,Zambia,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 ZMB,AI/ML GPU-accelerated server platform,Zambia,localai,GPU-accelerated servers with 150TB storage engines,INFRATEL Corporation Limited,national,2026-06-01-infratel-150tb-storage-aiml-tender
 ZMB,"timbuktoo EDGE node, University of Zambia AI UniPod",Zambia,localai,sovereign AI compute node,"UNDP timbuktoo EDGE, University of Zambia",,2026-10-14-zmb-undp-lusaka-water-ai-non-revenue-water-pilot
