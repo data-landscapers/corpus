@@ -429,6 +429,7 @@ NGA,"Ogun State broadband and fibre-optic expansion programme (about 6,000 km)",
 NGA,Project BRIDGE,NGA,backbone,fibre-optic cable,,,2026-12-09-nga-fmcide-project-bridge-ogun-invitation
 NGA,Project BRIDGE,Project BRIDGE,other,,"Federal Ministry of Communications, Innovation and Digital Economy",,2026-01-09-nga-fg-cuts-digital-economy-allocation-to-n84-56bn-in-2026-budget-despite
 NGA,Project BRIDGE,Nigeria,backbone,,,,2026-12-30-tinubu-obi-atiku-rival-visions-nigerian-tech
+NGA,Project BRIDGE,Nigeria,backbone,fibre,,,2026-12-31-nga-329-fg-websites-digital-performance
 RWA,Project East2West,East2West,other,terrestrial fibre (dark fibre and active capacity),Bayobab (MTN GlobalConnect) with Africa50,,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic
 RWA,National Backbone Optic Fiber,National Backbone Optic Fiber,backbone,,Government of Rwanda; managed and operated by a designated company under an SLA with RDB,central and local government institutions,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012
 RWA,National Data Center,NDC,other,,"Government of Rwanda, run by a selected managing company",government institutions,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012
@@ -622,6 +623,7 @@ ZMB,DZAP Component 1.1 Extending the backbone and regional network,Digital Zambi
 ZMB,national fibre-optic backbone,Zambia,backbone,,,,2026-11-03-comesa-world-bank-back-regional-drive-to-connect-180-million-people-through-digital-inclusion
 ZMB,ZESCO optic fibre backbone,Zambia,backbone,OPGW on transmission lines,ZESCO Limited,,2023-11-09-zmb-zesco-ifb-oib-110-2023-opgw-three-330kv-lines
 ZMB,Bayobab Zambia fibre network,Zambia,backbone,,Bayobab Zambia (MTN),,2026-02-21-zmb-bayobab-zambia-and-vodacom-mocambique-launch-strategic-fibre-interconn
+ZMB,national fiber network,national fiber network,backbone,,,,2024-05-29-zmb-tax-waiver-secures-54-million-ict-investment
 ZWE,Liquid Intelligent Technologies fibre backbone,Liquid fibre backbone,backbone,,Liquid Intelligent Technologies,,2026-09-12-zwe-cleantechnica-starlink-leo-terrestrial-fibre-integration
 ZWE,Powertel-Paratus DWDM backhaul,,backbone,DWDM,Powertel and Paratus Zimbabwe (PPP),,2026-09-12-zwe-cleantechnica-starlink-leo-terrestrial-fibre-integration
 ZWE,DFA Zimbabwe rail-servitude backbone,,backbone,DWDM,DFA Zimbabwe with BCS Group and Dandemutande,"ISPs, mobile operators",2026-09-12-zwe-cleantechnica-starlink-leo-terrestrial-fibre-integration
