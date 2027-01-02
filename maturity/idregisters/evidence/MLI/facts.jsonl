@@ -39,3 +39,8 @@
 {"n": 203, "slug": "2026-12-15-xwa-ecowas-biometric-id-travel-document-liberia", "facts": [], "systems": [], "note": "No register keyed on an ID number."}
 {"n": 204, "slug": "2026-12-14-civ-cedeao-fin-passeport-cartes-enbic", "facts": [], "systems": [], "note": "No register is said to use an ID number."}
 {"n": 211, "slug": "2026-10-01-2026-iiag-scorecard-mali", "facts": [], "systems": [], "note": "No register keyed on an ID number mentioned."}
+{"n": 221, "slug": "2026-12-18-mli-protection-des-refugies-les-acteurs-sensibilises-pour-une-meilleure-re", "facts": [], "systems": [], "note": "Nothing on registers using a national ID number."}
+{"n": 222, "slug": "2026-06-20-mli-journee-mondiale-du-refugie-a-gao-le-mali-a-entrepris-une-importante-o", "facts": [], "systems": [], "note": "No register keyed on a national ID number."}
+{"n": 223, "slug": "2024-10-02-xwa-ecowas-agrees-to-accelerate-implementation-of-enbic-regional-id-card-f", "facts": [], "systems": [], "note": "Nothing on registers using a national ID number."}
+{"n": 224, "slug": "2025-09-09-atelier-national-immatriculation-bacheliers-2025-sigu", "facts": [], "systems": [{"system": "SIGU", "country_label": "Mali", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The student file uses a university matricule, not the national ID number."}
+{"n": 225, "slug": "2024-09-16-mli-mali-niger-announce-common-biometric-passport-to-consolidate-ecowas-ex", "facts": [], "systems": [], "note": "Nothing on registers keyed on an ID number."}

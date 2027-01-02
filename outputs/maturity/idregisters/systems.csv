@@ -101,6 +101,7 @@ MAR,National ID card management system,Morocco,other,,DGSN,,2026-05-12-biometric
 MAR,Massar,Morocco,other,,Ministry of National Education,,2024-04-23-mar-massar-registration-digital-identity-learner-register
 MDG,IDMS,MDG,other,,Presidency / UGD (PRODIGY),,2026-03-02-ugd-idms-audit-tdr
 MLI,SIGRH,Systeme Integre de Gestion des Ressources Humaines,register,,Ministere de l'Economie et des Finances,,2025-08-28-mli-mali-le-gouvernement-suspend-les-salaires-de-36-151-agents-publics-apr
+MLI,SIGU,Mali,other,,,,2025-09-09-atelier-national-immatriculation-bacheliers-2025-sigu
 MOZ,Bilhete de Identidade (BI),Mozambique,other,,,,2026-07-28-mozambique-free-id-and-birth-certificate-issuance-extended-2027
 MOZ,Mobile digital ID and e-signature,Mozambique,other,"smartphone app, SIM and eSIM",ATDI,3,2026-05-26-seeks-partner-mobile-digital-id-esignature-biometricupdate
 MOZ,e-SNGRHE,Mozambique,other,,Ministry of Finance,,2025-10-09-moz-biometric-verification-removes-over-18-000-nonexistent-employees-from
@@ -175,6 +176,7 @@ TGO,data-use hub,Togo,other,,ANID with Ministry of Digital Economy,,2023-12-07-c
 TGO,eID Togo,eID Togo,other,,ANID,,2025-09-25-tgo-recensement-biometrique-des-fonctionnaires-et-agents-de-l-etat
 TGO,RSPM,Togo,other,,,,2026-03-25-tgo-wb-wuri-phase-2-restructuring-paper-res01578
 TGO,Registre social des personnes et des ménages (RSPM),Togo,register,,ANID,,2026-11-10-tgo-politique-de-protection-des-donnees
+TGO,Registre social des personnes et des ménages (RSPM),Registre social des personnes et des ménages (RSPM),register,,,,2026-12-31-tgo-protection-sociale-le-registre-social-des-personnes-et-des-menages-ent
 TUN,National Health Identifier (INS),Tunisia,other,,Ministry of Health,,2026-07-23-tunisia-finalizes-sahetna-digital-health-portal-national-id
 TUN,Mobile ID,Tunisia,other,,,,2026-06-26-techafricanews-mobile-id-mandatory-investors
 TUN,Carte nationale d'identité (chip card),Tunisia,other,,Ministry of the Interior specialized services,,2024-03-11-loi-organique-2024-22-carte-identite-nationale
@@ -186,6 +188,7 @@ TZA,NIDA national ID,Tanzania,other,,National Identification Authority (NIDA),,2
 TZA,Zanzibar Identity Card (Zan ID),Zanzibar,other,,Zanzibar government,,2026-10-29-tza-zanzibar-to-link-identity-card-with-land-ownership-records-to-curb-dis
 TZA,Voters Registration System,Voters Registration System,register,,INEC,,2024-06-29-tza-inec-approves-191-csos-to-conduct-voter-education
 TZA,Suwasa eWATER customer registration,eWATER,other,,Singida water authority (Suwasa),,2026-12-29-tza-singida-suwasa-ewater-reregistration-nida
+TZA,National identity card in TIN and BRELA registration,TZA,register,,,,2025-10-23-tza-wananchi-wanufaika-na-fursa-zilizoko-nchini-kwa-kuwa-na-vitambulisho-v
 UGA,NIRA national ID database,UGA,other,,NIRA,,2024-10-14 Uganda financial institutions sign on for digital KYC through national ID
 UGA,National Identification Register / national ID card,Uganda,other,,NIRA,,2026-09-09-uga-independent-nira-staffing-crisis-uncollected-ids
 UGA,URA taxpayer register,Uganda,register,,Uganda Revenue Authority,,2026-10-18-uga-nin-tin-transition-will-not-automatically-create-tax-liability-lugoloo
@@ -193,6 +196,7 @@ UGA,URA TIN-NIN linkage,Uganda,register,,Uganda Revenue Authority,,2026-10-26-fd
 UGA,EMIS,Uganda,other,developed by SMS ONE Ltd,Ministry of Education and Sports,,2024-10-03-uga-concern-as-unique-identifiers-confuse-students-parents-educators
 UGA,National Identification Number (NIN),Uganda,other,,NIRA,,2024-10-03-uga-concern-as-unique-identifiers-confuse-students-parents-educators
 UGA,UNEB index number,Uganda,other,developed by SMS ONE Ltd,UNEB,,2024-10-03-uga-concern-as-unique-identifiers-confuse-students-parents-educators
+UGA,URA taxpayer register,Uganda,register,,Uganda Revenue Authority,,2026-12-30-uga-over-2-million-taxpayers-transition-from-tin-to-nin
 ZAF,population register,South Africa,other,,Department of Home Affairs,,2026-05-26-dha-treasury-employee-verification-platform
 ZAF,PERSAL,PERSAL,other,,National Treasury,,2025-09-19-zaf-national-treasury-deploys-tech-to-terminate-ghost-workers
 ZMB,MOSIP-based digital ID,Zambia,other,MOSIP,Smart Zambia Institute,,2026-03-24 Zambia looking for MOSIP system integrator to support digital ID project
