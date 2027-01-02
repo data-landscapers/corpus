@@ -114,4 +114,6 @@ Collected and read a second time on 2 January 2027: 1,454 systems, 1,043 in use 
 
 **Left as it stands.** `In use` needs evidence from 2020, so a few Sudanese systems last seen before the war read `In use`, and their comments say so.
 
+**For the next sector.** Give systems added late the same second read: 23 of 40 checks on the first twenty were wrong. Copy the sector's allowed values into the main table before any reader's trial run, or every check fails.
+
 `prep/sector-systems-finance/` holds the briefs, each country's evidence, the readers' verdicts and the scripts.
