@@ -27,3 +27,4 @@
 {"n": 123, "slug": "2026-12-25-eth-digital-id-access-to-services-opinion", "facts": [], "systems": [], "note": "Verification was against the UNHCR refugee database, not the national ID."}
 {"n": 124, "slug": "2025-07-22-zmb-smart-zambia-revolutionizes-digital-identity-with-new-ekyc-system", "facts": [], "systems": [], "note": "The eKYC rollout is announced, but no other system is named as linked to or checking against the national ID."}
 {"n": 125, "slug": "2026-12-29-attackers-went-around-national-digital-id-2026", "facts": [], "systems": [], "note": "No check against a national ID stated."}
+{"n": 127, "slug": "2024-12-17-zmb-new-sim-registration", "facts": [], "systems": [], "note": "MTN captures details from identity documents at SIM registration; no check against the national ID database is stated."}

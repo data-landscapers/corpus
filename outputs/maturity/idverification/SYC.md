@@ -8,6 +8,6 @@
 
 **Use reported.** No source found since October 2023 gives a figure for verifications or counts the services relying on the ID. The nearest fact: [the SeyID portal hosts all government entities' systems](<https://www.nation.sc/articles/27935/asp-launches-digital-system>).
 
-***Also on file***. [SeyID](<https://seyid.gov.sc>); [SeyID Sign](<https://seyid.gov.sc>); [National Identity Card](<https://www.ics.gov.sc/civil-status/national-identity-card>); [SeyID eKYC](<https://seyid.gov.sc/eKYC/AbouteKYC>); [Virtual ID Card](<https://www.seyid.gov.sc/IDWallet>); [Minor ID](<https://beta.gov.sc/seyidportal/IDWallet/MinorID>).
+***Also on file***. [SeyID](<https://seyid.gov.sc>); [SeyID Sign](<https://seyid.gov.sc>); [National Identity Card](<https://web.archive.org/web/20260104141138/https://www.ics.gov.sc/civil-status/national-identity-card>); [SeyID eKYC](<https://seyid.gov.sc/eKYC/AbouteKYC>); [Virtual ID Card](<https://www.seyid.gov.sc/IDWallet>); [Minor ID](<https://beta.gov.sc/seyidportal/IDWallet/MinorID>).
 
 ***Not found***. No source found since October 2023 shows services in two or more sectors checking against the ID.

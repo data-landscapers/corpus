@@ -196,6 +196,7 @@ EGY,e-KYC,EGY,relying,,Financial Regulatory Authority,,2026-12-23-egy-fra-market
 EGY,V-Lens,Egypt,other,V-Lens,,,2026-12-24-egy-fra-four-companies-fintech-approval
 EGY,Valify Solutions,Egypt,other,Valify Solutions,,,2026-12-24-egy-fra-four-companies-fintech-approval
 EGY,Bareedi,Egypt,other,registered digital mail,Egypt Post with Beyon Connect,,2026-12-28-egy-bahrain-egypt-ict-mou
+EGY,Max it (SayShield eKYC),EGY,other,SayShield,Orange Egypt,,2026-12-31-eg-orange-esim-issuance-abroad-max-it
 ERI,Eritel mobile prepaid service application,Eritrea,other,,Eritel (Eritrean Telecommunication Services Corporation),,2025-01-01-eritel-apply-for-services
 ERI,Eritrean National ID (embassy application via Consular Affairs Processing System),Eritrea,other,Consular Affairs Processing System (CAPS),"Embassy of the State of Eritrea, Washington DC",National ID; Underage ID; Temporary ID,2024-10-17-eritrea-embassy-national-id
 ERI,Eritrean national identity card (new electronic card),Eritrea,other,,Department of Immigration and Nationality,,2018-09-26-eritrea-national-id-card-ecoi
@@ -267,6 +268,7 @@ GHA,NIA verification platform,Ghana,relying,,National Identification Authority,,
 GHA,SIM (Numbering Resources) Registration,Ghana,relying,,National Communications Authority,,2026-03-01-gha-electronic-communications-numbering-resources-registration-faqs
 GHA,NIA identity verification platform,Ghana,relying,,National Identification Authority,,2026-03-21-gha-identity-before-connectivity-why-ghanas-sim-registration-will-succeed
 GHA,Telecel Cash KYC,Telecel Cash,relying,,Telecel,"Minimum, Medium and Enhanced KYC",2026-12-28-gha-telecel-cash-new-wallet-limits
+GHA,Ghana Card verification,GHA,relying,,National Identification Authority,,2025-03-04-gha-ghanas-banking-industry-emphasizes-biometric-verification-for-secure-t
 GIN,Registre national des personnes physiques (RNPP),Guinea,other,,ONECI and DGE under MATD,,2026-09-18-gin-guinee114-atelier-extension-rnpp
 GIN,plateforme de vérification et de validation de l'identité,Guinea,other,,ONECI and DGE under MATD,,2026-09-18-gin-guinee114-atelier-extension-rnpp
 GIN,plateforme nationale de certification de l'identité des détenteurs de cartes SIM et utilisateurs des services/produits de télécommunications,Guinea,other,,,,2026-06-22-decret-2026-0161-plateforme-certification-identite-sim
@@ -621,6 +623,7 @@ NGA,Airport Passenger Verification System (V-Pass),Nigeria,relying,VERXID Techno
 NGA,PenCom pension system,Nigeria,relying,,National Pension Commission,,2026-07-11-nga-the-hidden-cost-of-poor-death-record-interoperability
 NGA,Virtual Passenger Authentication System (vPASS),NGA,relying,,Federal Airports Authority of Nigeria,,2026-12-30-nga-faan-vpass-mandatory-biometric-verification
 NGA,NIN-SIM linkage,NGA,relying,,,,2026-12-29-nga-data-black-market-identity-theft
+NGA,NIN-SIM linkage,Nigeria,relying,,Nigerian Communications Commission,,2024-03-12-nga-joint-statement-urgent-call-to-the-nigerian-communications-commission
 RWA,Single Digital ID (SDID) authentication system,Rwanda,other,Irembo account and digital wallet,NIDA,,2026-03-26-govt-sets-2027-deadline-digital-id-newtimes
 RWA,Biometric SIM card registration and verification,Rwanda,relying,NIDA database,RURA; telecom operators,,"2024-09-17 Rwanda conducts pilot to implement biometric SIM registration, verification"
 RWA,SIM card registration (RURA Regulation 18/2024),Rwanda,relying,national-ID database,RURA,,2024-08-09 Regulation Governing SIM Card Registration in Rwanda (RURA No.18-2024)
@@ -638,6 +641,7 @@ RWA,Single Digital Identification System (SDIS),Rwanda,other,,NIDA,,2025-08-07-n
 RWA,Single Digital Identity (SDID) system,RWA,other,,competent authority for population identification and civil registration,,2023-06-14-rwanda-sdid-law-029-2023
 RWA,Smart Africa Data Exchange (SADX),SADX,relying,Ascend Digital Solutions,Smart Africa,,2026-10-20-xwa-benin-ghana-and-rwanda-take-major-step-towards-africas-single-digital
 RWA,Single Digital Identity (SDID),Rwanda,other,,,,2026-12-29-rwa-risa-biometric-verification-endpoints-rfb
+RWA,Irembo,Irembo,relying,,,,2026-03-18-rwa-what-to-know-about-digital-id-for-foreign-nationals
 SDN,SudaPass banking eKYC integration,Sudan,relying,SudaPass,Ministry of Digital Transformation and Communications; Central Bank of Sudan; banks,,2026-08-20-sudan-sudapass-digital-id-banking-ekyc
 SDN,SudaPass,Sudan,other,,Ministry of Digital Transformation and Communications; Sudanese Cybersecurity Authority,,2026-08-20-sudan-sudapass-digital-id-banking-ekyc
 SDN,SudaPass,Sudan,other,,National Authority for Digital Certification (NADC),,2026-01-01-sudan-sudapass-privacy-policy
@@ -656,6 +660,8 @@ SDN,Bank account opening with national number,Sudan,relying,,Central Bank of Sud
 SDN,Civil Registry system (General Administration of Civil Registry),Sudan,other,,General Administration of the Civil Registry,,2024-12-02-cbos-national-number-bank-account-circular
 SDN,SUDAPASS,Sudan,relying,,National Authority for Digital Certification,,2026-04-28-sdn-sudapass-apps-on-google-play
 SDN,Civil Registry,السجل المدني,other,,Ministry of Interior,,2026-03-16-sudan-health-civil-registry-digitisation-committee
+SDN,Field identity verification project (Khartoum State),Sudan,relying,,General Directorate of Civil Registry with Khartoum State Police,,2027-01-01-sdn-field-identity-verification-project-khartoum
+SDN,SudaPass,Sudan,other,,,,2027-01-01-sdn-bank-data-update-deadline-31-january
 SEN,Campagne nationale d'identification des abonnés de la téléphonie mobile (ARTP),Sénégal,other,,"ARTP, with operators Sonatel, Yas, Expresso, Hayo and Promobile and technical support from the DAF",,2025-10-01-pressafrik-artp-resiliation-numeros-non-identifies-appui-daf
 SEN,Maa ngi nii (pdv.ipres.sn),Senegal,relying,digital proof-of-life platform,IPRES,,2026-07-01-aps-ipres-maa-ngi-nii-preuve-de-vie-cni-cedeao
 SEN,e-Sénégal,Senegal,relying,mobile app and single-window portal (sn.senum.guichetunique),Sénégal Numérique SA (SENUM SA),,2026-06-28-ndarinfo-e-senegal-guichet-unique-authentification-nin
@@ -761,6 +767,7 @@ TGO,NIU / carte d'identification unique,Togo,other,,Agence Nationale d'Identific
 TGO,Registre social des personnes et des ménages,Togo,other,,Ministère de l'Economie Numérique et de la Transformation Digitale,,2024-09-30-togo-jo-arrete-007-acces-partage-donnees-rspm
 TGO,e-ID Togo (NIU),Togo,other,,ANID,,2025-01-01-anid-togo-e-id-enrolment-steps-benefits
 TGO,Service de vérification d'identité,Togo,relying,,ANID,,2026-11-10-tgo-politique-de-protection-des-donnees
+TGO,Registre social des personnes et des ménages (RSPM),Registre social des personnes et des ménages (RSPM),relying,,,,2026-12-31-tgo-protection-sociale-le-registre-social-des-personnes-et-des-menages-ent
 TUN,E-Houwiya,Tunisia,relying,mobile ID,Ministry of Communication Technologies,,2025-03-01 Tunisia drives digitization agenda forward while navigating risks
 TUN,E-Bawaba,Tunisia,relying,government portal,,,2025-03-01 Tunisia drives digitization agenda forward while navigating risks
 TUN,E-CNAM,Tunisia,relying,government portal,,,2025-03-01 Tunisia drives digitization agenda forward while navigating risks
@@ -837,6 +844,7 @@ UGA,Third Party Integration (TPI) framework,Uganda,relying,,National Identificat
 UGA,SIM card registration,Uganda,relying,,Airtel Uganda,,2026-12-30-uga-ucc-suspends-airtel-uganda-sim-card-registration-services
 UGA,National Security Information System (NSIS),NIRA verification of bank customers by NIN,relying,NSIS,NIRA,,2026-11-18-uga-uganda-new-national-identification-and-registration-authority-nira-sys
 UGA,driving-permit system,driving permits,relying,,,,2026-09-09-uga-independent-nira-staffing-crisis-uncollected-ids
+UGA,URA TIN to NIN transition,Uganda,relying,,Uganda Revenue Authority,,2026-12-30-uga-over-2-million-taxpayers-transition-from-tin-to-nin
 ZAF,SIM card registration (RICA framework),South Africa,relying,Home Affairs population register,Telcos; ACT,,2026-07-21-south-africa-sim-registration-identity-fraud
 ZAF,Online Verification System (OVS),South Africa,relying,National Population Register,Department of Home Affairs,,"2026-01-27 SA's Telcos, Banks At War With Govt Over 6,500% ID Verification Fee Hike"
 ZAF,NPR identity verification service (OVS),South Africa,relying,National Population Register,Department of Home Affairs,,2025-07-06 Home Affairs on launch of world-class new identity verification service and cost
@@ -869,6 +877,7 @@ ZAF,Biometric Identity Verification,South Africa,other,"SARS eFiling, SARS MobiA
 ZAF,National Population Register verification services,ZAF,relying,,Department of Home Affairs,,2026-08-06-zaf-question-nw3221-to-the-minister-of-home-affairs
 ZAF,"Immigration, asylum and refugee application systems",ZAF,relying,HANIS via Biometric Secure Gateway,Department of Home Affairs,,2026-07-21-zaf-question-nw3745-to-the-minister-of-home-affairs
 ZAF,SASSA biometric verification system,ZAF,relying,,SASSA,,2026-05-08-zaf-ceo-themba-matlou-20th-anniversary-engagement-with-national-press-club
+ZAF,Online Verification Service,South Africa,relying,,Department of Home Affairs,,2025-11-04-xaf-world-bank-and-google-activate-partnership-to-reach-100-million-with-a
 ZMB,FISP e-Voucher,Zambia,relying,,Ministry of Agriculture,,2026-01-28-zambia-fisp-e-voucher-pdu
 ZMB,ZamPortal,Zambia,other,,Smart Zambia Institute,,2025-10-30-zambia-ethiopia-digital-id-cooperation-wb-blog
 ZMB,SIM card registration,Zambia,other,,,,2025-04-11 Zambia commences nationwide mobile campaign for issuance of 3.5M ID documents
