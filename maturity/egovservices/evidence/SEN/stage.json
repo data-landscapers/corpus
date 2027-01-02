@@ -6,13 +6,13 @@
       "stage": "2",
       "services": "underway",
       "gateway": "",
-      "usage": "",
+      "usage": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "SEN-001",
-      "gaps": "No source found since October 2023 says ten or more government services can be completed online. No source found says one national portal carries several ministries' services with one sign-in. No source found gives users, applications or transactions through a national portal.",
-      "note": "e-Senegal was launched in March 2026 with four named services completed online (SEN-001), a yes to question 1. The Service Public portal lists procedures with information and forms (SEN-003), which is not ten completed online, so it stops at 2.",
-      "as_at": "2026-11-03"
+      "gaps": "No source found since October 2023 says ten or more government services can be completed online. No source found says one national portal carries several ministries' services with one sign-in.",
+      "note": "e-Senegal reports 179,945 users and 58,205 requests (SEN-008) and 51,000 online payments (SEN-007), but no count of services. A usage figure does not lift a cell without ten services and a shared sign-in, so it stays at 2.",
+      "as_at": "2027-01-02"
     }
   ]
 }

@@ -365,7 +365,7 @@ Government services were going online in 2026; ten or more online are not on rec
 
 ### Senegal: 2 Nascent
 
-Government services were going online in 2026; ten or more online are not on record.
+Government services were going online in 2026, with about 180,000 e-Senegal users; ten or more online are not on record.
 
 - The presidency says the e-Senegal one-stop portal, launched on 24 March 2026 by Prime Minister Ousmane Sonko, is operational and lets citizens complete passport applications, business creation, police clearance certificates and certificates of nationality online ([source, 2026-03-24](https://www.biometricupdate.com/202603/senegal-launches-digital-government-portal-to-ease-access-to-public-services)).
 

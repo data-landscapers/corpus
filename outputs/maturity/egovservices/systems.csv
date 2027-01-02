@@ -8,6 +8,8 @@ AGO,SME online border-visa application (sme.gov.ao),Angola,eservices,sme.gov.ao,
 AGO,Janela Única de Prestação Não Presencial de Serviços Públicos,Angola,eservices,,Instituto de Modernização Administrativa,,2022-07-22-ago-decreto-presidencial-196-22-janela-unica-servicos-publicos-nao-presenciais
 AGO,SEPE – Electronic Public Services,Angola,eservices,sepe.gov.ao,Angolan State,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 AGO,SILAC 2.0,AGO,eservices,,Ministry of Industry and Commerce and Instituto de Modernização Administrativa,,2026-12-14-angola-silac-2-online-licensing
+AGO,SIGTT,AGO,eservices,SIGTT,Agência Nacional dos Transportes Terrestres,,2026-12-31-ago-antt-indicadores-digitalizacao-transportes
+AGO,Portal do Contribuinte,Portal do Contribuinte,other,,AGT,,2026-12-30-ago-agt-adesao-antecipada-facturacao-electronica
 BDI,Chatbot WhatsApp OBR,Chatbot WhatsApp OBR,other,WhatsApp,OBR,,2026-09-01-bdi-l-obr-lance-officiellement-son-chatbot-whatsapp-l-assistance-fiscale-e
 BDI,Portail e-Gouv,Burundi,other,national e-government portal (tender),PAFEN / World Bank-financed,,2026-10-29-bdi-consulting-digitale-verwaltungsdienstleistungen-e-gov
 BDI,Portail e-Gouv,Burundi,eservices,,"PAFEN / SETIC, Ministry of Finance, Budget and the Digital Economy",,2026-10-20-bdi-wb-op00476457-pafen-portail-e-gouv-rfp
@@ -55,6 +57,8 @@ BEN,eTBenin,eTBenin,other,Treasury platform,Direction generale du Tresor et de l
 BEN,MPRO-Finance,advances and cash management platform,other,,Ministry of Budget and Public Service,,2026-12-21-ben-gouv-mpro-finance-actualisee
 BEN,monentreprise.bj,MONENTREPRISE.BJ,eservices,monentreprise.bj,APIEx,,2025-01-30-ben-monentreprise-bj-une-revolution-numerique-pour-simplifier-la-creation
 BEN,National public service portal,Benin,eservices,Designed with the e-Governance Academy,ASIN,national,2024-01-01-ben-online-public-services-the-national-portal
+BEN,etudiants.bj,BEN,eservices,etudiants.bj,,,2026-12-31-ben-etudiants-bj-allocations-universitaires
+BEN,eservices.anip.bj / ANIP BJ,BEN,eservices,web portal and app,ANIP,national,2026-12-30-ben-anip-retards-correction-donnees
 BFA,Service Public BF,Burkina Faso,eservices,service-public.gov.bf,Government of Burkina Faso,national,2026-05-07-burkina-faso-central-portal-e-services
 BFA,Lanaya and e-BDT,Burkina Faso,other,,Public treasury,national,2026-05-07-burkina-faso-central-portal-e-services
 BFA,Service Public BF,Burkina Faso,eservices,service-public.gov.bf,Government of Burkina Faso,national,2026-02-20-service-public-bf-lancement-portail-v2
@@ -220,6 +224,8 @@ DZA,Dzair Digital Services,national portal for government digital services,eserv
 DZA,جبايتك,Jibayatik tax platform,other,,Tax administration,,2026-12-28-dz-oped-digital-sovereignty
 DZA,بريدي موب,BaridiMob app and Edahabia card,other,,,,2026-12-28-dz-oped-digital-sovereignty
 DZA,Remote biometric passport renewal,Remote renewal of biometric passports,eservices,,Ministry of Foreign Affairs,,2026-12-29-dza-diaspora-services-consulaires-numerisation
+DZA,national digital platform for apostille requests,DZA,eservices,web platform,,national,2027-01-01-dza-apostille-generalisee-plateforme-numerique
+DZA,Dzair Digital Services,Algeria,eservices,,,,2026-12-30-dza-centres-de-donnees-souverains-transformation-numerique
 EGY,Digital Egypt,EGY,other,,,,2026-10-12-egy-technotime-ehab-said-digital-transformation-beyond-services
 EGY,Digital Egypt (منصة مصر الرقمية),EGY,eservices,,Ministry of Communications and Information Technology,,2026-09-20-egy-alnahar-hendy-240-services-400-by-2030
 EGY,biometric electronic-verification (digital identity) system,Egypt,other,telecom operator smartphone apps,Ministry of Communications and Information Technology,national,2026-09-18-egy-elmydan-biometric-verification-digital-identity-launch
@@ -344,6 +350,7 @@ GIN,plateforme numérique de demande de passeports biométriques,biometric passp
 GIN,plateforme numérique de régulation (OGP),Guinea,eservices,,Office Guinéen de Publicité,,2026-12-28-gin-ogp-plateforme-numerique-regulation-publicite
 GIN,GEVA,online appointment booking and visit management for public institutions,eservices,,ANDE,,2026-12-17-gin-ande-geva-gestion-des-visites-administratives
 GIN,Wali,Wali,eservices,,government,,2026-11-01-gin-declaration-de-la-republique-de-guinee-a-la-conference-de-plenipotenti
+GIN,Kayidi,GIN,eservices,Kayidi,Ministry of Health and Public Hygiene,,2026-12-30-gin-sante-bilan-2026-kayidi-dossier-medical-numerique
 GMB,MYGOV - Digital Gambia Platform,The Gambia,eservices,,Ministry of Communications and Digital Economy,,2025-01-01-mocde-data-governance-trends-gambia
 GMB,Government Web Portal,The Gambia,other,,Ministry of Communications and Digital Economy,,2025-01-01-mocde-data-governance-trends-gambia
 GMB,one-stop-shop government service platform,Gambia,eservices,app,Government of The Gambia,,2024-09-09-gmb-standard-ceesay-govt-building-capacities
@@ -511,6 +518,7 @@ MDG,diplome-technique.mg,MDG,eservices,web,Ministry of Technical Education and V
 MDG,Orinasa,Madagascar,eservices,online company creation and amendment,Economic Development Board of Madagascar,,2026-12-24-mdg-outil-orinasa-demarches-entreprises
 MDG,e-Courrier,MDG,other,,MESUPRES,,2026-12-22-mesupres-universite-anosy-e-courrier
 MDG,National Police online passport application platform,MDG,eservices,,Police nationale,,2026-12-30-mdg-demandes-passeport-en-ligne-reprennent
+MDG,Police nationale passport request platform,MDG,eservices,Police nationale website,Police nationale,,2026-12-30-mdg-plateforme-passeport-en-ligne-operationnelle
 MLI,Sigtas / E-Impot,Mali,other,DGI tax management system with teleservices module,Direction generale des impots,,2025-11-26-mali-dgi-recettes-electroniques
 MLI,SIF/GUF,Mali,eservices,,Primature,,2025-05-27-mli-apanews-quatre-plateformes-numeriques
 MLI,SYGOCE,Mali,other,,,,2025-05-27-mli-apanews-quatre-plateformes-numeriques
@@ -576,6 +584,7 @@ MRT,Kitab,كتاب electronic administrative mail platform,other,,Ministry of Di
 MRT,Khidmaty,MRT,eservices,,Ministry of Digital Transformation and Modernisation of the Administration,,2026-12-29-mrt-kitab-khidmaty-courrier-administratif
 MRT,Kitab,MRT,other,,Ministry of Digital Transformation and Modernisation of the Administration,,2026-12-29-mrt-kitab-khidmaty-courrier-administratif
 MRT,Système numérique de gestion des demandes de nationalité,Mauritania,eservices,,Ministry of Justice,,2026-12-31-mrt-systeme-numerique-demandes-nationalite
+MRT,Khidmaty,خِدماتي,eservices,,Ministry of Digital Transformation and Modernisation of Administration,,2026-12-31-mrt-assurance-vehicules-khidmaty
 MUS,Corporate and Business Registration Department online services portal,Mauritius,eservices,companies.govmu.org,"Corporate and Business Registration Department, Ministry of Finance",national,2026-01-01-corporate-and-business-registration-department-online-services-portal
 MUS,MRA e-Services,Mauritius,eservices,mra.mu,Mauritius Revenue Authority,national,2025-01-01-simplified-vat-registration-mra-e-services
 MUS,InfoHighway,Mauritius,other,Service Oriented Architecture publish-and-subscribe platform at the Government Online Centre,"Ministry of Technology, Communication and Innovation",national,2024-01-01-infohighway-leaflet-v12
@@ -671,6 +680,7 @@ RWA,Joget-based low-code platform,Rwanda,other,Joget,government,,2026-12-11-rwa-
 RWA,Irembo,Rwanda,eservices,Irembo,,,2026-12-21-cipesa-how-persons-with-disabilities-in-rwanda-are-claiming-their-place
 RWA,RRA e-Services,Rwanda,eservices,,Rwanda Revenue Authority,,2026-12-21-cipesa-how-persons-with-disabilities-in-rwanda-are-claiming-their-place
 RWA,Irembo,RWA,eservices,Irembo,,,2026-12-20-xaf-africabusiness-dpi-competitive-advantage
+RWA,Irembo,Irembo platform,eservices,,,,2025-05-14-xaf-eac-hosts-leaders-forum-on-digital-public-infrastructure
 SDN,Baldna,Sudan,eservices,Baldna platform,Ministry of Digital Transformation and Communications,,2026-10-01-sdn-alghad-baladna-new-commercial-legal-services-investment
 SDN,Baldna,Sudan,eservices,Baldna platform,Ministry of Digital Transformation and Communications,,2026-01-01-baldna-e-government-services
 SDN,"Ministry of Culture, Information, Tourism and Antiquities website",ministry website,eservices,,"Ministry of Culture, Information, Tourism and Antiquities",,2026-10-17-sdn-alawdanews-culture-ministry-website-launch-opinion
@@ -702,6 +712,7 @@ SEN,Snao (Strategie nationale d'accueil et d'orientation),Senegal,other,,Ministe
 SEN,senegalservices.sn,Senegal,eservices,,,,2025-12-18-worldbank-govtech-dataset-dec2025
 SEN,e-Justice platform,Senegal,other,,Ministry of Justice,,2026-11-06-sen-senegal-633-equipements-pour-la-justice-numerique
 SEN,e-service de la justice,Sénégal,eservices,"web portal, interoperable with e-Sénégal",Ministry of Justice,,2026-03-24-sen-digitalisation-de-la-justice-des-services-desormais-accessibles-en-lig
+SEN,e-Senegal portal,SEN,eservices,,Ministry of Telecommunications and Digital Economy,,2026-12-31-sen-digital-ministry-2026-review-esenegal
 SLE,WanGov,Sierra Leone,eservices,,Sierra Leone Road Safety Authority / Korlie Ltd,,2025-10-17-sle-sierraloaded-wangov-guinea-border
 SLE,One Government Platform,Sierra Leone,eservices,,Ministry of Communications and Innovation,,2025-06-04-sle-statehouse-digital-innovation-summit-2025
 SLE,WanGov,Sierra Leone,eservices,mobile app,"Ministry of Communication, Technology and Innovation",,2025-02-04-sle-sierraloaded-wangov-app-launch
@@ -864,6 +875,7 @@ TUN,e-bawaba citizen portal,Tunisia,eservices,web,,,2024-11-11-tun-national-serv
 TUN,e-bawaba,TUN,eservices,web portal,,,2024-06-29-tun-90-100
 TUN,GovTech,GovTech,other,,Presidency of the Government,,2026-12-27-tun-assabah-social-health-services-digitisation-mp
 TUN,khadamet.gov.tn,"unified portal for administrative services, first phase",eservices,,,,2026-08-15-tun-ministerial-council-digital-transformation-projects
+TUN,digital service houses,TUN,other,service access points,Presidency of the Government with the Ministry of Interior,municipal,2027-01-01-tun-nouvelles-maisons-de-services-numeriques
 TZA,Ajira Portal,Tanzania,eservices,,,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
 TZA,NeST,Tanzania,eservices,,,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
 TZA,GovESB,Tanzania,other,,,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
@@ -887,6 +899,7 @@ TZA,Jamii App,Tanzania,eservices,Jamii Stack,,,2026-12-08-xea-eac-digital-ai-str
 TZA,JamiiPocket,JamiiPocket,other,,Ministry of Communication and Information Technology,,2026-12-08-tza-jamiipocket-digital-wallet-launch
 TZA,ZIPA online permit application system,Zanzibar,eservices,online system,Zanzibar Investment Promotion Authority,,2026-12-05-tza-zipa-permits-online-2027
 TZA,Vehicle Tracking and Monitoring System (VTMS),Vehicle Tracking and Monitoring System (VTMS),other,,Land Transport Regulatory Authority (LATRA),,2026-12-26-tza-latra-vtms-video-telematics
+TZA,Samia Stack,Samia Stack,other,,,,2025-05-14-xaf-eac-hosts-leaders-forum-on-digital-public-infrastructure
 UGA,U-Learn Platform,Uganda,eservices,,NITA-U with Ministry of Education and Sports,,2026-08-12-uganda-launches-two-new-e-services-to-digitise-teacher-training-human-rights-cas
 UGA,Uganda Human Rights Commission Case Management System,Uganda,other,,Uganda Human Rights Commission,,2026-08-12-uganda-launches-two-new-e-services-to-digitise-teacher-training-human-rights-cas
 UGA,Electronic Court Case Management Information System (ECCMIS),ECCMIS,eservices,built in-house by Judiciary staff,Judiciary of Uganda,,2026-04-23-uga-nilepost-eccmis-training-42-courts
@@ -899,6 +912,7 @@ UGA,E-BALOZI (IFAS),E-BALOZI,eservices,,Ministry of Foreign Affairs,,2026-12-07-
 UGA,"Ministry of Trade, Industry and Cooperatives e-services portal",Uganda,eservices,eservices.mtic.go.ug,"Ministry of Trade, Industry and Cooperatives",,2026-12-18-uga-ministry-of-trade-launches-e-services-portal-to-cut-paperwork-for-trad
 UGA,UgMeet (meet.go.ug),UGA,other,,NITA-U,,2026-12-18-uga-nita-u-rolls-out-ugmeet-to-boost-secure-virtual-collaboration-across-g
 UGA,UGPass,UGPass,eservices,,National Information Technology Authority - Uganda (NITA-U),,2026-01-01-uga-ugpass
+UGA,National Minerals Database (NMDB),National Minerals Database (NMDB),other,,Department of Geological Survey and Mines,,2026-12-30-uga-giz-national-minerals-database-contract-award
 ZAF,SITA e-Services (35 digital products),ZAF,eservices,,State IT Agency (SITA),national,2026-10-05-question-to-the-minister-of-communications-and-digital-techn
 ZAF,Gauteng e-Panic Button app,ZAF,other,app,Gauteng Department of e-Government,provincial,2026-09-29-zaf-citizen-gauteng-e-panic-button-app-data-breach
 ZAF,e-Indigent Register,ZAF,other,,Gauteng Department of e-Government,municipal,2026-09-07-gauteng-egovernment-annual-report
