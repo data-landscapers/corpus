@@ -93,10 +93,13 @@ COM,Registre social unique (RSU),Comores,exchange,,Direction générale de la pr
 COM,Registre Social Unique / MIS,Comores,exchange,,,,2025-12-05-pfss-rrc-aide-memoire-mission-decembre-2025
 COM,Registre social unique (RSU),Comores,exchange,,"Commissariat à la Solidarité, à la Protection sociale et à la Promotion du genre (Ministère de la Santé, de la Solidarité, de la Protection sociale et de la Promotion du genre)",,2020-06-23-com-decret-20-090-pr-registre-social-unique-texte-integral
 COM,Registre social unique (RSU),Comores,exchange,,,,2020-06-23-com-decret-20-090-pr-registre-social-unique
+COM,Registre social unique,COM,other,,,,2026-12-30-com-rsu-anjouan-6187-menages
+COM,National social registry,national social registry,exchange,,,,2026-12-31-com-social-registry-27625-households
 CPV,Cadastro Social Único (CSU),Cabo Verde,exchange,,Government of Cabo Verde; local CSU services in the municipalities,,2026-06-17-cabo-verde-apelo-registo-csu-zonas-climaticamente-vulneraveis
 CPV,Cadastro Social Único,Cabo Verde,exchange,,,,2026-09-10-cpv-governo-onu-alinhamento-cadastro-social-unico
 CPV,Cadastro Social Único (CSU),Cabo Verde,exchange,,"Ministério da Família, Inclusão e Desenvolvimento Social (MFIDS), with municipal CSU services",,2018-09-20-cabo-verde-mfids-cadastro-social-unico-csu
 CPV,Cadastro Social Único (CSU),Cabo Verde,other,,"Ministry of Family, Inclusion and Social Development",,2024-02-20-cpv-governo-csu-mecanismo-reclamacoes-16-programas
+CPV,Cadastro Social Unico (CSU),Cadastro Social Único,exchange,,"Ministry of Family, Inclusion, Social Development and Labour",,2026-12-30-cpv-cadastro-social-suspenso-incidente-ciberseguranca
 DJI,Social Registry (Registre Social),Djibouti,exchange,,Ministère des Affaires Sociales et des Solidarités (MASS),,2025-02-21-worldbank-pad-djibouti-integrated-community-resilience-project
 DJI,Social Registry (Registre Social),Djibouti,exchange,,Ministère des Affaires Sociales et des Solidarités (MASS),,2020-07-13-djibouti-decret-2020-137-registre-social-modification
 DJI,Social Registry (Registre Social),Djibouti,exchange,,Ministère des Affaires Sociales et des Solidarités (MASS),,2020-07-13-djibouti-jord-n13-decret-2020-137-registre-social
@@ -221,6 +224,8 @@ MDG,"National social registry (Registre Social Unique, RSU)",Madagascar,exchange
 MDG,Government interoperability platform,Madagascar,other,,,,2026-01-23-safety-nets-additional-financing-worldbank
 MDG,registre social (existing social registry),Madagascar,other,,,,2025-12-04-worldbank-prodigy-aide-memoire-mission
 MDG,MIS RSU,Madagascar,other,national platform for the Registre Social Unique,Ministere de la Population et des Solidarites,,2026-10-15-mdg-recrutement-d-un-cabinet-pour-la-conception-le-developpement-et-l-acco
+MDG,Registre social unique (RSU),Madagascar,exchange,,Ministère de la Population et des Solidarités,,2026-12-31-mdg-registre-social-unique-ciblage-pauvrete
+MDG,Registre Social Unique (RSU),Madagascar,other,,Ministère de la Population et des Solidarités,,2027-01-01-mdg-mps-registre-social-unique-situation
 MLI,Registre Social Unifié (RSU),Mali,other,,"Direction Régionale du Développement Social et de l'Économie Solidaire (Mopti), with APIDEV and UNICEF running the enrolment",,2025-11-10-mali-campagne-enrolement-registre-social-unifie
 MLI,Registre Social Unifié (RSU),Mali,other,,Commissariat à la Sécurité Alimentaire (use in food insecurity response); WFP financing expansion,,2026-02-01-wfp-mali-country-brief-february-2026
 MLI,Registre Social Unifié (RSU),Mali,other,,Government of Mali,,2024-11-01-worldbank-saspp-mali
@@ -271,6 +276,7 @@ MRT,Consolidated MIS,Mauritania,exchange,,,,2021-04-15-worldbank-icr-mauritania-
 MRT,Tekavoul,Mauritania,other,,,,2021-04-15-worldbank-icr-mauritania-social-safety-net-plateforme-paiement-electronique
 MRT,Elmaouna,Mauritania,other,,,,2021-04-15-worldbank-icr-mauritania-social-safety-net-plateforme-paiement-electronique
 MRT,digital zakat platform,Mauritania,other,Khidmati,Ministry of Islamic Affairs; Ministry of Digital Transformation,,2026-11-27-mrt-digital-zakat-platform-khidmati
+MRT,Registre social,registre social,other,,Taazour,,2026-12-30-mrt-taazour-journees-information-registre-social
 MUS,E-Social Security,Mauritius,other,,"Ministry of Social Integration, Social Security and National Solidarity",,2026-06-02-e-social-security-digitization-welfare-wearetech
 MUS,Social Register of Mauritius (SRM),Mauritius,exchange,,"Ministry of Social Integration, Social Security and National Solidarity",,2026-02-06-cabinet-highlights-internet-gratis-srm
 MUS,State Informatics SRM verification platform,Mauritius,exchange,,State Informatics Limited,,2026-02-06-cabinet-highlights-internet-gratis-srm
@@ -425,6 +431,7 @@ TGO,Safety Nets and Basic Services Project (FSB) cash transfers,Togo,other,"in-p
 TGO,Registre social des personnes et des ménages (RSPM),Togo,exchange,,Agence nationale d'identification (ANID),,2023-04-24-togo-jo-decret-2023-043-registre-social-personnes-menages
 TGO,RSPM,Togo,other,,,,2025-04-07-tgo-id4africa-rsia-inter-administration-data-exchange
 TGO,Registre social des personnes et des ménages (RSPM),Togo,other,,ANID,,2026-11-10-tgo-politique-de-protection-des-donnees
+TGO,Registre social des personnes et des ménages (RSPM),Registre social des personnes et des ménages (RSPM),exchange,,,,2026-12-31-tgo-protection-sociale-le-registre-social-des-personnes-et-des-menages-ent
 TUN,Khadamet,Tunisia,exchange,"mobile app, digital identity login",Ministry of Communication Technologies,,2026-09-13-tun-lapresse-khadamet-50000-utilisateurs-dix-jours
 TUN,Khadamet,Tunisia,exchange,"mobile app, digital identity login",Ministry of Communication Technologies,,2026-09-02-tun-khadamet-analyst-critique
 TUN,Khadamet,Tunisia,exchange,"mobile app, digital identity login",Ministry of Communication Technologies,,2026-09-02-tun-khadamet-radioexpressfm
@@ -437,6 +444,7 @@ TUN,National interconnection platform (phase 1),Tunisia,other,,Ministry of Commu
 TUN,Labes card,Tunisia,exchange,,Ministry of Health; CNAM,,2022-11-28-ministere-affaires-sociales-cni-accord-echange-donnees
 TUN,National interconnection platform,Tunisia,other,,Ministry of Communication Technologies,,2022-11-28-ministere-affaires-sociales-cni-accord-echange-donnees
 TUN,Khadamat app,"public services app with e-Houwiya login, giving access to some CNAM and CNSS services",other,,Ministry of Communication Technologies,,2026-10-11-alchourouk-khadamat-app-app-store-e-houwiya
+TUN,AMEN Social MIS,AMEN Social MIS,exchange,,Ministry of Social Affairs,,2026-03-27-wb-tun-p176352-pbc8-tunisia-amen-social-registry-and-data-exchange
 TZA,social registry (PSSN III digital delivery systems),Tanzania,exchange,,Tanzania Productive Social Safety Net III,,2026-03-31-world-bank-approves-pssn-iii-espj-ii
 TZA,social registry (PSSN III digital delivery systems),Tanzania,exchange,,TASAF,,2026-03-31-world-bank-tza-2026-pssn-iii-social-safety-net
 TZA,Government Enterprise Service Bus (GovESB),Tanzania,other,,e-Government Authority,,2024-02-01-e-government-technology-roadmap
