@@ -86,16 +86,16 @@ def bar_chart(bars: list[tuple[str, str, int]], label: str, partial_last: bool =
     scale = max(max(v for _, _, v in bars), ticks[-1], 1)
     grid = "".join(f'<span class="stat-tick" style="bottom:{t / scale * 100:.2f}%"><b>{t:,}</b></span>'
                    for t in ticks)
-    show = len(bars) <= 12
+    many = " stat-chart--many" if len(bars) > 12 else ""   # its values stand upright on a phone
     last = len(bars) - 1
     cols = "".join(
         f'<div class="stat-col" title="{escape(name)}: {v:,}">'
         f'<div class="stat-bar{" stat-bar--partial" if partial_last and k == last else ""}" style="height:{v / scale * 100:.2f}%">'
-        + (f'<span class="stat-val">{v:,}</span>' if show else "") + "</div></div>"
+        + f'<span class="stat-val">{v:,}</span>' + "</div></div>"
         for k, (_, name, v) in enumerate(bars))
     axis = "".join(f'<span>{escape(a)}</span>' for a, _, _ in bars)
     summary = "; ".join(f"{name}: {v:,}" for _, name, v in bars)
-    return (f'<figure class="stat-chart" role="img" aria-label="{escape(label)}. {escape(summary)}">'
+    return (f'<figure class="stat-chart{many}" role="img" aria-label="{escape(label)}. {escape(summary)}">'
             f'<div class="stat-plot">{grid}<div class="stat-bars">{cols}</div></div>'
             f'<div class="stat-axis">{axis}</div></figure>')
 

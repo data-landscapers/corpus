@@ -53,7 +53,7 @@
 .stat-axis { display: flex; gap: 2px; margin: 0.3rem 0 0 3.5rem; font: 400 0.68rem var(--mono); color: var(--ink-light); }
 .stat-axis span { flex: 1 1 0; min-width: 0; text-align: center; overflow: visible; white-space: nowrap; }
 .stat-note { font-size: 0.8rem; color: var(--ink-light); margin: 0.25rem 0 0; }
-@media (max-width: 600px) { .stat-val { font-size: 0.54rem; } }
+@media (max-width: 600px) { .stat-val { font-size: 0.54rem; } .stat-chart--many .stat-val { writing-mode: vertical-rl; transform: translateX(-50%) rotate(180deg); padding: 2px 0 0; } }
 .stat-table { overflow-x: auto; }
 .stat-table .num { text-align: right; font-family: var(--mono); font-size: 0.8rem; white-space: nowrap; }
 .article-body--stats h2:not(:first-child) { margin-top: 2.25rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
