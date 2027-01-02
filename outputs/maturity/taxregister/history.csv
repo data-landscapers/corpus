@@ -104,3 +104,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-31,BEN,dpi.registry--tax-register,ladder,5,4,BEN-004;BEN-011;BEN-005,"Stage 5 standard (R210): Share is of registered taxpayers, not active ones, and is a programme baseline."
 2026-12-31,GHA,dpi.registry--tax-register,ladder,5,4,GHA-001;GHA-002;GHA-004,"Stage 5 standard (R210): Counts registered, not active, taxpayers; 2023 annual report (held) has 19.76m registered TIN holders."
 2026-12-31,NGA,dpi.registry--tax-register,ladder,5,4,NGA-002;NGA-003;NGA-001,"Stage 5 standard (R210): Individual Tax IDs are derived from the NIN by design, but no share of active taxpayer numbers is stated."
+2027-01-02,UGA,dpi.registry--tax-register,fact,3,3,UGA-014;UGA-003;UGA-110,"Over two million taxpayers had moved to the national ID number by December 2026. No source says one number is yet used at business registration or customs, so the stage holds."

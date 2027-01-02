@@ -99,6 +99,7 @@ NGA,TaxPro Max,TaxPro Max,tax,,FIRS,,2025-04-30-nga-etn-firs-banks-close-account
 NGA,Tax ID,Unified Tax ID,tax,,Federal Inland Revenue Service,,2025-12-23-nga-nin-cac-number-to-serve-as-tax-id-firs
 NGA,Tax ID,Tax ID,tax,,FIRS,federal and state,2025-12-24-nga-nin-cac-numbers-to-serve-as-tin-from-2026-says-firs
 NGA,Taxpayer Identification (Tax ID) system,Tax ID,tax,,Nigeria Revenue Service and Joint Revenue Board,federal and sub-national,2026-05-18-nga-nrs-introduces-unified-tax-id-system-for-all-taxable-persons-in-nigeri
+NGA,Tax Identification Number,TIN,tax,,,,2026-12-30-nga-customs-scads-e-commerce-platform
 RWA,RRA TIN registration,Rwanda,tax,,Rwanda Revenue Authority,national,2026-01-01-rwanda-tax-registration-de-registration
 SDN,Tax identification number (TIN),Sudan,tax,,Sudan Taxation Chamber,,2026-04-27-sudan-tax-chamber-tax-procedures
 SDN,Commercial Register,Sudan,other,,,,2026-04-27-sudan-tax-chamber-tax-procedures
@@ -131,6 +132,7 @@ TGO,OTR NIF creation platform,Togo,tax,,Office Togolais des Recettes (OTR),,2023
 TUN,matricule fiscal,Tunisia,tax,,,,2026-02-13-tun-arrete-de-la-ministre-des-finances-du-12-fevrier-2026-fixant-le-champ
 TZA,IDRAS,Tanzania,other,,Tanzania Revenue Authority,,2025-03-16-tza-dailynews-idras-driver-licence-digital
 TZA,IDRAS,Tanzania,other,Taxpayer Portal,Tanzania Revenue Authority,,2025-02-19-tza-tra-yatangaza-mfumo-mpya-wa-usajili-wa-magari-leseni-za-udereva
+TZA,Taxpayer Identification Number (TIN),TZA,tax,,,,2025-10-23-tza-wananchi-wanufaika-na-fursa-zilizoko-nchini-kwa-kuwa-na-vitambulisho-v
 UGA,TIN,Uganda,tax,,URA,,2026-09-30-uga-nilepost-ura-nin-tax-records-identity-theft
 UGA,NIN,Uganda,tax,,NIRA,,2026-09-30-uga-nilepost-ura-nin-tax-records-identity-theft
 UGA,Entity Registration Number,Uganda,tax,,URSB,,2026-09-30-uga-nilepost-ura-nin-tax-records-identity-theft
@@ -145,6 +147,7 @@ UGA,URA taxpayer register,Uganda,tax,,Uganda Revenue Authority,,2026-10-18-uga-n
 UGA,Tax Identification Number (TIN),TIN,tax,,Uganda Revenue Authority,,2026-10-22-uga-uganda-moves-to-make-national-digital-id-number-its-tax-identifier
 UGA,TIN taxpayer register,URA taxpayer register,tax,,Uganda Revenue Authority,,2026-11-10-uga-nin-is-tin
 UGA,URA e-tax portal,Uganda,tax,web portal,URA,,2024-01-03-uga-changes-to-ura-s-portal-should-enhance-taxpayers-experience
+UGA,URA taxpayer register,Uganda,tax,,Uganda Revenue Authority,,2026-12-30-uga-over-2-million-taxpayers-transition-from-tin-to-nin
 ZAF,Client Information System,South Africa,tax,SARS eFiling and branches,South African Revenue Service,,2026-10-17-zaf-sars-client-information-system
 ZMB,TPIN register (Zambia Revenue Authority),Zambia,tax,,Zambia Revenue Authority,,2026-07-29-zambia-tpin-holders-active-tax-accounts
 ZMB,TaxOnApp,Zambia,other,smartphone app,Zambia Revenue Authority,,2025-01-01-zmb-ati-zambia-digitalisation-drm-case-study

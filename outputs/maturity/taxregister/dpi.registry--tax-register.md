@@ -124,7 +124,7 @@ The tax number was issued on computer and with company registration in 2026; no 
 
 Taxpayers were registered on computer in 2025 and companies get a taxpayer number at business registration; no source found ties it to national ID.
 
-- The Kenya Revenue Authority's November/December 2025 release notes describe the iTax Taxpayer Registration Module in service, with PIN application, PIN checker, profile amendment and obligation registration online, via the portal, M-Service app and USSD ([source, 2025-12](https://www.kra.go.ke/images/publications/ITAX-ENHANCEMENTS-NOV-DEC-2025.pdf)).
+- The Kenya Revenue Authority's November/December 2025 release notes describe the iTax Taxpayer Registration Module in service, with PIN application, PIN checker, profile amendment and obligation registration online, via the portal, M-Service app and USSD ([source, 2025-12](https://web.archive.org/web/20260421075044/https://www.kra.go.ke/images/publications/ITAX-ENHANCEMENTS-NOV-DEC-2025.pdf)).
 - Companies registered through the Business Registration Service on the e-citizen portal are issued PINs automatically ([source, 2025-06](https://web.archive.org/web/20250716094524/https://www.kra.go.ke/images/publications/iTax-Enhancements---June-2025.pdf)).
 
 ### Lesotho: 4 Operating
@@ -296,6 +296,7 @@ The computerised taxpayer register was checked against the national ID in 2026; 
 
 - The Ministry of Finance says the URA taxpayer register held about 5.7 million records at 30 June 2026, including about 5.4 million individuals ([source, 2026-06-30](https://softpower.ug/nin-tin-transition-will-not-automatically-create-tax-liability-lugoloobi/)).
 - Akech said taxpayers give fingerprint consent at a URA service point so URA devices can pull basic biodata from NIRA servers and verify identity against NIRA's records ([source, 2026-09-30](https://nilepost.co.ug/business/374460/linking-nins-to-tax-records-will-tackle-identity-theft-says-ura)).
+- Following a Cabinet decision of 31 August 2026, Uganda's citizens use the National Identification Number as their primary tax identification number, and the Uganda Revenue Authority says more than two million taxpayers have made the transition ([source, 2026-12-30](https://www.radiosapientia.com/2026/12/31/over-2-million-taxpayers-transition-from-tin-to-nin-ahead-of-december-31-deadline-ura/)).
 
 ### Zambia: 3 Established
 

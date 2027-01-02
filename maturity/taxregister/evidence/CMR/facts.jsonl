@@ -14,3 +14,6 @@
 {"n": 66, "slug": "2025-06-03-cmr-mindcaf-engager-les-reflexions-pour-la-mise-en-uvre-progressive-de-la", "facts": [], "systems": [], "note": "Document covers land cadastre digitisation and MINDCAF programme indicators only; states nothing on this register."}
 {"n": 68, "slug": "2024-01-01-cmr-cameroon-business-registration-project-easybusiness-cm", "facts": [], "systems": [], "note": "Data exchange with the DGI mentioned; nothing on a taxpayer register or number."}
 {"n": 71, "slug": "2026-12-24-cmr-loi-de-finances-2027-de-la-republique-du-cameroun-companion", "facts": [], "systems": [{"system": "FICOBA", "country_label": "CMR", "class": "other", "platform": "", "owner": "Direction Générale des Impôts", "tiers": ""}], "note": "FICOBA is a file of bank and related accounts, not a taxpayer register or number."}
+{"n": 72, "slug": "2026-11-04-cmr-elections-2027", "facts": [], "systems": [], "note": "Nothing on taxpayers."}
+{"n": 73, "slug": "2026-10-24-cmr-cameroun-moins-de-10-des-deces-enregistres-la-solution-numerique-annon", "facts": [], "systems": [], "note": "Nothing on taxpayer registration."}
+{"n": 74, "slug": "2026-08-01-cmr-bangou-hosts-launch-of-african-decentralization-and-civil-registration", "facts": [], "systems": [], "note": "Nothing on taxpayer registration."}
