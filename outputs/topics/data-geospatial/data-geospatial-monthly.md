@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: data.geospatial
-places: DZA; AGO; BEN; CMR; CIV; COD; EGY; ETH; GMB; LBY; MDG; MLI; MRT; MUS; NAM; NGA; RWA; STP; SEN; SOM; SDN; TGO; TUN
-record: 16ec0c1cb7e3
+places: DZA; AGO; BEN; CMR; CIV; COD; EGY; ETH; GMB; LBY; MDG; MLI; MRT; MUS; NAM; NGA; RWA; STP; SEN; SOM; SDN; TZA; TGO; TUN
+record: 3e3a007ba325
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -51,6 +51,8 @@ record: 16ec0c1cb7e3
 <a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -155,6 +157,20 @@ Cameroon Customs announced on 17 December 2026 a joint operation with Nigeria, G
 **[Côte d’Ivoire-AIP/ Foncier rural : l’AFOR lance un géoportail pour vérifier en ligne les certificats fonciers - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-foncier-rural-lafor-lance-un-geoportail-pour-verifier-en-ligne-les-certificats-fonciers/)** — Agence Ivoirienne de Presse, 18 December 2026
 
 Côte d'Ivoire's rural land agency has opened a public geoportal at geoportail.afor.ci (reported 18 December 2026). Users can check the status of land certificates and locate certified rural parcels.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National council of geomatics experts and professionals (CNEP-GEO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le CNTIG dresse un bilan 2026 marqué par la transformation digitale et le rayonnement international](https://www.aip.ci/cote-divoire-aip-le-cntig-dresse-un-bilan-2026-marque-par-la-transformation-digitale-et-le-rayonnement-international/)** — Agence Ivoirienne de Presse, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a>
+
+Côte d'Ivoire's geographic information committee CNTIG reviewed its 2026 work on 30 December. It delivered the WALISÉ decision-support platform to Guinea's higher education ministry on 28 March. On 15 April it handed a statistics system to the national transport observatory.
 
 </div>
 
@@ -480,6 +496,22 @@ Rwanda's space agency and agriculture board began training 467 extension and sit
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Satellite tree-counting model for Rwanda and Tanzania</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI yahesabu miti bilioni tano Tanzania](https://www.ippmedia.co.tz/nipashe/makala/read/akili-unde-yahesabu-miti-bilioni-tano-tanzania-2026-12-30-132727)** — Nipashe, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Researchers used machine learning on satellite images to count about 5.25 billion trees in Tanzania and Rwanda, Nipashe reported in December 2026. The study, published in October, found that over 51% stand outside recognised forests.
+
+</div>
+
+</div>
+
 ## Sao Tome and Principe
 
 <div class="monthly-story" markdown="1">
@@ -601,6 +633,22 @@ Sudan's Ministry of Animal Resources and Fisheries launched a rangeland early-wa
 **[وزارة الثروة الحيوانية تبحث مقترح مشروع للرصد الذكي المتكامل](https://www.suna.sd/posts/ozar-althro-alhyoany-tbhth-mktrh-mshroaa-llrsd-althky-almtkaml-oaladar-almstdam-llmraaay-oalanthar-almbkr)** — Sudan News Agency (SUNA), 29 December 2026
 
 Sudan's livestock ministry and ACSAD discussed a four-year project for smart rangeland monitoring and early warning, initially costed at USD 5 million. No approval or funding has been reported.
+
+</div>
+
+</div>
+
+## Tanzania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Machine-learning tree count from satellite images, Tanzania and Rwanda</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI yahesabu miti bilioni tano Tanzania](https://www.ippmedia.co.tz/nipashe/makala/read/akili-unde-yahesabu-miti-bilioni-tano-tanzania-2026-12-30-132727)** — Nipashe, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Researchers used machine learning on satellite images to count about 5.25 billion trees in Tanzania and Rwanda, Nipashe reported in December 2026. The study, published in October, found that over 51% stand outside recognised forests.
 
 </div>
 

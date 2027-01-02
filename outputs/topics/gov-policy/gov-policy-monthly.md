@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: gov.policy
-places: DZA; AGO; BEN; BFA; COM; COG; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MRT; MUS; MAR; MOZ; NAM; NGA; STP; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 9af62be0ed29
+places: DZA; AGO; BEN; BFA; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: b7a9b3e98847
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -21,6 +21,8 @@ record: 9af62be0ed29
 <a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -56,7 +58,11 @@ record: 9af62be0ed29
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rwanda">Rwanda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sao-tome-and-principe">Sao Tome and Principe</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -302,6 +308,22 @@ A workshop in Brazzaville from 9 to 12 December 2026 pre-validated recommendatio
 **[Message de vœux à la nation de son excellence M. Denis Sassou N’Guesso, à l’occasion du Nouvel An 2027](https://www.adiac-congo.com/content/message-de-voeux-la-nation-de-son-excellence-m-denis-sassou-nguesso-loccasion-du-nouvel-2027)** — Les Depeches de Brazzaville, 31 December 2026
 
 In his New Year address, President Denis Sassou Nguesso listed digitalisation of the public administration among public-service reforms. The speech came as the 2027-2031 National Development Plan opens.
+
+</div>
+
+</div>
+
+## Cote d'Ivoire
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital transformation strategy 2025-2035</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Annexe 4 : Documents de programmation pluriannuelle des dépenses et projets annuels de performance (DPPD-PAP) 2027-2029](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-4-DPPD-PAP-2027-2029-N.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Côte d'Ivoire published programme budgets for 2027 to 2029 with the finance law of 21 December 2026. The digital ministry has five programmes, one of which supports the cybersecurity agency.
 
 </div>
 
@@ -1029,6 +1051,36 @@ Nigeria's NITDA proposed in December 2026 a permanent platform for heads of ICT 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National EdTech Strategy 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Supporting Nigeria's National Edtech Strategy - Completion Note](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099823112182634938)** — World Bank, 31 December 2026
+
+A World Bank completion note dated 31 December 2026 reviews support for Nigeria's first National EdTech Strategy, launched on 17 November. It recommends that the two lead ministries name an interim coordinator and cost and fund a first workplan. The Strategy's indicative priority investment envelope is US$225 million.
+
+</div>
+
+</div>
+
+## Rwanda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National artificial intelligence agency</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ikigo cya AI mu Rwanda, gahunda yo guhagarika 3G n’itegeko rigenga crypto: 2026 mu ikoranabuhanga](https://igihe.com/ikoranabuhanga/article/ikigo-cya-ai-mu-rwanda-gahunda-yo-guhagarika-3g-nitegeko-rigenga-crypto-2026-mu-ikoranabuhanga)** — IGIHE, 31 December 2026
+
+IGIHE's review of 2026 recalls Rwanda's new AI agency and virtual asset law. It also covers an end date for 3G and photographing for digital ID. The Mbaza platform had 1,953,261 citizen complaints by late December. It had resolved or decided 1,950,145.
+
+</div>
+
+</div>
+
 ## Sao Tome and Principe
 
 <div class="monthly-story" markdown="1">
@@ -1040,6 +1092,22 @@ Nigeria's NITDA proposed in December 2026 a permanent platform for heads of ICT 
 **[Energia no topo das prioridades do novo Governo de São Tomé e Príncipe](https://jornaleconomico.sapo.pt/noticias/energia-no-topo-das-prioridades-do-novo-governo-de-sao-tome-e-principe/)** — Jornal Económico, 14 December 2026
 
 São Tomé and Príncipe's new government programme, approved on 10 December 2026, aims to put 60% of public services online by 2030. The 2026-2030 plan also targets a 65% cut in electricity interruptions.
+
+</div>
+
+</div>
+
+## Senegal
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Diomaye Plan for Youth</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal’s Youth Plan: what place for digital? The 2026 review](https://www.socialnetlink.org/2026/12/31/senegal-youth-plan-digital-february-2027/)** — SocialNetLink, 31 December 2026
+
+FORCE-N, Senegal's main digital skills programme, reported in June 2026 that it had certified 102,814 young people against a target of 80,000. It counted 622 start-ups against 1,000 planned and ends in 2027. By 31 December, no digital budget had been published for the Youth Plan, which starts on 1 February 2027.
 
 </div>
 
@@ -1116,6 +1184,20 @@ Sierra Leone's National Investment Board and UNCTAD validated an Investment Poli
 **[MoH Sets Strategic Direction for 2027 Through “One Plan, One Budget, One Report, One Monitoring and Evaluation”](https://thecalabashnewspaper.com/archives/67182)** — The Calabash Newspaper, 18 December 2026
 
 Sierra Leone's health ministry presented a National Digital Health Policy 2026 at its annual sector review, which opened on 16 December 2026. It also presented a guideline on electronic medical records targeting 300 health facilities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Quarterly government delivery scorecard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[President Bio Declares 2027 ‘Year of Tangible Results and Shared Prosperity’](https://sierraloaded.sl/news/bio-2027-year-tangible-results-shared-prosp/)** — SierraLoaded, 1 January 2027
+
+President Julius Maada Bio's address of 1 January 2027 pledged closer work by security agencies, financial institutions and communication regulators against cybercrime and digital financial fraud. He also announced a first quarterly government delivery scorecard for April 2027.
 
 </div>
 
@@ -1230,6 +1312,14 @@ South Sudan is developing a National Emergency Telecommunication Plan with suppo
 **[بنك السودان المركزي يناقش مسودة سياساته النقدية والتمويلية للعام 2027م ،مع مديري البنوك والمؤسسات المالية](https://www.suna.sd/posts/bnk-alsodan-almrkzy-ynaksh-msod-syasath-alnkdy-oaltmoyly-llaaam-2027m-maa-mdyry-albnok-oalmossat-almaly)** — Sudan News Agency (SUNA), 23 December 2026
 
 The Central Bank of Sudan has discussed its draft monetary and financing policy for 2027 with banks and exchange firms. Financial inclusion, digital transformation and cybersecurity are among its main features. The draft still awaits approval.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[في احتفال الاستقلال.. محافظ بنك السودان تكشف أولويات المرحلة المقبلة](https://tasamuhnews.com/%d9%81%d9%8a-%d8%a7%d8%ad%d8%aa%d9%81%d8%a7%d9%84-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d9%82%d9%84%d8%a7%d9%84-%d9%85%d8%ad%d8%a7%d9%81%d8%b8-%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86/)** — تسامح نيوز, 1 January 2027
+
+Central Bank of Sudan governor Amna Mirghani named faster digital transformation and financial inclusion among the bank's recovery priorities, reported on 1 January 2027. She said the financing policy would be issued within two days.
 
 </div>
 

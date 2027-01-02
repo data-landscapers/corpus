@@ -1,10 +1,10 @@
 ---
 title: Registries — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: dpi.registry
 places: DZA; AGO; BWA; BFA; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; ETH; GMB; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MAR; MOZ; NGA; SEN; SLE; SOM; SDN; TZA; TUN; UGA; ZWE
-record: 19420048e6f6
+record: 1f6906d13ce0
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -171,6 +171,21 @@ Cape Verde's new vehicle inspection regime was published in the Boletim Oficial 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cadastro Social Unico (CSU)</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Cabo Verde suspende Cadastro Social após incidente de cibersegurança](https://www.noticiasaominuto.com/tech/3106720/governo-de-cabo-verde-suspende-cadastro-social-apos-incidente)** — Notícias ao Minuto (Lusa), 30 December 2026
+
+Cabo Verde suspended registrations and updates in its single social registry after an incident with signs of a cyber attack, the government announced in late December 2026. It could not yet say whether data had been lost, altered or taken. In September the registry covered 324,479 people, about 59% of the population.
+
+</div>
+
+</div>
+
 ## Chad
 
 <div class="monthly-story" markdown="1">
@@ -313,6 +328,20 @@ Congo launched an online national register of movable securities on 22 December 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Register of classified environmental installations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Décret n° 2026-450 du 23 décembre 2026 portant attributions et organisation de la direction générale de l'environnement](https://developpement-durable.gouv.cg/wp-content/uploads/2026/12/Decret-n%C2%B02026-450-du-23-decembre-2026-portant-attributions-et-organisation-de-la-DGE.pdf)** — Présidence de la République du Congo, 23 December 2026
+
+A Congolese decree of 23 December 2026 defines the duties of the environment directorate-general. The directorate must keep a register of classified installations and publish information on chemical products.
+
+</div>
+
+</div>
+
 ## Cote d'Ivoire
 
 <div class="monthly-story" markdown="1">
@@ -328,6 +357,8 @@ Côte d'Ivoire's ONECI announced a target of digitising 25 million civil-registr
 </div>
 
 </div>
+
+
 
 
 
@@ -530,6 +561,7 @@ The West Africa Network for Peacebuilding said its partner DUBAWA tracked 24 fal
 Conakry's Gbessia commune has not issued digital birth extracts since 6 October 2026 because secure paper has run out. Its civil registration officer said other communes were affected too, some for up to four months.
 
 </div>
+
 
 </div>
 
@@ -754,6 +786,14 @@ A population ministry report covering 2023 to October 2026 counted more than fiv
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Détail du Projet - MPS : Registre Social Unique (RSU / Rejistre Social Unique)](https://population.gov.mg/projet/rsu-rejistre-social-unique)** — Ministère de la Population et des Solidarités (Madagascar), 1 January 2027
+
+Madagascar's Ministry of Population and Solidarity reports 5,000,532 households and 21,002,234 people in its Single Social Registry. The web page, read on 1 January 2027, gives no date for the figures.
+
+</div>
+
 </div>
 
 ## Malawi
@@ -803,6 +843,20 @@ Mali's housing ministry put its one-stop land office online on 22 December 2026.
 </div>
 
 ## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social Register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مفوض حقوق الإنسان: "موريتانيا تستضيف اليوم أكثر من 300 ألف لاجئ وطالب لجوء"](https://www.meyadin.net/node/36430)** — ميادين, 7 December 2026
+
+Mauritania's human rights commissioner said in December 2026 that the country hosts more than 300,000 refugees and asylum seekers. He reported that over 72% of adult refugees received a national identification number in 2025. More than 46,400 refugee households are in the social registry.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1150,6 +1204,20 @@ Uganda has extended the deadline for private vehicles to fit digital number plat
 **[Government extends digital number plate deadline for vehicles until 2028](https://www.monitor.co.ug/uganda/news/national/government-extends-digital-number-plate-deadline-for-vehicles-until-2028-11264042)** — Daily Monitor, 29 December 2026
 
 Uganda set 5 January 2027 as the deadline for replacing vehicle plates with digital ones. In December 2026 the works ministry moved it to 1 July 2027 for government vehicles and 5 January 2028 for others. About 1,384 of more than 47,000 applicants have paid and received plates.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Minerals Database</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Germany - 10013716 - Development of a National Minerals Database (TED 910253-2026, result)](https://ted.europa.eu/en/notice/-/detail/910253-2026)** — TED (buyer: GIZ), 30 December 2026
+
+Germany's GIZ awarded a EUR 1,061,716 contract to Speedy-Consulting & Vioxon to develop Uganda's National Minerals Database. The contract was concluded on 18 December 2026, and the project is co-financed by the EU and Germany's development ministry.
 
 </div>
 

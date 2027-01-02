@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: dpi.govtech
-places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 0ba303805c03
+places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 1f7a356c6906
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -25,6 +25,8 @@ record: 0ba303805c03
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -135,6 +137,14 @@ Algeria added Higher Youth Council elections to its government services portal i
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Des centres de données souverains à la refonte des services publics : La grande transformation numérique](https://www.jeune-independant.net/des-centres-de-donnees-souverains-a-la-refonte-des-services-publics-la-grande-transformation-numerique/)** — Le Jeune Indépendant, 30 December 2026
+
+Le Jeune Indépendant reviewed Algeria's digital year on 30 December 2026. The national digital services centre, opened on 5 July, runs on two data centres. The Dzair Digital Services portal had nearly two million sign-ups four months after launch.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -230,6 +240,22 @@ Algeria's Ministry of Religious Affairs and Endowments has launched a portal for
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Apostille e-legalisation platform</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[L'apostille généralisée aux documents délivrés par tous les départements ministériels à compter du 1er janvier 2027](https://news.radioalgerie.dz/fr/node/102803)** — Radio Algérienne, 1 January 2027
+
+From 1 January 2027, Algeria extends the apostille to public documents issued by every ministry. People can apply through a national digital platform or to the authority that issued the document.
+
+</div>
+
+</div>
+
 ## Angola
 
 <div class="monthly-story" markdown="1">
@@ -295,6 +321,22 @@ Angola's tax administration had received about 184 million electronic invoices b
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[AGT incentiva a adesão antecipada à facturação electrónica](https://www.giranoticias.com/economia/2026/12/33427-agt-incentiva-a-adesao-antecipada-a-facturacao-electronica.html)** — Gira Notícias, 30 December 2026
+
+Angola's tax administration urged taxpayers in December 2026 to join electronic invoicing before it became compulsory on 1 January 2027 for the general and simplified VAT regimes. It said 10,000 to 14,000 taxpayers were joining each day. Users can choose the agency's free tool or one of more than 500 certified programmes.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Factura electrónica passa a ser obrigatória a partir de amanhã](https://www.rna.ao/pages/new.php?uid=243955)** — Rádio Nacional de Angola, 31 December 2026
+
+Electronic invoicing becomes compulsory in Angola on 1 January 2027 for taxpayers in the general and simplified VAT regimes, national radio reported. A tax official favoured voluntary uptake and warned that breaches could bring heavy fines.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -356,6 +398,20 @@ Mozambique's information technology institute announced on 17 December 2026 a 17
 **[Ministério do Interior pretende reforçar eficiência e transparência no atendimento do SME](https://correiokianda.info/ministerio-do-interior-pretende-reforcar-eficiencia-e-transparencia-no-atendimento-do-sme/)** — Correio da Kianda, 18 December 2026
 
 Angola's interior minister said on 16 December 2026 that the migration service will continue its digitisation programme. The stated aim is simpler, faster migration services with more procedures online.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated land transport management system (SIGTT)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ANTT ultrapassa 156 mil serviços atendidos e 127 mil documentos emitidos](https://www.fetrans.ao/artigo/antt-ultrapassa-156-mil-servicos-atendidos-e-127-mil-documentos-emitidos-digitalizacao-reforca-a-regulacao-dos-transportes-em-angola)** — FETRANS Notícias, 31 December 2026
+
+Angola's land transport agency ANTT reported 156,535 services handled and 127,433 documents issued on its portal as updated on 31 December 2026. Its chairman said in December that digital services had risen from 20 to 44.
 
 </div>
 
@@ -450,6 +506,20 @@ Benin's budget ministry began updating MPRO-Finance, its platform for cash advan
 **[Bénin: le gouvernement annonce la digitalisation de l’approvisionnement en carburant des administrations publiques dès 2027](https://beninwebtv.bj/benin-le-gouvernement-annonce-la-digitalisation-de-lapprovisionnement-en-carburant-des-administrations-publiques-des-2027/)** — Bénin Web TV, 24 December 2026
 
 Benin plans to digitise fuel procurement for public administrations from 2027 to track spending more closely. The minister delegate for the budget announced it at a budget seminar.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">etudiants.bj single portal for university enrolment and allowances</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : la plateforme etudiants.bj centralisera désormais les demandes d’allocations universitaires dès 2026-2027](https://beninwebtv.bj/benin-la-plateforme-etudiants-bj-centralisera-desormais-les-demandes-dallocations-universitaires-des-2026-2027/)** — Bénin Web TV, 31 December 2026
+
+Benin's etudiants.bj platform is to handle university allowance applications alongside enrolment from the 2026-2027 academic year, Bénin Web TV reported on 31 December 2026. The procedure and timetable had not been published.
 
 </div>
 
@@ -735,6 +805,22 @@ Cape Verde has made electronic booking compulsory for vehicle inspections, under
 
 </div>
 
+## Central African Republic
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digitisation of Radio Centrafrique's sound archives</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Coopération franco-centrafricaine : la France appuiera la numérisation des archives de Radio Centrafrique](https://www.alwihdainfo.com/cooperation-franco-centrafricaine-la-france-appuiera-la-numerisation-des-archives-de-radio-centrafrique/)** — Alwihda Info, 30 December 2026
+
+France will support the digitisation of Radio Centrafrique's sound archives from early 2027, its chargée d'affaires told the communication minister in Bangui in December 2026. No amount was stated.
+
+</div>
+
+</div>
+
 ## Chad
 
 <div class="monthly-story" markdown="1">
@@ -915,6 +1001,8 @@ Côte d'Ivoire's employment directorate and the universal service agency ANSUT i
 </div>
 
 </div>
+
+
 
 
 <div class="monthly-story" markdown="1">
@@ -1480,6 +1568,20 @@ Addis Ababa's anti-corruption commission says 422 public services in the city ar
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Addis Ababa digital driver's licence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Addis Ababa Begins Issuing Digital Driver’s Licenses](https://ethionegari.com/2026/12/31/addis-ababa-begins-issuing-digital-drivers-licenses/)** — Ethio Negari, 31 December 2026
+
+Addis Ababa's licensing authority has begun issuing digital driving licences, Ethio Negari reported on 31 December 2026. Police can scan a QR code to check the holder against the authority's database. The authority has received 20,000 cards and issues them as old licences come up for renewal.
+
+</div>
+
+</div>
+
 ## Gabon
 
 <div class="monthly-story" markdown="1">
@@ -1854,6 +1956,7 @@ Guinea's advertising office says it is setting up a digital platform that gives 
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Online ferry ticketing at the Société navale guinéenne (billetfacile)</p>
@@ -2187,6 +2290,20 @@ The Central Bank of Liberia invited expressions of interest on 28 December 2026 
 **[Liberia: LRA Targets U.S.$1.6b in 2027](https://allafrica.com/stories/202612300126.html)** — Liberian Observer via allAfrica, 30 December 2026
 
 The Liberia Revenue Authority is targeting about US$1.6 billion in collections for 2027, its head said in December 2026. He said it has asked for 5% of revenue to build new IT infrastructure. Faster automation is among its priorities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Archives records digitisation (Center for National Documents and Records Agency)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[A New Era for Liberia’s National Archives: Director General Bearngar Highlights Transformative 2026 Milestones](https://gnnliberia.com/a-new-era-for-liberias-national-archives-director-general-bearngar-highlights-transformative-2026-milestones-and-bold-vision-for-2027/)** — Global News Network Liberia, 31 December 2026
+
+Liberia's National Archives digitised more than 4,096 documents in 2026, its head said on 30 December. The agency also registered 1,164 legal instruments. It has a partnership to digitise presidential records with the Ellen Johnson Sirleaf Foundation.
 
 </div>
 
@@ -2603,6 +2720,7 @@ Mali's e-Vérif platform, validated on 17 December 2026, is meant to check wheth
 Two Mauritanian ministers launched a public service and labour portal in Nouakchott on 2 December 2026. The portal sits on the national Khidmati e-services platform. It offers eight digital services. These include career records and service certificates for civil servants, and declarations by employers.
 
 </div>
+
 
 </div>
 
@@ -3022,6 +3140,7 @@ Morocco's road safety agency, NARSA, is moving applications and renewals for W18
 
 <p class="monthly-story__name">Citizen Portal</p>
 
+
 <div class="bulletin-item" markdown="1">
 
 **[Presidente da República quer diáspora mais envolvida no desenvolvimento de Moçambique](https://presidencia.gov.mz/?p=3760)** — Presidência da República de Moçambique, 13 December 2026
@@ -3163,6 +3282,44 @@ A commentator in The Brief argued on 18 December 2026 that the Prime Minister's 
 </div>
 
 ## Nigeria
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Federal government website scorecard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria Digital Government Outlook 2027](https://govtechafrica.com/reports/nigeria-digital-government-outlook-2027.pdf)** — Govtech Africa, 1 December 2026
+
+Govtech Africa's December 2026 outlook expects Nigeria's digital government to make visible but uneven progress in 2027. It cites a Bureau of Public Service Reforms assessment that scored 329 federal websites at an average of 43.8 out of 100.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Defence Ministry tops FG’s 2026 website rankings as 291 MDAs fall below established standard](https://thenationonlineng.net/defence-ministry-tops-fgs-2026-website-rankings-as-291-mdas-fall-below-established-standard/)** — The Nation, 22 December 2026
+
+Nigeria's 2026 scorecard of federal websites found 291 of 324 ministries and agencies below the set standard. About 66% scored zero on data protection, mostly for lacking adequate privacy notices.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s digital government: Websites expand, but accessibility and security remain challenges](https://sundiatapost.com/nigerias-digital-government-websites-expand-but-accessibility-and-security-remain-challenges/)** — SundiataPost, 30 December 2026
+
+Nigeria's 2026 scorecard of 324 government websites gave a national average of 47.38 out of 100, SundiataPost reported on 30 December. Data protection and accessibility averaged below 1 out of 4. Only the Ministry of Defence reached the top category.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[329 FG Websites Score 43.8% in Digital Performance Assessment](https://guardian.ng/technology/329-fg-websites-score-43-8-in-digital-performance-assessment/)** — The Guardian Nigeria, 31 December 2026
+
+An assessment of 329 Nigerian federal government websites found an average performance score of 43.8%, reported on 31 December 2026. Usability, accessibility and visible data protection safeguards each averaged 0.7 on a scale of 0 to 4. The Bureau of Public Service Reforms concluded the assessment in November.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3488,20 +3645,6 @@ Nigeria's Chartered Institute of Taxation and Mazars Innovation Technologies sig
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Federal government website scorecard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Defence Ministry tops FG’s 2026 website rankings as 291 MDAs fall below established standard](https://thenationonlineng.net/defence-ministry-tops-fgs-2026-website-rankings-as-291-mdas-fall-below-established-standard/)** — The Nation, 22 December 2026
-
-Nigeria's 2026 scorecard of federal websites found 291 of 324 ministries and agencies below the set standard. About 66% scored zero on data protection, mostly for lacking adequate privacy notices.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">NPF Vigilant fraud reporting app</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3523,6 +3666,14 @@ Nigeria's police spokesperson said on 22 December 2026 that the NPF Vigilant App
 **[Customs Unveils SCADS To Strengthen E-Commerce Oversight, Trade Security](https://kapitalfm.gov.ng/2026/12/23/customs-unveils-scads-to-strengthen-e-commerce-oversight-trade-security/)** — Kapital FM, 23 December 2026
 
 Nigeria's customs service has unveiled a digital advance declaration system covering e-commerce parcels, passenger baggage and SIM-enabled devices. An official said the baggage module raised more than N5 billion from about 1,400 declarations in three months.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCS launches platform to strengthen e-commerce oversight](https://punchng.com/ncs-launches-platform-to-strengthen-e-commerce-oversight/)** — The Punch, 30 December 2026
+
+The Nigeria Customs Service unveiled a system for advance declaration of e-commerce consignments, The Punch reported on 30 December 2026. The service calls it the Simplified Customs Advance Declaration System. It expects better risk checks and faster clearance of small parcels.
 
 </div>
 
@@ -4108,6 +4259,21 @@ Tanzania's land transport regulator brought a new vehicle tracking and monitorin
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jamii Jumuishi social welfare services system</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt reviews digital system tracking violence against children](https://dailynews.co.tz/govt-reviews-digital-system-tracking-violence-against-children/)** — Daily News (Tanzania), 30 December 2026
+
+Tanzania is reviewing how it collects and manages data on violence against women and children. A meeting in Dodoma in December 2026 looked at improving the Jamii Jumuishi platform to track the second national action plan.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -4294,6 +4460,20 @@ Tunisia's financial market authority plans to digitise regulatory filings and wi
 **[قنصلية فرنسا بتونس: سنعتمد منظومة جديدة لإسناد مواعيد إيداع مطالب الحصول على التأشيرة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1131402-%d9%82%d9%86%d8%b5%d9%84%d9%8a%d8%a9-%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a8%d8%aa%d9%88%d9%86%d8%b3-%d8%b3%d9%86%d8%b9%d8%aa%d9%85%d8%af-%d9%85%d9%86%d8%b8%d9%88%d9%85%d8%a9-%d8%ac%d8%af%d9%8a%d8%af/)** — Assabah News, 29 December 2026
 
 France's consulate in Tunisia will allot some short-stay visa appointments by random draw from an online TLScontact waiting list from January 2027. It cites equal access and fraud by intermediaries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital service houses</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[دور خدمات رقمية جديدة: الانطلاق في تحديد القائمة النهائية للبلديات المعنية بالإحداثات خلال الثلاثي الأول من 2027](https://www.radionationale.tn/article/6b380967da2f5e5f98333b39/%D8%AF%D9%88%D8%B1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B1%D9%82%D9%85%D9%8A%D8%A9)** — Radio Nationale Tunisienne, 1 January 2027
+
+Tunisia plans 12 new digital service houses a year from 2027, according to a written answer from the Prime Minister's Office. The list of host municipalities is to be worked out from the first quarter. Entry conditions are being revised after an evaluation of 34 existing houses.
 
 </div>
 

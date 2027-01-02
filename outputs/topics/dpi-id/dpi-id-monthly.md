@@ -1,16 +1,18 @@
 ---
 title: Digital Identity and CRVS — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: dpi.id
-places: AGO; BWA; BFA; CPV; CAF; COM; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MWI; MLI; MAR; MOZ; NGA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZMB; ZWE
-record: f6b3a70f77d4
+places: AGO; BEN; BWA; BFA; CPV; CAF; COM; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MWI; MLI; MAR; MOZ; NGA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZMB; ZWE
+record: 6dceb7990666
 ---
 
 # News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#angola">Angola</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -92,6 +94,22 @@ record: f6b3a70f77d4
 **[Passaporte electrónico emitido nos consulados de Angola em Lisboa e São Paulo](https://opais.ao/politica/passaporte-electronico-emitido-nos-consulados-de-angola-em-lisboa-e-sao-paulo/)** — OPaís, 18 December 2026
 
 Angola's migration service said on 17 December 2026 that electronic passports will be issued at consulates once systems are installed. The first are Lisbon, Porto, Paris, São Paulo and Johannesburg. The service is to extend gradually to 85 missions.
+
+</div>
+
+</div>
+
+## Benin
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity data correction service (ANIP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : les corrections de données à l’ANIP prennent du retard](https://beninwebtv.bj/benin-anip-retards-correction-donnees-identification-decembre-2026/)** — Bénin Web TV, 30 December 2026
+
+Benin's identification agency ANIP said on 30 December 2026 that requests to correct identity data were delayed. It is extending working hours and reinforcing teams, and will report again by 31 January 2027. One cause is the harmonising of parents' forenames on children's birth records.
 
 </div>
 
@@ -590,6 +608,20 @@ Guinea's Security Ministry opened a three-day workshop on 17 December 2026 to va
 **[Guinée / Sécurité : cap sur la dématérialisation des passeports biométriques après trois jours de travaux à Maférinyah](https://www.guineequotidien.com/2026/12/20/guinee-securite-cap-sur-la-dematerialisation-des-passeports-biometriques-apres-trois-jours-de-travaux-a-maferinyah/)** — Guinée Quotidien, 20 December 2026
 
 Guinean officials closed a three-day workshop on 19 December 2026 to validate a platform for biometric passport applications. The private partner, Louba Services, is to finalise it using the recommendations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Free issuance of biometric civil-registration documents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pénurie de papier sécurisé à Conakry : la délivrance des extraits de naissance biométriques à l’arrêt dans plusieurs communes](https://www.africaguinee.com/penurie-de-papier-securise-a-conakry-la-delivrance-des-extraits-de-naissance-biometriques-a-larret-dans-plusieurs-communes/)** — Africaguinee.com, 31 December 2026
+
+Several Conakry communes could not issue biometric birth extracts on 30 December 2026 for lack of secure paper. Registry officers in Lambanyi and Sonfonia reported stoppages of four to six months. A resident said GNF 150,000 to 200,000 was being demanded for the document, which should be free.
 
 </div>
 
@@ -1306,6 +1338,20 @@ Senior police officials in Sudan inspected electronic passport centres, where is
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Field identity-verification project, Khartoum State</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مدير السجل المدني يترأس الاجتماع التحضيري لتدشين مشروع التحقق من الهوية الميداني](https://almasarnews.com/77165-2/)** — المسار نيوز, 1 January 2027
+
+Sudan's Civil Registry is preparing a field identity verification project for Khartoum State's crossings, patrols and police stations. The launch is planned for early 2027, according to a report of 1 January 2027.
+
+</div>
+
+</div>
+
 ## Tanzania
 
 <div class="monthly-story" markdown="1">
@@ -1469,6 +1515,20 @@ Airtel Uganda suspended SIM registration, swaps and replacements on guidance fro
 **[UCC suspends Airtel Uganda SIM card registration services](https://www.monitor.co.ug/uganda/business/technology/ucc-suspends-airtel-uganda-sim-card-registration-services-11265004)** — Daily Monitor, 30 December 2026
 
 Uganda's communications regulator had Airtel Uganda suspend SIM registration services on 29 December 2026. New registrations, swaps, replacements and changes of details are halted until compliance gaps are closed. The gaps have not been disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National identification number and the taxpayer number</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Over 2 Million Taxpayers Transition from TIN to NIN Ahead of December 31 Deadline – URA](https://www.radiosapientia.com/2026/12/31/over-2-million-taxpayers-transition-from-tin-to-nin-ahead-of-december-31-deadline-ura/)** — Radio Sapientia, 30 December 2026
+
+The Uganda Revenue Authority said in December 2026 that more than two million taxpayers had moved from a tax number to their National Identification Number. The deadline was 31 December 2026, with new login requirements from 1 January 2027.
 
 </div>
 

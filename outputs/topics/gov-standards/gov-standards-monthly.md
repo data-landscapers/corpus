@@ -1,10 +1,10 @@
 ---
 title: Standards — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: gov.standards
 places: DZA; BEN; CMR; COM; CIV; DJI; SWZ; ETH; GHA; GNB; KEN; MUS; MAR; NGA; RWA; SYC; ZAF; TGO; TUN; UGA
-record: e70b3f99ffe8
+record: 77424a328758
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -72,6 +72,14 @@ Algeria's High Commission for Digitalisation and High Council of the Arabic Lang
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">National vulnerability report</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rapport annuel de vulnérabilités et d’incidents 2026](https://www.asin.bj/doc/168/download)** — Agence des Systèmes d’Information et du Numérique (ASIN), 1 December 2026
+
+Benin's digital agency ASIN published its annual report on vulnerabilities and incidents in December 2026. Covering 2025, it records 456 vulnerabilities, 977 leaked passwords and 23 incidents.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 

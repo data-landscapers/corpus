@@ -1,10 +1,10 @@
 ---
 title: New investments — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: finance.new
-places: AGO; BEN; BFA; BDI; CPV; TCD; COM; CIV; COD; EGY; SWZ; ETH; KEN; LSO; MDG; MWI; MRT; MAR; MOZ; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TZA; TGO; TUN; UGA
-record: 2eb052747a4d
+places: AGO; BEN; BFA; BDI; CPV; TCD; COM; CIV; COD; EGY; SWZ; ETH; GIN; KEN; LSO; LBR; MDG; MWI; MRT; MAR; MOZ; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TZA; TGO; TUN; UGA
+record: 1770005f5d1f
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -34,9 +34,13 @@ record: 2eb052747a4d
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea">Guinea</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#lesotho">Lesotho</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -297,6 +301,20 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DRC Digital Transformation Project (PTN), World Bank and AFD</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DRC Digital Transformation Project (P180495): Implementation Status & Results Report, December 2026](https://documents1.worldbank.org/curated/en/099123026124524248/txt/P180495-61702bd9-3561-4ebe-8711-7e1768eaa00e.txt)** — World Bank, 30 December 2026
+
+The DR Congo government asked to cancel US$50 million of a US$400 million World Bank credit for digital transformation, the Bank reported on 30 December 2026. The restructuring was still being finalised. At 30 September 2026, about US$48.4 million of the credit and EUR 7 million of French co-financing had been disbursed.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -461,6 +479,38 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 
 </div>
 
+## Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Development Bank emergency budget support (PABUCEE)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : le Groupe de la Banque africaine de développement accorde de 40,23 millions de dollars pour soutenir l’énergie et l’agriculture face aux chocs externes](https://www.afdb.org/fr/news-and-events/guinee-groupe-banque-africaine-developpement-99594)** — African Development Bank Group, 22 December 2026
+
+The African Development Bank approved USD 40.23 million in emergency budget support for Guinea on 16 December. The support also backs the TELEMO electronic procurement platform. It covers digitised distribution of subsidised farm inputs too.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Financement Guinée BAD : 42,5 millions de dollars pour l’énergie, les engrais et l’entrepreneuriat](https://zawaya24.com/fr/guinee-bad-accords-financement-42-millions/)** — Zawaya24, 31 December 2026
+
+Guinea and the African Development Bank signed two agreements worth about USD 42.5 million in Conakry on 29 December 2026. The budget support backs TELEMO, the electronic public procurement platform. The finance minister also presented Agrinema, which manages and tracks farm inputs.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : la BAD engage 2,5 millions $ pour préparer un mécanisme de financement des entrepreneurs](https://www.agenceecofin.com/actualites-finance/3112-144753-guinee-la-bad-engage-2-5-millions-pour-preparer-un-mecanisme-de-financement-des-entrepreneurs)** — Agence Ecofin, 31 December 2026
+
+Of the USD 42.5 million Guinea signed with the African Development Bank on 29 December 2026, USD 40 million is budget support. The other USD 2.5 million prepares Wali Kira, a support and finance scheme for young and women entrepreneurs. The finance minister also presented Agrinema, the national farm input platform.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -516,6 +566,22 @@ Kenya's World Bank-backed Digital Economy Acceleration Project has issued more t
 **[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
 The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
+
+</div>
+
+</div>
+
+## Liberia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Liberia Telecommunications Vobiss Solution</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Boakai’s ARREST Agenda gains economic momentum as Liberia records US$10.82 billion investment portfolio, targets 70,000 jobs](https://smartnewsliberia.com/boakais-arrest-agenda-gains-economic-momentum-as-liberia-records-us10-82-billion-investment-portfolio-targets-70000-jobs/)** — Smart News Liberia, 30 December 2026
+
+Liberia's information minister presented a US$10.82 billion investment portfolio for 2026 on 29 December. It lists an OeSD digital infrastructure project at US$52 million and a Vobiss telecommunications solution at US$9.3 million.
 
 </div>
 

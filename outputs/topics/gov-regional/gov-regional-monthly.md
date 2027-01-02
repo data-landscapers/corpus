@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: gov.regional
 places: DZA; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; SWZ; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 3095b02a0f7f
+record: 824ab7dc2790
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -853,6 +853,20 @@ Benin and Guinea named civil registration and personal identification as priorit
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mali-Guinea consultation framework on migration data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué du conseil des ministres du jeudi 31 décembre 2026: CM N°2026-51/SGG](https://malijet.com/conseil_des_ministres_du_mali/313513-communique-du-conseil-des-ministres-du-jeudi-31-decembre-20.html)** — Malijet, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
+
+Mali's Council of Ministers heard on 31 December 2026 that Mali had proposed a standing framework with Guinea for consultation on migration data. The proposal was made at a diaspora forum in Conakry from 16 to 18 December. The Council also adopted a staffing plan for the National Population Directorate.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -1246,6 +1260,20 @@ Nine southern African countries signed the Maseru Declaration on protecting chil
 **[Sommet de Ouagadougou : L’AES dégage 15 grandes priorités pour bâtir la fédération](https://www.linfodrome.com/international/129153-sommet-de-ouagadougou-l-aes-degage-15-grandes-priorites-pour-batir-la-federation)** — Linfodrome, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
 
 Burkina Faso, Mali and Niger adopted 15 priorities at the Alliance of Sahel States summit in Ouagadougou on 23 December 2026. They include ending mobile roaming charges between members, developing confederal media and acting against disinformation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mali-Guinea consultation framework on migration data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué du conseil des ministres du jeudi 31 décembre 2026: CM N°2026-51/SGG](https://malijet.com/conseil_des_ministres_du_mali/313513-communique-du-conseil-des-ministres-du-jeudi-31-decembre-20.html)** — Malijet, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a>
+
+Mali's Council of Ministers heard on 31 December 2026 that Mali had proposed a standing framework with Guinea for consultation on migration data. The proposal was made at a diaspora forum in Conakry from 16 to 18 December. The Council also adopted a staffing plan for the National Population Directorate.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: tech.innovate
 places: DZA; BEN; BFA; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; ETH; GAB; GMB; GHA; KEN; MDG; MWI; MAR; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 56d4282f04e1
+record: 9073d4e6e4a2
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -940,6 +940,7 @@ Kigali bus operator Ecofleet Solutions opened live bus tracking to all passenger
 
 </div>
 
+
 </div>
 
 ## Senegal
@@ -1019,6 +1020,20 @@ The Innova3 project, led by Proexca, held its launch meeting on 17 December 2026
 **[UNDP Sierra Leone reviews Young Africa Innovates 2.0 project to support 500 youth-led enterprises](https://www.techreviewafrica.com/news/8876/undp-sierra-leone-reviews-young-africa-innovates-2-0-project-to-support-500-youth-led-enterprises)** — Tech Review Africa, 16 December 2026
 
 A UNDP appraisal committee recommended on 14 December 2026 that Sierra Leone's part of Young Africa Innovates 2.0 be approved, subject to feedback. The Mastercard Foundation funds it. In its first year it targets 500 youth-led enterprises and 13,400 young people.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Felei TechCity, Tikonko special economic zone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[One Orange, One Salone: Schools, Mothers and Youth at the Heart of Orange Sierra Leone’s 2026](https://sierraloaded.sl/local/one-orange-schools-mothers-youth-orange-2026/)** — SierraLoaded, 30 December 2026
+
+A year-end account of Orange Sierra Leone's 2026 community work includes digital equipment for schools. A June agreement with ActionAid plans a digital training centre for 150 people with disabilities. It also covers an Orange Village at Felei Tech City.
 
 </div>
 
@@ -1112,6 +1127,21 @@ Young environmental campaigners launched the Climate Pamoja app in Dar es Salaam
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FUNGUO Innovation Programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Backing Tanzanian Entrepreneurs: Five Years of European Union Support for Innovation and Investment](https://www.undp.org/tanzania/stories/backing-tanzanian-entrepreneurs-five-years-european-union-support-innovation-and-investment)** — United Nations Development Programme, 31 December 2026
+
+UNDP reported on 31 December 2026 that the FUNGUO Innovation Programme has supported 107 Tanzanian enterprises since 2021. European Union grants of about TZS 7.9 billion (EUR 2.7 million) reached 88 of them.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -1139,6 +1169,20 @@ Togo's digital minister, Cina Lawson, said the founding start-ups of TogoTech ha
 **[TRIBUNE – Innovation numérique en Tunisie : du laboratoire au marché, le défi de la conversion économique](https://www.leconomistemaghrebin.com/2026/12/23/tribune-innovation-numerique-en-tunisie-du-laboratoire-au-marche-le-defi-de-la-conversion-economique/)** — L’Economiste Maghrébin, 23 December 2026
 
 An opinion piece by Abdelwaheb Ben Moussa argues that Tunisia turns too little research into firms, products and jobs. It says support must continue from prototype through to sales and export.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trani Live suburban train tracking app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Retards des trains : une application tunisienne pour en finir avec l’attente à l’aveugle](https://www.lapresse.tn/2026/12/30/retards-des-trains-une-application-tunisienne-pour-en-finir-avec-lattente-a-laveugle/)** — La Presse de Tunisie, 30 December 2026
+
+La Presse profiled Trani Live in December 2026. The free, independent app is in testing for Tunis suburban rail lines A, D and E. Passengers report delays and cancellations, and it recalculates arrival times.
 
 </div>
 

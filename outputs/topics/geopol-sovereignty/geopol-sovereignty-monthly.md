@@ -1,10 +1,10 @@
 ---
 title: Digital sovereignty — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: geopol.sovereignty
 places: GHA; ZWE
-record: 308ba281cc31
+record: db209d8a4da5
 ---
 
 # News, Dec 2026 – Jan 2027

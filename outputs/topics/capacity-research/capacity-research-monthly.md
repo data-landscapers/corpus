@@ -1,10 +1,10 @@
 ---
 title: Research institutions — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: capacity.research
 places: SWZ; GHA; GNB; MAR; NER; NGA; RWA; SLE; ZAF; SSD; TZA; UGA
-record: ecc758de5bfc
+record: dda99b4abf7d
 ---
 
 # News, Dec 2026 – Jan 2027

@@ -1,16 +1,18 @@
 ---
 title: AI — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: tech.ai
-places: DZA; BEN; BFA; CMR; CPV; TCD; COM; CIV; COD; EGY; ETH; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SEN; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 81192f7e2d64
+places: DZA; AGO; BEN; BFA; CMR; CPV; TCD; COM; CIV; COD; EGY; ETH; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SEN; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
+record: 1f4ef340bdbb
 ---
 
 # News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -90,6 +92,22 @@ record: 81192f7e2d64
 **[تنصيب اللجنة الوطنية للذكاء الاصطناعي في الصحة.. وهذه مهامها](https://www.echoroukonline.com/%D8%AA%D9%86%D8%B5%D9%8A%D8%A8-%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-%D9%84%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9)** — Echorouk El Yawmi, 17 December 2026
 
 Algeria's health minister installed a National Commission on Artificial Intelligence in Health on 17 December 2026. Professor Ahmed Guessoum chairs it. Its tasks are to advise on priorities, set ethical and regulatory frameworks, vet projects and protect health data.
+
+</div>
+
+</div>
+
+## Angola
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Artificial-intelligence analysis of historical geological data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2026 em retrospectiva: os acontecimentos que marcaram a tecnologia e a inovação em Angola](https://www.menosfios.com/2026-em-retrospectiva-os-acontecimentos-que-marcaram-a-tecnologia-e-a-inovacao-em-angola/)** — Menos Fios, 30 December 2026
+
+Menos Fios reviewed Angola's technology year on 30 December 2026. Its highlights include a US$89 million government data centre and cloud, and a plan to use AI on more than a century of geological data. It also notes free ANGOSAT-2 access for 6,400 students in Uíge.
 
 </div>
 
@@ -706,7 +724,7 @@ Guinea's media authority, the HAC, adopted campaign coverage rules on 1 December
 
 <div class="bulletin-item" markdown="1">
 
-**[AI for all: China's open-source models, smart solutions fuel development of developing countries](https://en.people.cn/n3/2026/1223/c90000-20532294.html)** — People's Daily Online (Xinhua), 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[AI for all: China's open-source models, smart solutions fuel development of developing countries](https://web.archive.org/web/20261224031508/http://en.people.cn/n3/2026/1223/c90000-20532294.html)** — People's Daily Online (Xinhua), 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 A Xinhua feature presents China's open-source AI models as help for developing countries. Its African examples include a Qwen-based model covering 68 African languages, built by a Ugandan non-profit.
 
@@ -1587,7 +1605,7 @@ The South African Revenue Service said on 21 December 2026 that its Lwazi assist
 
 <div class="bulletin-item" markdown="1">
 
-**[AI for all: China's open-source models, smart solutions fuel development of developing countries](https://en.people.cn/n3/2026/1223/c90000-20532294.html)** — People's Daily Online (Xinhua), 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[AI for all: China's open-source models, smart solutions fuel development of developing countries](https://web.archive.org/web/20261224031508/http://en.people.cn/n3/2026/1223/c90000-20532294.html)** — People's Daily Online (Xinhua), 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 A Xinhua feature presents China's open-source AI models as help for developing countries. Its African examples include a Qwen-based model covering 68 African languages, built by a Ugandan non-profit.
 

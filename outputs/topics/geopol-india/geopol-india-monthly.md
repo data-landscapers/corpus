@@ -1,10 +1,10 @@
 ---
 title: India activities — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: geopol.india
 places: MUS; MAR
-record: 2a6d98f3e1c1
+record: a67a92a484be
 ---
 
 # News, Dec 2026 – Jan 2027

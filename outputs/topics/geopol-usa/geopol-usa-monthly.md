@@ -1,10 +1,10 @@
 ---
 title: US / hyperscaler activities — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: geopol.usa
 places: CPV; CAF; COD; ERI; SWZ; KEN; LBY; MOZ; NGA; SOM; ZAF; SSD; SDN; ZMB; ZWE
-record: 3bb782d90a5a
+record: 39d3306eb8d9
 ---
 
 # News, Dec 2026 – Jan 2027

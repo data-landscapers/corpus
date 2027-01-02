@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: dpi.mis
 places: DZA; BEN; BWA; BFA; BDI; CMR; CPV; COG; CIV; DJI; COD; EGY; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: d265f922781c
+record: 236198be77f9
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -576,6 +576,23 @@ Egypt's labour ministry launched an online Labour Market Information System on 2
 
 </div>
 
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Salamtak health-discount scheme, digital card and unified medical record</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[“Salamtak”: National Initiative offering Egyptian Families discounts of up to 75%](https://www.cairo.gov.eg/en/news/2026/december/30/e27ccb75da8644c3911af0ce631c2877)** — Cairo Governorate Portal, 30 December 2026
+
+Egypt's health minister reviewed plans for the Salamtak health discount scheme in December 2026. It would give citizens a digital card, a unified medical record and discounts of up to 75%. Databases and links between providers still have to be readied.
+
+</div>
+
+</div>
+
 ## Ethiopia
 
 <div class="monthly-story" markdown="1">
@@ -732,6 +749,36 @@ Guinea's tax directorate reported a 72% rise in cash receipts over 2024-2026. It
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital medical record (dossier médical numérique)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministère de la santé : Khaité Sall annonce 92 % d’activités réalisées](https://www.visionguinee.info/ministere-de-la-sante-khaite-sall-annonce-92-dactivites-realisees-et-lexecution-de-100-des-decisions-du-president-doumbouya-et-du-premier-ministre/)** — VisionGuinee, 30 December 2026
+
+Guinea's health ministry presented its 2026 results in December. It reported online processing of licence applications through the Kayidi platform, a stronger health information system and gradual roll-out of a digital medical record.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">WALISÉ higher-education information and decision-support system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le CNTIG dresse un bilan 2026 marqué par la transformation digitale et le rayonnement international](https://www.aip.ci/cote-divoire-aip-le-cntig-dresse-un-bilan-2026-marque-par-la-transformation-digitale-et-le-rayonnement-international/)** — Agence Ivoirienne de Presse, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Côte d'Ivoire's geographic information committee CNTIG reviewed its 2026 work on 30 December. It delivered the WALISÉ decision-support platform to Guinea's higher education ministry on 28 March. On 15 April it handed a statistics system to the national transport observatory.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -743,6 +790,14 @@ Guinea's tax directorate reported a 72% rise in cash receipts over 2024-2026. It
 **[Court halts new digital pharma tracking rules over Sh500,000 fee row](https://www.businessdailyafrica.com/bd/corporate/health/court-halts-new-digital-pharma-tracking-rules-over-fee-row-11243866)** — Business Daily, 8 December 2026
 
 Kenya's High Court has suspended enforcement of notices tied to a state digital system for tracking medicines, pending a hearing. A trade association supports tracking but challenges the deadlines, registration arrangements and charges. These include an alleged KSh500,000 onboarding fee.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pharmaceutical firms get reprieve in digital registration dispute](https://www.businessdailyafrica.com/bd/corporate/companies/pharma-firms-get-reprieve-in-digital-registration-dispute-11265062)** — Business Daily, 30 December 2026
+
+Kenya's High Court allowed the Pharmacy and Poisons Board to register professionals and premises on its new digital platforms, Business Daily reported on 30 December 2026. The Board may not refuse a 2027 licence solely because that registration is incomplete. Serialisation of individual medicine packs stays suspended.
 
 </div>
 
@@ -807,6 +862,22 @@ Kenya's Social Health Authority told health facilities on 21 December 2026 to si
 **[Inside the paperwork mountain at the centre of SHA hospital contracts standoff](https://nation.africa/kenya/health/sha-hospital-contracts-standoff-11265112)** — Daily Nation, 30 December 2026
 
 Kenya's Social Health Authority listed a data protection commissioner's certificate among hospital contracting documents. It offered one-year conditional contracts to facilities lacking it or any of four others, and 779 facilities had yet to return contracts.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[SHA directs hospitals to complete contract signing ahead of December 31 deadline](https://www.the-star.co.ke/news/2026-12-30-sha-directs-hospitals-to-complete-contract-signing-ahead-of-dec-31-deadline)** — The Star, 30 December 2026
+
+Kenya's Social Health Authority said on 30 December 2026 that 695 facilities had returned signed contracts for 2027. Contracts covering another 779 facilities were still out for signature before the 31 December deadline. Unsigned facilities could not serve members from 1 January 2027, although emergency treatment stays protected by law.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Duale issues fresh SHA warning as new hospital contracts take effect](https://www.the-star.co.ke/news/2027-01-01-duale-issues-fresh-sha-warning-as-new-hospital-contracts-take-effect)** — The Star, 1 January 2027
+
+New Social Health Authority contracts took effect in Kenya on 1 January 2027, with 1,059 facilities signed and 762 still to return theirs. Facilities without a contract cannot admit new patients funded by the authority, although emergency treatment continues.
 
 </div>
 
@@ -1338,6 +1409,20 @@ Fès's provincial education directorate is moving to a digital platform to recor
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UM4.0 digital university programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital : Le Maroc renforce la mise en œuvre du programme UM4.0](https://aujourdhui.ma/economie/digital-le-maroc-renforce-la-mise-en-oeuvre-du-programme-um4-0)** — Aujourd'hui Le Maroc, 31 December 2026
+
+Morocco's higher education ministry has begun drafting an operations manual for the UM4.0 university programme, reported on 31 December 2026. The African Development Bank approved EUR 120 million for the programme in May 2024. Its digital work includes national platforms and data centres.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -1439,6 +1524,14 @@ A KfW-financed request for expressions of interest seeks a firm to rebuild the m
 **[MPs Tasked MINICOM to Present Roadmap for Addressing Challenges in Cooperative Sector](https://www.parliament.gov.rw/news-details/mps-tasked-minicom-to-present-roadmap-for-addressing-challenges-in-cooperative-sector)** — Parliament of Rwanda, 17 December 2026
 
 Rwanda's Chamber of Deputies asked the trade ministry on 17 December 2026 for a roadmap on problems in the cooperative sector. A committee found that all 30 districts' cooperative figures differed from the Rwanda Cooperative Agency's. Seven of 11 modules in the agency's information system were working at 20 October 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nearly 3,900 of Rwanda’s 7,115 registered cooperatives are inactive but still on the register](https://www.investrwanda.com/news/rwanda-3900-inactive-cooperatives-official-register-parliament-rca)** — InvestRwanda.com, 1 January 2027
+
+Only about 3,215 of Rwanda's 7,115 registered cooperatives are operating, a parliamentary committee found, as reported in December 2026. The committee called for a unified database and formal dissolution of inactive cooperatives.
 
 </div>
 
@@ -1692,6 +1785,8 @@ The South African Revenue Service plans unique identification markings to trace 
 South Sudan's finance ministry said on 1 December 2026 that its financial management system is now linked to the central bank's real-time settlement system. Government payments are to go only through authorised, monitored banking channels.
 
 </div>
+
+
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: gov.protect
 places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; MDG; MWI; MLI; MRT; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TGO; TUN; UGA; ZWE
-record: efdd79f8f69b
+record: 34fe1c24db1a
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -856,6 +856,20 @@ Police in Agadir are putting two AI-equipped patrol vehicles, Amane and Madar, i
 **[فاس تحت المراقبة الذكية لتأمين احتفالات “رأس السنة”](https://assabah.ma/974800.html)** — Assabah, 31 December 2026
 
 Police in Fez deployed a smart patrol vehicle for the New Year period. It reads faces and number plates. A drone was deployed with it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tangier police cameras with facial recognition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nouvel An 2027 à Tanger: 2.500 agents mobilisés pour la sécurité, l’IA en renfort](https://h24info.ma/maroc/societe/nouveal-an-2027-tanger-securite-ia/)** — H24info, 31 December 2026
+
+Tangier planned to use cameras with facial recognition and automatic number plate reading on New Year's Eve 2026, H24info reported on 31 December. About 2,500 agents were to be deployed.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Open data — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: data.open
 places: AGO; BFA; CAF; GHA; KEN; LBR; MDG; MWI; MAR; NGA; SLE; ZAF
-record: a30a6e99480b
+record: 89366fb2b4f1
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -131,6 +131,20 @@ The Central African Republic's statistics institute closed a training workshop o
 **[ODIN 2026 : la République Centrafricaine 4e en Afrique et 27e dans le monde](https://icasees.org/actualites/447-odin-2026-rca-4e-afrique-27e-monde)** — ICASEES, 10 December 2026
 
 The Central African Republic scored 78 out of 100 on Open Data Watch's ODIN 2026. The national statistics institute reported the result in December 2026. It places the country 4th in Africa and 27th of 197. The 2022 score was 26.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistics institute's bilingual website and indicator pages</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[icasees.org fait peau neuve : un site plus institutionnel et plus statistique, en français et en anglais](https://icasees.org/actualites/toutes-les-actualites/595-icasees-org-fait-peau-neuve-site-institutionnel-statistique-francais-anglais)** — ICASEES, 1 January 2027
+
+The Central African Republic's statistics institute, ICASEES, launched a new home page in French and English on 1 January 2027. It shows 44 key indicators, each with its source, reference period and status.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: include.access
-places: DZA; AGO; BEN; BFA; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GMB; GHA; KEN; LBR; MDG; MWI; MLI; MRT; MUS; MOZ; NGA; RWA; SLE; ZAF; SSD; UGA; ZWE
-record: 40c539e8d2dd
+places: DZA; AGO; BEN; BFA; BDI; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GMB; GHA; KEN; LBR; MDG; MWI; MLI; MRT; MUS; MOZ; NGA; RWA; SLE; ZAF; SSD; UGA; ZWE
+record: 50fe4a735e8d
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -17,6 +17,8 @@ record: 40c539e8d2dd
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -101,6 +103,34 @@ Angola's space programme office, GGPEN, launched Observa+ Comercial on 15 Decemb
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Angolan Sign Language Statute</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola's first sign language translators are here. Who decides if they're right?](https://www.verangola.net/va/en/122026/Opinion/51201/Angola's-first-sign-language-translators-are-here-Who-decides-if-they're-right-The-opinion-of-Heather-Grizzle.htm)** — Ver Angola, 30 December 2026
+
+In a December 2026 opinion piece, Heather Grizzle asks who approves machine-produced signs in Angolan Sign Language. She proposes validation by Deaf signers from several provinces, under published rules, with a way to reverse an approval.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity-card universalisation plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Plano de Universalização do Bilhete de Identidade alcança no Huambo mais de 320 mil cidadãos em dois anos](https://huambo.gov.ao/web/noticias/plano-de-universalizacao-do-bilhete-de-identidade-alcanca-no-huambo-mais-de-320-mil-cidadaos-em-dois-anos)** — Governo Provincial do Huambo, 30 December 2026
+
+Huambo province in Angola registered more than 320,000 people for identity cards from November 2024 to late December 2026. A justice delegation coordinator said more than 500,000 adults still lack one. The target is to reach them by March.
+
+</div>
+
+</div>
+
 ## Benin
 
 <div class="monthly-story" markdown="1">
@@ -142,6 +172,22 @@ MTN Mobile Money Bénin held its first customer dialogue in Cotonou on 10 Decemb
 **[Protection des consommateurs : Plus de 700 plaintes enregistrées en 2026 auprès de la Ligue des consommateurs du Burkina](https://lefaso.net/Protection-des-consommateurs-Plus-de-700-plaintes-enregistrees-en-2026-aupres)** — leFaso.net, 21 December 2026
 
 Burkina Faso's consumer league logged more than 700 complaints in 2026, most of them about mobile telephony. Orange users reported failed transactions, poor networks and unwanted subscriptions. The league wrote to two operators on 17 December demanding stronger security and compensation.
+
+</div>
+
+</div>
+
+## Burundi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Registration and digital payment reaching refugees</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNICEF Burundi Flash Update #2: DR Congo new refugee influx into Burundi](https://www.unicef.org/media/187666/file/UNICEF-Burundi-Humanitarian-Flash-Update-No.2%28DR-Congo-New-Refugee-Influx-into-Burundi%29,22-December-2026.pdf)** — UNICEF Burundi, 22 December 2026
+
+UNICEF reported on 22 December 2026 that 5,977 people arriving from DR Congo had been pre-registered in Burundi since 2 December. Of them, 57% were children, according to UNHCR figures of 21 December. About 7,000 were expected by 26 December.
 
 </div>
 
@@ -425,6 +471,20 @@ Safaricom says it is developing Safaricom Lite, a web app for entry-level and 3G
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Children experiencing technology-facilitated sexual exploitation or abuse</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya's proposed social media rules put platform accountability at the centre of child online safety](https://techtrendske.co.ke/2026/12/31/child-online-safety-kenya-grooming-platform-accountability/)** — TechTrendsKE, 31 December 2026
+
+TechTrendsKE examined Kenya's Online Safety Bill on 31 December 2026, with a proposed change to communications law. A UNICEF study of September 2026 concerned children aged 12 to 17. It estimated 1.29 million had faced technology-facilitated sexual exploitation or abuse.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -484,6 +544,20 @@ The Malawi Broadcasting Corporation launched the MBC Plus mobile app in Blantyre
 **[Amélioration de la Participation des Jeunes aux processus de Gouvernance et de prise de décision politique : La Ministre Oumou SALL SECK lance un projet dédié](https://gouvernement.ml/amelioration-de-la-participation-des-jeunes-aux-processus-de-gouvernance-et-de-prise-de-decision-politique-la-ministre-oumou-sall-seck-lance-un-projet-dedie/)** — Information Gouvernementale du Mali (COM-CIGMA), 4 December 2026
 
 Mali's Ministry of National Entrepreneurship, Employment and Vocational Training launched a youth governance project in Bamako on 2 December 2026, with the Alliance for a Green Revolution in Africa. It covers training for youth organisations on national policies. Two digital platforms and market information systems are among the planned components.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Refugee biometric identity card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protection des réfugiés : les acteurs sensibilisés pour une meilleure reconnaissance des documents identités](https://amap.ml/2026/12/19/protection-des-refugies-les-acteurs-sensibilises-pour-une-meilleure-reconnaissance-des-documents-identites/)** — AMAP, 18 December 2026
+
+Mali's refugee commission and UNHCR briefed ministries, public services and telephone operators on 18 December 2026 about accepting refugees' official documents. The aim is to ease access to essential services. Issue of refugee identity cards had been launched nationwide in February 2026.
 
 </div>
 
@@ -622,6 +696,7 @@ Movitel in Mozambique switched off automatic package renewal for affected custom
 
 <p class="monthly-story__name">Accessibility of public digital platforms</p>
 
+
 <div class="bulletin-item" markdown="1">
 
 **[CITAD on website accessibility](https://www.thisdaylive.com/2026/12/10/citad-urges-govs-to-make-websites-accessible-to-persons-with-disabilities/)** — THISDAY, 10 December 2026
@@ -629,6 +704,7 @@ Movitel in Mozambique switched off automatic package renewal for affected custom
 The Centre for Information Technology and Development assessed 151 Nigerian government and public-institution websites for access by people with disabilities. It found nearly 90% were not adequately accessible, with an average score of 57.3%.
 
 </div>
+
 
 </div>
 

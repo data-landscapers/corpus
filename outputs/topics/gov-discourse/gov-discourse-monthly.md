@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: gov.discourse
 places: DZA; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; GAB; GMB; GHA; GIN; KEN; MDG; MRT; MAR; NGA; RWA; SEN; SYC; SOM; SSD; TZA; ZMB; ZWE
-record: 06214b53a87e
+record: 8a0f1d072ce2
 ---
 
 # News, Dec 2026 – Jan 2027

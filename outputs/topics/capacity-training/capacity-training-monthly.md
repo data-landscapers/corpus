@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: capacity.training
-places: DZA; BEN; BDI; CMR; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MLI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 4d68883a5c3c
+places: DZA; BEN; BDI; CMR; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MLI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 377644df6ea1
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -73,6 +73,8 @@ record: 4d68883a5c3c
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-sudan">South Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -387,6 +389,21 @@ DR Congo's digital-skills programme with Cisco and Cybastion had not started tra
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital campus equipment, Kinshasa (Enabel)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Marché public de fournitures relatif à “l’acquisition, livraison, installation et mise en service d’équipements informatiques et audiovisuels à Kinshasa”](https://www.enabel.be/fr/tenders/marche-public-de-fournitures-relatif-a-lacquisition-livraison-installation-et-mise-en-service-dequipements-informatiques-et-audiovisuels-a-kinshasa/)** — Enabel, 31 December 2026
+
+Enabel, the Belgian development agency, opened a tender for IT and audiovisual equipment for a public institution in Kinshasa. The equipment supports a planned digital campus. Bids close on 11 February 2027.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -556,6 +573,20 @@ The Arab Council for Development announced an Arab Talents Initiative in Cairo. 
 **[Eswatini cuts vertical HIV transmission to 3%, showing why data systems matter](https://www.dailymaverick.co.za/article/2026-12-22-eswatini-cuts-vertical-hiv-transmission-to-3-showing-why-data-systems-matter/)** — Daily Maverick, 22 December 2026
 
 Unicef and health ministry staff wrote that Eswatini has cut mother-to-child HIV transmission to 3%. They argue that stronger data systems helped, through better analysis, validation and monitoring.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart Girls Lead cybersecurity certification scholarship 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SMART GIRLS LEAD CYBERSECURITY SCHOLARSHIP OPENS](https://eswatinipositivenews.online/smart-girls-lead-cybersecurity-scholarship-opens/)** — Eswatini Positive News, 1 January 2027
+
+Smart Africa and Norad are offering 25 funded cybersecurity certification scholarships to women aged 21 to 29 from member states, including Eswatini. Applications close on 15 January 2027.
 
 </div>
 
@@ -1445,6 +1476,20 @@ SBTS Group and the Digital Bridge Institute graduated the first two cohorts of a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Galaxy Backbone and Apolitical AI readiness programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Galaxy Backbone, Apolitical, Train Civil Servants in AI Readiness](https://von.gov.ng/galaxy-backbone-apolitical-train-civil-servants-in-ai-readiness/)** — Voice of Nigeria, 31 December 2026
+
+Galaxy Backbone and Apolitical have closed a pilot that met its target of training 2,500 Nigerian public officials in AI readiness, reported on 31 December 2026. The two are exploring an expansion in 2027.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -1643,6 +1688,21 @@ Sierra Leone's Learn2Earn digital freelancing programme has graduated 120 univer
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Programme for Inclusive Employment (Dorothy Springer Trust)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dorothy Springer Trust, 10 Partners Join Forces on Jobs for Youths with Disabilities](https://sierraloaded.sl/news/dorothy-springer-organisations-disabilities/)** — SierraLoaded, 31 December 2026
+
+Ten Sierra Leonean organisations have signed agreements with the Dorothy Springer Trust to expand digital and vocational training for young people with disabilities, reported on 31 December 2026. No funding, beneficiary total or employment target has been disclosed.
+
+</div>
+
+</div>
+
 ## South Africa
 
 <div class="monthly-story" markdown="1">
@@ -1770,6 +1830,22 @@ Rumbek University of Science and Technology in South Sudan plans programmes in A
 
 </div>
 
+## Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Intra-Africa Academic Mobility Scheme 2026 (European Union)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EU Ambassador: Sudan is eligible for the EU Intra-Africa Academic Mobility Scheme 2026](https://www.eeas.europa.eu/delegations/sudan/eu-ambassador-sudan-eligible-eu-intra-africa-academic-mobility-scheme-2026_en)** — European External Action Service, Delegation of the EU to Sudan, 30 December 2026
+
+The EU said in December 2026 that Sudanese universities are eligible for its 2026 Intra-Africa Academic Mobility Scheme. Digital is one of the sectors named for projects. Proposals are due by 2 February 2027.
+
+</div>
+
+</div>
+
 ## Tanzania
 
 <div class="monthly-story" markdown="1">
@@ -1849,6 +1925,20 @@ The EU's ambassador to Tunisia stressed the value of e-commerce for small firms.
 **[إسناد شهادات اعتماد لـ 16 خبيرا تونسيا في مجال التجارة الإلكترونية](https://www.alchourouk.com/article/%D8%A5%D8%B3%D9%86%D8%A7%D8%AF-%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%84%D9%80-16-%D8%AE%D8%A8%D9%8A%D8%B1%D8%A7-%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A7-%D9%81%D9%8A-%D9%85%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9)** — Al Chourouk, 7 December 2026
 
 Sixteen Tunisian specialists in e-commerce for services received certification on 7 December 2026, after more than eight months of training. They supported 110 firms with online selling and access to digital markets. The European Union and Germany's development ministry co-fund the regional project, which GIZ and the International Trade Centre implement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Artificial-intelligence training in ministries' annual training plans</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Prime Minister’s Office: AI training programs launched](https://www.nessma.tv/en/tunisia/actu/prime-ministers-office-ai-training-programs-launched/614694)** — Nessma TV (TAP), 31 December 2026
+
+Tunisia's civil service authority says AI training is being written into ministries' annual training plans, in a written answer published on 31 December 2026. The National School of Administration has developed distance learning units on AI and cybersecurity. Four AI sessions have been held for senior officials of the Prime Minister's Office.
 
 </div>
 

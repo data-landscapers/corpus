@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: capacity.literacy
 places: BFA; CPV; COG; CIV; EGY; GAB; GHA; GIN; KEN; MDG; MUS; NGA; SEN; ZAF; TUN; UGA; ZMB
-record: adc428e36da7
+record: 8336ef46c7b0
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -287,6 +287,20 @@ Kenya's ICT ministry presented its digital programmes at an event during the 202
 **[Kenya Looks To China And Britain For AI Skills](https://cioafrica.co/kenya-looks-to-china-and-britain-for-ai-skills/)** — CIO Africa, 20 December 2026
 
 Kenya asked the China-led World AI Cooperation Organization for help, CIO Africa reported on 20 December 2026. It sought skills, computing power, standards and public service support. A day earlier, a senior official discussed a British-funded project on AI in digital skills training.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa Centre of Competence for Digital and AI Skilling</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP Kenya 2026 Annual Report](https://www.undp.org/kenya/publications/undp-kenya-2026-annual-report)** — United Nations Development Programme, 30 December 2026
+
+UNDP's 2026 annual report for Kenya, dated 30 December, says more than 37,000 public servants gained digital and AI skills. The training came through its partnership with Microsoft and the Kenya School of Government.
 
 </div>
 

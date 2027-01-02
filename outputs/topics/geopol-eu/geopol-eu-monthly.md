@@ -1,10 +1,10 @@
 ---
 title: EU activities — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: geopol.eu
 places: MAR; NGA; SEN; TZA
-record: 67d3e97502e5
+record: 680c7eaaf4dc
 ---
 
 # News, Dec 2026 – Jan 2027

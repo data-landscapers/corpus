@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: dpi.pay
 places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZMB; ZWE
-record: 932b1f93478f
+record: 7b517b705c47
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -1996,6 +1996,20 @@ Payment firm pawaPay reported instability on Airtel services in Kenya on 31 Dece
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National credit score on Hustler Fund data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya's MSME financing tops KSh500 billion as banks and government expand business funding](https://techtrendske.co.ke/2026/12/31/kenya-msme-financing/)** — TechTrendsKE, 31 December 2026
+
+Kenya aims to launch a national credit score based on Hustler Fund borrower data in 2027, TechTrendsKE reported on 31 December 2026. The fund has lent close to KSh96 billion to about 29 million people. IFC and Cellulant are studying whether transaction records can widen access to working capital.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -2653,6 +2667,14 @@ The World Bank reported on 16 December 2026 that Mozambique had opened more than
 **[Amendment of the definitions in the Directive in respect of the execution of low-value cross-border electronic funds transfers within the Common Monetary Area](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation-oversight-and-supervision/designation-notices/notice-amendmenttodirective1of2025.pdf)** — South African Reserve Bank, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 The South African Reserve Bank announced an amendment lowering the item limit for low-value cross-border transfers within the Common Monetary Area from R5 million to R100,000. It cited risks from faster payments, including fraud and illicit funds.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bank of Namibia: Amendment (1) to PSDIR-10, CMA cross-border low-value EFT](https://www.bon.com.na/CMSTemplates/Bon/Files/bon.com.na/f6/f628ccc6-a0fc-49ff-b14d-2e62b89737b9.pdf)** — Bank of Namibia, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+The Bank of Namibia amended its directive on cross-border payments within the Common Monetary Area on 4 December 2026. The ceiling for a low-value electronic transfer fell from N$5,000,000 to N$100,000, with immediate effect.
 
 </div>
 
@@ -3340,6 +3362,21 @@ Sierra Leone's Budget Advocacy Network launched its 2026 National Taxpayer Perce
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rokel Sim Korpor Plus (Rokel Commercial Bank)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RCBank MD/CEO Walton Gilpin Delivers Powerful New Year Message, Outlines Priorities for 2027](https://sierraloaded.sl/local/rcbank-new-year-message-priorities-2027/)** — SierraLoaded, 1 January 2027
+
+Rokel Commercial Bank's chief executive put technology, cybersecurity and resilience among its 2027 priorities. His New Year message cited the June takeover of Union Trust Bank. It also noted wider point-of-sale interoperability and cross-border payments through PAPSS.
+
+</div>
+
+</div>
+
 ## Somalia
 
 <div class="monthly-story" markdown="1">
@@ -3575,6 +3612,21 @@ African Bank restored PayShap on 29 December 2026 with temporary caps of R24,999
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Capitec-Walletdoc merger conditions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Merger Alert: Tribunal conditionally approves Capitec's acquisition of payment services provider, Walletdoc](https://www.comptrib.co.za/info-library/press-room/Merger-Alert:-Tribunal-conditionally-approves-Capitec's-acquisition-of-payment-services-provider,-Walletdoc)** — Competition Tribunal of South Africa, 30 December 2026
+
+South Africa's Competition Tribunal said on 30 December 2026 that it had conditionally approved Capitec's acquisition of the payment services provider Walletdoc. Its alert does not state the conditions.
+
+</div>
+
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">On-site card payment of municipal debt, Johannesburg (Operation Buya Mthetho)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3586,6 +3638,7 @@ Johannesburg officials are taking card payments on portable terminals during vis
 </div>
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -3609,9 +3662,25 @@ TechCabal reviews the South African companies that earned from the digital econo
 
 <div class="bulletin-item" markdown="1">
 
+**[Reinforcement of the Integrated IFMIS-RTGS System and Notice of Discontinuation of Physical Cheques (BoSS/MOFP/IFMIS-RTGS/2026/01)](https://boss.gov.ss/wp-content/uploads/2026/12/IFMIS-AND-RTGS.pdf)** — Bank of South Sudan, 3 December 2026
+
+The Bank of South Sudan said on 3 December 2026 that it will stop accepting physical cheques for government payments from 2 January 2027. Such payments must go electronically through the linked financial management and real-time settlement systems.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Central Bank governor declares digital banking mandatory](https://www.sudanspost.com/central-bank-governor-declares-digital-banking-mandatory/)** — Sudans Post, 23 December 2026
 
 Addis Ababa Othow, governor of the Bank of South Sudan, told staff on 22 December 2026 that digital banking is mandatory. He said the central bank must lead the shift away from cash.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Minister Athian raises alarm over govt cheques issued without sufficient funds](https://eyeradio.org/minister-athian-raises-alarm-over-govt-cheques-issued-without-sufficient-funds/)** — Eye Radio, 30 December 2026
+
+South Sudan's caretaker finance minister said cheques had been issued without sufficient funds. He spoke on 29 December 2026. His ministry wants its financial management system linked to the central bank's settlement system. Funds would then be checked before issue.
 
 </div>
 
@@ -4012,6 +4081,14 @@ The Bank of Tanzania ruled out extending the 31 December 2026 deadline for busin
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Malipo ya kidijitali lazima kuanzia kesho](https://www.ippmedia.co.tz/nipashe/habari/kitaifa/read/malipo-ya-kidijitali-lazima-kuanzia-kesho-2026-12-31-133535)** — Nipashe, 31 December 2026
+
+Mandatory electronic payment for specified transactions in Tanzania applies from 1 January 2027, after a six-month transition, Nipashe reported on 31 December 2026. Corner shops, market traders, bodaboda riders and ordinary daladala services are not listed. Economists warned that fees and unreliable networks could weaken enforcement.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -4039,6 +4116,20 @@ CRDB Bank had received 300 formal complaints about SimBanking app disruptions, i
 **[Un nouveau marché pour les opérateurs téléphoniques](https://www.republicoftogo.com/toutes-les-rubriques/eco-finance/un-nouveau-marche-pour-les-operateurs-telephoniques)** — République Togolaise, 25 December 2026
 
 Togolese Moov Money subscribers can now invest by phone in four mutual funds managed by NSIA Asset Management. Investments start at 1,000 FCFA, with a daily ceiling of 10 million FCFA.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">WAEMU instant payment platform, Togolese participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo : le paiement mobile et les virements instantanés gagnent du terrain](https://lenouveaureporter.com/togo-le-paiement-mobile-et-les-virements-instantanes-gagnent-du-terrain/)** — Le Nouveau Reporter, 1 January 2027
+
+Togo recorded 409.7 million electronic money operations worth CFA 4,435.3 billion in 2025, Le Nouveau Reporter reported on 1 January 2027. The BCEAO's instant payment platform, PI-SPI, had 3.9 million users in Togo by the end of October 2026.
 
 </div>
 

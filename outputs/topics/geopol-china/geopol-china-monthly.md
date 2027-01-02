@@ -1,10 +1,10 @@
 ---
 title: China activities — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: geopol.china
 places: AGO; DJI; ETH; GAB; KEN; RWA; TZA; TUN; ZMB
-record: 01ffdab144bb
+record: 44310b4360e1
 ---
 
 # News, Dec 2026 – Jan 2027

@@ -1,10 +1,10 @@
 ---
 title: Energy — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: infra.energy
 places: AGO; CIV; COD; ETH; GHA; KEN; MDG; MRT; ZAF; TUN
-record: cb5a95ea9909
+record: 70c7f6d0b656
 ---
 
 # News, Dec 2026 – Jan 2027

@@ -1,10 +1,10 @@
 ---
 title: MoUs and other agreements — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: finance.mou
 places: CAF; EGY; KEN; MUS; SEN; TUN; ZWE
-record: 9d13d2c0c719
+record: 76ec8e27e50e
 ---
 
 # News, Dec 2026 – Jan 2027

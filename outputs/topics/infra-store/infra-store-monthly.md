@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: infra.store
-places: DZA; AGO; BEN; BWA; BFA; BDI; COM; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MRT; MUS; MAR; MOZ; NGA; ZAF; SDN
-record: 60f342623d7d
+places: DZA; AGO; BEN; BWA; BFA; BDI; COM; COD; EGY; SWZ; ETH; GHA; GIN; KEN; LSO; MRT; MUS; MAR; MOZ; NGA; ZAF; SDN
+record: 3c4dbcd883a9
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -33,6 +33,8 @@ record: 60f342623d7d
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -252,6 +254,7 @@ DR Congo's digital economy minister visited staff training at Huawei's centre on
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -419,6 +422,22 @@ A CIO Africa analysis on 18 December 2026 says Ethiopia's data storage rules fav
 **[‘We don’t care who it is that’s trespassing’ —  Environment Minister vows to protect CSIR lands](https://www.myjoyonline.com/we-dont-care-who-it-is-thats-trespassing-environment-minister-vows-to-protect-csir-lands/)** — MyJoyOnline, 28 December 2026
 
 Ghana's Council for Scientific and Industrial Research broke ground on a US$13 million headquarters in Accra (December 2026). Its council chairman said the complex would complement a planned data centre and artificial intelligence laboratory.
+
+</div>
+
+</div>
+
+## Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Koloma national Tier III data centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Évaluation de la performance 2026 du MCENI](https://mceni.gov.gn/evaluation-de-la-performance-2026-du-mceni/)** — Ministère de la Communication, de l’Économie numérique et de l’Innovation, 30 December 2026
+
+Guinea's Prime Minister set 2027 priorities for the digital ministry at its performance review on 30 December 2026. They include bringing the data centre into operation, reviving Guinée Télécoms and Areeba, and extending connectivity.
 
 </div>
 

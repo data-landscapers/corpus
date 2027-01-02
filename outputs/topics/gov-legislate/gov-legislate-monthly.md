@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: gov.legislate
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 0fb319fe41cc
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: b27af1e1f00c
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -27,6 +27,8 @@ record: 0fb319fe41cc
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#djibouti">Djibouti</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -128,6 +130,14 @@ Algeria's post and telecommunications minister set out 17 workstreams for 2027 t
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">2027 finance law, e-payment and digital-platform provisions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Journal officiel n° 91 du 30 décembre 2026 : Loi n° 26-15 du 20 décembre 2026 portant loi de finances pour 2027](https://www.joradp.dz/FTP/jo-francais/2026/F2026091.pdf)** — Secrétariat général du Gouvernement — Journal officiel de la République algérienne démocratique et populaire, 30 December 2026
+
+Algeria published its 2027 finance law, Law 26-15 of 20 December 2026, in the official journal of 30 December.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -378,6 +388,28 @@ Cabo Verde's regulator, ARME, has opened a consultation on identifying and signp
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Corporate levy on non-resident digital businesses</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Loi n 016/AN-SENAT/2026 portant loi des Finances pour 2027](https://ecofinances.gouv.td/wp-content/uploads/2026/12/Decret-3563-PR-2026_LFI-2027-Tchad.pdf)** — Ministère des Finances, du Budget, de l'Économie, du Plan et de la Coopération Internationale (Tchad), 7 December 2026
+
+Chad promulgated its 2027 finance law on 7 December 2026. It abolishes the tax on money transfers, rewrites VAT on digital services and platforms, and exempts AI infrastructure and software from VAT. From 1 January 2027, mobile operators also withhold 7% on resellers' commissions.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chad begins taxing foreign digital services at 3%](https://frontlineafrica.tv/chad-3-percent-tax-foreign-digital-services-january-2027/)** — Frontline Africa, 1 January 2027
+
+From 1 January 2027, Chad taxes non-resident digital businesses at 3% of pre-tax revenue earned from users in the country. The levy comes under Article 44 of the 2027 finance law, promulgated on 7 December 2026. Companies must file electronic returns quarterly.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Finance Law 2027</p>
 
 <div class="bulletin-item" markdown="1">
@@ -408,6 +440,36 @@ Congo's finance minister told the Senate that a platform to digitise local autho
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Decret 2026-448 organising the environment ministry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Décret n° 2026-448 du 23 décembre 2026 portant organisation du ministère de l'environnement, du bassin du Congo et du développement durable](https://developpement-durable.gouv.cg/wp-content/uploads/2026/12/Decret-n%C2%B02026-448-du-23-decembre-portant-organisation-du-MEBCDD.pdf)** — Présidence de la République du Congo, 23 December 2026
+
+A Congolese decree of 23 December 2026 sets the structure of the environment ministry. It includes a directorate for information systems and places the National Environment Agency under the ministry's supervision.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Décret n° 2026-451 du 23 décembre 2026 portant attributions et organisation de la direction générale du développement durable](https://developpement-durable.gouv.cg/wp-content/uploads/2026/12/Decret-n%C2%B02026-451-du-23-decembre-2026-portant-attributions-et-organisation-de-la-DGDD.pdf)** — Présidence de la République du Congo, 23 December 2026
+
+A Congolese decree of 23 December 2026 organises the directorate-general for sustainable development. It is to set national sustainable development indicators, run a monitoring system and report periodically on the Sustainable Development Goals.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Une réforme historique pour un Ministère d’avenir](https://developpement-durable.gouv.cg/2026/12/30/reforme-historique-ministere-environnement-2026/)** — Ministère de l'Environnement, du Bassin du Congo et du Développement durable (Congo), 30 December 2026
+
+Congo reorganised its environment ministry through four decrees dated 23 December 2026. The changes add a directorate for mapping and environmental data in the National Environment Agency, and one for information systems in the ministry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Law on the entry, stay and exit of foreigners (visa-free entry for African nationals)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -418,6 +480,22 @@ Congo's parliament has passed a law ending entry visas for African nationals fro
 
 </div>
 
+
+</div>
+
+## Cote d'Ivoire
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Control of telecoms and electronic-money flows (ordonnance 2019-495)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Annexe 1 : Annexe fiscale 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-1-Annexe-fiscale-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Côte d'Ivoire's tax annex to the 2027 finance law, dated 21 December 2026, widens electronic invoicing. It also sets a new split of telecoms and mobile money taxes and adds controls on electronic flows.
+
+</div>
 
 </div>
 
@@ -432,6 +510,20 @@ Congo's parliament has passed a law ending entry visas for African nationals fro
 **[1xBit : la spirale des paris qui engloutit des foyer à Djibouti](https://www.adi.dj/public/article/139195)** — Agence Djiboutienne d'Information (ADI), 13 December 2026
 
 Djibouti's state news agency reported that betting on 1xBit persists despite the July 2025 Digital Code's ban on unauthorised online gambling. It described household debt and theft linked to the betting.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Business tax (patente) on activities carried on electronically</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Loi de Finances n°267/AN/26/9ème L portant budget initial de l'État pour l'exercice 2027](https://www.journalofficiel.dj/textes/loi-de-finances-n-267an269eme-2026)** — Journal officiel de la République de Djibouti, 31 December 2026
+
+Djibouti's 2027 Finance Law, published on 31 December 2026, creates an E-Notaire platform that becomes mandatory from 1 April 2027. It also brings activity carried out online under the patente business tax.
 
 </div>
 
@@ -1528,6 +1620,20 @@ A commentary argues that Morocco's health reform depends on reliable, centralise
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill extending defence-industry licensing to AI and cybersecurity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’Agence marocaine de l’Industrie de défense et de sécurité bénéficie d’une assise juridique](https://afriquinfos.com/article/agence-marocaine-de-industrie-de-defense-et-de-securite-beneficie)** — Afriquinfos, 31 December 2026
+
+Morocco's Chamber of Councillors unanimously approved two defence industry bills on 29 December 2026, after the lower house passed them on 23 December. One creates a defence and security industry agency. The other extends licensing to artificial intelligence, cybersecurity and cyberdefence solutions, including their research and development.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -1922,9 +2028,33 @@ Nigeria's central bank will enforce its 1 January 2027 deadline for keeping paym
 
 <div class="bulletin-item" markdown="1">
 
+**[CBN gives banks till September 2027 to move transaction data home](https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/)** — TechCabal, 31 December 2026
+
+The Central Bank of Nigeria moved the deadline for storing payment transaction data in Nigeria from 1 January to 30 September 2027, by a circular of 31 December 2026. It will check compliance and apply sanctions from 1 October 2027. Officials had toured domestic data centres on 22 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBN Grants Conditional Extension of Data Localisation Deadline to September 30, 2027](https://www.cbn.gov.ng/Out/2026/CCD/CBN%20Press%20Release%20%28Data%20Localisation%29%20-%20Final.pdf)** — Central Bank of Nigeria, 31 December 2026
+
+The Central Bank of Nigeria announced on 31 December 2026 that the payment data localisation deadline moves from 1 January to 30 September 2027. The extension is conditional, and checks and sanctions start from 1 October.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[CBN shifts local data storage deadline for banks, fintechs to September 2027](https://thesun.ng/cbn-shifts-local-data-storage-deadline-for-banks-fintechs-to-september-2027)** — The Sun Nigeria, 31 December 2026
 
 Nigeria's central bank moved its deadline for storing payment transaction data in the country from 1 January to 30 September 2027. The localisation requirement itself is unchanged.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Extension of Compliance Deadline for the Localization of Payment Transaction Data (PSS/DIR/PUB/CIR/001/005)](https://www.cbn.gov.ng/Out/2026/CCD/Extension%20of%20Compliance%20Deadline%20for%20the%20Localization%20of%20Payment%20Transaction%20Data.pdf)** — Central Bank of Nigeria, 31 December 2026
+
+A Central Bank of Nigeria circular of 31 December 2026 extends the deadline for localising payment transaction data to 30 September 2027. The extension carries eight conditions, including no new offshore hosting.
 
 </div>
 
@@ -2671,7 +2801,7 @@ Zambia's government plans to bring nine Bills for first reading between 7 and 18
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Finance Bill 2026</p>
+<p class="monthly-story__name">Finance Act No. 11 of 2026 (Finance Bill 2026)</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -2680,5 +2810,6 @@ Zambia's government plans to bring nine Bills for first reading between 7 and 18
 Zimbabwe's Finance Minister Mthuli Ncube defended the Finance Bill 2026 at its Second Reading on 8 December 2026. The bill extends tax to the digital economy and keeps the tax-free threshold at US$150. He said the government cannot afford further tax cuts after the cut in the Intermediated Money Transfer Tax, which costs US$120 million.
 
 </div>
+
 
 </div>

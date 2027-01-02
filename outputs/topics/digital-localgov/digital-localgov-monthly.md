@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: digital.localgov
 places: BDI; COM; CIV; COD; EGY; SWZ; ETH; GHA; GIN; KEN; LBR; MDG; MLI; MRT; MAR; MOZ; NAM; NGA; SEN; SOM; ZAF; SDN; TZA
-record: b835a4c8ffe6
+record: 2ea9594099b1
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -515,6 +515,20 @@ Casa Transports chose a bid of about MAD 37.98 million to replace analogue video
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Greater Marrakech public-space camera system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Marrakech Allocates MAD 150 Million to Install 927 Surveillance Cameras](https://www.moroccoworldnews.com/2026/12/353558/marrakech-allocates-mad-150-million-to-install-927-surveillance-cameras/)** — Morocco World News, 30 December 2026
+
+Marrakech's municipal council approved a MAD 150 million agreement on 23 December 2026 for 927 more public-space cameras in 2027 and 2028. The total would rise from 771 to 1,698. The project also includes a fibre network and a data centre.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -642,6 +656,20 @@ Osun State's governor has ordered electronic registration of all commercial tran
 **[Gombe judiciary introduces E-affidavit platform to end queues, curb fraud](https://www.vanguardngr.com/2026/12/gombe-judiciary-introduces-e-affidavit-platform-to-end-queues-curb-fraud/)** — Vanguard, 25 December 2026
 
 The Gombe State Judiciary in Nigeria introduced an electronic affidavit platform in December 2026. Accredited law firms and business centres start applications, Commissioners for Oaths approve them remotely, and QR codes allow verification.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Abuja Municipal Area Council revenue automation system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AMAC Chairman Unveils AMAC Revenue Automation for 2027](https://von.gov.ng/amac-chairman-unveils-amac-revenue-automation-for-2027/)** — Voice of Nigeria, 1 January 2027
+
+The chairman of Abuja Municipal Area Council announced that its revenue automation system takes full effect in 2027, reported on 1 January. Taxes, levies, rates and permits are to be paid only through approved electronic platforms.
 
 </div>
 

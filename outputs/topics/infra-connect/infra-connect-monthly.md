@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CAF; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: deed30beccbe
+record: 45574831b00d
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -198,6 +198,20 @@ Algeria expects a new submarine cable link to Europe, through the Medusa system,
 </div>
 
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">5G — three commercial licences (Mobilis, Djezzy, Ooredoo)</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Les opérateurs nationaux des télécommunications réalisent des progrès majeurs dans la 5G et l'expansion du réseau de fibre optique](https://dzwatch.dz/fr/algerie/les-operateurs-nationaux-des-telecommunications-realisent-des-progres-majeurs)** — DZ Watch, 31 December 2026
+
+DZ Watch reported on 31 December 2026 that Mobilis's 5G reaches an estimated 40% or more of Algeria's population, across 69 wilayas. Algérie Télécom put fibre-to-the-home connections at 4.4 million homes by the end of December 2026.
+
+</div>
+
+</div>
 
 
 
@@ -425,6 +439,28 @@ Burkina Faso's state is reportedly close to taking over Telecel Faso, the third 
 
 </div>
 
+
+
+
+
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Investment by licensed telecoms operators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Observatoire des investissements, secteur des communications électroniques, 1er semestre 2026](https://www.arcep.bf/download/1er-semestre-2026-observatoire-des-investissements/)** — ARCEP Burkina Faso, 31 December 2026
+
+Burkina Faso's nine licensed operators invested FCFA 50.983 billion in the first half of 2026, ARCEP reports. That is 15.28% of revenue. Operators owned 4,764 radio sites, 316 more than at the end of 2025.
+
+</div>
+
+</div>
+
 ## Cameroon
 
 <div class="monthly-story" markdown="1">
@@ -472,6 +508,20 @@ Cameroon's finance ministry has retendered backup satellite links and local netw
 **[Service degradation - Orange Cameroon](https://status.emnify.com/incidents/ryw5610h9m98)** — emnify (status page), 29 December 2026
 
 The connectivity provider emnify reported degraded service on Orange's network in Cameroon on 29 December 2026 and traced it to the operator. It said the network was working by early afternoon, with intermittent faults continuing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rural broadband procurement under the digital transformation project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroun : Paul Biya mise sur le développement du numérique et la diversification énergétique en 2027](https://www.digitalbusiness.africa/cameroun-paul-biya-mise-sur-le-developpement-du-numerique-et-la-diversification-energetique-en-2027/)** — Digital Business Africa, 1 January 2027
+
+President Paul Biya's address of 31 December 2026 put digital development and power on Cameroon's 2027 agenda. Digital Business Africa reports more than 12,000 km of national fibre. It says 362 rural mobile broadband sites are due for connection in early 2027.
 
 </div>
 
@@ -567,6 +617,21 @@ Internet connectivity in Chad fell by 81% for about 48 minutes on 26 December 20
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Torbol telecommunications mast, Ennedi-Ouest</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : l'ADETIC déploie un pylône stratégique pour désenclaver l'Ennedi-Ouest](https://www.alwihdainfo.com/tchad-ladetic-deploie-un-pylone-strategique-pour-desenclaver-lennedi-ouest/)** — Alwihda Info, 31 December 2026
+
+Chad opened a universal service telecommunications mast at Torbol, Ennedi-Ouest, on 29 December 2026, built by the ICT development agency ADETIC. The minister urged operators including Airtel to use it, and Safitel is to provide connectivity.
+
+</div>
+
+</div>
+
 ## Comoros
 
 <div class="monthly-story" markdown="1">
@@ -629,6 +694,8 @@ MTN Côte d'Ivoire launched 5G officially on 11 December 2026, the first operato
 </div>
 
 </div>
+
+
 
 <div class="monthly-story" markdown="1">
 
@@ -1787,6 +1854,22 @@ The Malian and Algerian ministers responsible for telecommunications met in Algi
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State transmission company (SMTD-SA) commercial objectives met</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali’s SMTD-SA achieves 102% of 2026 commercial targets](https://techreviewafrica.com/news/9098/malis-smtd-sa-achieves-102-of-2026-commercial-targets)** — Tech Review Africa, 31 December 2026
+
+Mali's state transmission and broadcasting company, SMTD-SA, reported that it had reached 102% of its 2026 commercial objectives by 30 December. The figure was presented to its board on 31 December 2026.
+
+</div>
+
+</div>
+
 ## Mauritania
 
 <div class="monthly-story" markdown="1">
@@ -2532,6 +2615,14 @@ Rwanda will introduce new mobile money codes from 27 January 2027, when number p
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda : changer d’opérateur sans perdre son numéro, c’est pour le 27 janvier](https://www.koaci.com/article/2026/12/31/rwanda/technologie/rwanda-changer-doperateur-sans-perdre-son-numero-cest-pour-le-27-janvier_204307.html)** — KOACI, 31 December 2026
+
+Rwanda's regulator RURA has set 27 January 2027 for the launch of mobile number portability, KOACI reported on 31 December 2026. Porting is free, although customers may pay for a new SIM card. Requests must be made in person with identification.
+
+</div>
+
 </div>
 
 ## Sao Tome and Principe
@@ -2905,6 +2996,48 @@ At an Internet Governance Forum session, an ICASA councillor urged South Africa'
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cell C 5G service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cell C has zero radio antennas but has the widest 5G coverage in South Africa](https://mybroadband.co.za/news/5g/680696-cell-c-has-zero-radio-antennas-but-has-the-widest-5g-coverage-in-south-africa.html)** — MyBroadband, 30 December 2026
+
+South Africa's Cell C offers 5G without running its own radio network, MyBroadband reported on 30 December 2026. It uses more than 7,500 MTN and Vodacom sites. It plans more affordable devices and data offers in 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MetroFibre fibre-to-the-home take-up</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa’s fibre networks are growing up](https://mybroadband.co.za/news/fibre/678482-south-africas-fibre-networks-are-growing-up.html)** — MyBroadband, 31 December 2026
+
+MetroFibre, South Africa's fifth-largest fibre network operator, told MyBroadband on 31 December 2026 that the market is maturing. Reliability and value are gaining weight over coverage. The company reports about 515,000 homes passed and expects price rises in the first half of 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN South Africa 3G switch-off</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Radar: MTN’s 3G switch-off target is today. Can your phone call on 4G?](https://www.satechnews.co.za/article/radar-mtn-3g-deadline-4g-volte-south-africa-31-december-2026)** — SA Tech News, 31 December 2026
+
+MTN South Africa had set 31 December 2026 as its target for switching off 3G. SA Tech News found no confirmation that day that the last site was off air. The operator's guidance to customers also gives conflicting dates.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -3242,6 +3375,14 @@ Tunisia had 456,224 5G fixed wireless subscriptions at the end of October 2026, 
 **[مدير قواعد البيانات بهيئة الاتصالات: 93 % نسبة النفاذ إلى الأنترنات الجوالة](https://www.radionationale.tn/article/6b1fa13cda2f5e5f98425eb1/%D9%85%D8%AF%D9%8A%D8%B1-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-93--%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D9%86%D9%81%D8%A7%D8%B0-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%86%D8%AA%D8%B1%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%84%D8%A9-%D9%88526-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9)** — Radio Nationale Tunisienne, 14 December 2026
 
 Tunisia's telecom authority put mobile internet penetration at 93% and fixed at 52.6% on 14 December 2026, with about 11.33 million mobile internet subscriptions. A national survey of April and May 2026 found 85.9% of Tunisians use the internet.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tunisie : la fibre optique et l’accès fixe sans fil redessinent le marché des télécommunications](https://www.lapresse.tn/2027/01/01/tunisie-la-fibre-optique-et-lacces-fixe-sans-fil-redessinent-le-marche-des-telecommunications/)** — La Presse de Tunisie, 1 January 2027
+
+La Presse reported on 1 January 2027 that Tunisia's fixed wireless access subscriptions rose 154.7% to 534,970 in 2026. Fibre-to-the-home subscriptions rose 80.1% to 344,302. The paper cites indicators of the national telecommunications authority, INT.
 
 </div>
 

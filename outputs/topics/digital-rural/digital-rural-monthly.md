@@ -1,10 +1,10 @@
 ---
 title: Rural digital data capture — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: digital.rural
 places: CMR; CAF; GAB; MAR; MOZ; SDN; UGA; ZWE
-record: 1eaf449bf697
+record: fcaaf01f7e9d
 ---
 
 # News, Dec 2026 – Jan 2027

@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: dpi.exchange
-places: DZA; AGO; BEN; CMR; CPV; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: f1a6e430e96f
+places: DZA; AGO; BEN; CMR; CPV; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 3d9b60856ffc
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -51,6 +51,8 @@ record: f1a6e430e96f
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -661,6 +663,20 @@ The head of Libya's Administrative Control Authority asked the House of Represen
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Link of Tripoli police stations to the Attorney General's electronic case-report system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«أمن طرابلس» تضع أولويات العمل لعام 2027](https://www.eanlibya.com/%d8%a3%d9%85%d9%86-%d8%b7%d8%b1%d8%a7%d8%a8%d9%84%d8%b3-%d8%aa%d8%b6%d8%b9-%d8%a3%d9%88%d9%84%d9%88%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d9%84%d8%b9%d8%a7%d9%85-2027/)** — عين ليبيا, 1 January 2027
+
+Tripoli's Security Directorate has reviewed plans to link police stations to the Attorney-General's electronic case report system, reported on 1 January 2027. It is also preparing an app for sending reports and distress calls. No completion date was given.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -723,6 +739,22 @@ Mali's electronic certification and signature committee validated e-Vérif, a to
 
 </div>
 
+## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National insurance-control platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[خدمة «تأمين المركبات» تُتاح عبر بوابة «خِدماتي»](https://mtnima.gov.mr/%d8%ae%d8%af%d9%85%d8%a9-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%a8%d8%a7%d8%aa-%d8%aa%d9%8f%d8%aa%d8%a7%d8%ad-%d8%b9%d8%a8%d8%b1-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9/)** — وزارة التحول الرقمي وعصرنة الإدارة, 31 December 2026
+
+Mauritania added a motor insurance check to its Khidmaty public services portal, reported on 31 December 2026. Owners can see the insurer, policy number and expiry date, and show proof of cover on a phone. The data come from a national platform built by the digital ministry and the central bank.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -748,6 +780,36 @@ Morocco's tax administration cross-checked vehicle registration and transfer dat
 **[Données des passagers : la DGSN lance sa plateforme API/PNR](https://medias24.com/2026/12/24/royal-air-maroc-transmet-ses-premieres-donnees-passagers-a-la-dgsn-1807113/)** — Médias24, 24 December 2026
 
 Morocco's police directorate said in its 2026 review that the national passenger-data platform is running in its new data centre. It receives first data from Royal Air Maroc on a trial basis, with no timetable for other airlines.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs platform for foreign suppliers' documents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Circulaire n° 6801/312 : Identification des fournisseurs étrangers et transmission de leurs documents commerciaux](https://www.douane.gov.ma/documents/d/adii/circulaire_99549)** — Administration des Douanes et Impôts Indirects, 29 December 2026
+
+Morocco's customs administration issued a circular on 29 December 2026 on referencing foreign suppliers. The scheme is optional. From 1 January 2027, referenced suppliers can send invoices straight into the Badr customs system.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Douane : les fournisseurs étrangers pourront transmettre eux-mêmes leurs documents](https://ledesk.ma/2026/12/30/douane-les-fournisseurs-etrangers-pourront-transmettre-eux-memes-leurs-documents/)** — Le Desk, 30 December 2026
+
+Morocco's customs administration published rules on 30 December 2026 for an optional platform that references foreign suppliers. From 1 January 2027, they can send commercial documents straight into the Badr system. The administration promises lighter clearance procedures but gives no estimate of time saved.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[La Douane déploie une plateforme de référencement des fournisseurs étrangers](https://medias24.com/2026/12/30/la-douane-deploie-une-plateforme-de-referencement-des-fournisseurs-etrangers-1808978/)** — Médias24, 30 December 2026
+
+Médias24 reported on 30 December 2026 on Morocco's new procedure for referencing foreign suppliers. Each supplier receives a unique identifier, which the importer enters on the customs declaration.
 
 </div>
 

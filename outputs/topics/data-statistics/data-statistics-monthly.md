@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: data.statistics
 places: AGO; BEN; BWA; BFA; CMR; CPV; CAF; COM; COG; CIV; COD; EGY; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; ZMB
-record: 1b698a41f474
+record: 3db4a90a67b7
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -573,6 +573,14 @@ Expertise France posted a call on 18 December 2026 for an expert to assess the d
 **[Supreme Technical Committee of the National Information System Holds Its Ninth Meeting to Review Sectoral Indicators](https://www.gia.gov.ly/en/2026/12/01/supreme-technical-committee-of-the-national-information-system-holds-its-ninth-meeting-to-review-sectoral-indicators/)** — General Information Authority (Libya), 1 December 2026
 
 Libya's Supreme Technical Committee of the National Information System held its ninth meeting on 30 November 2026. It reviewed indicators for the economy and trade, oil and culture sectors. The committee is moving to finalise a 2026 National Indicators Directory for approval in early 2027, and a tenth meeting is tentatively set for 31 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[اللجنة الفنية العليا للنظام الوطني للمعلومات تعقد اجتماعها العاشر وتستعرض أدلة المؤشرات الوطنية](https://www.gia.gov.ly/2026/12/31/%d8%a7%d9%84%d9%84%d8%ac%d9%86%d8%a9-%d8%a7%d9%84%d9%81%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d9%84%d9%8a%d8%a7-%d9%84%d9%84%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d9%84-4/)** — General Information Authority (Libya), 31 December 2026
+
+The technical committee of Libya's National Information System met for the tenth time on 30 December 2026. It reviewed a draft Interior Ministry directory of more than 300 indicators and a draft from the Prime Minister's Office. Neither has been approved yet, and the telecommunications sector is among those due next.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: ICT Industry — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: tech.industry
 places: DZA; BEN; BWA; CMR; CIV; COD; EGY; GNQ; SWZ; ETH; GMB; GIN; KEN; MDG; MRT; MAR; NAM; NGA; RWA; SEN; ZAF; TGO; TUN; ZWE
-record: a8ed11902531
+record: 605257e04d87
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -739,6 +739,21 @@ Enabel opened a EUR 200,000 call for programmes supporting circular economy busi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Senegal Digital Factory FabLab network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Sénégal dans le sillage des grandes mutations technologiques en 2026](https://aps.sn/le-senegal-dans-le-sillage-des-grandes-mutations-technologiques-en-2026/)** — Agence de Presse Sénégalaise, 31 December 2026
+
+The Senegalese Press Agency's review of 2026 covers artificial intelligence, local equipment manufacturing and cybersecurity. It notes recognition for the DandéPlay AI project in June. Fifteen voice technology teams were selected in October.
+
+</div>
+
+
+</div>
+
 ## South Africa
 
 <div class="monthly-story" markdown="1">
@@ -848,7 +863,7 @@ Tunisia's BTK Bank announced Kridi'Bclic, a digital credit platform, on 7 Decemb
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Telecommunications sector monthly revenue</p>
+<p class="monthly-story__name">Telecommunications sector revenue</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -857,6 +872,7 @@ Tunisia's BTK Bank announced Kridi'Bclic, a digital credit platform, on 7 Decemb
 Tunisia's telecom operators and internet providers earned 334.1 million dinars in October 2026, up 6.3% on a year earlier, according to regulator data. Tunisie Telecom regained first place by revenue during 2026.
 
 </div>
+
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: infra.cybersec
 places: AGO; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SLE; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 34e431de62af
+record: ef06acf805ab
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -417,6 +417,22 @@ A US federal sextortion prosecutor visited Côte d'Ivoire's economic and financi
 **[Clôture de l'atelier régional Scope Africa à l'ISMI : Cap sur des ports africains plus sûrs et cyber-résilients](https://maritimafrica.com/cloture-de-latelier-regional-scope-africa-a-lismi-cap-sur-des-ports-africains-plus-surs-et-cyber-resilients/)** — Maritimafrica, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
 West and Central African port officials drafted port cybersecurity roadmaps at an EU-funded workshop in Abidjan that closed on 11 December 2026. The workshop certified 22 auditors. From 2027 the project plans port assessments, security plans and training.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CI-CERT national incident response centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alerte cybersécurité : fraudes financières sur mobile, protégez vos comptes et vos téléphones](https://www.anssi.ci/actualites/alerte-cybersecurite-fraudes-financieres/)** — ANSSI Côte d’Ivoire (CI-CERT), 31 December 2026
+
+Côte d'Ivoire's national computer emergency team warned on 31 December 2026 of fraud against mobile payment users. The methods include fake calls, fraudulent messages and malicious Android apps that can take remote control of phones.
 
 </div>
 
@@ -2132,6 +2148,28 @@ An attacker breached Pepkor's +MORE loyalty platform in South Africa on 17 Decem
 **[Booking platform data breach could affect tourists in Namibia](https://www.namibian.com.na/booking-platform-data-breach-could-affect-tourists-in-namibia/)** — The Namibian, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a>
 
 A data breach on 24 December at South African booking platform NightsBridge could expose tourists in Namibia to WhatsApp scams, The Namibian reports. Lodge operator OL Leisure says its own systems were not breached.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Absa stockbroking platform outage</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Absa’s online stockbroking platform dead for days](https://www.moneyweb.co.za/news/companies-and-deals/absas-online-stockbroking-platform-still-dead/)** — Moneyweb, 30 December 2026
+
+Absa's online share trading platform had been offline since 23 December 2026, Moneyweb reported on 30 December. The bank had not explained the outage.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Absa says stockbroking outage not a response to cyberattack](https://techcentral.co.za/absa-stockbroking-outage-back-online/289946/)** — TechCentral, 31 December 2026
+
+Absa's online stockbroking platform was offline from 23 to 30 December 2026. The bank cited precautionary security measures, said no cyberattack prompted them and said no client data or holdings were accessed. It reported the downtime to authorities it did not name.
 
 </div>
 

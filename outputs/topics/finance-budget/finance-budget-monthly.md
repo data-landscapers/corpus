@@ -1,10 +1,10 @@
 ---
 title: Domestic budget appropriations and expenditure — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: finance.budget
-places: BEN; CPV; CIV; GAB; GIN; MRT; NAM; SEN; SDN; TGO; ZWE
-record: 3e7d5161cf98
+places: BEN; CPV; CIV; GAB; GIN; MRT; MOZ; NAM; SEN; SDN; TGO; ZWE
+record: cffbf543dab6
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -22,6 +22,8 @@ record: 3e7d5161cf98
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mozambique">Mozambique</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
@@ -38,6 +40,7 @@ record: 3e7d5161cf98
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Budget standing of the digital institutions</p>
+
 
 <div class="bulletin-item" markdown="1">
 
@@ -63,6 +66,14 @@ A Cabo Verdean systems engineer says the 2027 budget nearly halves digital fundi
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Lei n.º 3/XI/2026 — Orçamento do Estado para 2027 (artigos sobre serviços digitais e transição digital)](https://boe.incv.cv/Bulletins/View?id=115531)** — Imprensa Nacional de Cabo Verde, Boletim Oficial, 31 December 2026
+
+Cabo Verde's 2027 State Budget law, published on 31 December 2026, reserves at least 25% of public buyers' digital services spending for local technology start-ups. It also provides tax relief linked to electronic invoicing.
+
+</div>
+
 </div>
 
 ## Cote d'Ivoire
@@ -78,6 +89,24 @@ A Cabo Verdean systems engineer says the 2027 budget nearly halves digital fundi
 On 10 December 2026 a Senate committee in Côte d'Ivoire unanimously adopted the 2027 budgets of six ministries. They total FCFA 991.5 billion, of which the digital transition ministry has FCFA 120.7 billion.
 
 </div>
+
+
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Published accounts of the universal service fund</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Annexe 9 : Situation économique et financière des sociétés du portefeuille de l'Etat, exercice 2025, et concours financiers de l'Etat 2024-2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-9-Situation-Economique-et-Financiere-des-Societes-du-Portefeuille-de-lEtat-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Côte d'Ivoire annexed a report on state portfolio companies to its 2027 finance law, dated 21 December 2026. It covers their economic and financial position in 2025 and State financial support from 2024 to 2027.
+
+</div>
+
 
 </div>
 
@@ -126,6 +155,30 @@ Guinea's National Assembly adopted the revenue side of the 2027 finance law on 2
 **[وزير التحول الرقمي وعصرنة الإدارة يعرض أمام لجنة المالية بالجمعية الوطنية مشروع ميزانية القطاع لسنة 2027](https://mtnima.gov.mr/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a-%d9%88%d8%b9%d8%b5%d8%b1%d9%86%d8%a9-%d8%a7%d9%84%d8%a5%d8%af%d8%a7%d8%b1%d8%a9-%d9%8a%d8%b9%d8%b1/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 2 December 2026
 
 The minister for digital transformation and administrative modernisation presented his sector's 2027 draft budget to the National Assembly finance committee on 1 December 2026. The draft finance law allocates 950,269,081 new ouguiya to the ministry.
+
+</div>
+
+</div>
+
+## Mozambique
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State budget and economic plan for 2027 (PESOE 2027)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Proposta de Lei do Plano Económico e Social e Orçamento do Estado (PESOE) para 2027 — Fundamentação e articulado](https://www.mef.gov.mz/index.php/todas-publicacoes/instrumentos-de-gestao-economica-e-social/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2027/2565-lei-pesoe-2027/file)** — Ministério das Finanças, República de Moçambique, 1 December 2026
+
+Mozambique's finance ministry published the bill for the 2027 economic and social plan and state budget in December 2026. The text has a statement of grounds and 17 articles, with the approval and enactment dates left blank.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Plano Económico e Social e Orçamento do Estado 2027 (Documento de Fundamentação, aprovado)](https://www.mef.gov.mz/index.php/todas-publicacoes/instrumentos-de-gestao-economica-e-social/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2027/2566-documento-de-fundamentacao-pesoe-2027-aprovado/file)** — Ministério das Finanças, República de Moçambique, 9 December 2026
+
+Mozambique's finance ministry published the approved supporting document for the 2027 plan and budget in December 2026. It sets out plans and spending by pillar, and includes a unique digital identity for citizens.
 
 </div>
 

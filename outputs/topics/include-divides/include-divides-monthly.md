@@ -1,10 +1,10 @@
 ---
 title: Digital divides — News, December 2026 – January 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 subject: include.divides
-places: AGO; BFA; CPV; CAF; TCD; CIV; COD; GHA; KEN; MLI; MUS; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
-record: b0e7be2fad59
+places: AGO; BFA; CPV; CAF; TCD; CIV; COD; GHA; KEN; MLI; MUS; NGA; SEN; ZAF; SSD; SDN; TZA; UGA; ZWE
+record: 54eed05c442e
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -43,6 +43,8 @@ record: b0e7be2fad59
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zimbabwe">Zimbabwe</a>
 </nav>
@@ -277,6 +279,20 @@ Four community Wi-Fi poles have been installed in Kpembe, in Ghana's Savannah Re
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Urban-rural gap in daily internet use</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Did Ghana’s Urban–Rural Gap in Daily Internet Use Narrow Between 2022 and 2024?](https://doi.org/10.64391/ijssat.v2i4.001)** — International Journal of Social Science and Applied Technology, 31 December 2026
+
+A paper published on 31 December 2026 finds that 26.82% of rural Ghanaian adults used the internet daily in 2024, against 46.38% of urban adults. The gap was smaller than in 2022, but the study could not establish that the change was statistically real. It draws on Afrobarometer surveys.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -490,6 +506,22 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 **[Building STEM Pathways from School to DIGITAL and Innovation Ecosystems for Girls in Kigoma Tanzania - Enabel - Belgian Agency for International Cooperation](https://www.enabel.be/grants/building-stem-pathways-in-kigoma/)** — Enabel, 18 December 2026
 
 Enabel opened a call for proposals for grants of EUR 50,000 to 75,000 for girls' digital STEM pathways in Kigoma, Tanzania. Proposals close on 18 February 2027.
+
+</div>
+
+</div>
+
+## Uganda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Girls Can Code Initiative ICT hubs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UN Women Urges Girls to Embrace Technology Careers](https://nilepost.co.ug/news/397669/un-women-urges-girls-to-embrace-technology-careers)** — Nile Post, 1 January 2027
+
+UN Women has opened its fourth African Girls Can Code hub in Uganda, at Kyabenda Secondary School in Kamwenge District, reported on 1 January 2027. The hub has 36 desktop computers.
 
 </div>
 
