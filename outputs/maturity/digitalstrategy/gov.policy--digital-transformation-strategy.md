@@ -24,8 +24,8 @@ The norm is the African Union's Digital Transformation Strategy for Africa 2020-
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 0 |
-| 3 Established | 19 |
-| 2 Nascent | 31 |
+| 3 Established | 20 |
+| 2 Nascent | 30 |
 | 1 Absent | 1 |
 | Unplaced | 1 |
 | No evidence | 2 |
@@ -43,6 +43,14 @@ Algeria adopted its national digital transformation strategy for 2025 to 2030 in
 - Echorouk reports a media day on 12 May 2025 for the official announcement of the National Digital Transformation Strategy, which the High Commissioner called the 'approved strategy', naming no approving act ([source, 2025-05-12](https://www.echoroukonline.com/algeria-candidate-for-digital-leadership-in-africa-by-2030)).
 - The strategy text is published on the High Commission's site (August 2024 version) and states a period of 2025-2030 with twenty-five strategic objectives ([source, 2024-08-02](https://mail.webservices.dz/images/faq/hcn/SNTN-En.pdf)).
 - The strategy text is published on the High Commission's site (August 2024 version) and states a period of 2025-2030 with twenty-five strategic objectives ([source, 2024-08-02](https://mail.webservices.dz/images/faq/hcn/SNTN-En.pdf)).
+
+### Cape Verde: 3 Established
+
+Cabo Verde adopted and published a digital economy strategy to 2030 in 2024; no results against its targets have been found.
+
+- The Council of Ministers approved the Estratégia da Economia Digital de Cabo Verde (EEDCV) by Resolução n.º 88/2024 on 24 September 2024, published in the Boletim Oficial on 4 October 2024 ([source, 2024-09-24](https://boe.incv.cv/Bulletins/Download/5995)).
+- Resolução n.º 88/2024 publishes the strategy's executive summary as an annex, forming part of the resolution, and says the full text is available at www.med.gov.cv/eedcv ([source, 2024-10-04](https://boe.incv.cv/Bulletins/Download/5995)).
+- Resolução n.º 88/2024 approves the strategy for the period 2024 to 2030 ([source, 2024-09-24](https://boe.incv.cv/Bulletins/Download/5995)).
 
 ### Comoros: 3 Established
 
@@ -268,15 +276,6 @@ Cameroon's 2016 digital plan has lapsed, and a new digital economy strategy was 
 - The repository gives the time frame of Digital Cameroon 2020 / National Digital Transformation Strategy as 2016 - 2025 ([source, 2025](https://academy.itu.int/research-advocacy-and-convening-platforms/gcbi/repository-national-digital-skills-strategies)).
 - PATNUC's account says a workshop of the project's stakeholders in Yaounde on 3 July 2025 discussed the diagnostic for updating the Plan Cameroun Numerique 2020, and that the next step could come after government approval; no updated plan is stated as adopted ([source, 2025-07-03](https://patnuc.cm/2025/07/04/le-cameroun-trace-ses-sillons-dans-le-digital-avec-le-patnuc/)).
 - The minister said the draft national strategy for developing Cameroon's digital economy, built on the AI consultations, is being finalised, with pillars of infrastructure, data governance, skills, research and responsible AI ([source, 2026-10](https://www.businessincameroon.com/public-management/2610-17054-cameroon-eyes-ai-led-growth-with-new-digital-economy-strategy)).
-
-### Cape Verde: 2 Nascent
-
-Cabo Verde approved a digital economy strategy to 2030 in 2024; no source found reports its public text, plan and reporting.
-
-*Text unpublished.*
-
-- The Resolution lists the Estratégia de Economia Digital (EEDCV) 2025-2030 as 'aprovada em setembro de 2024', its focus being competitiveness, innovation and the digital economy ([source, 2024-09](https://boe.incv.cv/Bulletins/DownloadAct?id=101313)).
-- The Resolution gives the Estratégia de Economia Digital (EEDCV) as covering 2025-2030 ([source, 2024-09](https://boe.incv.cv/Bulletins/DownloadAct?id=101313)).
 
 ### Chad: 2 Nascent
 

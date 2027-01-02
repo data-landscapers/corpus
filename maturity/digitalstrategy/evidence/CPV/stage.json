@@ -3,19 +3,19 @@
   "cells": [
     {
       "sub_indicator": "national",
-      "stage": "2",
+      "stage": "3",
       "governance": "body:mandated",
       "standing": "adopted",
-      "text": "",
+      "text": "public",
       "period": "to:2030",
       "plan": "",
       "reporting": "",
       "last12": "",
       "cap": "",
-      "flags": "text unpublished",
-      "stage_sources": "CPV-013;CPV-014",
-      "gaps": "No row for a public text of the Estratégia para a Economia Digital 2025-2030, none for its plan, reporting or finance. The directorate for telecommunications and the digital economy lists coordinating the national digital economy strategy among its responsibilities (CPV-044). Agenda Digital de Cabo Verde 2035 is in preparation and is not adopted; the 2019-2021 Agenda has ended.",
-      "note": "Instrument: Estratégia para a Economia Digital de Cabo Verde 2025-2030, approved September 2024, period to 2030. Adopted with no public text held is stage 2.",
+      "flags": "",
+      "stage_sources": "CPV-045;CPV-046;CPV-048",
+      "gaps": "No delivery plan with dated actions or costs, no published results against the strategy's targets and no budget line found for the Estratégia para a Economia Digital. Resolução 72/2026 gives the period as 2025-2030, the approving resolution as 2024-2030. Agenda Digital de Cabo Verde 2035 is in preparation and is not adopted.",
+      "note": "Resolução 88/2024 adopted the strategy, publishes its executive summary and points to the full text, and the period runs to 2030. Operating needs a delivery plan and published results, neither found.",
       "as_at": "2027-01-02"
     }
   ]
