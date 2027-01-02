@@ -8,6 +8,6 @@
 
 **Exchange reported.** No source found since October 2023 gives a figure for records exchanged between the two. The nearest fact: [in 2026 the Civil Status Division registered births and deaths and issued identity cards](<https://www.ics.gov.sc/about/department/civil-status-division>).
 
-***Also on file***. [SeyID](<https://www.biometricupdate.com/202404/id-platform-delivered-by-wisekey-facilitates-digital-govt-services-in-seychelles>); [National Identity Card (NIN)](<https://www.ics.gov.sc/civil-status/national-identity-card>); [SeyID virtual ID](<https://www.ics.gov.sc/civil-status/national-identity-card>); [National Population Database / Identity Card](<https://www.ics.gov.sc/about/department/civil-status-division>).
+***Also on file***. [SeyID](<https://www.biometricupdate.com/202404/id-platform-delivered-by-wisekey-facilitates-digital-govt-services-in-seychelles>); [National Identity Card (NIN)](<https://web.archive.org/web/20260104141138/https://www.ics.gov.sc/civil-status/national-identity-card>); [SeyID virtual ID](<https://web.archive.org/web/20260104141138/https://www.ics.gov.sc/civil-status/national-identity-card>); [National Population Database / Identity Card](<https://www.ics.gov.sc/about/department/civil-status-division>).
 
 ***Not found***. No source found since October 2023 says births enrol people in the ID system and deaths retire their numbers.
