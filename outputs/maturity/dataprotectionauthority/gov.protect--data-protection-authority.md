@@ -334,7 +334,7 @@ Comoros law creates a data protection authority, but it was not yet operating in
 Djibouti's 2025 Digital Code creates a data protection authority; no ruling against an organisation or published figures are known.
 
 - TechHive Advisory states that the Digital Code's data-protection regime creates the National Commission for the Protection of Personal Data (CNDP), independent with administrative and financial autonomy; it does not say the commission has been constituted or its members appointed (date is the document's published date, 2025-11-05) ([source, 2025-11-05](https://www.techhiveadvisory.africa/insights/review-of-djiboutis-data-protection-law)).
-- Djibouti's Journal Officiel carries law 019/AN/23 adopting the Digital Code, promulgated on 6 July 2025; the Code creates the CNDP, and the page names no member ([source, 2025-07-06](https://www.journalofficiel.dj/texte-juridique/loi-n019-an-23-9eme-l-portant-code-numerique/)).
+- Djibouti's Journal Officiel carries law 019/AN/23 adopting the Digital Code, promulgated on 6 July 2025; the Code creates the CNDP, and the page names no member ([source, 2025-07-06](https://web.archive.org/web/20251010150403/https://www.journalofficiel.dj/texte-juridique/loi-n019-an-23-9eme-l-portant-code-numerique/)).
 
 ### Equatorial Guinea: 2 Nascent
 
