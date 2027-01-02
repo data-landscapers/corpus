@@ -386,6 +386,8 @@ KEN,e-Citizen System,e-Citizen System,other,,National Treasury,"national, county
 KEN,WhatsApp-based tax filing chatbot,Kenya Revenue Authority,core,WhatsApp,Kenya Revenue Authority,,2026-04-02 WhatsApp tax filing set to pull millions into Kenya's tax net
 KEN,Human Resource Information System,county payroll system,other,,,county,2026-12-28-kenya-county-manual-payrolls-bypass-hris
 KEN,Taifa One,Taifa One unified government platform (announced),other,,Ministry of ICT and the Digital Economy; ICT Authority,,2026-12-18-ken-taifa-one-unified-government-platform
+KEN,Integrated Financial Management Information System,IFMIS,core,,Government of Kenya,,2026-12-31-ken-msme-financing-digital-credit-records-ifc-cellulant
+KEN,Electronic Tax Invoice Management System,eTIMS,other,,Kenya Revenue Authority,,2026-12-31-ken-msme-financing-digital-credit-records-ifc-cellulant
 LBR,IFMIS,IFMIS,core,,Ministry of Finance and Development Planning,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
 LBR,integrated tax administration system,integrated tax administration system components (revenue administration systems),other,,,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
 LBR,customs management information system,customs management information system,other,,,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
@@ -714,6 +716,9 @@ SSD,IFMIS,Integrated Financial Management Information System,core,,Ministry of F
 SSD,e-Tax,e-Tax system,core,,South Sudan Revenue Authority,,2026-03-14-ssd-revenue-authority-orders-e-tax-use-warns-against-manual-payments
 SSD,IFMIS,Integrated Financial Management Information System,other,,Ministry of Finance,,2026-12-09-ssd-eac-ai-strategy-south-sudan-digital-readiness
 SSD,Integrated Financial Management Information System (IFMIS),IFMIS,core,,,,2026-12-23-ssd-central-bank-digital-banking-mandatory
+SSD,Integrated Financial Management Information System (IFMIS),South Sudan,core,,Ministry of Finance and Planning,,2026-12-30-ssd-finance-minister-cheques-ifmis-rtgs
+SSD,Integrated Financial Management Information System (IFMIS),South Sudan,core,integrated with RTGS,Ministry of Finance and Planning,,2026-12-03-ssd-boss-circular-ifmis-rtgs-discontinuation-physical-cheques
+SSD,Integrated Financial Management Information System (IFMIS),South Sudan,core,integrated with RTGS,Ministry of Finance and Planning,,2026-12-31-ssd-opinion-ifmis-rtgs-reform-partnership
 STP,Integrated Financial Management Information System (IFMIS),IFMIS,other,,Ministry of Economy and Finance (ISP-CAPEM management unit),,2025-09-03-stp-mef-ifmis-request-for-proposal
 SWZ,Integrated Financial Management Information System (IFMIS),Integrated Financial Management Information System (IFMIS),core,,Ministry of Finance,,2026-10-05-swz-system-glitch-stalls-civil-servants-loans
 SWZ,Performance Management System,Performance Management System,other,,Ministry of Public Service,,2026-10-05-swz-system-glitch-stalls-civil-servants-loans
@@ -786,6 +791,7 @@ TZA,MUSE,Government Payment System,core,,Ministry of Finance,,2025-02-27-tza-tan
 TZA,CS-Meridian,Debt Recording and Management System,other,Commonwealth Secretariat,Ministry of Finance,,2025-02-27-tza-tanzania-leads-africa-in-debt-management-payment-systems-integration
 TZA,HCMIS,Tanzania,core,,"President's Office, Public Service Management and Good Governance",,2024-05-28-tza-government-states-intent-to-clear-workers-salary-arrears
 TZA,Legal Sector Management Information System,"LSMIS, government legal services",other,,Office of the Attorney General,,2026-12-26-tza-lsmis-government-legal-services-platform
+TZA,Jamii Jumuishi,Jamii Jumuishi,other,,,,2026-12-30-tza-govt-reviews-digital-system-tracking-violence-against-children
 UGA,Government Enterprise Architecture (GEA),Government Enterprise Architecture,core,,NITA-U,,2026-02-18-ega-uganda-launches-renewal-gea-egif
 UGA,e-Government Interoperability Framework (e-GIF),e-GIF,other,,NITA-U,,2026-02-18-ega-uganda-launches-renewal-gea-egif
 UGA,Government Enterprise Architecture (GEA),Government Enterprise Architecture,core,,NITA-U,,2026-05-27-ega-uganda-renewed-digital-government-frameworks
