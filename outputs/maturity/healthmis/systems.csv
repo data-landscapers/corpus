@@ -128,6 +128,7 @@ GIN,REC maternité,REC maternité,other,,Terre des Hommes with MSHP,15 health ce
 GIN,SNIS/DHIS2,SNIS on DHIS2,hmis,DHIS2,"Ministry of Health (SNIS, ANSS)","facility, district, region",2025-01-01-pasa2-gestion-analyse-validation-donnees-snis-dhis2
 GIN,eLMIS,Guinea,other,,"Ministry of Health (SMSI, DNPM)",,2024-03-01-gin-guinean-computer-scientists-trained-to-manage-health-logistics-system
 GIN,National system based on DHIS2,Guinea,hmis,DHIS2,,,2026-11-19-gin-sante-numerique-entre-hopitaux-defaillants-et-donnees-exposees-des-experts-interpellent-letat
+GIN,National health information system,GIN,hmis,,Ministry of Health and Public Hygiene,,2026-12-30-gin-sante-bilan-2026-kayidi-dossier-medical-numerique
 GMB,Smart Paper Technology (SPT),The Gambia,hmis,"hybrid paper-digital, synchronised with DHIS2","Ministry of Health with MRCG at LSHTM, Shifo Foundation, US CDC","facility (Bundung, Fajikunda)",2025-12-22 Smart Paper Technology is Transforming Community Health Data Capture in The Gambia
 GMB,Health Management Information System,HMIS,hmis,,Ministry of Health,,2026-07-01-mobse-health-ministry-data-systems
 GMB,RF-NDP tracking system,The Gambia,other,DHIS2,Government of The Gambia (Ministry of Finance and Economic Affairs),"ministries, departments and agencies",2026-04-02-eeas-eu-supports-digital-tracking-system-rf-ndp
