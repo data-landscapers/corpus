@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "4",
+      "stage": "5",
       "registration": "documented",
       "access": "open",
       "counted": "counted",
       "cap": "",
       "flags": "",
-      "stage_sources": "MRT-001;MRT-005;MRT-010;MRT-019",
-      "gaps": "UNHCR's 2025 report gives 72.2% of adult refugees holding a National Identification Number. Whether that number counts as a national digital ID for the top stage is not yet settled.",
-      "note": "UNHCR and the government both put adult refugees with a national identification number at about 72% in 2025. The top stage is not yet set on that figure.",
+      "stage_sources": "MRT-009;MRT-010;MRT-015;MRT-020",
+      "gaps": "Accounts alone fall short: UNHCR puts accounts opened since 2020 at 21.03% of refugees aged 18 to 65 in Hodh Chargui. No source found counts refugees with a registered SIM card. The commissioner's figure may repeat UNHCR's.",
+      "note": "UNHCR puts adult refugees holding the national identification number at 72.2% in 2025, and the government says more than 72%. That number comes from the national population register and counts as a national digital ID, so half or more is shown.",
       "as_at": "2027-01-02"
     }
   ]

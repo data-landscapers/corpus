@@ -104,3 +104,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2027-01-01,BWA,include.divides--bridging-of-digital-divides,fact,3,4,BWA-003;BWA-005;BWA-009,"Internet Society figures for 2024 give internet penetration of 67% urban and 37% rural, so the gap is measured."
 2027-01-01,KEN,include.divides--bridging-of-digital-divides,fact,3,4,KEN-008;KEN-010;KEN-022,"Internet Society figures for 2024 give internet penetration of 57% urban and 25% rural, so the gap is measured."
 2027-01-02,GHA,include.divides--bridging-of-digital-divides,fact,3,3,GHA-009;GHA-004,"A 2024 household survey gives rural and urban daily internet use, not the share of people using the internet, so the stage holds."
+2027-01-02,GHA,include.divides--bridging-of-digital-divides,ruling,3,4,GHA-009;GHA-027;GHA-028,"Daily internet use in rural and urban areas counts as a measured gap. Restaged from every record held, with Afrobarometer's 2024 household survey added."

@@ -21,8 +21,8 @@ The Digital Transformation Strategy asks for universal, equitable and affordable
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 4 |
-| 3 Established | 25 |
+| 4 Operating | 5 |
+| 3 Established | 24 |
 | 2 Nascent | 21 |
 | 1 Absent | 0 |
 | Unplaced | 2 |
@@ -43,6 +43,14 @@ A rural programme was delivering by 2025, and in 2024 internet penetration was 3
 Rural and urban internet use were measured in 2025, rural use below four-fifths of urban.
 
 - Citing ITU DataHub, the article gives internet penetration of 52.7% in urban areas against 24.6% in rural areas ([source, 2025-09](https://www.wearetech.africa/en/fils-uk/news/telecom/cote-d-ivoire-to-extend-broadband-to-30-rural-towns-by-end-september)).
+
+### Ghana: 4 Operating
+
+Rural network sites carried traffic in 2026; a 2024 survey finds 27% of rural adults online daily against 46% of urban adults.
+
+- The minister said about 1,400 Rural Telephony Project sites are carrying traffic, with another 300 complete awaiting connection and about 300 under construction towards a target of 2,016 sites ([source, 2026-09-05](https://www.myjoyonline.com/govt-to-upgrade-all-rural-telephony-networks-to-4g-capability-sam-george/)).
+- A journal paper using Afrobarometer household survey data finds daily internet use among Ghanaian adults in 2024 was 26.82% in rural areas and 46.38% in urban areas ([source, 2024](https://doi.org/10.64391/ijssat.v2i4.001)).
+- Afrobarometer's 2024 household survey in Ghana finds 26.7% of rural adults and 46.3% of urban adults use the internet every day, and 52.6% of rural and 29.6% of urban adults never use it ([source, 2024](https://www.afrobarometer.org/wp-content/uploads/2025/04/Ghana-summary-of-results-Afrobarometer-R10-22april25-rev-1nov25.pdf)).
 
 ### Kenya: 4 Operating
 
@@ -97,13 +105,6 @@ A rural connectivity programme had connected a stated number of sites or people 
 A rural connectivity programme had connected a stated number of sites or people by 2025; rural and urban use is not measured.
 
 - MCIT's Decent Life phase one reports 1,180,723 buildings covered by fibre, 1,409 new cell sites built and 576 upgraded, and mobile coverage completed in 901 of 1,164 villages ([source, 2025-09](https://www.comcec.org/wp-content/uploads/2025/09/4.-Egypt-Presentation-on-Rural-Accessibility.pdf)).
-
-### Ghana: 3 Established
-
-Rural network sites carried traffic in 2026; a 2024 survey gives daily internet use, 27% rural against 46% urban, not total use.
-
-- The minister said about 1,400 Rural Telephony Project sites are carrying traffic, with another 300 complete awaiting connection and about 300 under construction towards a target of 2,016 sites ([source, 2026-09-05](https://www.myjoyonline.com/govt-to-upgrade-all-rural-telephony-networks-to-4g-capability-sam-george/)).
-- The NPP says 1,961 rural telephony sites had been constructed by the January 2025 handover, while alleging many are now non-operational ([source, 2025-01](https://www.citinewsroom.com/2026/09/npp-gives-communications-ministry-30-days-to-disclose-rural-telephony-status/)).
 
 ### Lesotho: 3 Established
 

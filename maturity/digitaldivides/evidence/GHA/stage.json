@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "ruralaccess",
-      "stage": "3",
+      "stage": "4",
       "programme": "delivering",
-      "measured": "",
+      "measured": "measured",
       "narrow": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GHA-009;GHA-004",
-      "gaps": "No source found since October 2023 gives the share of people using the internet in rural and in urban areas; a 2024 survey figure held on file gives daily use alone.",
-      "note": "About 1,400 Rural Telephony Project sites carried traffic in September 2026, so a programme is delivering. A 2024 survey gives rural and urban daily use only, not the share of people using the internet, so not 4.",
+      "stage_sources": "GHA-009;GHA-027;GHA-028",
+      "gaps": "No source found since October 2023 gives rural internet use of 80 per cent or more of the urban rate.",
+      "note": "About 1,400 Rural Telephony Project sites carried traffic in September 2026, and a 2024 household survey gives internet use in rural and urban areas, so the gap is measured. Rural daily use, 27%, is well under 80 per cent of the urban 46%, so not 5.",
       "as_at": "2027-01-02"
     }
   ]

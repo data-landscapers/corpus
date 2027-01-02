@@ -20,8 +20,8 @@ The Kampala Convention asks for registers and documents for internally displaced
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 3 |
-| 4 Operating | 30 |
+| 5 Mature | 4 |
+| 4 Operating | 29 |
 | 3 Established | 15 |
 | 2 Nascent | 1 |
 | 1 Absent | 5 |
@@ -37,6 +37,15 @@ UNHCR counts 72% of displaced people as financially included and 50% of refugees
 - UNHCR's Annual Results Report 2025 for Burkina Faso says financial inclusion among internally displaced people improved significantly to 72 per cent in 2025, below target ([source, 2025](https://www.unhcr.org/sites/default/files/2026-06/unhcr-annual-results-report-2025-burkina-faso.pdf)).
 - UNHCR's Annual Results Report 2025 gives 50.31 per cent of refugees and asylum-seekers in Burkina Faso with an account at a bank or other financial institution or with a mobile money provider in 2025, against 57.68 per cent at baseline ([source, 2025](https://www.unhcr.org/sites/default/files/2026-06/unhcr-annual-results-report-2025-burkina-faso.pdf)).
 - UNHCR says 67% of internally displaced people in Burkina Faso reported owning a bank account in 2024, a slight increase on 2023 ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/burkina_faso_arr_2024.pdf)).
+
+### Mauritania: 5 Mature
+
+About 72% of adult refugees had a national identification number in 2025, UNHCR and the government say; SIM card holding is not known.
+
+- UNHCR reports more than 190,000 refugees and asylum-seekers registered in Mauritania as of July 2026, over 176,300 of them in Hodh Chargui, from its ProGres data ([source, 2026-07](https://data.unhcr.org/en/documents/download/124181)).
+- UNHCR states that registered refugees in Mauritania receive a National Identification Number with ANRPTS, the national population registry agency ([source, 2025-12](https://reliefweb.int/attachments/a6553726-0803-553f-8c28-d41f409e0d65/UNHCR%20Mauritania_Hodh%20Chargui%20Factsheet%20-%20January%202026%20%281%29.pdf)).
+- UNHCR's 2025 results report gives 72.2% of adult refugees holding the National Identification Number ([source, 2025](https://www.unhcr.org/sites/default/files/2026-06/unhcr-annual-results-report-2025-mauritania.pdf)).
+- The Human Rights Commissioner puts the share of adult refugees who obtained a national identification number during 2025 at more than 72% ([source, 2025](https://www.meyadin.net/node/36430)).
 
 ### Rwanda: 5 Mature
 
@@ -173,15 +182,6 @@ Refugees open bank and mobile money accounts on refugee papers, and UNHCR report
 
 - UNHCR reports more than 1,100 asylum-seekers from Mozambique registered in Malawi's Nsanje District by end of December 2024, with no documents stated ([source, 2024-12](https://reliefweb.int/attachments/ed47ffb8-b4bc-482f-8115-1a0e08de0a19/UNHCR%20Regional%20Update%20-%20Southern%20Africa%20Operational%20Update%20%28October%20-%20December%202024%29.pdf)).
 - A SAMM study says asylum-seekers and refugees can open bank accounts with their asylum document, refugee ID or factsheet and register for mobile money with a factsheet or ID ([source, 2024-08](https://www.sammproject.org/wp-content/uploads/download-manager-files/Asylum-seekers-and-refugees-access-to-the-labour-market-in-MALAWI.pdf)).
-
-### Mauritania: 4 Operating
-
-About 72% of adult refugees had a national identification number in 2025, UNHCR and the government say; SIM card holding is not known.
-
-- UNHCR states around 185,000 refugees were registered in the national population registry by December 2025 ([source, 2025-12](https://reliefweb.int/attachments/a6553726-0803-553f-8c28-d41f409e0d65/UNHCR%20Mauritania_Hodh%20Chargui%20Factsheet%20-%20January%202026%20%281%29.pdf)).
-- UNHCR states the number of refugees in the camp with access to financial products, including bank accounts, rose from 2,400 in 2022 to 5,600 in 2023 ([source, 2023](https://reliefweb.int/attachments/f7061047-915e-4e87-a705-a8682c49a725/Mauritania%20Factsheet%20-%20March%202024%20%281%29.pdf)).
-- UNHCR states that registered refugees in Mauritania receive a National Identification Number with ANRPTS, the national population registry agency ([source, 2025-12](https://reliefweb.int/attachments/a6553726-0803-553f-8c28-d41f409e0d65/UNHCR%20Mauritania_Hodh%20Chargui%20Factsheet%20-%20January%202026%20%281%29.pdf)).
-- The Human Rights Commissioner says more than 72% of adult refugees obtained a national identification number during 2025 ([source, 2025](https://www.meyadin.net/node/36430)).
 
 ### Morocco: 4 Operating
 
