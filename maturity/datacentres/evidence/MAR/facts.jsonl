@@ -154,3 +154,5 @@
 {"n": 307, "slug": "2026-12-28-uae-leads-middle-east-push-to-develop-ai-in-africa", "facts": [], "systems": [], "note": "Only a capacity figure for five countries together; no facility for hire stated."}
 {"n": 309, "slug": "2026-12-30-mar-study-university-data-centres-digitisation", "facts": [], "systems": [{"system": "Hassan data centre, Rabat", "country_label": "higher education ministry data centre", "class": "other", "platform": "", "owner": "higher education ministry", "tiers": ""}], "note": "University and ministry data centres serving their own applications; none is said to rent to others."}
 {"n": 310, "slug": "2026-12-31-xna-telquel-tribune-diplomatie-arabe-ia", "facts": [], "systems": [], "note": "Nothing on a data centre in Morocco."}
+{"n": 314, "slug": "2026-12-31-mar-um4-0-manuel-procedures-bad", "facts": [], "systems": [], "note": "Data centres are only a planned university acquisition; none for hire stated."}
+{"n": 315, "slug": "2026-12-30-mar-marrakech-927-surveillance-cameras", "facts": [], "systems": [], "note": "A data centre for a camera system is only approved for development and is not for hire."}

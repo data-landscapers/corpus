@@ -67,6 +67,8 @@ AGO,AO1,"Raxio Angola carrier-neutral data centre, Luanda",datacentre,,Raxio,Tie
 AGO,Centro de Dados do Sistema Nacional de Informação Antecipada de passageiros,AGO,other,,,,2026-12-14-ago-api-passenger-data-centre-airport
 AGO,Centro de Dados Principal do Sistema de Informação Antecipada sobre Passageiros (API/PNR),AGO,other,,,,2026-12-15-angola-api-pnr-data-centre
 AGO,Data Center and Cloud do Governo,"government Data Center and Cloud, Camama",other,,government,,2026-12-18-angola-cloud-offre-nationale
+AGO,"Data Center e Cloud do Governo, Camama",Angola,other,,Government of Angola,,2026-12-30-ago-2026-retrospectiva-tecnologia-inovacao
+AGO,Angola Cloud,Angola,other,,,,2026-12-30-ago-2026-retrospectiva-tecnologia-inovacao
 BDI,ADB data center (server room),data center de l'ADB,other,,Agence de Développement du Burundi,,2026-02-18-adb-appel-offres-racks-data-center-stabilisateurs-projecteurs
 BDI,BBS national data center,national data center,datacentre,,Burundi Backbone System (BBS),level-3 (not stated as Uptime or TIA-942),2020-01-01-world-bank-burundi-digital-economy-assessment
 BDI,Burundi IXP,Burundi Internet Exchange Point,other,,BBS,,2020-01-01-world-bank-burundi-digital-economy-assessment
@@ -291,6 +293,7 @@ CIV,Grand-Bassam data centre,Côte d'Ivoire,other,,,,2026-04-30-civ-cote-d-ivoir
 CIV,datacenter national d'Abidjan,Abidjan national datacentre,other,,State,,2026-12-16-xwa-dw-centres-de-donnees
 CIV,ST Digital datacenter,ST Digital,datacentre,,ST Digital,,2026-12-16-xwa-dw-centres-de-donnees
 CIV,Equinix datacenter,Equinix,datacentre,,Equinix,,2026-12-16-xwa-dw-centres-de-donnees
+CIV,Cybastion data centre project,Côte d'Ivoire,other,,,,2026-12-31-endeavor-energy-cybastion-data-centre-power-mou
 CMR,CAMTEL Zamengoe data center,CMR,datacentre,,CAMTEL,Tier III,2026-09-07-cmr-businessincameroon-cybastion-75m
 CMR,ST Digital Douala data center,CMR,datacentre,,ST Digital,,2026-09-07-cmr-businessincameroon-cybastion-75m
 CMR,Cybastion Douala AI data center (planned),CMR,other,,Cybastion,,2026-09-07-cmr-businessincameroon-cybastion-75m
@@ -631,6 +634,7 @@ DZA,data centre dedicated to artificial intelligence (inauguration being prepare
 DZA,Ministry of Health data centre,data centre at Ministry of Health level,other,,Ministry of Health,,2026-12-24-dza-sante-numerisation-transfert-des-malades
 DZA,Mohammadia and Blida data centres,centres de données de Mohammadia et de Blida,other,Tier III Design,,III,2026-12-28-dza-evaluation-data-landscapers-numerique
 DZA,مركز الخدمات الرقمية الوطني,National Digital Services Centre (agreement April 2024),other,Huawei consortium,,,2026-12-28-dz-oped-digital-sovereignty
+DZA,Centre national des services numériques,Algeria,other,two data centres in Algiers and Blida,state,Tier III Design (Mohammadia),2026-12-30-dza-centres-de-donnees-souverains-transformation-numerique
 EGY,Hassan Allam Digital Infrastructure data center,,other,,Hassan Allam Holding and A15,,2026-10-07-egy-enterpriseam-data-center-equity-consortium
 EGY,Kemet data centre (Sokhna),,other,,INTRO Investment Holding,planned Tier 3,2026-09-23-egy-ahramonline-kemet-data-centre-intro-holding
 EGY,"National data hub, Ain Sokhna",,other,,State,,2026-09-23-egy-ahramonline-kemet-data-centre-intro-holding
@@ -862,6 +866,7 @@ GAB,ST Digital data centre (Gabon),GAB,other,,ST Digital,,2026-06-11 Can Africa 
 GAB,National Data Centre (feasibility study),GAB,other,,Government of Gabon,,2018-02-20-iati-46002-p-z1-gz0-001-gabon-ict-backbone-feasibility-study
 GAB,ST Digital Nkok sovereign data centre,Gabon,datacentre,colocation and sovereign cloud,ST Digital,"Tier III design, certification pending",2026-07-01-gab-jean-francis-ahanda-la-souverainete-numerique-et-l-etat
 GAB,next-generation AI data center,"planned, Libreville (Cybastion partnership)",other,,,,2026-03-12-gab-gabon-courts-u-s-investors-to-finance-power-for-planned-ai-data-center
+GAB,Cybastion 20 MW data centre,Gabon,other,,Cybastion,,2026-12-31-endeavor-energy-cybastion-data-centre-power-mou
 GHA,Agility Logistics Park Data Centre Campus,Agility Logistics Park Data Centre Campus,other,,,,2026-07-28-africa-data-centre-capacity-500mw-890mw-pipeline
 GHA,ACR2,ACR2,datacentre,,Digital Realty,,2025-11-04 Digital Realty Expands African Footprint With New Data Center in Ghana (ACR2)
 GHA,ACR2,ACR2,datacentre,,Digital Realty,,2025-10-31-digital-realty-opens-accra-data-center-graphic
@@ -921,6 +926,7 @@ GHA,MTN Ghana data centres,Ghana,other,,MTN Ghana,,2026-12-11-gha-mtn-outage-com
 GHA,"MTN Ghana Data Centre, Tetteh Quarshie",GHA,other,,MTN Ghana,,2026-12-16-gha-nca-tower-company-requirements
 GHA,PAIX Accra,GHA,datacentre,,PAIX Data Centres,,2025-07-16-gha-bluenode-ai-cloud-launches-at-paix-accra
 GHA,CSIR data centre,Ghana,other,,Council for Scientific and Industrial Research,,2026-12-28-gha-csir-lands-hq-data-centre-ai-lab
+GHA,National data center,National data center,other,,,,2024-05-30-gha-5g-mobile-broadband-services-will-be-transformative-and-affordable-to
 GIN,Guinea national data centre (Koloma),Data Center National,other,,"Government of Guinea, Ministry of Communication, Digital Economy and Innovation",,2026-09-15-guinee-amadou-oury-bah-exige-lacceleration-de-la-mise-en-service-du-data-center
 GIN,Guinea national data centre (Koloma),Data Center National,other,,"Government of Guinea, Ministry of Communication, Digital Economy and Innovation",,2026-09-14-gin-guineenews-data-center-national-koloma-operationnalisation
 GIN,Guinea national data centre (Koloma),Data Center National,other,,"Government of Guinea, Ministry of Communication, Digital Economy and Innovation",,2026-09-10-gin-visionguinee-data-center-souverainete-numerique
@@ -1844,6 +1850,7 @@ NGA,Equinix data centre,NGA,datacentre,,Equinix,,2026-12-31-nga-cbn-keeps-local-
 NGA,Rack Centre,NGA,datacentre,,,,2026-12-31-nga-cbn-keeps-local-data-deadline-readiness
 NGA,21st Century Technologies data centre,NGA,datacentre,,21st Century Technologies,,2026-12-31-nga-cbn-keeps-local-data-deadline-readiness
 NGA,MTN data centre,NGA,datacentre,,MTN,,2026-12-31-nga-cbn-keeps-local-data-deadline-readiness
+NGA,Galaxy Backbone data centre,Galaxy Backbone's data centre in Kano,other,,,,2026-12-31-cbn-data-localisation-deadline-extended-september-2027
 RWA,"AOS data centre, Kigali","AOS data centre, Kigali",other,,AOS,,2026-03-19-water-policy-data-centres-newtimes
 RWA,"Africa Data Centres Kigali (2MW, planned)","Africa Data Centres Kigali (2MW, planned)",other,,Africa Data Centres (Cassava Technologies),,2022-11-28-africa-data-centres-kigali-2mw-data-centre
 RWA,Strettch Cloud,Strettch Cloud,other,,Strettch,,2026-08-26-four-african-cloud-startups-to-watch-2026
