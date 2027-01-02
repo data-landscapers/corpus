@@ -21,12 +21,12 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-07,GIN,dpi.registry--population-register,fact,2,2,GIN-001;GIN-003;GIN-009,"MATD's July 2025 count of 9,010,181 people in the register; newer sources still describe it being constituted and extended, so stage 2 holds"
 2026-11-08,GIN,dpi.registry--population-register,fact,2,2,GIN-010;GIN-001;GIN-003,"Nearly 10 million people counted in December 2025, but in July 2026 the register was still to be set up through civil status digitisation: stage 2 stands."
 2026-11-09,SLE,dpi.registry--population-register,fact,no evidence,3,SLE-001,"Biometric Update, January 2024: the NIN on the ID card is linked to the holder's details in the national population registry; no evidence to 3"
-2026-11-09,CIV,dpi.registry--population-register,ladder,5,3,CIV-003;CIV-001,"Each step of the ladder must be met to progress: 5 to 3."
-2026-11-09,DZA,dpi.registry--population-register,ladder,5,3,DZA-006;DZA-003,"Each step of the ladder must be met to progress: 5 to 3."
-2026-11-09,MAR,dpi.registry--population-register,ladder,5,3,MAR-002;MAR-009,"Each step of the ladder must be met to progress: 5 to 3."
-2026-11-09,NAM,dpi.registry--population-register,ladder,5,3,NAM-001;NAM-007,"Each step of the ladder must be met to progress: 5 to 3."
-2026-11-09,TCD,dpi.registry--population-register,ladder,5,3,TCD-001;TCD-003,"Each step of the ladder must be met to progress: 5 to 3."
-2026-11-09,ZWE,dpi.registry--population-register,ladder,5,3,ZWE-001;ZWE-003,"Each step of the ladder must be met to progress: 5 to 3."
+2026-11-09,CIV,dpi.registry--population-register,ladder,5,3,CIV-003;CIV-001,Each step of the ladder must be met to progress: 5 to 3.
+2026-11-09,DZA,dpi.registry--population-register,ladder,5,3,DZA-006;DZA-003,Each step of the ladder must be met to progress: 5 to 3.
+2026-11-09,MAR,dpi.registry--population-register,ladder,5,3,MAR-002;MAR-009,Each step of the ladder must be met to progress: 5 to 3.
+2026-11-09,NAM,dpi.registry--population-register,ladder,5,3,NAM-001;NAM-007,Each step of the ladder must be met to progress: 5 to 3.
+2026-11-09,TCD,dpi.registry--population-register,ladder,5,3,TCD-001;TCD-003,Each step of the ladder must be met to progress: 5 to 3.
+2026-11-09,ZWE,dpi.registry--population-register,ladder,5,3,ZWE-001;ZWE-003,Each step of the ladder must be met to progress: 5 to 3.
 2026-11-10,NAM,dpi.registry--population-register,ladder,3,5,NAM-010;NAM-002,Restaged under message 114 (housekeeping 57): a held source shows births or deaths entered in the register; 3 to 5.
 2026-11-10,CIV,dpi.registry--population-register,ladder,3,5,CIV-002,Restaged under message 114 (housekeeping 57): a held source shows births or deaths entered in the register; 3 to 5.
 2026-11-10,DZA,dpi.registry--population-register,ladder,3,5,DZA-004,Restaged under message 114 (housekeeping 57): a held source shows births or deaths entered in the register; 3 to 5.
@@ -75,3 +75,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-31,ZAF,dpi.registry--population-register,ladder,5,4,ZAF-012;ZAF-006,Stage 5 standard (R210): No count of the register against population. Proxies: adult ID ownership 89% (2024 survey); birth registration 90.0% complete (2011-2022).
 2026-12-31,ZWE,dpi.registry--population-register,ladder,5,4,ZWE-008;ZWE-006;ZWE-005;ZWE-001,Stage 5 standard (R210): 2022 census. Vital statistics report gives 26.4% birth registration completeness for 2024.
 2027-01-01,NGA,dpi.registry--population-register,fact,no evidence,2,NGA-001,The population commission's chairman spoke in August 2026 of efforts to build a national population database; no register is reported in service.
+2027-01-02,GIN,dpi.registry--population-register,fact,2,2,GIN-010;GIN-001;GIN-003,"The elections director said in April 2026 that the electoral roll draws on the register. Later sources still describe it as being set up and extended, so the stage stands."

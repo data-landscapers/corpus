@@ -6,8 +6,8 @@
 
 **Updated from vital events.** No source found since October 2023 says births or deaths are entered in the register. Decree D/2025/052 [says the civil status register keeps it up to date](<https://guineelex.com/decrets-arretes/decret-d-2025-052-prg-cnrd-sgg>), but no source says this is done.
 
-**Source for others.** No source found since October 2023 says other systems take records from the register. The minister's September 2026 workshop [planned an identity verification platform on it](<https://www.guinee114.com/2026/09/18/matd-dge-djenabou-toure-lance-latelier-sur-lextension-du-registre-national-des-personnes-physiques/>).
+**Source for others.** The minister's September 2026 workshop [planned an identity verification platform on it](<https://www.guinee114.com/2026/09/18/matd-dge-djenabou-toure-lance-latelier-sur-lextension-du-registre-national-des-personnes-physiques/>). In April 2026 the elections director general said [the electoral authority works from the register](<https://www.guinee114.com/2026/04/25/scrutin-legislatif-et-communal-le-corps-electoral-passe-de-6-748-000-a-6-948-894-electeurs/>).
 
 ***Also on file***. None found.
 
-***Not found***. No source found says the register is in service, takes births or deaths, or supplies other systems.
+***Not found***. Later sources of 2026 still describe the register as being set up, and none says it takes births or deaths.
