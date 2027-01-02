@@ -71,3 +71,9 @@
 {"n": 372, "slug": "2026-12-20-businessday-rwa-ingabire-digital-skills-leadership", "facts": [], "systems": [], "note": "A minister's podcast comments; no training for civil servants."}
 {"n": 374, "slug": "2026-12-23-xaf-dont-copy-west-build-africas-child-safety-rules-around-share", "facts": [], "systems": [], "note": "Named only as a roundtable attendee."}
 {"n": 377, "slug": "2026-12-28-rwa-2026-nurturing-minds-digital-economy", "facts": [], "systems": [], "note": "Nothing on training civil servants."}
+{"n": 379, "slug": "2026-10-01-2026-iiag-scorecard-rwanda", "facts": [], "systems": [], "note": "Governance index scores only; nothing on digital-skills training."}
+{"n": 380, "slug": "2026-03-31-connecting-812-schools-edtech-ktpress", "facts": [], "systems": [], "note": "School connectivity; nothing on digital-skills training for civil servants."}
+{"n": 381, "slug": "2025-12-23-digital-attendance-school-dropouts", "facts": [], "systems": [], "note": "A school attendance system; nothing on digital-skills training for civil servants."}
+{"n": 388, "slug": "2026-12-31-rwa-igihe-2026-technology-year-review", "facts": [{"sub_indicator": "csskills", "aspect": "training", "value": "underway", "fact": "IGIHE reports government figures that more than 134,000 government employees have been trained in the use of AI.", "as_of": "2026-12-31", "date_precision": "day", "system": "AI training for government employees", "class": "csskills"}], "systems": [], "note": ""}
+{"n": 389, "slug": "2025-07-16-xaf-digital-public-infrastructure-in-east-africa-charting-a-policy-pathway", "facts": [], "systems": [], "note": "Nothing on civil servant digital-skills training in Rwanda."}
+{"n": 390, "slug": "2024-09-24-xaf-the-east-african-community-champions-digital-public-infrastructure-at", "facts": [], "systems": [], "note": "No training for Rwandan civil servants."}

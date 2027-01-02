@@ -53,7 +53,7 @@ The government committed in 2025 to train 200,000 civil servants in digital skil
 
 Federal civil servants were required in 2025 to take a digital-literacy course; about 79% enrolled and over 40% completed by 2026.
 
-- NITDA's director general says the 54,377 civil servants enrolled in DL4ALL represent nearly 79 per cent participation, with over 40 per cent having completed ([source, 2026-02](https://nitda.gov.ng/digital-literacy-a-catalyst-for-strengthening-public-service-capacity/9342/)).
+- NITDA's director general says the 54,377 civil servants enrolled in DL4ALL represent nearly 79 per cent participation, with over 40 per cent having completed ([source, 2026-02](https://web.archive.org/web/20260219083929/https://nitda.gov.ng/digital-literacy-a-catalyst-for-strengthening-public-service-capacity/9342/)).
 - Punch reports DL4ALL enrolments cover an estimated 65 to 75 per cent of the federal civil service workforce, with completion of 38.1 to 44.6 per cent across the four modules ([source, 2026-02](https://punchng.com/fg-trains-civil-servants-in-digital-skills/)).
 
 ### Rwanda: 4 Operating
@@ -321,7 +321,7 @@ Digital-skills training for civil servants was under way in 2026; a standing pro
 
 Digital-skills training for civil servants was under way in 2026; a standing programme is not on record.
 
-- The National Assembly of Seychelles says a first cohort of Seychelles civil servants, including its own staff, took a two-week NCGG capacity-building programme in India (11-22 May 2026) covering digital public infrastructure and AI, under an MoU to train 250 civil servants, and graduated on 22 May ([source, 2026-05-22](https://www.nationalassembly.sc/media/news/2026-06/delegation-parliamentary-service-participate-first-capacity-building-programme)).
+- The National Assembly of Seychelles says a first cohort of Seychelles civil servants, including its own staff, took a two-week NCGG capacity-building programme in India (11-22 May 2026) covering digital public infrastructure and AI, under an MoU to train 250 civil servants, and graduated on 22 May ([source, 2026-05-22](https://web.archive.org/web/20260618152412/https://www.nationalassembly.sc/media/news/2026-06/delegation-parliamentary-service-participate-first-capacity-building-programme)).
 - India's Press Information Bureau says NCGG began the first two-week programme for 29 senior Seychelles civil servants on 11 May 2026, covering digital public infrastructure, AI-enabled governance, e-Courts and digitisation and digital payments, as the first milestone of a three-year NCGG-Public Service Bureau MoU to train 250 civil servants ([source, 2026-05-11](https://www.ncgg.org.in/sites/default/files/press_releases_document/Press_Release_PIB_12_05_2026.pdf)).
 
 ### Sierra Leone: 2 Nascent
