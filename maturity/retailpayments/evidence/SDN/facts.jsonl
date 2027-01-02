@@ -99,3 +99,6 @@
 {"n": 308, "slug": "2026-12-29-xaf-ghanaweb-afcfta-trade-finance-gap", "facts": [], "systems": [], "note": "No retail digital payment service stated."}
 {"n": 309, "slug": "2026-12-30-sdn-customer-data-update-part-3", "facts": [], "systems": [], "note": "No payment service or switch described."}
 {"n": 311, "slug": "2026-07-18-sdn-sudanese-central-bank-completed-a-strategic-upgrade-to-the-basic-banki", "facts": [], "systems": [], "note": "BBAN connects banks only; no mobile money, wallet or wallet-bank interoperability is stated."}
+{"n": 314, "slug": "2026-06-16-sdn-sudan-central-bank-ebs-accredited-swift-service-bureau", "facts": [], "systems": [], "note": "Bank account-to-account transfers only; no mobile money, e-money or wallet service or link is named."}
+{"n": 315, "slug": "2025-06-02-ssd-south-sudan-and-beyond-africa-continues-to-make-digital-payments-headl", "facts": [], "systems": [], "note": "Sudan is not mentioned."}
+{"n": 316, "slug": "2027-01-01-sdn-cbos-governor-priorities-digital-transformation", "facts": [], "systems": [], "note": "Restored payment systems are mentioned without naming a mobile money or retail service."}
