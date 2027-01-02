@@ -95,7 +95,7 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-05,BEN,include.access--citizen-feedback-portals,fact,2,3,BEN-006,"La Marina, June 2026: ARCEP handled about 100 formal complaints in 2025 by green line, email and social networks; question 2 answered"
 2026-11-05,SLE,include.access--citizen-feedback-portals,fact,no evidence,2,SLE-001,"EDSA WhatsApp chatbot for electricity complaints launched nationwide, April 2026; question 1 answered"
 2026-11-05,SYC,include.access--citizen-feedback-portals,fact,unplaced,2,SYC-003,"Revenue Commission complaints email, hotline and WhatsApp opened, February 2025; question 1 answered"
-2026-11-09,MRT,include.access--citizen-feedback-portals,ladder,5,3,MRT-001,"Each step of the ladder must be met to progress: 5 to 3."
+2026-11-09,MRT,include.access--citizen-feedback-portals,ladder,5,3,MRT-001,Each step of the ladder must be met to progress: 5 to 3.
 2026-11-11,BWA,include.access--citizen-feedback-portals,fact,unplaced,2,BWA-002,"External claims (housekeeping 58): Botswana told GovTech (2025) it runs Botswana Speaks for feedback on services; a channel under way, 2"
 2026-11-13,CIV,include.access--citizen-feedback-portals,fact,unplaced,2,CIV-003,"PADCI tender of 10 Nov 2026 to digitalise the national barometer of public service quality (web forms, USSD/SMS): a channel under way, yes to question 1; unplaced to 2"
 2026-12-13,RWA,include.access--citizen-feedback-portals,fact,2,2,RWA-001;RWA-005,"A December 2026 KfW-financed call describes Mbaza as Rwanda's central complaints platform, so a channel is in service. No count of complaints handled is published, so the stage is unchanged."
@@ -110,3 +110,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-31,MAR,include.access--citizen-feedback-portals,ladder,5,4,MAR-003;MAR-006,"Stage 5 standard (R210): Chikaya 2025: 66.14% processed (traitees), not stated as resolved; over 14,000 reopened."
 2026-12-31,NGA,include.access--citizen-feedback-portals,ladder,5,4,NGA-006;NGA-007;NGA-008,Stage 5 standard (R210): Only agency-level or 2024 figures.
 2026-12-31,ZAF,include.access--citizen-feedback-portals,ladder,5,5,ZAF-012;ZAF-007;ZAF-003,"Stage 5 standard (R210): Presidential Hotline resolved 59% of complaints from April to October 2025 and 991 of 1,832 (about 54%) in the first quarter of 2025/26."
+2027-01-02,RWA,include.access--citizen-feedback-portals,fact,3,3,RWA-006;RWA-005;RWA-009,"A year review reports 1,953,261 problems received through Mbaza by end-December 2026, nearly all resolved, and a decision to extend it countrywide; its reach across government is still not stated."

@@ -9,10 +9,10 @@
       "results": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "RWA-006;RWA-005",
-      "gaps": "No fact held says Mbaza or another channel takes complaints about the services of most ministries or of local governments, or routes them across government. The launch date and counts rest on a New Times article of which only an excerpt is held.",
-      "note": "Mbaza had registered 1,953,261 complaints since 27 January 2026 (RWA-006): in service, stage 3. An answered share is published (RWA-007), but reach across government is not established, so not 4 or 5.",
-      "as_at": "2026-12-29"
+      "stage_sources": "RWA-006;RWA-005;RWA-009",
+      "gaps": "No fact held says Mbaza or another channel takes complaints about the services of most ministries or of local governments, or routes them across government; a decision to extend it countrywide is reported.",
+      "note": "Mbaza had received 1,953,261 problems by end-December 2026, nearly all resolved: in service, stage 3. IGIHE reports a decision to extend it countrywide after the Kigali pilot, which does not state its reach across government, so not 4 or 5.",
+      "as_at": "2027-01-02"
     }
   ]
 }

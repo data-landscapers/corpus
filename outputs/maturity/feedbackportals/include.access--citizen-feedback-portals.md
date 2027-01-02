@@ -91,6 +91,7 @@ A national platform had logged nearly two million complaints by late 2026; how f
 
 - The New Times reports that Rwanda's MBAZA digital complaints platform has registered 1,953,261 complaints since its launch on 27 January 2026 ([source, 2026-12-29](https://www.newtimes.co.rw/article/41545/news/technology/govt-to-upgrade-mbaza-as-complaints-near-two-million)).
 - A KfW-financed expression of interest published by Germany Trade & Invest describes Mbaza as Rwanda's centralised citizen engagement and complaints platform ([source, 2026-12-11](https://www.gtai.de/en/trade/rwanda/tenders/consulting-it-platform-modernisation-and-upgrade-e-government--2050164)).
+- IGIHE reports that the Mbaza platform, piloted in Kigali from 27 January 2026 by the local government and ICT ministries, had received 1,953,261 problems from residents by the end of December 2026, and that after the pilot it was decided to extend the platform countrywide ([source, 2026-12](https://igihe.com/ikoranabuhanga/article/ikigo-cya-ai-mu-rwanda-gahunda-yo-guhagarika-3g-nitegeko-rigenga-crypto-2026-mu-ikoranabuhanga)).
 
 ### Uganda: 3 Established
 
