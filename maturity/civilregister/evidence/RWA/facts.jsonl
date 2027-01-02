@@ -39,3 +39,5 @@
 {"n": 199, "slug": "2026-10-01-2026-iiag-scorecard-rwanda", "facts": [], "systems": [], "note": "Civil registration index score only; no digital register stated."}
 {"n": 202, "slug": "2026-01-06-rwa-rdb-business-registration-system-upgraded-one-stop-centre", "facts": [], "systems": [], "note": "Nothing on civil registration."}
 {"n": 205, "slug": "2025-01-01-rwa-analysis-of-rmncah-indicators-2019-2024-synthesis-report-rwanda", "facts": [], "systems": [], "note": "CRVS is only named, with nothing on a digital register."}
+{"n": 211, "slug": "2027-01-01-rwa-cooperative-register-inactive-entries", "facts": [], "systems": [], "note": "No civil registration of births or deaths is mentioned."}
+{"n": 212, "slug": "2026-03-18-rwa-what-to-know-about-digital-id-for-foreign-nationals", "facts": [], "systems": [{"system": "Civil Registration and Vital Statistics (CRVS)", "country_label": "Civil Registration and Vital Statistics (CRVS)", "class": "civil", "platform": "", "owner": "", "tiers": ""}], "note": "CRVS is named only as integrated with the digital ID; nothing says births or deaths are registered digitally."}

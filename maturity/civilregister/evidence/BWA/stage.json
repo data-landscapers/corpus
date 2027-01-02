@@ -5,14 +5,14 @@
       "sub_indicator": "civil",
       "stage": "2",
       "births": "underway",
-      "deaths": "",
+      "deaths": "digital",
       "coverage": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BWA-001",
+      "stage_sources": "BWA-001;BWA-009",
       "gaps": "No source found since October 2023 says births are registered digitally across the country.",
-      "note": "The births and deaths system is partially automated across 35 district offices (2024). UNICEF counts registration as universal, but nothing found says births are registered digitally nationwide.",
-      "as_at": "2026-10-24"
+      "note": "The births and deaths system was partly automated across 35 district offices (2024). A March 2025 presentation says it registers births and deaths, without saying this is digital across the country, so stage 2.",
+      "as_at": "2027-01-02"
     }
   ]
 }

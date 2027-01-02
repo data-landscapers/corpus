@@ -101,7 +101,7 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-08,NGA,dpi.registry--civil-register,fact,2,4,NGA-009;NGA-010,"NPC (July 2026): VitalReg birth and death registration began in all 36 states and the FCT, paper dropped; births national and deaths digital, so 2 to 4"
 2026-11-08,SDN,dpi.registry--civil-register,fact,2,2,SDN-001;SDN-002,"Police (Aug 2024): pre-war civil registry system recovered and running; 2026 sources show e-certificates restarting locally, newest stand, so stays 2"
 2026-11-08,SLE,dpi.registry--civil-register,fact,2,2,SLE-001;SLE-003;SLE-004,"ACSA (Mar 2025): fully electronic birth registration launched 2022, before the window; newer sources show district use and a new eCRVS developed, so stays 2"
-2026-11-09,CPV,dpi.registry--civil-register,ladder,2,unplaced,,"Each step of the ladder must be met to progress: 2 to unplaced."
+2026-11-09,CPV,dpi.registry--civil-register,ladder,2,unplaced,,Each step of the ladder must be met to progress: 2 to unplaced.
 2026-11-10,KEN,dpi.registry--civil-register,fact,2,2,KEN-007;KEN-002;KEN-001,"Daily Nation, Nov 2026: electronic birth notification piloted in Nairobi and Bomet, nationwide rollout to follow; stays 2"
 2026-11-11,CPV,dpi.registry--civil-register,ladder,unplaced,5,CPV-003;CPV-004;CPV-001,"Restaged under message 114 (housekeeping 57): INE's 2023 vital statistics draw births and deaths from the RNI's computerised register; with 99% birth registration, unplaced to 5."
 2026-11-11,SSD,dpi.registry--civil-register,fact,no evidence,unplaced,,"External claims (housekeeping 58): WDI birth-registration completeness 35.4% (2010) held; no digital register on record, so unplaced"
@@ -132,3 +132,6 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2027-01-01,ZWE,dpi.registry--civil-register,review,2,2,ZWE-005;ZWE-004;ZWE-013,The 2023-2024 vital statistics report showed birth data for eight provinces still taken from paper forms.
 2027-01-01,ZMB,dpi.registry--civil-register,review,2,2,ZMB-003;ZMB-004;ZMB-009,"A journal study described civil registration as still paper-based, with electronic death notification only piloted."
 2027-01-01,COM,dpi.registry--civil-register,review,1,1,COM-002;COM-003;COM-006,A press report showed the modernisation project had finished only the study that precedes digitisation.
+2027-01-02,BWA,dpi.registry--civil-register,fact,2,2,BWA-001;BWA-009,"A March 2025 presentation says births and deaths are registered in the registration system, without saying this is digital across the country."
+2027-01-02,SLE,dpi.registry--civil-register,fact,2,2,SLE-001;SLE-003;SLE-004,UK passport guidance says births and deaths are recorded on a central digital database; no source shows digital registration of births across the country.
+2027-01-02,SEN,dpi.registry--civil-register,fact,2,2,SEN-001;SEN-002,"The registration software held 487,259 death records in July 2026; births are still not registered digitally across the country."

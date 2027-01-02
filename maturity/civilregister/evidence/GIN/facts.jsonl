@@ -43,3 +43,6 @@
 {"n": 166, "slug": "2026-12-29-gin-18288-entreprises-immatriculees-2026", "facts": [], "systems": [], "note": "The document concerns business registrations; nothing on civil registration."}
 {"n": 168, "slug": "2026-04-25-gin-scrutin-legislatif-et-communal-le-corps-electoral-passe-de-6-748-000-a", "facts": [], "systems": [], "note": "No civil registration system is mentioned."}
 {"n": 169, "slug": "2026-12-31-sle-ncra-ecowas-id-passport-free-travel", "facts": [], "systems": [], "note": "Nothing on civil registration."}
+{"n": 173, "slug": "2026-12-31-gin-penurie-papier-securise-extraits-naissance-biometriques", "facts": [], "systems": [{"system": "Biometric (digital) birth extracts", "country_label": "extraits de naissance biométriques", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Issue of digital birth extracts stopped for lack of secure paper in several Conakry communes; it does not state that births are registered in a digital system."}
+{"n": 174, "slug": "2025-06-30-gmb-multi-country-office-senegal-update-quarterly-april-june-2025", "facts": [], "systems": [], "note": "No birth or death registration mentioned."}
+{"n": 175, "slug": "2025-03-31-gmb-multi-country-office-senegal-update-quarterly-january-march-2025", "facts": [], "systems": [], "note": "No birth or death registration mentioned."}

@@ -187,6 +187,7 @@ Digital civil registration was under way in 2026; national digital birth registr
 Registration was partly automated in 2024 and universal by UNICEF's count; national digital birth registration is not on record.
 
 - Statistics Botswana's Vital Statistics Report 2024 describes the Births and Deaths Registration System (BDRS) as a partially automated and decentralized system, introduced in 2003 and run through 35 district registration offices and 17 on-site registration points ([source, 2024](https://statsbots.org.bw/sites/default/files/publications/Vital%20Statistics%20Report%202024.pdf)).
+- Botswana's country presentation says the Births and Deaths Registration System is used to register births and deaths, with a National Birth Register of 2,143,471 entries since 1968 ([source, 2025-03](https://unstats.un.org/unsd/demographic-social/meetings/2025/migration-wk-sadc-20250317/Country%20-%20Botswana%20-%20Elements%20for%20country%20presentations.pdf)).
 
 ### Burkina Faso: 2 Nascent
 
@@ -311,7 +312,7 @@ Digital civil registration was under way in 2026; national digital birth registr
 
 Digital civil registration was under way in 2026; national digital birth registration is not on record.
 
-- The Direccao Nacional dos Registos e Notariado portal describes the e-RCEV electronic civil registration and vital statistics system, using USSD, SMS and web to register births and deaths, with proposed coverage of all civil registration centres ([source, 2026-08-28](https://civil.registos.gov.mz/crvs/Home/About)).
+- The Direccao Nacional dos Registos e Notariado portal describes the e-RCEV electronic civil registration and vital statistics system, using USSD, SMS and web to register births and deaths, with proposed coverage of all civil registration centres ([source, 2026-08-28](https://web.archive.org/web/20261113205947/http://civil.registos.gov.mz/crvs/Home/About)).
 - Jembi says Mozambique launched real-time digital birth registration in July 2024 by connecting MGDH-Birth and e-SiRCEV, piloted in 19 health facilities in Inhambane Province with over 11,589 newborns registered ([source, 2024-07](https://www.jembi.org/case-study/mozambique)).
 
 ### Niger: 2 Nascent

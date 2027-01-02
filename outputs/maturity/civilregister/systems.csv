@@ -38,6 +38,8 @@ BWA,Births and Deaths Registration System (BDRS),Botswana,civil,,"Department of 
 BWA,National Identification System (NIS),Botswana,other,,Department of Civil and National Registration,,2026-08-01-statistics-botswana-vital-statistics-report-2024
 BWA,Births and Deaths Registration System (BDRS),Botswana,civil,,Department of Civil and National Registration,,2021-06-01-bwa-vital-statistics-report-2019
 BWA,National Identification System (NIS),Botswana,other,,Department of Civil and National Registration,,2021-06-01-bwa-vital-statistics-report-2019
+BWA,Births and Deaths Registration System (BDRS),Births and Deaths Registration System (BDRS),civil,,Ministry of Labour and Home Affairs,,2025-03-01-bwa-sadc-regional-workshop-on-the-use-of-administrative-data-sources-for-m
+BWA,"Online Application and Registration of passports, citizenship, births and deaths",Online Application and Registration (births and deaths),civil,,Ministry of Labour and Home Affairs,,2024-04-10-bwa-ministry-improves-cross-border-travel
 CAF,MODERO civil registry modernisation project,Central African Republic,civil,,"MATDDL with CIVIPOL, EU-funded",,2026-02-23-modero-etat-civil-eu-civipol-oubanguimedias
 CAF,Projet d'appui a la modernisation de l'etat civil en RCA,Central African Republic,civil,,"CIVIPOL, EU grant, with MATD and DEC",,2026-01-01-projet-appui-modernisation-etat-civil-rca
 CAF,Registre National de l'État Civil (RNEC),Central African Republic,civil,,DGDEC / MATDDL,,2026-07-20-matddl-numerisation-etat-civil-training-oubangui
@@ -181,6 +183,7 @@ GIN,RAVEC,Guinea,civil,,ONECI,,2025-12-14-gin-etat-civil-guineen-la-refondation-
 GIN,Guinea civil registration digitalisation pilot project,Guinea,civil,,MATD,,2025-08-03-gin-modernisation-de-l-etat-civil-en-guinee-enabel-remet-un-important-lot
 GIN,Registre National de l'Etat Civil (RNEC),Guinea,civil,Digitech,PN-RAVEC,,2025-10-01-gin-constitution-du-registre-national-de-letat-civil-rnec-presentation-des
 GIN,numérisation de l'état civil,GIN,civil,,,commune,2026-12-07-gin-gbessia-extraits-naissance-numeriques-suspendus
+GIN,Biometric (digital) birth extracts,extraits de naissance biométriques,other,,,,2026-12-31-gin-penurie-papier-securise-extraits-naissance-biometriques
 GMB,Electronic Civil Registration and Vital Statistics (ECRVS),Gambia,civil,,Government of The Gambia,,2025-06-20-govt-integrate-id-cards-ecrvs-thepoint
 GMB,eCRVS,The Gambia,civil,,Ministry of Health,,2024-03-28 A Transformative Journey of Mass Birth Registration and Health Insurance in The Gambia
 GMB,eCRVS,The Gambia,civil,,Registrar General CRVS,,2026-07-18-uneca-fatty-overview-of-crvs-in-the-gambia
@@ -372,6 +375,7 @@ RWA,Irembo,Rwanda,other,web portal,MINICT,,2025-11-05-rwa-irembo-platform-transf
 RWA,NIDA electronic system,Rwanda NIDA civil registration,civil,,NIDA,,2026-09-01-rwa-over-7-2-million-rwandans-complete-biometric-enrolment-for-electronic
 RWA,Civil registration system,Civil registration system,civil,,National Identification Agency (NIDA),,2025-03-18-rwa-leveraging-interoperability-for-social-impact-in-rwanda
 RWA,Irembo,Rwanda,civil,Irembo,,,2026-12-21-cipesa-how-persons-with-disabilities-in-rwanda-are-claiming-their-place
+RWA,Civil Registration and Vital Statistics (CRVS),Civil Registration and Vital Statistics (CRVS),civil,,,,2026-03-18-rwa-what-to-know-about-digital-id-for-foreign-nationals
 SDN,South Gezira civil registry centre (Al-Hosh office),Sudan,civil,,"Civil registry, police",locality,2026-05-17-south-gezira-al-hosh-first-electronic-birth-certificate
 SDN,Civil registry (national number and birth certificate issuance),Sudan,other,,Gezira State civil registry administration,"state, locality",2026-04-29-gezira-umm-al-qura-civil-registry-relaunch
 SDN,"National registry (civil registry, Ministry of Interior)",Sudan,other,,Ministry of Interior civil registry,national,2026-03-16-sudan-health-civil-registry-digitisation-committee
@@ -415,12 +419,19 @@ SEN,Système de gestion des faits d'état civil,digitalisation des centres d'ét
 SEN,Sama État Civil,Sama Etat Civil,other,,ANEC,national,2026-12-10-sen-entretien-matar-ndao-digitalisation-etat-civil
 SEN,SAMA ETAT CIVIL,Senegal,other,,,,2026-12-16-sen-relance-identite-numerique-senin
 SEN,ANEC digitised civil registry,Senegal,civil,,National Civil Registry Agency (ANEC),,2026-12-17-senegal-integrated-digital-public-services-2027
+SEN,LGEC,LGEC,civil,,ANEC,,2026-07-29-sen-etat-davancement-du-18-juillet-2026-lanec-franchit-le-cap-des-70-de-de
+SEN,SAMA ETAT CIVIL,SAMA ETAT CIVIL,civil,,ANEC,,2026-07-29-sen-etat-davancement-du-18-juillet-2026-lanec-franchit-le-cap-des-70-de-de
+SEN,State-certified civil registration software,State-certified civil registration software,civil,,ANEC,,2026-01-27-sen-digitalisation-de-letat-civil-lanec-prevoit-dinstaller-un-logiciel-dan
+SEN,LGEC,LGEC,civil,,ANEC,,2025-11-21-sen-400-centres-detat-civil-deja-digitalises-dg-anec
+SEN,LGEC (Nekkal),LGEC / Nekkal,civil,,ANEC,,2025-11-25-sen-digitalisation
+SEN,Registre national de l'état civil,RNEC,civil,,ANEC,,2025-11-25-sen-digitalisation
 SLE,NCRA integrated CRVS and ID services,Sierra Leone,civil,,NCRA,"regional and district offices, mobile centres",2025-05-22-sle-civil-registration-in-sierra-leone-progress-and-policy-reforms
 SLE,NIN system,Sierra Leone,other,,NCRA,,2025-05-22-sle-civil-registration-in-sierra-leone-progress-and-policy-reforms
 SLE,digital birth registration system,Sierra Leone,civil,portable digital device,National Civil Registration Authority (NCRA),"district registration officers, community health centres",2026-10-06-sle-unicef-children-digital-public-infrastructure
 SLE,National Inmates Identity Management System,Sierra Leone,other,biometric registration,Sierra Leone Correctional Service,correctional centres,2026-09-18-sle-calabash-ncra-identity-day-inmates
 SLE,eCRVS,Sierra Leone,civil,single modular digital platform,NCRA,,2026-08-17-sle-93-of-sierra-leone-registered-with-unique-nins
 SLE,Civil Registration System,Civil Registration System,civil,,National Civil Registration Authority,,2024-08-20-sle-press-statement-by-the-director-general-national-civil-registration-au
+SLE,NCRA central digital database,NCRA central digital database,civil,,National Civil Registration Authority,,2025-08-29-sle-sierra-leone-knowledge-base-profile
 SOM,Unified Digital Civil Registration System,Somalia,civil,OpenCRVS,,"30 districts, 160 hospitals",2026-01-16 OpenCRVS Somalia Unified Digital Civil Registration System
 SOM,Unified Digital Civil Registration Service,Somalia,civil,,"Ministry of Interior, Federal Affairs and Reconciliation","19 pilot districts, central national database",2025-08-11 Somalia pilots 19-district digital civil registry
 SOM,Civil Registration Management and Vital Statistics System (CRMVS),Somalia,civil,NADRA,NIRA,,2025-01-14-somalia-civil-registration-overhaul
