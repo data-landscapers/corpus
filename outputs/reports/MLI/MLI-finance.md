@@ -1,6 +1,6 @@
 ---
 title: Mali: finance
-compiled: 2026-12-15
+compiled: 2027-01-02
 place: MLI
 ---
 
@@ -28,10 +28,10 @@ place: MLI
 <tr><th scope="row">Digitalisation of sub-national government</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">351</td><td class="num">1</td><td class="num">9</td><td class="num">299</td><td class="num">117</td><td class="num">38</td><td class="num">43</td><td class="num total">857</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">351</td><td class="num">1</td><td class="num">9</td><td class="num">299</td><td class="num">117</td><td class="num">38</td><td class="num">43</td><td class="num total">858</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/MLI/all-finance.html">Full table &mdash; 384 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/MLI/all-finance.html">Full table &mdash; 388 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/MLI/MLI-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -74,7 +74,7 @@ place: MLI
 <tr><th scope="row">National statistics</th><td class="num">62</td><td class="num">1</td><td class="num">2</td><td class="num">&lt;1</td><td class="num">2</td><td class="num zero"></td><td class="num total">68</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">31</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">31</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">14</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">14</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num">2</td><td class="num zero"></td><td class="num">2</td><td class="num">2</td><td class="num zero"></td><td class="num zero"></td><td class="num total">6</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num">2</td><td class="num zero"></td><td class="num">2</td><td class="num">2</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">7</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num zero"></td><td class="num zero"></td><td class="num">4</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">4</td></tr>
 <tr><th scope="row">Digital divides</th><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">1</td></tr>
 <tr><th scope="row">AI</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
@@ -85,6 +85,6 @@ place: MLI
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/MLI/finance.html">Full table &mdash; 109 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/MLI/finance.html">Full table &mdash; 113 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/MLI/MLI-nonstate.csv" download>&darr; Download CSV</a>
 </div>

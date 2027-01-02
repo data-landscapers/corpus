@@ -1,6 +1,6 @@
 ---
 title: Comoros: finance
-compiled: 2026-12-11
+compiled: 2027-01-02
 place: COM
 ---
 
@@ -12,14 +12,14 @@ place: COM
 <tr><th scope="row">Connectivity</th><td class="num">86</td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num">27</td><td class="num">&lt;1</td><td class="num total">113</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num zero"></td><td class="num zero"></td><td class="num">11</td><td class="num">10</td><td class="num">7</td><td class="num">&lt;1</td><td class="num total">28</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">2</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">1</td><td class="num">&lt;1</td><td class="num">1</td><td class="num total">5</td></tr>
-<tr><th scope="row">Digital Identity and CRVS</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">1</td></tr>
+<tr><th scope="row">Digital Identity and CRVS</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">2</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">1</td></tr>
 <tr><th scope="row">ICT Industry</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 </tbody>
 <tfoot><tr><th scope="row">All topics</th><td class="num">88</td><td class="num">1</td><td class="num">11</td><td class="num">13</td><td class="num">35</td><td class="num">2</td><td class="num total">150</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/COM/all-finance.html">Full table &mdash; 52 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/COM/all-finance.html">Full table &mdash; 53 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/COM/COM-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -51,13 +51,13 @@ place: COM
 <tr><th scope="row">Connectivity</th><td class="num">86</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">27</td><td class="num zero"></td><td class="num total">113</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num zero"></td><td class="num zero"></td><td class="num">11</td><td class="num">10</td><td class="num">7</td><td class="num zero"></td><td class="num total">28</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">2</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">3</td></tr>
-<tr><th scope="row">Digital Identity and CRVS</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">1</td></tr>
+<tr><th scope="row">Digital Identity and CRVS</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">2</td></tr>
 <tr><th scope="row">ICT Industry</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">88</td><td class="num">1</td><td class="num">11</td><td class="num">11</td><td class="num">34</td><td class="num">&lt;1</td><td class="num total">145</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">88</td><td class="num">1</td><td class="num">11</td><td class="num">11</td><td class="num">34</td><td class="num">&lt;1</td><td class="num total">146</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/COM/finance.html">Full table &mdash; 15 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/COM/finance.html">Full table &mdash; 16 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/COM/COM-nonstate.csv" download>&darr; Download CSV</a>
 </div>

@@ -1,6 +1,6 @@
 ---
 title: Zimbabwe: finance
-compiled: 2026-12-15
+compiled: 2027-01-02
 place: ZWE
 ---
 
@@ -12,27 +12,27 @@ place: ZWE
 <tr><th scope="row">Connectivity</th><td class="num">469</td><td class="num zero"></td><td class="num zero"></td><td class="num">22</td><td class="num">55</td><td class="num">33</td><td class="num">2</td><td class="num total">581</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">7</td><td class="num">1</td><td class="num">&lt;1</td><td class="num">17</td><td class="num">29</td><td class="num">26</td><td class="num zero"></td><td class="num total">81</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">9</td><td class="num">25</td><td class="num">28</td><td class="num zero"></td><td class="num total">62</td></tr>
-<tr><th scope="row">Other GovTech and e-Gov</th><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">10</td><td class="num">20</td><td class="num">27</td><td class="num">1</td><td class="num total">58</td></tr>
+<tr><th scope="row">Other GovTech and e-Gov</th><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">10</td><td class="num">21</td><td class="num">27</td><td class="num">1</td><td class="num total">59</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num">20</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">12</td><td class="num">5</td><td class="num">3</td><td class="num total">39</td></tr>
 <tr><th scope="row">Registries</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">3</td><td class="num">11</td><td class="num">10</td><td class="num zero"></td><td class="num total">25</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num">1</td><td class="num zero"></td><td class="num">3</td><td class="num">2</td><td class="num">4</td><td class="num">4</td><td class="num">1</td><td class="num total">14</td></tr>
-<tr><th scope="row">Training and skills</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">4</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">4</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num">1</td><td class="num zero"></td><td class="num">3</td><td class="num">2</td><td class="num">5</td><td class="num">4</td><td class="num">1</td><td class="num total">15</td></tr>
+<tr><th scope="row">Training and skills</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">4</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">4</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">1</td><td class="num">&lt;1</td><td class="num">2</td><td class="num total">3</td></tr>
 <tr><th scope="row">AI</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">1</td><td class="num zero"></td><td class="num">1</td><td class="num total">2</td></tr>
 <tr><th scope="row">Literacy</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">2</td><td class="num total">2</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">1</td></tr>
+<tr><th scope="row">Digital divides</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">1</td></tr>
 <tr><th scope="row">Data Exchange</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">1</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
-<tr><th scope="row">Digital divides</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Access to services</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Technical Capacity</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Rural digital data capture</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">498</td><td class="num">1</td><td class="num">7</td><td class="num">65</td><td class="num">157</td><td class="num">134</td><td class="num">11</td><td class="num total">874</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">498</td><td class="num">1</td><td class="num">7</td><td class="num">65</td><td class="num">160</td><td class="num">134</td><td class="num">11</td><td class="num total">877</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/ZWE/all-finance.html">Full table &mdash; 198 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/ZWE/all-finance.html">Full table &mdash; 212 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/ZWE/ZWE-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -74,19 +74,19 @@ place: ZWE
 <tr><th scope="row">Connectivity</th><td class="num">469</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">469</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num">20</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">20</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">7</td><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">9</td></tr>
-<tr><th scope="row">Other GovTech and e-Gov</th><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num">6</td><td class="num total">6</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num">1</td><td class="num zero"></td><td class="num">3</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">4</td></tr>
-<tr><th scope="row">Training and skills</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">4</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">4</td></tr>
+<tr><th scope="row">Other GovTech and e-Gov</th><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">1</td><td class="num">6</td><td class="num total">7</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num">1</td><td class="num zero"></td><td class="num">3</td><td class="num zero"></td><td class="num">1</td><td class="num">&lt;1</td><td class="num total">5</td></tr>
+<tr><th scope="row">Training and skills</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">4</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">4</td></tr>
 <tr><th scope="row">AI</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">1</td><td class="num zero"></td><td class="num total">1</td></tr>
-<tr><th scope="row">Digital divides</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
+<tr><th scope="row">Digital divides</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">1</td></tr>
 <tr><th scope="row">Rural digital data capture</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Innovation ecosystem</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">498</td><td class="num">1</td><td class="num">7</td><td class="num">1</td><td class="num">1</td><td class="num">6</td><td class="num total">514</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">498</td><td class="num">1</td><td class="num">7</td><td class="num">1</td><td class="num">4</td><td class="num">6</td><td class="num total">517</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/ZWE/finance.html">Full table &mdash; 86 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/ZWE/finance.html">Full table &mdash; 100 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/ZWE/ZWE-nonstate.csv" download>&darr; Download CSV</a>
 </div>

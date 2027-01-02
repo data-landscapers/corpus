@@ -1,6 +1,6 @@
 ---
 title: Eritrea: finance
-compiled: 2026-12-11
+compiled: 2027-01-02
 place: ERI
 ---
 
@@ -11,12 +11,12 @@ place: ERI
 <tbody>
 <tr><th scope="row">National statistics</th><td class="num">2</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">3</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">&lt;1</td><td class="num">1</td><td class="num zero"></td><td class="num total">1</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">0</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 </tbody>
 <tfoot><tr><th scope="row">All topics</th><td class="num">2</td><td class="num">1</td><td class="num">&lt;1</td><td class="num total">4</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/ERI/all-finance.html">Full table &mdash; 10 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/ERI/all-finance.html">Full table &mdash; 11 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/ERI/ERI-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -31,12 +31,12 @@ place: ERI
 <tbody>
 <tr><th scope="row">National statistics</th><td class="num">2</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">3</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">&lt;1</td><td class="num">1</td><td class="num zero"></td><td class="num total">1</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">0</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num total">&lt;1</td></tr>
 </tbody>
 <tfoot><tr><th scope="row">All topics</th><td class="num">2</td><td class="num">1</td><td class="num">&lt;1</td><td class="num total">4</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/ERI/finance.html">Full table &mdash; 10 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/ERI/finance.html">Full table &mdash; 11 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/ERI/ERI-nonstate.csv" download>&darr; Download CSV</a>
 </div>

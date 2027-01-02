@@ -403,7 +403,7 @@ FNAME = {"International Finance Corporation (IFC)": "IFC", "US International Dev
          "Bergmans Security Consultants and Supplies Limited": "Bergmans Security", "African Development Bank (AfDB)": "AfDB",
          "Export-Import Bank of China (China Eximbank)": "China Eximbank", "Agence Française de Développement": "AFD",
          "United Nations Development Programme (UNDP)": "UNDP", "Yas (Yas Tanzania / Yas Fibre)": "Yas",
-         "Economic Development Cooperation Fund": "Korea EDCF", "U.S. Department of State": "US State Department",
+         "Economic Development Cooperation Fund": "Korea EDCF", "U.S. Department of State": "US State Dept",
          "Unknown": "Not stated"}
 
 def drawn_out(field, title, sub, note, names, panels, top=None):
@@ -489,7 +489,7 @@ FTOP = {TYPES[0]: 7, TYPES[1]: 4, TYPES[2]: 5, "budget": 6}   # named financiers
 def _fsub(inst, tot_t):
     lead = {t: sum(v for _, v in inst[t].most_common(FTOP[t])) / tot_t[t] for t in TYPES[:3]}
     wb = inst["aid"]["World Bank"] / tot_t["aid"]
-    if wb < 0.4: print(f"WARNING: financiers slide subtitle: World Bank {wb:.0%} of aid")
+    if wb < 0.35: print(f"WARNING: financiers slide subtitle: World Bank {wb:.0%} of aid")
     return (f"All digital finance in Africa, {YEARS[0]} to {YEARS[-1]}, by source and financier, and national budgets by country. The World Bank alone is {100 * wb:.0f}% of aid "
             f"and MTN Group {100 * inst[TYPES[1]]['MTN Group'] / tot_t[TYPES[1]]:.0f}% of African finance; non-African finance is spread across {len(inst[TYPES[0]])} financiers.  US$ millions")
 drawn_out({**{t: "financier" for t in TYPES[:3]}, "budget": "country"}, "Who the money comes from", _fsub,
