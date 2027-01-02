@@ -181,7 +181,7 @@ The capital registers its taxpayers digitally and one commune outside it began i
 
 Two local government areas in one state registered payers digitally from 2017; no source found says how many record across the country.
 
-*Register survey.*
+*Register survey; Advancing.*
 
 - The article describes an app in which LGA revenue agents register payers, businesses and vehicles and collect and print receipts, on a taxpayers' database, in Oredo and Egor LGAs, Edo State ([source, 2017-03](https://www.akamai.university/uploads/1/2/7/7/127725089/pjst19_2_242.pdf)).
 - The authors say 2 of Edo State's 18 LGAs (Oredo and Egor) use the automated collection system, introduced in March 2017; the text elsewhere says 19 LGAs ([source, 2017-03](https://www.akamai.university/uploads/1/2/7/7/127725089/pjst19_2_242.pdf)).
