@@ -90,6 +90,7 @@ KEN,NEMIS,Kenya,emis,,Ministry of Education,,2025-06-03-ken-serikali-yatupa-nemi
 KEN,KEMIS,Kenya,emis,,Ministry of Education,,2025-06-03-ken-serikali-yatupa-nemis-ya-uhuru-yazindua-kemis-kusajili-wanafunzi-gredi
 KEN,Kenya Education Management Information System (KEMIS),Kenya,emis,,Ministry of Education,,2026-12-31-ken-ghost-schools-learners-scandal-senior-education-officials-face-arrests
 KEN,National Education Management Information System (NEMIS),Kenya,emis,,Ministry of Education,,2026-12-31-ken-ghost-schools-learners-scandal-senior-education-officials-face-arrests
+KEN,NEMIS,Kenya,emis,,,,2024-08-02-ken-kenyas-maisha-namba-project-balancing-digital-innovation-with-human-ri
 LBR,EMIS 2.0,Liberia,emis,,Ministry of Education,,2026-02-04-lbr-strengthening-emis-through-peer-learning-how-liberia-is-leading-its-ow
 LBR,"Liberia EMIS (EMIS 1.0 paper-based, EMIS 2.0 planned)",Liberia,emis,ODK for data collection; DHIS2 integration planned,Ministry of Education,"national, with county EMIS hubs planned in 15 counties",2025-10-01-iped-liberia-emis-peer-review
 LBR,Liberia EMIS (EMIS 2.0),Liberia,emis,,Ministry of Education,,2025-09-02-liberia-au-iped-emis-peer-review-report
@@ -140,6 +141,8 @@ NGA,Digital Nigeria Education Management Information System,Nigeria,emis,,Federa
 NGA,Nigerian Education Repository Data Bank,Nigeria,other,,Federal Ministry of Education,,2026-09-09-nga-thestar-nysc-learner-identification-number-records-link
 NGA,EdoEMIS,Nigeria (Edo State),other,DHIS2,Edo State Ministry of Education,state,2025-05-30-dhis2-school-reporting-edo-state
 NGA,Bauchi State Education Management Information System,Education Management Information System,other,,Bauchi State Government,state,2026-12-10-nga-project-bridge-northeast-bauchi-groundbreaking
+NGA,Nigeria Education Data Infrastructure (NEDI),Nigeria,emis,,,,2026-12-31-nigeria-edtech-strategy-completion-note
+NGA,Digital National Education Management Information System,Digital National Education Management Information System,emis,,Federal Ministry of Education,,2026-11-05-nga-punch-26-education-initiatives-alausa
 RWA,School Data Management System (SDMS),SDMS,emis,web-based,MINEDUC with UNICEF and GPE support,"school, district, ministry",2025-07-02-rwa-unicef-sdms-school-data-management
 RWA,SDMS,School Data Management System,emis,,,,2023-06-21-rwa-gpe-camis-sdms-unique-id
 RWA,CA-MIS,Comprehensive Assessment Management Information System,other,USSD and web,NESA,,2023-06-21-rwa-gpe-camis-sdms-unique-id
