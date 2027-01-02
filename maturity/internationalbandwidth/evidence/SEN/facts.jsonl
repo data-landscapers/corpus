@@ -38,3 +38,4 @@
 {"n": 141, "slug": "2026-12-11-xaf-algeria-seeks-to-expand-trans-saharan-fiber-backbone-across-africa", "facts": [{"sub_indicator": "routes", "aspect": "routes", "value": "two", "fact": "The article, citing TeleGeography's Submarine Cable Map, says Senegal has five submarine cables.", "as_of": "2026-12-11", "date_precision": "day", "system": "submarine cables", "class": "route"}], "systems": [], "note": ""}
 {"n": 145, "slug": "2026-12-15-orange-djoliba-capacite-terrestre", "facts": [], "systems": [], "note": "Does not say this country's international traffic runs over Djoliba; no cable landing stated."}
 {"n": 151, "slug": "2026-10-01-2026-iiag-scorecard-senegal", "facts": [], "systems": [], "note": "Index scores only; no fibre route or cable mentioned."}
+{"n": 154, "slug": "2026-12-31-sen-digital-ministry-2026-review-esenegal", "facts": [], "systems": [], "note": "Nothing on submarine cables or cross-border fibre."}
