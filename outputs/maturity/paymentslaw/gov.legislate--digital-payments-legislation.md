@@ -431,9 +431,10 @@ Lesotho's 2014 payment systems act is in force; a bill to replace it and license
 
 ### Tanzania: 3 Established
 
-Tanzania's 2015 National Payment Systems Act is in force and covers electronic money; no source found says whether non-banks are licensed under it.
+Tanzania's 2015 payment systems law is in force and transfers between providers must use the instant switch; non-bank licensing is not stated.
 
 - The National Payment Systems Act, 2015 (Act No. 4 of 2015, assented 25 April 2015, gazetted 22 May 2015) regulates payment systems, payment instruments and electronic money under Bank of Tanzania licensing, applies to Mainland Tanzania and Zanzibar, and is recorded as codified in Chapter 437, Revised Edition 2023; the commencement date is by ministerial notice and is not given in the document, so the gazette date is used ([source, 2015-05-22](https://bot.go.tz/Publications/Acts,%20Regulations,%20Circulars,%20Guidelines/Acts/en/2020030902433783.pdf)).
+- TanzaniaInvest, reporting a Bank of Tanzania and FSDT case study, says participation in TIPS is mandatory for inter-provider transactions, with 45 financial service providers connected by the end of 2024 ([source, 2024](https://www.tanzaniainvest.com/finance/banking/tips-payment-system-bot-fsdt-report-2024)).
 
 ### Zambia: 3 Established
 
