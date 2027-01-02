@@ -1,6 +1,6 @@
 ---
 title: Ethiopia: finance
-compiled: 2026-12-19
+compiled: 2027-01-02
 place: ETH
 ---
 
@@ -15,7 +15,7 @@ place: ETH
 <tr><th scope="row">National statistics</th><td class="num">14</td><td class="num zero"></td><td class="num">5</td><td class="num">52</td><td class="num">17</td><td class="num">59</td><td class="num total">146</td></tr>
 <tr><th scope="row">Sectoral management information systems</th><td class="num">69</td><td class="num">4</td><td class="num">12</td><td class="num">17</td><td class="num">33</td><td class="num">11</td><td class="num total">146</td></tr>
 <tr><th scope="row">AI</th><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">10</td><td class="num">9</td><td class="num">45</td><td class="num total">64</td></tr>
-<tr><th scope="row">Digital Payments and Fintech</th><td class="num">28</td><td class="num zero"></td><td class="num">1</td><td class="num">21</td><td class="num">1</td><td class="num">&lt;1</td><td class="num total">52</td></tr>
+<tr><th scope="row">Digital Payments and Fintech</th><td class="num">38</td><td class="num">2</td><td class="num">1</td><td class="num">21</td><td class="num">1</td><td class="num">&lt;1</td><td class="num total">63</td></tr>
 <tr><th scope="row">Registries</th><td class="num">31</td><td class="num zero"></td><td class="num">4</td><td class="num">4</td><td class="num">3</td><td class="num">2</td><td class="num total">43</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">7</td><td class="num">7</td><td class="num">7</td><td class="num total">21</td></tr>
 <tr><th scope="row">Training and skills</th><td class="num">3</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">15</td><td class="num zero"></td><td class="num">1</td><td class="num total">19</td></tr>
@@ -36,10 +36,10 @@ place: ETH
 <tr><th scope="row">Digital divides</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Standards</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">418</td><td class="num">117</td><td class="num">1,745</td><td class="num">514</td><td class="num">179</td><td class="num">498</td><td class="num total">3,471</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">428</td><td class="num">119</td><td class="num">1,745</td><td class="num">514</td><td class="num">179</td><td class="num">498</td><td class="num total">3,483</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/ETH/all-finance.html">Full table &mdash; 587 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/ETH/all-finance.html">Full table &mdash; 590 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/ETH/ETH-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -85,7 +85,7 @@ place: ETH
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">24</td><td class="num">35</td><td class="num">&lt;1</td><td class="num">36</td><td class="num">1</td><td class="num">41</td><td class="num total">137</td></tr>
 <tr><th scope="row">Sectoral management information systems</th><td class="num">69</td><td class="num">4</td><td class="num">12</td><td class="num">8</td><td class="num">21</td><td class="num">1</td><td class="num total">116</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">14</td><td class="num zero"></td><td class="num">5</td><td class="num">&lt;1</td><td class="num">1</td><td class="num">50</td><td class="num total">71</td></tr>
-<tr><th scope="row">Digital Payments and Fintech</th><td class="num">28</td><td class="num zero"></td><td class="num">1</td><td class="num">21</td><td class="num">1</td><td class="num">&lt;1</td><td class="num total">52</td></tr>
+<tr><th scope="row">Digital Payments and Fintech</th><td class="num">38</td><td class="num">2</td><td class="num">1</td><td class="num">21</td><td class="num">1</td><td class="num">&lt;1</td><td class="num total">63</td></tr>
 <tr><th scope="row">Registries</th><td class="num">31</td><td class="num zero"></td><td class="num">4</td><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">36</td></tr>
 <tr><th scope="row">Training and skills</th><td class="num">3</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">15</td><td class="num zero"></td><td class="num">1</td><td class="num total">19</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num">7</td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num">6</td><td class="num zero"></td><td class="num total">13</td></tr>
@@ -104,10 +104,10 @@ place: ETH
 <tr><th scope="row">Data protection</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">418</td><td class="num">117</td><td class="num">1,745</td><td class="num">329</td><td class="num">40</td><td class="num">267</td><td class="num total">2,916</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">428</td><td class="num">119</td><td class="num">1,745</td><td class="num">329</td><td class="num">40</td><td class="num">267</td><td class="num total">2,928</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/ETH/finance.html">Full table &mdash; 217 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/ETH/finance.html">Full table &mdash; 220 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/ETH/ETH-nonstate.csv" download>&darr; Download CSV</a>
 </div>

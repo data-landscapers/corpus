@@ -1,6 +1,6 @@
 ---
 title: Kenya: finance
-compiled: 2026-12-23
+compiled: 2027-01-02
 place: KEN
 ---
 
@@ -12,7 +12,7 @@ place: KEN
 <tr><th scope="row">Connectivity</th><td class="num">156</td><td class="num">23</td><td class="num">419</td><td class="num">98</td><td class="num">2,118</td><td class="num">180</td><td class="num total">2,995</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num">378</td><td class="num">50</td><td class="num zero"></td><td class="num">3</td><td class="num">153</td><td class="num">2</td><td class="num total">587</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">101</td><td class="num">2</td><td class="num">&lt;1</td><td class="num">33</td><td class="num">297</td><td class="num">48</td><td class="num total">482</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num">105</td><td class="num">5</td><td class="num">3</td><td class="num">22</td><td class="num">195</td><td class="num">19</td><td class="num total">350</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num">105</td><td class="num">5</td><td class="num">3</td><td class="num">22</td><td class="num">198</td><td class="num">19</td><td class="num total">353</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">3</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num">77</td><td class="num">123</td><td class="num">139</td><td class="num total">343</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">84</td><td class="num">5</td><td class="num zero"></td><td class="num">9</td><td class="num">35</td><td class="num">8</td><td class="num total">142</td></tr>
 <tr><th scope="row">ICT Industry</th><td class="num">31</td><td class="num zero"></td><td class="num">65</td><td class="num">5</td><td class="num">6</td><td class="num zero"></td><td class="num total">108</td></tr>
@@ -25,9 +25,9 @@ place: KEN
 <tr><th scope="row">Innovation ecosystem</th><td class="num">10</td><td class="num">24</td><td class="num">&lt;1</td><td class="num">1</td><td class="num zero"></td><td class="num">1</td><td class="num total">36</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num">2</td><td class="num">1</td><td class="num">&lt;1</td><td class="num">6</td><td class="num">1</td><td class="num">8</td><td class="num total">17</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">2</td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num">4</td><td class="num">2</td><td class="num total">9</td></tr>
-<tr><th scope="row">Rural digital data capture</th><td class="num">1</td><td class="num zero"></td><td class="num">3</td><td class="num zero"></td><td class="num">5</td><td class="num zero"></td><td class="num total">9</td></tr>
 <tr><th scope="row">AI</th><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">3</td><td class="num">1</td><td class="num">2</td><td class="num total">8</td></tr>
 <tr><th scope="row">Literacy</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">1</td><td class="num zero"></td><td class="num">1</td><td class="num">4</td><td class="num total">6</td></tr>
+<tr><th scope="row">Rural digital data capture</th><td class="num">1</td><td class="num zero"></td><td class="num">3</td><td class="num zero"></td><td class="num">2</td><td class="num zero"></td><td class="num total">6</td></tr>
 <tr><th scope="row">Open data</th><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">2</td><td class="num">2</td><td class="num">2</td><td class="num total">5</td></tr>
 <tr><th scope="row">Digital divides</th><td class="num">1</td><td class="num">3</td><td class="num">2</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">5</td></tr>
 <tr><th scope="row">Public debate and participation in policymaking</th><td class="num">2</td><td class="num zero"></td><td class="num">1</td><td class="num">0</td><td class="num zero"></td><td class="num zero"></td><td class="num total">4</td></tr>
@@ -82,7 +82,7 @@ place: KEN
 <tr><th scope="row">Connectivity</th><td class="num">156</td><td class="num">23</td><td class="num">419</td><td class="num">12</td><td class="num">2,100</td><td class="num">143</td><td class="num total">2,853</td></tr>
 <tr><th scope="row">Data Storage</th><td class="num">378</td><td class="num">50</td><td class="num zero"></td><td class="num zero"></td><td class="num">147</td><td class="num zero"></td><td class="num total">575</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">101</td><td class="num">2</td><td class="num">&lt;1</td><td class="num">1</td><td class="num">236</td><td class="num">1</td><td class="num total">342</td></tr>
-<tr><th scope="row">Sectoral management information systems</th><td class="num">105</td><td class="num">5</td><td class="num">3</td><td class="num">7</td><td class="num">175</td><td class="num">&lt;1</td><td class="num total">296</td></tr>
+<tr><th scope="row">Sectoral management information systems</th><td class="num">105</td><td class="num">5</td><td class="num">3</td><td class="num">7</td><td class="num">178</td><td class="num">&lt;1</td><td class="num total">299</td></tr>
 <tr><th scope="row">ICT Industry</th><td class="num">31</td><td class="num zero"></td><td class="num">65</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">96</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">84</td><td class="num">5</td><td class="num zero"></td><td class="num zero"></td><td class="num">5</td><td class="num zero"></td><td class="num total">94</td></tr>
 <tr><th scope="row">Training and skills</th><td class="num">44</td><td class="num">&lt;1</td><td class="num">11</td><td class="num">1</td><td class="num">20</td><td class="num">14</td><td class="num total">89</td></tr>
@@ -91,9 +91,9 @@ place: KEN
 <tr><th scope="row">Innovation ecosystem</th><td class="num">10</td><td class="num">24</td><td class="num">&lt;1</td><td class="num">1</td><td class="num zero"></td><td class="num">1</td><td class="num total">36</td></tr>
 <tr><th scope="row">Data protection</th><td class="num">&lt;1</td><td class="num">31</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">31</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num">2</td><td class="num">1</td><td class="num">&lt;1</td><td class="num">5</td><td class="num zero"></td><td class="num">4</td><td class="num total">11</td></tr>
-<tr><th scope="row">Rural digital data capture</th><td class="num">1</td><td class="num zero"></td><td class="num">3</td><td class="num zero"></td><td class="num">5</td><td class="num zero"></td><td class="num total">9</td></tr>
 <tr><th scope="row">AI</th><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">3</td><td class="num">1</td><td class="num">2</td><td class="num total">8</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num">1</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">5</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">6</td></tr>
+<tr><th scope="row">Rural digital data capture</th><td class="num">1</td><td class="num zero"></td><td class="num">3</td><td class="num zero"></td><td class="num">2</td><td class="num zero"></td><td class="num total">6</td></tr>
 <tr><th scope="row">Digital divides</th><td class="num">1</td><td class="num">3</td><td class="num">2</td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">5</td></tr>
 <tr><th scope="row">Geospatial data</th><td class="num">2</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">3</td><td class="num zero"></td><td class="num total">5</td></tr>
 <tr><th scope="row">Public debate and participation in policymaking</th><td class="num">2</td><td class="num zero"></td><td class="num">1</td><td class="num">0</td><td class="num zero"></td><td class="num zero"></td><td class="num total">4</td></tr>
