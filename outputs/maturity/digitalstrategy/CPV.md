@@ -2,7 +2,7 @@
 
 ## National strategy
 
-**Governance and finance.** On 25 November 2025 the Estratégia para a Economia Digital de Cabo Verde was [presented to the Conselho Consultivo da Economia Digital](<https://www.governo.cv/a-economia-digital-e-um-pilar-estrategico-para-o-crescimento-de-cabo-verde-ministro-olavo-correia/>). The Vice-Prime Minister chairs the council.
+**Governance and finance.** On 25 November 2025 the Estratégia para a Economia Digital de Cabo Verde was [presented to the Conselho Consultivo da Economia Digital](<https://www.governo.cv/a-economia-digital-e-um-pilar-estrategico-para-o-crescimento-de-cabo-verde-ministro-olavo-correia/>). The Vice-Prime Minister chairs the council. In December 2026 Inforpress reported that [the telecommunications and digital economy directorate lists coordinating the strategy among its duties](<https://www.inforpress.cv/pt/novos-dirigentes-da-cvti-pro-empresa-dge-e-dgted-assumem-compromisso-com-prioridades-nacionais-de-desenvolvimento>).
 
 **Standing.** [Resolução 72/2026](<https://boe.incv.cv/Bulletins/DownloadAct?id=101313>) lists it as approved in September 2024. The Agenda Digital de Cabo Verde 2035 is in preparation, as that resolution only [establishes its bases](<https://boe.incv.cv/Bulletins/DownloadAct?id=101313>).
 

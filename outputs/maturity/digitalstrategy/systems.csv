@@ -590,6 +590,7 @@ CPV,Estratégia para a Governação Digital de Cabo Verde 2021-2024,Estratégia 
 CPV,Plano de Ação de Governação Digital 2023-2025,Plano de Ação de Governação Digital 2023-2025,government,,Government of Cabo Verde,,2026-05-07-cpv-resolucao-n-o-72-2026
 CPV,Plano Estratégico de Desenvolvimento Sustentável (PEDS II) 2022-2026,Plano Estratégico de Desenvolvimento Sustentável (PEDS II) 2022-2026,development-plan,,Government of Cabo Verde,,2026-05-07-cpv-resolucao-n-o-72-2026
 CPV,Agenda Digital 2035,Agenda Digital 2035,national,,,,2026-12-19-cpv-a-ia-e-a-nova-geografia-da-desigualdade
+CPV,Estratégia nacional para a economia digital,CPV,national,,DGTED,,2026-12-30-cpv-novos-dirigentes-dgted-economia-digital
 DJI,Eastern Africa Regional Digital Integration Project (EARDIP),EARDIP,programme,,"EAC, financed by the World Bank","regional, with Djibouti, Ethiopia, Kenya, Somalia, South Sudan",2026-09-24-xea-igad-regional-coordination-workshop-digital-integration
 DJI,Eastern Africa Regional Digital Integration Project (EARDIP),EARDIP,programme,,"EAC, financed by the World Bank","regional, with Djibouti, Ethiopia, Kenya, Somalia, South Sudan",2026-09-23-eac-igad-eardip-regional-digital-integration-workshop
 DJI,National AI Strategy 2026-2030,Stratégie nationale d'IA 2026-2030,thematic,,Ministry Delegate for Digital Economy and Innovation,national,2026-09-18-dji-techreviewafrica-dco-ai-cooperation
@@ -1365,6 +1366,7 @@ LBY,E-Libya,E-Libya (e-government strategy),government,,Ministry of Communicatio
 LBY,digital development agenda,Digital development agenda,national,,General Information Authority with ESCWA,,2024-09-05-lby-escwa-digital-development-agenda-workshop
 LBY,Digital Transformation Strategy,LBY,national,,,,2026-11-01-lby-libya-pp-26
 LBY,الاستراتيجية الوطنية للتحول الرقمي,National digital transformation strategy,national,,,,2026-12-29-lby-gia-ifap-national-pathways
+LBY,National digital transformation strategy,الاستراتيجية الوطنية للتحول الرقمي,national,,General Information Authority,,2026-12-30-lby-gia-ifap-unesco-commission-meeting
 LSO,AI strategy,"Lesotho AI strategy (classified as published, revision under way)",thematic,,,,2026-10-01-xss-world-bank-africa-economic-update-october-2026-ai-readiness
 LSO,"Electronic Transactions and Communications Bill, 2026","Electronic Transactions and Communications Bill, 2026",directive,,MICSTI,national,2026-09-30-lso-itweb-electronic-transactions-bill-2026
 LSO,National Digital Transformation Strategy,National Digital Transformation Strategy,national,,MICSTI,national,2026-09-29-lso-gov-cto125-commonwealth-digital-leaders
@@ -2403,6 +2405,7 @@ SLE,MOSIP national digital ID pilot,digital ID pilot with MOSIP,programme,MOSIP 
 SLE,Sierra Leone Digital Transformation Project (P177077),Digital Transformation Project,programme,,Ministry of Finance (borrower); Ministry of Information and Communications (implementing agency),"US$50 million IDA grant at concept stage, estimated Board date 31 May 2022; components on enabling environment, connectivity and e-government",2021-10-21-sierra-leone-digital-transformation-project-pid-concept-stage
 SLE,National Data Governance Strategy,Sierra Leone,thematic,,MoCTI,,2025-08-13-sle-sierra-leone-leads-bringing-the-au-data-policy-framework-to-life
 SLE,National Digital Development Strategy,Sierra Leone,national,,"Ministry of Communication, Technology and Innovation",,2025-12-18-worldbank-govtech-dataset-dec2025
+SLE,National Digital Development Strategy,Sierra Leone,national,,Government of Sierra Leone,,2025-05-29-xaf-dpi-can-be-transformative-for-africa-s-digital-future-civil-society-ha
 SOM,National Digital Public Infrastructure Strategy,National Digital Public Infrastructure Strategy,thematic,,Government with the World Bank,national; stated as under active development,2026-08-19-sonna-somalia-chinese-tech-import-megawatt-analysis
 SOM,National Transformation Plan (2025-2029),National Transformation Plan (2025-2029),development-plan,,Government of Somalia,national; the new ID working group is said to advance its objectives,2026-06-28-somalia-nira-national-id-public-service-integration-working-group
 SOM,National IPv6 strategy,national IPv6 strategy,thematic,,National Communications Authority,national; adopted February 2025 per the article,2026-06-12-somalia-ipv6-migration
@@ -2704,6 +2707,7 @@ TZA,e-Government Strategy 2022,Tanzania,government,,Public Service Management (u
 TZA,Ninth strategic plan 2026-2030,Tanzania Posts Corporation,ministry-plan,,Tanzania Posts Corporation,,2026-12-04-tza-post-ai-drones-strategy
 TZA,Development Vision 2050,Development Vision 2050,development-plan,,government,,2026-12-18-tza-yas-highlights-digital-access-gap-despite-wider-network-coverage
 TZA,Updated Tanzania National Broadband Strategy 2026/2027-2030/2031,Mkakati wa Taifa wa Intaneti ya Kasi,thematic,,government,,2026-06-11-tza-wadau-washiriki-kutoa-maoni-ya-kuboresha-mkakati-wa-taifa-wa-intaneti
+TZA,"Tanzania Digital Economy Strategic Framework, 2024",10-year Digital Economy Strategy Framework,national,,,,2024-10-29-tza-tanzania-s-digital-transformation-the-foundation-of-a-10-year-economic
 UGA,UPPC 2023-2028 Strategic Plan,UPPC 2023-2028 Strategic Plan,ministry-plan,,Uganda Printing and Publishing Corporation,the Corporation's own products and systems,2026-10-07-uga-uppc-free-e-gazette-access
 UGA,standalone AI Strategy,AI Strategy,thematic,,,being worked on,2026-10-01-xss-world-bank-africa-economic-update-october-2026-ai-readiness
 UGA,MTN ACE,MTN ACE,programme,,"MTN Uganda Foundation, implemented by Centenary Technology Services",regional university hubs,2026-09-09-uga-busitema-mtn-ict-spark-hub-second-launch
@@ -2915,6 +2919,7 @@ ZAF,Home Affairs Digital Transformation Strategy,South Africa,ministry-plan,,Dep
 ZAF,National e-Government Strategy and Roadmap,South Africa,government,,Department of Telecommunications and Postal Services,,2017-11-10-zaf-national-e-government-strategy-and-roadmap-notice-886
 ZAF,National Development Plan 2030,South Africa,development-plan,,National Planning Commission,,2012-01-01-zaf-npc-national-development-plan-2030
 ZAF,Medium Term Development Plan 2024-2029,South Africa,development-plan,,"Department of Planning, Monitoring and Evaluation",,2025-03-01-zaf-dpme-medium-term-development-plan-2024-2029
+ZAF,MyMzansi Digital Transformation Roadmap,South Africa,national,,,,2025-11-04-xaf-world-bank-and-google-activate-partnership-to-reach-100-million-with-a
 ZMB,National Artificial Intelligence Strategy 2024-2026,National Artificial Intelligence Strategy 2024-2026,thematic,,Ministry of Technology and Science,"national; six pillars (international collaboration, policy and regulation, human capital, infrastructure, research and innovation, industry development); drafted with technical support from the Tony Blair Institute",2026-09-01-gcg-analysis-national-ai-strategies-africa
 ZMB,National Digital Transformation Programme,National Digital Transformation Programme,programme,,Ministry of Technology and Science,national; more than 300 communication towers built since 2022 in underserved and rural areas,2026-07-27-comesa-idea-annual-digital-forum-launch-lusaka
 ZMB,IDEA Programme,Inclusive Digitalisation for East and Southern Africa (IDEA) Programme,regional,,"COMESA Secretariat, World Bank-funded","regional; implemented in Zambia, DRC, Malawi and Angola under Phase I",2026-07-27-comesa-idea-annual-digital-forum-launch-lusaka
@@ -2978,6 +2983,7 @@ ZMB,Zambia Social Registry,,programme,,"GRZ; Cabinet Memorandum approved April 2
 ZMB,Digital Zambia Acceleration Project (P505094),,programme,,World Bank financed,national; described as recently approved,2025-11-10-zambia-gewel2-additional-financing-project-paper
 ZMB,SZI e-Government plan,,government,,Smart Zambia Institute,"public sector; target of 1,578 electronic services, 400 on-boarded a year",2023-01-01-review-of-operations-and-management-of-smart-zambia-national-assembly
 ZMB,National Electronic Government Plan (NeGP) 2023-2026,Zambia,government,,SMART Zambia Institute,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
+ZMB,Digital Transformation Strategy for public services,Digital Transformation Strategy for public services,government,,Smart Zambia Institute,,2024-11-22-zmb-zambia-launches-ai-strategy-to-boost-jobs-economy
 ZWE,National AI Strategy 2026–2030,Zimbabwe National AI Strategy 2026–2030,thematic,,"Ministry of ICT, Postal and Courier Services",,2026-09-22-zwe-unga81-digital-inclusion-ai-roadmap
 ZWE,National Development Strategy 2 (NDS2),NDS2,development-plan,,,digital inclusion initiatives implemented under it,2026-09-22-zwe-unga81-digital-inclusion-ai-roadmap
 ZWE,Vision 2030,Vision 2030,development-plan,,,,2026-09-22-zwe-unga81-digital-inclusion-ai-roadmap
