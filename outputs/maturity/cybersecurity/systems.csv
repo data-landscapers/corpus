@@ -159,6 +159,8 @@ CIV,Plateforme de lutte contre la cybercriminalité (PLCC),Plateforme de lutte c
 CIV,Agence nationale de la sécurité des systèmes d'information (ANSSI),ANSSI,response,,,,2026-12-22-aip-consortium-osc-droits-numeriques
 CIV,ANSSI,Agence Nationale de la Sécurité des Systèmes d'Information,response,,,,2026-03-01-civ-les-grands-axes-de-priorites-budget-2026
 CIV,ANSSI,ANSSI,response,,,,2026-12-28-civ-ecommerce-face-au-mobile-money
+CIV,CI-CERT,Côte d'Ivoire,response,signalement.anssi.gouv.ci,ANSSI Côte d'Ivoire,,2026-12-31-civ-anssi-alerte-fraudes-financieres-mobile
+CIV,ANSSI,ANSSI,response,,,,2026-12-21-civ-annexe-4-dppd-pap-2027-2029-companion
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,2026-01-21-antic-cirt-cybersecurity-systems-patnuc-techafricanews
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,"2026-01-27 Cameroon deploys cybersecurity system to protect DPI, boost digital trust"
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,2026-01-01-world-bank-cmr-2026-antic-cirt-cybersecurity-patnuc-bw07
@@ -431,6 +433,8 @@ GHA,Cyber Security Authority,Cyber Security Authority (CSA),response,,,,2026-12-
 GHA,Cyber Security Authority,Cyber Security Authority,response,csa.gov.gh,Cyber Security Authority,,2026-12-27-gha-comms-ministry-scam-report-links-fixed
 GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2026-12-27-what-the-november-cyber-attacks-mean-for-ghanas-fintech-ecosystem-ii
 GHA,Financial sector CERT,Financial sector CERT led by the Bank of Ghana,other,,Bank of Ghana,,2026-12-27-what-the-november-cyber-attacks-mean-for-ghanas-fintech-ecosystem-ii
+GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2024-06-01-gha-csa-develops-framework-to-guide-online-behaviour
+GHA,Cybersecurity Authority,Cybersecurity Authority,response,,,,2024-05-30-gha-5g-mobile-broadband-services-will-be-transformative-and-affordable-to
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-09-12-anssi-guinee-alerte-manipulations-par-ia
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-04-18-anssi-atelier-validation-pssie
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2016-01-01-guinea-loi-l2016-037-an-cybersecurite-protection-donnees
@@ -452,6 +456,7 @@ GMB,National Cybersecurity Commission (NCSC),NCSC,other,,,,2022-09-01-gambia-nat
 GMB,National Cybersecurity committee,National Cybersecurity committee (NCSE),response,,Ministry of Communications and Digital Economy,,2024-01-26-gmb-fatunetwork-mocde-2023-achievements
 GMB,gmCSIRT,The Gambia Computer Security Incident Response Team,response,,Public Utilities Regulatory Authority,,2026-04-22-gmb-gmcsirt-rfc-2350
 GMB,gmCSIRT,gmCSIRT,response,"MISP, RTIR, Taranis-NG, T-Pot",,,2026-07-16-gmb-itu-concludes-knowledge-transfer-mission-to-strengthen-gmcsirt-s-cyber
+GMB,gmCSIRT,gmCSIRT,response,,,,2026-12-30-gmb-gmcsirt-cybersecurity-week-lessons
 GNB,Estratégia Nacional de Cibersegurança (draft decree),Guinea-Bissau,other,,Council of Ministers,,"2025-07-10 Guinea-Bissau Council of Ministers approves three digital decrees (interoperability, data governance, cybersecurity)"
 GNB,National CSIRT for Guinea-Bissau (planned),Guinea-Bissau,response,,,,2025-09-18-cybil-feasibility-study-guinea-bissau-cybersecurity
 GNQ,Agencia Nacional de Ciberseguridad e Infraestructuras Críticas (ANCIC),ANCIC,response,,Presidencia del Gobierno,national,2024-12-23-guinea-ecuatorial-ley-7-2024-redes-sociales-delitos-informaticos-ciberdelincuencia
@@ -783,6 +788,7 @@ RWA,National Cyber Investigation Center,National Cyber Investigation Center,othe
 RWA,Rw-CERT/CSIRT,Computer Emergency and Security Incident Response Team (Rw-CERT/CSIRT),response,,,planned as a cyber security project of the 2011-2015 ICT plan,2011-01-01-rwa-nici-iii-national-ict-strategy-and-plan-2015
 RWA,National Cyber Security Authority (NCSA),Rwanda,response,,Government of Rwanda,,2024-01-01-rwa-rwandas-data-governance-navigating-data-governance-in-the-public-secto
 RWA,national cybersecurity authority,national cybersecurity authority,response,,,,2026-12-08-igihe-ai-can-find-software-weaknesses-rwanda-fintech-boss
+RWA,National Cyber Security Authority (NCSA),National Cyber Security Authority,response,,,,2024-10-25-xea-eac-set-to-advance-data-governance-and-protection-with-development-of
 SDN,Sudanese Cybersecurity Authority,Sudan,response,,Government of Sudan,,2026-01-22-sudan-cybersecurity-authority-launched
 SDN,Sudan-CERT,Sudan,response,,Telecommunications and Post Regulatory Authority,,2025-12-19-sudan-cert-training-workshop
 SDN,SUDAPASS,Sudan,other,,Sudanese Cybersecurity Authority,,2026-08-29-sudan-sudapass-platform-page
@@ -948,6 +954,7 @@ TGO,National Cybersecurity Agency (ANCy),ANCy,response,,,,2026-12-15-tgo-mfin-ce
 TGO,mFIN-CERT.tg,mFIN-CERT.tg,other,,ANCy and Cyber Defense Africa,,2026-12-15-tgo-mfin-cert-cybersecurity-center-microfinance
 TGO,CERT.tg,Centre national de réponse aux incidents de cybersécurité (CERT.tg),response,,,,2026-12-24-tgo-cert-tg-faux-sms-infraction-routiere
 TGO,Africa Cyber Hub,Africa Cyber Hub (ACH),other,,,,2026-12-24-tgo-africa-cyber-hub-recrute-directeur-general
+TGO,Cert.tg,Centre de réponse aux incidents de cybersécurité du Togo,response,,,,2026-12-30-tgo-cert-tg-appelle-a-renforcer-la-cybersecurite-des-organisations-pendant
 TUN,ANSI,ANSI,response,,,,2026-08-07-tunisia-cyberattacks-ransomware-surge-economiste-maghrebin
 TUN,ANCS,ANCS,response,,,,2026-09-29-tun-challenges-cybersecurite-deux-circulaires
 TUN,ANCS,ANCS,response,,,,2026-09-22-tun-cybersecurite-circulaire-entreprises-publiques
