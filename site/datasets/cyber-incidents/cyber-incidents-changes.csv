@@ -1,4 +1,5 @@
 ﻿date,incident_id,organisation,change,summary,sources
+2027-01-01,ZAF-062,Old Mutual,Added,Added: Old Mutual said unauthorised access through a service provider's support account reached some customers' policy data in June 2026.,https://www.oldmutual.co.za/news/customer-information-security-incident/
 2027-01-01,CMR-002,GIMAC (GIMACPAY payment platform),Added,"New incident: funds diverted through the GIMACPAY regional payment platform, listed under Cameroon where GIMAC is based.",https://gimac-afr.com/2026/12/31/communique-urgent/ | https://ecomatin.net/cemac-gimacpay-redemarre-apres-un-incident-de-cybersecurite
 2027-01-01,SEN-003,Quickpay (KPay app),Added,New incident: money diverted through Quickpay's KPay app.,https://www.dakarposte.com/Cybercriminalite-financiere-Quickpay-porte-plainte-apres-le-piratage-de-ses-comptes-agents_a88967.html
 2027-01-01,ZAF-060,Citadel Investment Services,Added,New incident: client details exposed through Citadel's portal.,https://mybroadband.co.za/news/security/684481-major-south-african-wealth-manager-warns-customers-after-data-breach-exposes-id-and-phone-numers.html
