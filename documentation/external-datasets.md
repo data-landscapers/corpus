@@ -42,7 +42,7 @@ A figure we want goes through `reference/measures.csv` like any other.
 - `reference/external/claims.csv`: every source's latest edition together, which is what a study reads.
 - `lookups/external-items.csv`: question to study, with `fit` and `note`.
 
-**New releases are noticed nightly** *(Bill, 2027-01-02)*. `scripts/dataset-watch.py check` (`CYCLE.md` step 7d) reads each publisher's release mark against `lookups/dataset-watch.csv`, which also covers the OECD CRS and the sources of `reference/measures.csv`, and registers a housekeeping job for each change. The job ends with `taken`. A new source gets a row there when its adapter is built.
+**New releases are noticed nightly** *(Bill, 2027-01-02)*. `scripts/dataset-watch.py check` (`CYCLE.md` step 7d) reads each publisher's release mark against `lookups/dataset-watch.csv`, which also covers the OECD CRS, AidData's datasets page *(Bill, 2027-01-02)* and the sources of `reference/measures.csv`, and registers a housekeeping job for each change. The job ends with `taken`. A new source gets a row there when its adapter is built.
 
 ## 3. Mapping keeps an open mind
 
