@@ -141,3 +141,5 @@
 {"n": 525, "slug": "2026-12-30-civ-communique-cinetpay-sas-exercice-illegal-services-de-paiement", "facts": [{"sub_indicator": "centralbank", "aspect": "mandate", "value": "licensing", "fact": "The Minister of Economy, Finance and Budget states that CinetPay Africa SA is a licensed payment institution on the BCEAO's list of approved payment institutions.", "as_of": "2026-12-30", "date_precision": "day", "system": "BCEAO list of approved payment institutions", "class": "oversight"}], "systems": [], "note": ""}
 {"n": 526, "slug": "2026-12-31-sle-ncra-ecowas-id-passport-free-travel", "facts": [], "systems": [], "note": "Nothing on payments oversight."}
 {"n": 527, "slug": "2026-12-31-what-did-africa-do-with-ai-2026", "facts": [], "systems": [], "note": "No central bank is mentioned."}
+{"n": 531, "slug": "2026-12-31-civ-anssi-alerte-fraudes-financieres-mobile", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 532, "slug": "2026-12-21-civ-annexe-1-annexe-fiscale-2027-companion", "facts": [], "systems": [], "note": "No central bank role stated."}

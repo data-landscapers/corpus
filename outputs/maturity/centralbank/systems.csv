@@ -370,6 +370,7 @@ KEN,TandaPay,Kenya,other,mobile wallet,Tanda,,2024-03-14-ken-tanda-obtains-emone
 KEN,East African Payment System,Kenya,oversight,,,,2026-12-21-eac-south-sudan-prepares-east-african-payment-system
 KEN,Central Bank of Kenya,Kenya,oversight,,,,2026-12-23-ken-cbk-ai-mobile-money-account-rules
 KEN,Pesalink,Kenya,other,,,,2026-12-29-the-star-equity-regional-payment-links
+KEN,East African Payment System (EAPS),Kenya,other,regional RTGS,EAC,,2024-09-10-xea-east-african-payment-systems-more-harm-than-good-on-small-businesses
 LBR,IIPS (Pay Na-Na),Liberia,other,Mojaloop,Central Bank of Liberia,,2025-12-17-cbl-eg-saamoi-special-remark-iips-launch-december-2025
 LBR,National Electronic Payment Switch (NEPS),Liberia,other,,Central Bank of Liberia,,2025-12-17-cbl-eg-saamoi-special-remark-iips-launch-december-2025
 LBR,NEPS/IIPS (National Electronic Payment Switch / Inclusive Instant Payment System),LBR,oversight,,Central Bank of Liberia,,2025-09-23-cbl-directive-002-2025-routing-government-payments-neps-iips
@@ -600,6 +601,8 @@ RWA,Central bank digital currency (CBDC),Rwanda,other,,National Bank of Rwanda,,
 RWA,eKash,national digital payment system,oversight,,National Bank of Rwanda,,2026-12-06-rwa-govt-plans-ekash-upgrade-for-merchant-bill-payments
 RWA,eKash,Rwanda's National Digital Payment System,other,,,,2026-12-06-rwa-bnr-orders-mmrl-stop-ekash-charges
 RWA,East African Payment System,Rwanda,oversight,,,,2026-12-21-eac-south-sudan-prepares-east-african-payment-system
+RWA,East African Payment System (EAPS),Rwanda,other,regional RTGS,EAC,,2024-09-10-xea-east-african-payment-systems-more-harm-than-good-on-small-businesses
+RWA,Rswitch,Rwanda's national switch,other,,,,2025-06-30-xaf-africa-launches-first-pan-african-card-scheme-papsscard
 SDN,"Financial switch operators (Bright Technologies, Al-Asjad, Nahda, SudaPost)",SDN,oversight,,licensed by Central Bank of Sudan,,2026-07-04-cbos-revokes-al-asjad-payment-switch-licence
 SDN,PAPSS,Sudan,other,,,,2025-12-31-sudan-cbos-five-year-strategic-plan-2026-2030
 SDN,COMESA REPSS,Sudan,other,,,,2025-12-31-sudan-cbos-five-year-strategic-plan-2026-2030
@@ -624,6 +627,7 @@ SDN,EBS (Electronic Banking Services),Sudan,oversight,national clearing house an
 SDN,National Instant Payment System (NIPS),Sudan,oversight,,Central Bank of Sudan,,2026-12-15-sdn-the-national-instant-payment-system-nips-a-step-towards-rebu
 SDN,National Instant Payment System (NIPS),نظام الدفع اللحظي القومي,other,,Central Bank of Sudan,,2026-12-20-altaghyeer-sdn-who-holds-banking-data
 SDN,Basic Bank Account Number (BBAN) transfers platform,SDN,other,interbank transfer platform,Electronic Banking Services Company (Central Bank of Sudan),,2026-07-18-sdn-sudanese-central-bank-completed-a-strategic-upgrade-to-the-basic-banki
+SDN,national switch,Sudan,oversight,national switch,Electronic Banking Services (EBS),,2026-06-16-sdn-sudan-central-bank-ebs-accredited-swift-service-bureau
 SEN,PI-SPI,Senegal,oversight,instant payment,BCEAO,,2026-10-01-sen-agenceecofin-wave-rejoint-pi-spi
 SEN,PI-SPI,PI-SPI,other,,BCEAO,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
 SEN,Orange Money,Orange Money,other,,Orange,,2026-09-23-sen-seneweb-mobile-money-paiement-establishments
@@ -657,6 +661,7 @@ SLE,National Payment Switch Instant Payment Service,Sierra Leone,oversight,,Bank
 SLE,Instant Payment Service on the National Switch,Sierra Leone,oversight,National Switch,Bank of Sierra Leone,,2025-02-13-sle-sierra-leone-launches-instant-payment-service
 SLE,Wazzam,SLE,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 SLE,National Payment Switch,Sierra Leone,oversight,,Bank of Sierra Leone,,2026-08-07-sle-sierra-leone-must-build-dpi-on-legal-identity-and-institutional-collab
+SLE,Pan-African Payment and Settlement System (PAPSS),Sierra Leone,other,regional payment system,,,2027-01-01-sle-rcbank-new-year-priorities-papss
 SOM,SIPS,Somalia,other,ISO 20022,Central Bank of Somalia and 13 commercial banks (Somalia Payment Switch),,2026-07-27-somalia-expand-instant-payment-system-hiiraan
 SOM,SOMQR,Somalia,other,QR code standard,,,2026-07-27-somalia-expand-instant-payment-system-hiiraan
 SOM,Somalia Instant Payment System (SIPS),Somalia,other,ISO 20022,Somalia Payment Switch (Central Bank and 13 banks),,2026-07-26-sonna-central-bank-one-payments-network
@@ -704,6 +709,9 @@ SSD,SSIPS (Inter-Bank Payment and Settlement System),South Sudan,oversight,RTGS 
 SSD,Interbank Payment and Settlement System,Interbank Payment and Settlement System,other,,Bank of South Sudan,,2026-12-09-ssd-eac-ai-strategy-south-sudan-digital-readiness
 SSD,Automated Clearing House (ACH),Automated Clearing House,oversight,,,,2026-12-23-ssd-central-bank-digital-banking-mandatory
 SSD,Real-Time Gross Settlement (RTGS),RTGS,other,,Bank of South Sudan,,2026-12-23-ssd-central-bank-digital-banking-mandatory
+SSD,Real-Time Gross Settlement system (RTGS),South Sudan,other,,Bank of South Sudan,,2026-12-30-ssd-finance-minister-cheques-ifmis-rtgs
+SSD,Real-Time Gross Settlement (RTGS) system,South Sudan,other,,Bank of South Sudan,,2026-12-03-ssd-boss-circular-ifmis-rtgs-discontinuation-physical-cheques
+SSD,Real-Time Gross Settlement (RTGS) system,South Sudan,other,,Bank of South Sudan,,2026-12-31-ssd-opinion-ifmis-rtgs-reform-partnership
 STP,Dobra24,São Tomé and Príncipe,oversight,domestic interoperable retail payment infrastructure,,,2026-09-23-stp-financial-inclusion-in-sao-tome-and-principe
 STP,SPAUT,STP,other,payment system operator,,,2026-01-01-stp-instituicoes-autorizadas
 STP,GTI Switch,STP,other,payment system operator,,,2026-01-01-stp-instituicoes-autorizadas
@@ -760,6 +768,7 @@ TGO,PI-SPI,Togo,oversight,,BCEAO,17 participants,2026-09-30-gnb-liste-des-partic
 TGO,PI-SPI,Togo,oversight,PI-SPI,BCEAO,,2026-12-21-licences-arrived-venture-dried-up-the-new-math-for-waemu-payments-fint
 TGO,PI-SPI,Togo,oversight,,BCEAO,,2026-12-15-xwa-bceao-liste-api-business-pi-spi-homologuees-15-dec-2026
 TGO,PI-SPI,Togo,oversight,,BCEAO,,2026-11-09-xwa-bceao-liste-api-business-pi-spi-homologuees-nov2026
+TGO,PI-SPI,Togo,oversight,instant payment platform,BCEAO,,2027-01-01-tgo-togo-le-paiement-mobile-et-les-virements-instantanes-gagnent-du-terrai
 TUN,walletii by Ooredoo,Tunisia,other,digital wallet,Ooredoo Fintech,,2026-03-07-menastartupdigest-ooredoo-walletii-license
 TUN,Monétique,Tunisia,other,national electronic payments operator,,,2026-03-07-menastartupdigest-ooredoo-walletii-license
 TUN,SGMT,TUN,oversight,RTGS,BCT,,2026-09-03-bct-systemes-de-paiement
@@ -793,6 +802,8 @@ TZA,Tanzania Automated Clearing House (TACH),Tanzania,other,,Bank of Tanzania,,2
 TZA,Tanzania Instant Payments System (TIPS),TZA,oversight,instant payment system,central bank,,2024-08-12-tza-ict-surge-spurs-revenue-growth
 TZA,Tanzania Instant Payment System (TIPS),Tanzania,oversight,,Bank of Tanzania,,2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar
 TZA,East African Payment System,Tanzania,oversight,,,,2026-12-21-eac-south-sudan-prepares-east-african-payment-system
+TZA,Tanzania Instant Payment System (TIPS),Tanzania,oversight,instant payment switch,Bank of Tanzania,,2025-06-04-tza-building-a-digital-future-tanzanias-instant-payment-system-journey
+TZA,East African Payment System (EAPS),Tanzania,other,regional RTGS,EAC,,2024-09-10-xea-east-african-payment-systems-more-harm-than-good-on-small-businesses
 UGA,EAPS,Uganda,oversight,,,,2025-10-06 BoU's New Payment System Cuts Delays and Boosts E-Money by 28.6%
 UGA,RTGS and ACH,Uganda,oversight,,Bank of Uganda,,2026-11-03-uga-notice-of-temporary-closure-of-the-real-time-gross-settlement-rtgs-and-automated
 UGA,national central data hub for credit reference bureaus,Uganda,other,,,,2024-07-09-crs-1601-2024011309-01-2024-uganda-central-data-hub
@@ -809,6 +820,7 @@ UGA,PAPSS,Uganda,oversight,,Afreximbank,,2026-12-16-regional-kcb-uganda-papss-la
 UGA,Pan-African Payment and Settlement System (PAPSS),Uganda,other,,,,2026-12-17-uga-ecofin-kcb-uganda-papss
 UGA,East African Payment System,Uganda,oversight,,,,2026-12-21-eac-south-sudan-prepares-east-african-payment-system
 UGA,"Inter-switch between telecoms, banks and other financial institutions",Uganda (in procurement),other,,government,national,2026-12-28-uga-who-protects-us-when-digital-banking-fails
+UGA,East African Payment System (EAPS),Uganda,other,regional RTGS,EAC,,2024-09-10-xea-east-african-payment-systems-more-harm-than-good-on-small-businesses
 ZAF,National Payment System Act / proposed NPS Bill,South Africa,oversight,,SARB,,2026-09-28-zaf-asapp-payment-challengers-proposals-payshap-interchange
 ZAF,PayInc,South Africa,oversight,automated clearing house,SARB (50%) and banks,,2026-08-01-no-plans-to-add-non-banks-to-payinc-shareholding-kganyago
 ZAF,PayShap,South Africa,other,real-time payments,,,2026-08-01-no-plans-to-add-non-banks-to-payinc-shareholding-kganyago
@@ -831,6 +843,7 @@ ZAF,Payments Ecosystem Modernisation (PEM) programme,South Africa,other,,South A
 ZAF,National payment system,South Africa,other,,,,2026-12-14-zaf-cdh-ai-framework-fintechs
 ZAF,PayShap,South Africa,other,instant payment,PayInc,,2026-12-15-black-friday-and-cyber-monday-essentials-dominate-as-new-ways-to-pay-gain-ground
 ZAF,SADC-RTGS,ZAF,other,regional settlement system,,,2026-12-04-zaf-sarb-notice-amendment-directive-1-of-2025-tcib-limit
+ZAF,PayShap,PayShap,oversight,,"PayInc (Reserve Bank 50%, commercial banks)",,2026-12-31-zaf-tribunal-approves-capitec-s-walletdoc-acquisition-with-conditions
 ZMB,National Financial Switch,Zambia,oversight,,,,2026-07-27-zambia-from-rails-to-routine-national-financial-switch
 ZMB,CIPS,Cross-Border Interbank Payment System,other,,China,,2026-09-23-zmb-rmb-payment-system-china-cips
 ZMB,ZIPSS,ZIPSS,other,RTGS,Bank of Zambia,,2026-01-01-zmb-boz-nps-annual-report-2024
