@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-SSD,crossborder,corridor,coverage,inservice,2025-05-29,SSD-001,,
-SSD,crossborder,regional,coverage,regional,2026-12-22,SSD-002,,
+SSD,crossborder,corridor,coverage,inservice,2025-06-02,SSD-001;SSD-003,,
+SSD,crossborder,regional,coverage,,,,,nothing found
 SSD,crossborder,reported,coverage,,,,,nothing found

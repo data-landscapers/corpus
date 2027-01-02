@@ -65,3 +65,4 @@
 {"n": 238, "slug": "2025-08-24-tcd-chad-digital-transformation-project-p180000-implementation-status-resu", "facts": [], "systems": [], "note": "No cross-border payment channel stated."}
 {"n": 241, "slug": "2026-12-29-tcd-patn-moussoro-femmes-competences-numeriques", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
 {"n": 242, "slug": "2026-01-01-tcd-nos-membres", "facts": [{"sub_indicator": "crossborder", "aspect": "regional", "value": "regional", "fact": "GIMAC's members page lists institutions from Chad, including banks, Airtel Money and Moov Money, in its common infrastructure for regional payments.", "as_of": "2026", "date_precision": "year", "system": "GIMAC", "class": "crossborder"}], "systems": [], "note": ""}
+{"n": 246, "slug": "2027-01-01-tcd-chad-begins-taxing-foreign-digital-services-at-3", "facts": [], "systems": [], "note": "Taxes foreign digital firms; no cross-border payment corridor or regional system is named."}

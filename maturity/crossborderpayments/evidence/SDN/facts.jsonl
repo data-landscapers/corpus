@@ -98,3 +98,6 @@
 {"n": 310, "slug": "2026-12-29-xaf-ghanaweb-afcfta-trade-finance-gap", "facts": [], "systems": [], "note": "No cross-border payment channel stated for the country."}
 {"n": 311, "slug": "2026-12-30-sdn-customer-data-update-part-3", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
 {"n": 313, "slug": "2026-07-18-sdn-sudanese-central-bank-completed-a-strategic-upgrade-to-the-basic-banki", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 316, "slug": "2026-06-16-sdn-sudan-central-bank-ebs-accredited-swift-service-bureau", "facts": [], "systems": [{"system": "SWIFT Service Bureau", "country_label": "Sudan", "class": "other", "platform": "SWIFT", "owner": "Electronic Banking Services (EBS)", "tiers": ""}], "note": "A SWIFT messaging bureau for banks is not a digital remittance corridor or a regional payment system."}
+{"n": 317, "slug": "2025-06-02-ssd-south-sudan-and-beyond-africa-continues-to-make-digital-payments-headl", "facts": [], "systems": [], "note": "Sudan is not mentioned."}
+{"n": 318, "slug": "2027-01-01-sdn-cbos-governor-priorities-digital-transformation", "facts": [], "systems": [], "note": "No cross-border payments mentioned."}
