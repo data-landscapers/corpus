@@ -90,3 +90,6 @@
 {"n": 311, "slug": "2026-12-28-ner-etresorniger-dgtcp-sensibilisation", "facts": [], "systems": [{"system": "eTresorNiger", "country_label": "Treasury payment platform", "class": "other", "platform": "", "owner": "DGT/CP", "tiers": ""}], "note": "No e-procurement is stated."}
 {"n": 312, "slug": "2026-12-26-carte-didentite-biometrique-aes-la-police-du-niger-precise-la-validite", "facts": [], "systems": [], "note": "Public procurement is not mentioned."}
 {"n": 314, "slug": "2026-12-29-xwa-sikafinance-mobile-money-uemoa-inclusion-financiere", "facts": [], "systems": [], "note": "Nothing on public e-procurement."}
+{"n": 318, "slug": "2026-12-31-ner-envoyer-argent-frais-taux-2026", "facts": [], "systems": [], "note": "Nothing on government e-procurement."}
+{"n": 319, "slug": "2024-09-16-mli-mali-niger-announce-common-biometric-passport-to-consolidate-ecowas-ex", "facts": [], "systems": [], "note": "Nothing on e-procurement."}
+{"n": 320, "slug": "2025-06-30-xaf-africa-launches-first-pan-african-card-scheme-papsscard", "facts": [], "systems": [], "note": "Card scheme launch; nothing on e-procurement."}

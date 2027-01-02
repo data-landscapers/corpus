@@ -76,7 +76,7 @@ Figures for government e-procurement were reported in 2025.
 
 All public entities had to use government e-procurement from 2023, enforced from 2026; utilisation was about 45% in 2025.
 
-- The Public Procurement Authority says the grace period has ended and it is now mandatory for all public entities to use GHANEPS for their procurement activities ([source, 2023-11-23](https://ppa.gov.gh/mandatory-use-of-the-ghana-electronic-procurement-system-ghaneps-for-all-government-procurement/)).
+- The Public Procurement Authority says the grace period has ended and it is now mandatory for all public entities to use GHANEPS for their procurement activities ([source, 2023-11-23](https://web.archive.org/web/20240302011037/https://ppa.gov.gh/mandatory-use-of-the-ghana-electronic-procurement-system-ghaneps-for-all-government-procurement/)).
 - The Public Procurement Authority's chief executive says tenders are submitted online through GHANEPS, with manual tender submissions to be phased out ([source, 2025-10-23](https://icnghana.com/finance-ministry-reaffirms-commitment-to-transparent-procurement-ghaneps-to-become-mandatory-from-2026/)).
 - The Public Procurement Authority board chairman says utilisation of GHANEPS is about 45% ([source, 2025-10-23](https://icnghana.com/finance-ministry-reaffirms-commitment-to-transparent-procurement-ghaneps-to-become-mandatory-from-2026/)).
 
