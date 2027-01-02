@@ -232,7 +232,7 @@ Mozambique took views online on its national dialogue and reported them in 2026;
 
 - Africa AI News reports INTIC opened a one-month public consultation on the first version of the draft National AI Strategy, running until 4 June 2026, with the full document on INTIC's website in editable and PDF formats and contributions sought from institutions, academia and citizens ([source, 2026-05](https://www.africaainews.com/p/mozambique-presents-draft-ai-strategy)).
 - INTIC says the first version of the proposed National Artificial Intelligence Strategy is on its official portal in Word and PDF for public consultation from 4 May to 4 June 2026, with comments sent by email ([source, 2026-05-04](https://web.archive.org/web/20260505152917/https://intic.gov.mz/consulta-publica-da-proposta-da-estrategia-nacional-de-inteligencia-artificial/)).
-- The Cidadão Participa platform publishes monthly reports of citizens' contributions made through it under the Inclusive National Dialogue, which it says are compiled and passed to the Technical Commission (COTE) ([source, 2026](https://www.cidadaoparticipa.org.mz/processes/dialogo-nacional)).
+- The Cidadão Participa platform publishes monthly reports of citizens' contributions made through it under the Inclusive National Dialogue, which it says are compiled and passed to the Technical Commission (COTE) ([source, 2026](https://web.archive.org/web/20260413064900/https://www.cidadaoparticipa.org.mz/processes/dialogo-nacional)).
 
 ### Namibia: 2 Nascent
 
