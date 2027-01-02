@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "2",
-      "registration": "underway",
+      "stage": "3",
+      "registration": "inservice",
       "shared": "",
       "owners": "partial",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZMB-003;ZMB-001",
-      "gaps": "Online registration in service is not established: PACRA's register rebuild began in December 2025; beneficial-owner reporting stood at 44 percent in December 2025.",
-      "note": "Restaged on the rewritten rung 5 (Bill, 2026-10-25): beneficial owners of every company recorded, with question 3 shown by its own evidence; the held filings fall short of every company.",
-      "as_at": "2026-10-25"
+      "stage_sources": "ZMB-005",
+      "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security; beneficial-owner reporting stood at 44 percent in December 2025.",
+      "note": "A December 2026 article describes PACRA's online company registration as running, with delays: a yes to question 2, so stage 3. No shared number with tax or social security is held, so not 4.",
+      "as_at": "2027-01-02"
     }
   ]
 }

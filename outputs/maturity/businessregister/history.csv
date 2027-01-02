@@ -111,3 +111,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-29,MWI,dpi.registry--business-register,fact,3,3,MWI-003,"A World Bank account of December 2025 shows beneficial ownership disclosure is only partial, and no number shared with tax or social security has been found."
 2026-12-29,GAB,dpi.registry--business-register,fact,2,3,GAB-004,A 2024 report of an online one-stop shop for company creation showed online business registration in service.
 2026-12-29,BFA,dpi.registry--business-register,fact,3,3,BFA-003,"A report that a beneficial-owner register opened in 2024 was added; it is not shown to cover every company, and no shared firm number is shown."
+2027-01-02,ZMB,dpi.registry--business-register,fact,2,3,ZMB-005,"A December 2026 article describes the company registration agency's online registration as running, with delays, so firms can register online."

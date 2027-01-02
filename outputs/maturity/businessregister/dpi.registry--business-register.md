@@ -22,8 +22,8 @@ The African Union's Digital Transformation Strategy asks for an electronic busin
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 4 |
-| 3 Established | 35 |
-| 2 Nascent | 13 |
+| 3 Established | 36 |
+| 2 Nascent | 12 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 2 |
@@ -284,6 +284,12 @@ Firms could register online in 2026; the law made the registration number the ta
 - URSB unveiled its e-Registry, an online platform replacing the Online Business Registration System and giving access to business registration services through a single portal ([source, 2026-06-30](https://dailyexpress.co.ug/2026/06/30/ursb-launches-unified-e-registry-replacing-obrs/)).
 - The Uganda Registration Services Bureau says its eRegistry online platform, which replaced the Online Business Registration System, is running, and its new URSB Connect app adds company and business-name registration as an extra channel ([source, 2026-11-05](https://pmldaily.com/news/2026/11/ursb-launches-mobile-app-for-business-registration-services.html)).
 
+### Zambia: 3 Established
+
+Firms could register online in 2026, with reported delays; beneficial owners were recorded for 44 percent of firms in 2025.
+
+- A contributor to The Zambian Economist writes that PACRA runs an online company registration system, and that technical and administrative difficulties can leave an applicant unable to complete registration after two months ([source, 2026-12-31](https://zambianeconomist.com/pacra-online-registration-digitalisation-obstacle-doing-business/)).
+
 ### Zimbabwe: 3 Established
 
 Firms could register online in 2024; whether their number is shared with tax or social security is not known.
@@ -373,13 +379,6 @@ Online registration was still being built in 2026; 45.3% of registered entities 
 A one-stop company registration counter was open in 2026; online registration is not on record.
 
 - The DGRN page of Sao Tome and Principe presents a one-stop company counter (Guiche Unico para Empresa) handling company formation, alteration, dissolution, branch and sole-trader registration, with fees in dobras ([source, 2026](https://dgrn.gov.st/reg_gue.php)).
-
-### Zambia: 2 Nascent
-
-A new business register was being built in 2026; beneficial owners were recorded for 44 percent of firms in 2025.
-
-- PACRA's Papias Banda said a three-year, GIZ-funded rebuild of the business register began in December 2025, with development of the new register starting in January 2026 ([source, 2026-01](https://www.zambiamonitor.com/pacra-unveils-three-year-plan-to-modernize-zambias-beneficial-ownership-registers-promote-integrity/)).
-- Open Ownership says it has partnered with PACRA and GIZ to build an in-house next-generation system with a form builder and case management to digitise over one hundred PACRA services, starting with name clearance, registration and incorporation including BO declaration ([source, 2026-03-06](https://www.openownership.org/en/blog/beneficial-ownership-and-business-register-reform-in-zambia-announcing-our-new-partnership-with-pacra/)).
 
 ### Eritrea: No evidence
 
