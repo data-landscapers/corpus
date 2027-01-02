@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: XAF
 ledger_rows: 193
 not_held: 2
-record: da0905db488f
+record: 39c9d406e062
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -578,7 +578,7 @@ AFRINIC's billing system incident, opened on 14 December, was still marked as un
 
 **[Eng. Kezias Kazuba Mwale assumes office as African Telecommunications Union Secretary General](https://techreviewafrica.com/news/9101/eng-kezias-kazuba-mwale-assumes-office-as-african-telecommunications-union-secretary-general)** — Tech Review Africa, 1 January 2027
 
-Four-year term begins after John Omo's second term ended on 31 December 2026.
+Kezias Kazuba Mwale has taken office as Secretary General of the African Telecommunications Union for a four-year term, reported on 1 January 2027. He succeeds John Omo, whose second term ended on 31 December 2026.
 
 </div>
 
@@ -2738,7 +2738,7 @@ Meta announced US$700,000 in AI grants and programmes for Africa, the Middle Eas
 
 **[CIPESA Advances Translation of Africa’s Continental AI Strategy into National Safeguards](https://cipesa.org/2026/12/cipesa-advances-translation-of-africas-continental-ai-strategy-into-national-safeguards/)** — CIPESA, 31 December 2026
 
-28 officials from nine countries trained in Addis Ababa; Human Rights Impact Assessment and policy audit tools.
+CIPESA trained 28 policymakers and regulators from nine African countries in Addis Ababa on 26 and 27 November 2026. The sessions dealt with turning the African Union's Continental AI Strategy into national safeguards, including human rights impact assessment.
 
 </div>
 

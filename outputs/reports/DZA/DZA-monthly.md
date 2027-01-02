@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: DZA
 ledger_rows: 83
 not_held: 6
-record: 6ded9d745dd6
+record: 7f33a62df885
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -156,7 +156,7 @@ Algeria's post and telecommunications minister set out 17 workstreams for 2027 t
 
 **[Journal officiel n° 91 du 30 décembre 2026 : Loi n° 26-15 du 20 décembre 2026 portant loi de finances pour 2027](https://www.joradp.dz/FTP/jo-francais/2026/F2026091.pdf)** — Secrétariat général du Gouvernement — Journal officiel de la République algérienne démocratique et populaire, 30 December 2026
 
-Algeria's 2027 finance law, Loi n° 26-15 of 20 December 2026, published in Journal officiel n° 91.
+Algeria published its 2027 finance law, Law 26-15 of 20 December 2026, in the official journal of 30 December.
 
 </div>
 
@@ -400,7 +400,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Les opérateurs nationaux des télécommunications réalisent des progrès majeurs dans la 5G et l'expansion du réseau de fibre optique](https://dzwatch.dz/fr/algerie/les-operateurs-nationaux-des-telecommunications-realisent-des-progres-majeurs)** — DZ Watch, 31 December 2026
 
-Mobilis 5G said to reach over 40% of population in 69 wilayas; fibre to 4.4m homes.
+DZ Watch reported on 31 December 2026 that Mobilis's 5G reaches an estimated 40% or more of Algeria's population, across 69 wilayas. Algérie Télécom put fibre-to-the-home connections at 4.4 million homes by the end of December 2026.
 
 </div>
 
@@ -762,7 +762,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[La numérisation accélère la transformation du paysage bancaire et des services financiers](https://lavoiedalgerie.dz/la-numerisation-accelere-la-transformation-du-paysage-bancaire-et-des-services-financiers/2026/31/00/)** — La Voie d'Algérie, 31 December 2026
 
-DZ Mob Pay near DZD 430bn over ten months; 8m-plus terminal transactions worth DZD 82bn.
+La Voie d'Algérie reported on 31 December 2026 that online payments reached DZD 419 billion in the first ten months of the year. Transfers and QR payments through DZ Mob Pay came to nearly DZD 430 billion. Payment terminals numbered 135,932, against 78,774 at the end of 2025.
 
 </div>
 
@@ -960,7 +960,7 @@ Algeria added Higher Youth Council elections to its government services portal i
 
 **[Des centres de données souverains à la refonte des services publics : La grande transformation numérique](https://www.jeune-independant.net/des-centres-de-donnees-souverains-a-la-refonte-des-services-publics-la-grande-transformation-numerique/)** — Le Jeune Indépendant, 30 December 2026
 
-2026 review: two-site national data centre, near 2m portal sign-ups, 2,355 health facilities on fibre.
+Le Jeune Indépendant reviewed Algeria's digital year on 30 December 2026. The national digital services centre, opened on 5 July, runs on two data centres. The Dzair Digital Services portal had nearly two million sign-ups four months after launch.
 
 </div>
 
@@ -1102,7 +1102,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[L'apostille généralisée aux documents délivrés par tous les départements ministériels à compter du 1er janvier 2027](https://news.radioalgerie.dz/fr/node/102803)** — Radio Algérienne, 1 January 2027
 
-All ministries' public documents now eligible; requests via national platform or the issuing authority.
+From 1 January 2027, Algeria extends the apostille to public documents issued by every ministry. People can apply through a national digital platform or to the authority that issued the document.
 
 </div>
 

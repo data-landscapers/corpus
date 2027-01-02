@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: ZWE
 ledger_rows: 60
 not_held: 5
-record: 194a66284f6a
+record: 2b3eaf1c9a83
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -108,7 +108,7 @@ Zimbabwe's Finance Minister Mthuli Ncube defended the Finance Bill 2026 at its S
 
 **[A VPN won’t hide your ChatGPT subscription from Zimra](https://www.theindependent.co.zw/article/a-vpn-wont-hide-your-chatgpt-subscription-from-zimra)** — Zimbabwe Independent, 31 December 2026
 
-Finance Act No.11 of 2026 names AI, cloud and satellite services; VPN use does not avoid it for local cards.
+Zimbabwe's rewritten digital services tax applies from 1 January 2027 at 15.5%, withheld by banks and other payment intermediaries. The Finance Act now names large language model services, cloud computing and satellite internet. Using a VPN does not avoid the tax for someone paying with a local card.
 
 </div>
 

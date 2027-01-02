@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: SEN
 ledger_rows: 116
 not_held: 2
-record: 45e901576a84
+record: 19b91a7e47d8
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -58,7 +58,7 @@ record: 45e901576a84
 
 **[Senegal’s Youth Plan: what place for digital? The 2026 review](https://www.socialnetlink.org/2026/12/31/senegal-youth-plan-digital-february-2027/)** — SocialNetLink, 31 December 2026
 
-FORCE-N reports 102,814 certified against 80,000 target but 622 of 1,000 start-ups as Youth Plan nears.
+FORCE-N, Senegal's main digital skills programme, reported in June 2026 that it had certified 102,814 young people against a target of 80,000. It counted 622 start-ups against 1,000 planned and ends in 2027. By 31 December, no digital budget had been published for the Youth Plan, which starts on 1 February 2027.
 
 </div>
 
@@ -72,7 +72,7 @@ FORCE-N reports 102,814 certified against 80,000 target but 622 of 1,000 start-u
 
 **[e-Sénégal, 4G, cybersecurity: Senegal’s 2026 digital review](https://www.socialnetlink.org/2026/12/31/senegal-2026-digital-review-e-senegal-4g-coverage/)** — SocialNetLink, 31 December 2026
 
-Ministry year-end figures: e-Sénégal 80.3% of 58,205 requests processed; CFA15.87bn for 4G to 280 localities.
+Senegal's e-Sénégal portal had processed 46,755 of 58,205 requests by 11 December 2026, according to telecommunications ministry figures reported by SocialNetLink. The ministry also reports CFA 15.87 billion committed to bring 4G to 280 localities. No service date has been given.
 
 </div>
 
@@ -1676,7 +1676,7 @@ Enabel opened a EUR 200,000 call for programmes supporting circular economy busi
 
 **[Le Sénégal dans le sillage des grandes mutations technologiques en 2026](https://aps.sn/le-senegal-dans-le-sillage-des-grandes-mutations-technologiques-en-2026/)** — Agence de Presse Sénégalaise, 31 December 2026
 
-Agency year review: DandéPlay AI prize, 15 voice-AI teams, and an analyst on three state cyberattacks.
+The Senegalese Press Agency's review of 2026 covers artificial intelligence, local equipment manufacturing and cybersecurity. It notes recognition for the DandéPlay AI project in June. Fifteen voice technology teams were selected in October.
 
 </div>
 

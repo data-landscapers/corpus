@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: MDG
 ledger_rows: 45
 not_held: 4
-record: cbb78c7b3f74
+record: 0f6635bb6166
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -514,7 +514,7 @@ A population ministry report covering 2023 to October 2026 counted more than fiv
 
 **[Détail du Projet - MPS : Registre Social Unique (RSU / Rejistre Social Unique)](https://population.gov.mg/projet/rsu-rejistre-social-unique)** — Ministère de la Population et des Solidarités (Madagascar), 1 January 2027
 
-Social registry counts 5,000,532 households and 21,002,234 people in 116 districts (read 1 January 2027).
+Madagascar's Ministry of Population and Solidarity reports 5,000,532 households and 21,002,234 people in its Single Social Registry. The web page, read on 1 January 2027, gives no date for the figures.
 
 </div>
 

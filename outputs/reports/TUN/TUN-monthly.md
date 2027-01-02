@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: TUN
 ledger_rows: 69
 not_held: 4
-record: f62f0efdad55
+record: 933579c3b1db
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -286,7 +286,7 @@ Tunisia's telecom authority put mobile internet penetration at 93% and fixed at 
 
 **[Tunisie : la fibre optique et l’accès fixe sans fil redessinent le marché des télécommunications](https://www.lapresse.tn/2027/01/01/tunisie-la-fibre-optique-et-lacces-fixe-sans-fil-redessinent-le-marche-des-telecommunications/)** — La Presse de Tunisie, 1 January 2027
 
-INT indicators for 2026: FWA subscriptions up 154.7% to 534,970; fibre-to-home up 80.1% to 344,302.
+La Presse reported on 1 January 2027 that Tunisia's fixed wireless access subscriptions rose 154.7% to 534,970 in 2026. Fibre-to-the-home subscriptions rose 80.1% to 344,302. The paper cites indicators of the national telecommunications authority, INT.
 
 </div>
 
@@ -830,7 +830,7 @@ France's consulate in Tunisia will allot some short-stay visa appointments by ra
 
 **[دور خدمات رقمية جديدة: الانطلاق في تحديد القائمة النهائية للبلديات المعنية بالإحداثات خلال الثلاثي الأول من 2027](https://www.radionationale.tn/article/6b380967da2f5e5f98333b39/%D8%AF%D9%88%D8%B1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B1%D9%82%D9%85%D9%8A%D8%A9)** — Radio Nationale Tunisienne, 1 January 2027
 
-Review of 34 digital service houses done; 12 new a year planned from 2027 under the 2026-2030 plan.
+Tunisia plans 12 new digital service houses a year from 2027, according to a written answer from the Prime Minister's Office. The list of host municipalities is to be worked out from the first quarter. Entry conditions are being revised after an evaluation of 34 existing houses.
 
 </div>
 
@@ -1002,7 +1002,7 @@ An opinion piece by Abdelwaheb Ben Moussa argues that Tunisia turns too little r
 
 **[Retards des trains : une application tunisienne pour en finir avec l’attente à l’aveugle](https://www.lapresse.tn/2026/12/30/retards-des-trains-une-application-tunisienne-pour-en-finir-avec-lattente-a-laveugle/)** — La Presse de Tunisie, 30 December 2026
 
-Trani Live, an independent beta app, crowdsources delays on Tunis suburban rail lines A, D and E.
+La Presse profiled Trani Live in December 2026. The free, independent app is in testing for Tunis suburban rail lines A, D and E. Passengers report delays and cancellations, and it recalculates arrival times.
 
 </div>
 
@@ -1064,7 +1064,7 @@ Sixteen Tunisian specialists in e-commerce for services received certification o
 
 **[Prime Minister’s Office: AI training programs launched](https://www.nessma.tv/en/tunisia/actu/prime-ministers-office-ai-training-programs-launched/614694)** — Nessma TV (TAP), 31 December 2026
 
-Written answer to MP: AI modules in ministry training plans, distance units at ENA, 4 sessions for senior staff.
+Tunisia's civil service authority says AI training is being written into ministries' annual training plans, in a written answer published on 31 December 2026. The National School of Administration has developed distance learning units on AI and cybersecurity. Four AI sessions have been held for senior officials of the Prime Minister's Office.
 
 </div>
 

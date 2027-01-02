@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: LBR
 ledger_rows: 46
 not_held: 6
-record: 10d684b36425
+record: 73c69b875a2f
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -128,7 +128,7 @@ The Gambia Revenue Authority says its telecom revenue assurance system began in 
 
 **[Boakai’s ARREST Agenda gains economic momentum as Liberia records US$10.82 billion investment portfolio, targets 70,000 jobs](https://smartnewsliberia.com/boakais-arrest-agenda-gains-economic-momentum-as-liberia-records-us10-82-billion-investment-portfolio-targets-70000-jobs/)** — Smart News Liberia, 30 December 2026
 
-US$10.82bn 2026 portfolio lists OeSD digital project at US$52m and Vobiss telecom solution at US$9.3m.
+Liberia's information minister presented a US$10.82 billion investment portfolio for 2026 on 29 December. It lists an OeSD digital infrastructure project at US$52 million and a Vobiss telecommunications solution at US$9.3 million.
 
 </div>
 
@@ -728,7 +728,7 @@ The Liberia Revenue Authority is targeting about US$1.6 billion in collections f
 
 **[A New Era for Liberia’s National Archives: Director General Bearngar Highlights Transformative 2026 Milestones](https://gnnliberia.com/a-new-era-for-liberias-national-archives-director-general-bearngar-highlights-transformative-2026-milestones-and-bold-vision-for-2027/)** — Global News Network Liberia, 31 December 2026
 
-National Archives reports 4,096 documents digitised in 2026; presidential records digitisation partnership.
+Liberia's National Archives digitised more than 4,096 documents in 2026, its head said on 30 December. The agency also registered 1,164 legal instruments. It has a partnership to digitise presidential records with the Ellen Johnson Sirleaf Foundation.
 
 </div>
 

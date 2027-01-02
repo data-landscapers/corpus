@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: TGO
 ledger_rows: 49
 not_held: 11
-record: 818060a8f84d
+record: ca2e50e4148d
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -508,7 +508,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[Protection sociale : le Registre social des personnes et des ménages entre dans sa phase pilote](https://www.togofirst.com/fr/services-publics/3112-21069-protection-sociale-le-registre-social-des-personnes-et-des-menages-entre-dans-sa-phase-pilote)** — Togo First, 31 December 2026
 
-Pilot from 13 December 2026 in Kara: biometric enrolment of at least 1,000 households holding a unique ID number.
+Togo began piloting its social registry of persons and households on 13 December 2026 in three prefectures of the Kara region. At least 1,000 households are to be enrolled over three months. Enrolment requires the unique identification number issued through e-ID.
 
 </div>
 
@@ -608,7 +608,7 @@ Togolese Moov Money subscribers can now invest by phone in four mutual funds man
 
 **[Togo : le paiement mobile et les virements instantanés gagnent du terrain](https://lenouveaureporter.com/togo-le-paiement-mobile-et-les-virements-instantanes-gagnent-du-terrain/)** — Le Nouveau Reporter, 1 January 2027
 
-409.7m e-money operations worth CFA 4,435.3bn in 2025; 3.9m PI-SPI users in Togo by end October 2026.
+Togo recorded 409.7 million electronic money operations worth CFA 4,435.3 billion in 2025, Le Nouveau Reporter reported on 1 January 2027. The BCEAO's instant payment platform, PI-SPI, had 3.9 million users in Togo by the end of October 2026.
 
 </div>
 

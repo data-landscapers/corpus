@@ -1,11 +1,11 @@
 ---
 title: Central African Republic — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: CAF
 ledger_rows: 27
 not_held: 5
-record: f718e7812b16
+record: cf08ab2bf3c2
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -264,7 +264,7 @@ Summarised under [MoUs and other agreements](#mous-and-other-agreements).
 
 **[Coopération franco-centrafricaine : la France appuiera la numérisation des archives de Radio Centrafrique](https://www.alwihdainfo.com/cooperation-franco-centrafricaine-la-france-appuiera-la-numerisation-des-archives-de-radio-centrafrique/)** — Alwihda Info, 30 December 2026
 
-French support from early 2027 for the national radio's old tapes and historic broadcasts; no amount stated.
+France will support the digitisation of Radio Centrafrique's sound archives from early 2027, its chargée d'affaires told the communication minister in Bangui in December 2026. No amount was stated.
 
 </div>
 
@@ -414,7 +414,7 @@ The Central African Republic's statistics institute is creating a data administr
 
 **[Retraite de l’ICASEES à Boali : bilan de 2026, cap sur la performance en 2027](https://icasees.org/actualites/toutes-les-actualites/597-retraite-icasees-boali-decembre-2026-bilan-performance-2027)** — ICASEES, 30 December 2026
 
-KPIs for seven directorates from January 2027; agricultural census and MICS7 ahead.
+The Central African statistics institute ICASEES held its annual retreat in Boali in December 2026. It announced performance indicators for its seven directorates from January 2027. An agricultural census and the MICS7 household survey are ahead.
 
 </div>
 
@@ -502,7 +502,7 @@ The Central African Republic scored 78 out of 100 on Open Data Watch's ODIN 2026
 
 **[icasees.org fait peau neuve : un site plus institutionnel et plus statistique, en français et en anglais](https://icasees.org/actualites/toutes-les-actualites/595-icasees-org-fait-peau-neuve-site-institutionnel-statistique-francais-anglais)** — ICASEES, 1 January 2027
 
-44 indicators labelled official, provisional, projected, computed or estimated; French and English.
+The Central African Republic's statistics institute, ICASEES, launched a new home page in French and English on 1 January 2027. It shows 44 key indicators, each with its source, reference period and status.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: KEN
 ledger_rows: 199
 not_held: 5
-record: bf107a8db218
+record: d4c9eb2be4e8
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -2136,7 +2136,7 @@ Payment firm pawaPay reported instability on Airtel services in Kenya on 31 Dece
 
 **[Kenya's MSME financing tops KSh500 billion as banks and government expand business funding](https://techtrendske.co.ke/2026/12/31/kenya-msme-financing/)** — TechTrendsKE, 31 December 2026
 
-National credit score from Hustler Fund data targeted 2027; IFC and Cellulant study transaction records.
+Kenya aims to launch a national credit score based on Hustler Fund borrower data in 2027, TechTrendsKE reported on 31 December 2026. The fund has lent close to KSh96 billion to about 29 million people. IFC and Cellulant are studying whether transaction records can widen access to working capital.
 
 </div>
 
@@ -2312,7 +2312,7 @@ Kenya's High Court has suspended enforcement of notices tied to a state digital 
 
 **[Pharmaceutical firms get reprieve in digital registration dispute](https://www.businessdailyafrica.com/bd/corporate/companies/pharma-firms-get-reprieve-in-digital-registration-dispute-11265062)** — Business Daily, 30 December 2026
 
-Orders of 7 December varied: digital onboarding may proceed, pack serialisation stays suspended.
+Kenya's High Court allowed the Pharmacy and Poisons Board to register professionals and premises on its new digital platforms, Business Daily reported on 30 December 2026. The Board may not refuse a 2027 licence solely because that registration is incomplete. Serialisation of individual medicine packs stays suspended.
 
 </div>
 
@@ -2384,7 +2384,7 @@ Kenya's Social Health Authority listed a data protection commissioner's certific
 
 **[SHA directs hospitals to complete contract signing ahead of December 31 deadline](https://www.the-star.co.ke/news/2026-12-30-sha-directs-hospitals-to-complete-contract-signing-ahead-of-dec-31-deadline)** — The Star, 30 December 2026
 
-695 facilities signed; 779 had contracts still to complete a day before the 31 December deadline.
+Kenya's Social Health Authority said on 30 December 2026 that 695 facilities had returned signed contracts for 2027. Contracts covering another 779 facilities were still out for signature before the 31 December deadline. Unsigned facilities could not serve members from 1 January 2027, although emergency treatment stays protected by law.
 
 </div>
 
@@ -2392,7 +2392,7 @@ Kenya's Social Health Authority listed a data protection commissioner's certific
 
 **[Duale issues fresh SHA warning as new hospital contracts take effect](https://www.the-star.co.ke/news/2027-01-01-duale-issues-fresh-sha-warning-as-new-hospital-contracts-take-effect)** — The Star, 1 January 2027
 
-1,059 facilities signed by 1 January, 762 still to return contracts; no new SHA admissions without one.
+New Social Health Authority contracts took effect in Kenya on 1 January 2027, with 1,059 facilities signed and 762 still to return theirs. Facilities without a contract cannot admit new patients funded by the authority, although emergency treatment continues.
 
 </div>
 
@@ -3252,7 +3252,7 @@ Kenya asked the China-led World AI Cooperation Organization for help, CIO Africa
 
 **[UNDP Kenya 2026 Annual Report](https://www.undp.org/kenya/publications/undp-kenya-2026-annual-report)** — United Nations Development Programme, 30 December 2026
 
-37,000+ public servants trained in digital and AI skills with Microsoft and Kenya School of Government.
+UNDP's 2026 annual report for Kenya, dated 30 December, says more than 37,000 public servants gained digital and AI skills. The training came through its partnership with Microsoft and the Kenya School of Government.
 
 </div>
 
@@ -3506,7 +3506,7 @@ Safaricom says it is developing Safaricom Lite, a web app for entry-level and 3G
 
 **[Kenya's proposed social media rules put platform accountability at the centre of child online safety](https://techtrendske.co.ke/2026/12/31/child-online-safety-kenya-grooming-platform-accountability/)** — TechTrendsKE, 31 December 2026
 
-Online Safety Bill and KICA amendment set against UNICEF estimate of 1.29 million Kenyan children abused online.
+TechTrendsKE examined Kenya's Online Safety Bill on 31 December 2026, with a proposed change to communications law. A UNICEF study of September 2026 concerned children aged 12 to 17. It estimated 1.29 million had faced technology-facilitated sexual exploitation or abuse.
 
 </div>
 

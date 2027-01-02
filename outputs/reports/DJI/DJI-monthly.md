@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: DJI
 ledger_rows: 55
 not_held: 9
-record: d41ea331b1bd
+record: b7e3c99fa8b6
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -66,7 +66,7 @@ Djibouti's state news agency reported that betting on 1xBit persists despite the
 
 **[Loi de Finances n°267/AN/26/9ème L portant budget initial de l'État pour l'exercice 2027](https://www.journalofficiel.dj/textes/loi-de-finances-n-267an269eme-2026)** — Journal officiel de la République de Djibouti, 31 December 2026
 
-E-Notaire platform mandatory from 1 April 2027; online activity brought under the patente business tax.
+Djibouti's 2027 Finance Law, published on 31 December 2026, creates an E-Notaire platform that becomes mandatory from 1 April 2027. It also brings activity carried out online under the patente business tax.
 
 </div>
 

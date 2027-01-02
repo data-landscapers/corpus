@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: CPV
 ledger_rows: 36
 not_held: 19
-record: 7a09c2670d8b
+record: 39f5d426ecd1
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -98,7 +98,7 @@ A Cabo Verdean systems engineer says the 2027 budget nearly halves digital fundi
 
 **[Lei n.º 3/XI/2026 — Orçamento do Estado para 2027 (artigos sobre serviços digitais e transição digital)](https://boe.incv.cv/Bulletins/View?id=115531)** — Imprensa Nacional de Cabo Verde, Boletim Oficial, 31 December 2026
 
-Enacted text: 25% of public digital-services buying reserved for tech start-ups; e-invoicing tax relief.
+Cabo Verde's 2027 State Budget law, published on 31 December 2026, reserves at least 25% of public buyers' digital services spending for local technology start-ups. It also provides tax relief linked to electronic invoicing.
 
 </div>
 
@@ -436,7 +436,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Cabo Verde suspende Cadastro Social após incidente de cibersegurança](https://www.noticiasaominuto.com/tech/3106720/governo-de-cabo-verde-suspende-cadastro-social-apos-incidente)** — Notícias ao Minuto (Lusa), 30 December 2026
 
-Suspended registry covered 324,479 people in 91,663 households, about 59% of the population (September).
+Cabo Verde suspended registrations and updates in its single social registry after an incident with signs of a cyber attack, the government announced in late December 2026. It could not yet say whether data had been lost, altered or taken. In September the registry covered 324,479 people, about 59% of the population.
 
 </div>
 

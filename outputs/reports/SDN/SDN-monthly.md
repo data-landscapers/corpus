@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: SDN
 ledger_rows: 57
 not_held: 5
-record: c4b7120bfea4
+record: 684a1f16cbad
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -92,7 +92,7 @@ The Central Bank of Sudan has discussed its draft monetary and financing policy 
 
 **[في احتفال الاستقلال.. محافظ بنك السودان تكشف أولويات المرحلة المقبلة](https://tasamuhnews.com/%d9%81%d9%8a-%d8%a7%d8%ad%d8%aa%d9%81%d8%a7%d9%84-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d9%82%d9%84%d8%a7%d9%84-%d9%85%d8%ad%d8%a7%d9%81%d8%b8-%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86/)** — تسامح نيوز, 1 January 2027
 
-Governor puts digital change and inclusion among recovery priorities; financing policy due in days.
+Central Bank of Sudan governor Amna Mirghani named faster digital transformation and financial inclusion among the bank's recovery priorities, reported on 1 January 2027. She said the financing policy would be issued within two days.
 
 </div>
 
@@ -488,7 +488,7 @@ Senior police officials in Sudan inspected electronic passport centres, where is
 
 **[مدير السجل المدني يترأس الاجتماع التحضيري لتدشين مشروع التحقق من الهوية الميداني](https://almasarnews.com/77165-2/)** — المسار نيوز, 1 January 2027
 
-Civil Registry prepares early-2027 launch of field identity checks for Khartoum crossings, patrols and police stations.
+Sudan's Civil Registry is preparing a field identity verification project for Khartoum State's crossings, patrols and police stations. The launch is planned for early 2027, according to a report of 1 January 2027.
 
 </div>
 
@@ -960,7 +960,7 @@ Sudan took part in the first council meeting of the World AI Cooperation Organis
 
 **[EU Ambassador: Sudan is eligible for the EU Intra-Africa Academic Mobility Scheme 2026](https://www.eeas.europa.eu/delegations/sudan/eu-ambassador-sudan-eligible-eu-intra-africa-academic-mobility-scheme-2026_en)** — European External Action Service, Delegation of the EU to Sudan, 30 December 2026
 
-Sudanese universities eligible, digital a named sector; proposals due 2 February 2027.
+The EU said in December 2026 that Sudanese universities are eligible for its 2026 Intra-Africa Academic Mobility Scheme. Digital is one of the sectors named for projects. Proposals are due by 2 February 2027.
 
 </div>
 

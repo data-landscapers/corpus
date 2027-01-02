@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: SLE
 ledger_rows: 43
 not_held: 3
-record: 821faf82b51e
+record: f37f0da1a916
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -76,7 +76,7 @@ Sierra Leone's health ministry presented a National Digital Health Policy 2026 a
 
 **[President Bio Declares 2027 ‘Year of Tangible Results and Shared Prosperity’](https://sierraloaded.sl/news/bio-2027-year-tangible-results-shared-prosp/)** — SierraLoaded, 1 January 2027
 
-New Year address pledges action on digital financial fraud and a quarterly public delivery scorecard from April.
+President Julius Maada Bio's address of 1 January 2027 pledged closer work by security agencies, financial institutions and communication regulators against cybercrime and digital financial fraud. He also announced a first quarterly government delivery scorecard for April 2027.
 
 </div>
 
@@ -344,7 +344,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[RCBank MD/CEO Walton Gilpin Delivers Powerful New Year Message, Outlines Priorities for 2027](https://sierraloaded.sl/local/rcbank-new-year-message-priorities-2027/)** — SierraLoaded, 1 January 2027
 
-Rokel took over Union Trust Bank in June 2026; cites wider POS interoperability and PAPSS payments.
+Rokel Commercial Bank's chief executive put technology, cybersecurity and resilience among its 2027 priorities. His New Year message cited the June takeover of Union Trust Bank. It also noted wider point-of-sale interoperability and cross-border payments through PAPSS.
 
 </div>
 
@@ -650,7 +650,7 @@ A UNDP appraisal committee recommended on 14 December 2026 that Sierra Leone's p
 
 **[One Orange, One Salone: Schools, Mothers and Youth at the Heart of Orange Sierra Leone’s 2026](https://sierraloaded.sl/local/one-orange-schools-mothers-youth-orange-2026/)** — SierraLoaded, 30 December 2026
 
-Company year recap: digital centre planned for 150 persons with disabilities; Orange Village at Felei Tech City.
+A year-end account of Orange Sierra Leone's 2026 community work includes digital equipment for schools. A June agreement with ActionAid plans a digital training centre for 150 people with disabilities. It also covers an Orange Village at Felei Tech City.
 
 </div>
 
@@ -702,7 +702,7 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 **[Dorothy Springer Trust, 10 Partners Join Forces on Jobs for Youths with Disabilities](https://sierraloaded.sl/news/dorothy-springer-organisations-disabilities/)** — SierraLoaded, 31 December 2026
 
-Ten organisations join Dorothy Springer Trust on digital and vocational training for youths with disabilities.
+Ten Sierra Leonean organisations have signed agreements with the Dorothy Springer Trust to expand digital and vocational training for young people with disabilities, reported on 31 December 2026. No funding, beneficiary total or employment target has been disclosed.
 
 </div>
 

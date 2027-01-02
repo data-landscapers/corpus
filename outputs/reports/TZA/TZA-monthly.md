@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: TZA
 ledger_rows: 87
 not_held: 1
-record: d0880402fa86
+record: 9d747cd3b86a
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -478,7 +478,7 @@ A year-end review lists Tanzania's 2026 technology developments, including $90 m
 
 **[TCRA: Tanzanians make more calls as SMS use declines](https://www.thecitizen.co.tz/tanzania/business/tcra-tanzanians-make-more-calls-as-sms-use-declines-11266372)** — The Citizen, 31 December 2026
 
-Voice up 8.42% to 52.93bn minutes, SMS down 5.71%, data up 15.9% to 1,206 PB in quarter to September 2026.
+Tanzania's internet data traffic rose 15.9% to 1,206 petabytes in the quarter to September 2026, according to the communications regulator, TCRA. Local voice traffic grew 8.42% to 52.93 billion minutes, while local SMS fell 5.71%.
 
 </div>
 
@@ -992,7 +992,7 @@ The Bank of Tanzania ruled out extending the 31 December 2026 deadline for busin
 
 **[Malipo ya kidijitali lazima kuanzia kesho](https://www.ippmedia.co.tz/nipashe/habari/kitaifa/read/malipo-ya-kidijitali-lazima-kuanzia-kesho-2026-12-31-133535)** — Nipashe, 31 December 2026
 
-GN 158C transition ends 1 January 2027; corner shops, market traders, bodabodas and daladalas not listed.
+Mandatory electronic payment for specified transactions in Tanzania applies from 1 January 2027, after a six-month transition, Nipashe reported on 31 December 2026. Corner shops, market traders, bodaboda riders and ordinary daladala services are not listed. Economists warned that fees and unreliable networks could weaken enforcement.
 
 </div>
 
@@ -1282,7 +1282,7 @@ Summarised under [Registries](#registries).
 
 **[Govt reviews digital system tracking violence against children](https://dailynews.co.tz/govt-reviews-digital-system-tracking-violence-against-children/)** — Daily News (Tanzania), 30 December 2026
 
-Jamii Jumuishi data under review to track the second violence-against-women-and-children plan, MTAKUWWA II.
+Tanzania is reviewing how it collects and manages data on violence against women and children. A meeting in Dodoma in December 2026 looked at improving the Jamii Jumuishi platform to track the second national action plan.
 
 </div>
 
@@ -1506,7 +1506,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Backing Tanzanian Entrepreneurs: Five Years of European Union Support for Innovation and Investment](https://www.undp.org/tanzania/stories/backing-tanzanian-entrepreneurs-five-years-european-union-support-innovation-and-investment)** — United Nations Development Programme, 31 December 2026
 
-EU grants of about TZS 7.9bn (EUR 2.7m) reached 88 enterprises since 2021; 107 supported in all.
+UNDP reported on 31 December 2026 that the FUNGUO Innovation Programme has supported 107 Tanzanian enterprises since 2021. European Union grants of about TZS 7.9 billion (EUR 2.7 million) reached 88 of them.
 
 </div>
 
@@ -1710,7 +1710,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[AI yahesabu miti bilioni tano Tanzania](https://www.ippmedia.co.tz/nipashe/makala/read/akili-unde-yahesabu-miti-bilioni-tano-tanzania-2026-12-30-132727)** — Nipashe, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Satellite machine learning counts about 5.25bn trees in Tanzania and Rwanda; over 51% outside forests.
+Researchers used machine learning on satellite images to count about 5.25 billion trees in Tanzania and Rwanda, Nipashe reported in December 2026. The study, published in October, found that over 51% stand outside recognised forests.
 
 </div>
 

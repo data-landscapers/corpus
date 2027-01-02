@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: MRT
 ledger_rows: 44
 not_held: 2
-record: 794fc9edd135
+record: 16e564d0d4ec
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -356,7 +356,7 @@ A news agency tally counted 18 external loans to Mauritania in cabinet statement
 
 **[خدمة «تأمين المركبات» تُتاح عبر بوابة «خِدماتي»](https://mtnima.gov.mr/%d8%ae%d8%af%d9%85%d8%a9-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%a8%d8%a7%d8%aa-%d8%aa%d9%8f%d8%aa%d8%a7%d8%ad-%d8%b9%d8%a8%d8%b1-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9/)** — وزارة التحول الرقمي وعصرنة الإدارة, 31 December 2026
 
-Khidmaty shows insurer, policy number and expiry from a central bank-linked national insurance platform.
+Mauritania added a motor insurance check to its Khidmaty public services portal, reported on 31 December 2026. Owners can see the insurer, policy number and expiry date, and show proof of cover on a phone. The data come from a national platform built by the digital ministry and the central bank.
 
 </div>
 
@@ -416,7 +416,7 @@ Summarised under [New investments](#new-investments).
 
 **[مفوض حقوق الإنسان: "موريتانيا تستضيف اليوم أكثر من 300 ألف لاجئ وطالب لجوء"](https://www.meyadin.net/node/36430)** — ميادين, 7 December 2026
 
-Over 72% of adult refugees got a national ID number in 2025; 46,400 refugee households in social registry.
+Mauritania's human rights commissioner said in December 2026 that the country hosts more than 300,000 refugees and asylum seekers. He reported that over 72% of adult refugees received a national identification number in 2025. More than 46,400 refugee households are in the social registry.
 
 </div>
 

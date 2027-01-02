@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: EGY
 ledger_rows: 186
 not_held: 25
-record: 2e0b007060e3
+record: 85eb5312ea0c
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -1776,7 +1776,7 @@ Summarised under [Registries](#registries).
 
 **[“Salamtak”: National Initiative offering Egyptian Families discounts of up to 75%](https://www.cairo.gov.eg/en/news/2026/december/30/e27ccb75da8644c3911af0ce631c2877)** — Cairo Governorate Portal, 30 December 2026
 
-Health discount scheme to carry a digital card and unified medical record; discounts of up to 75%.
+Egypt's health minister reviewed plans for the Salamtak health discount scheme in December 2026. It would give citizens a digital card, a unified medical record and discounts of up to 75%. Databases and links between providers still have to be readied.
 
 </div>
 

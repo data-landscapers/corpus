@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: MAR
 ledger_rows: 143
 not_held: 11
-record: 87d6d8055fea
+record: d37e49b1a5df
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -278,7 +278,7 @@ A commentary argues that Morocco's health reform depends on reliable, centralise
 
 **[L’Agence marocaine de l’Industrie de défense et de sécurité bénéficie d’une assise juridique](https://afriquinfos.com/article/agence-marocaine-de-industrie-de-defense-et-de-securite-beneficie)** — Afriquinfos, 31 December 2026
 
-Parliament passes defence-industry agency bill and extends licensing to AI and cyber solutions.
+Morocco's Chamber of Councillors unanimously approved two defence industry bills on 29 December 2026, after the lower house passed them on 23 December. One creates a defence and security industry agency. The other extends licensing to artificial intelligence, cybersecurity and cyberdefence solutions, including their research and development.
 
 </div>
 
@@ -380,7 +380,7 @@ Police in Fez deployed a smart patrol vehicle for the New Year period. It reads 
 
 **[Nouvel An 2027 à Tanger: 2.500 agents mobilisés pour la sécurité, l’IA en renfort](https://h24info.ma/maroc/societe/nouveal-an-2027-tanger-securite-ia/)** — H24info, 31 December 2026
 
-About 2,500 agents and AI cameras with facial and plate recognition planned for Tangier's New Year night.
+Tangier planned to use cameras with facial recognition and automatic number plate reading on New Year's Eve 2026, H24info reported on 31 December. About 2,500 agents were to be deployed.
 
 </div>
 
@@ -878,7 +878,7 @@ Morocco's police directorate said in its 2026 review that the national passenger
 
 **[Circulaire n° 6801/312 : Identification des fournisseurs étrangers et transmission de leurs documents commerciaux](https://www.douane.gov.ma/documents/d/adii/circulaire_99549)** — Administration des Douanes et Impôts Indirects, 29 December 2026
 
-Customs circular: optional referencing of foreign suppliers, who send invoices straight into BADR from 1 January 2027.
+Morocco's customs administration issued a circular on 29 December 2026 on referencing foreign suppliers. The scheme is optional. From 1 January 2027, referenced suppliers can send invoices straight into the Badr customs system.
 
 </div>
 
@@ -886,7 +886,7 @@ Customs circular: optional referencing of foreign suppliers, who send invoices s
 
 **[Douane : les fournisseurs étrangers pourront transmettre eux-mêmes leurs documents](https://ledesk.ma/2026/12/30/douane-les-fournisseurs-etrangers-pourront-transmettre-eux-memes-leurs-documents/)** — Le Desk, 30 December 2026
 
-Optional e-platform lets foreign suppliers send invoices straight into Badr from 1 January 2027.
+Morocco's customs administration published rules on 30 December 2026 for an optional platform that references foreign suppliers. From 1 January 2027, they can send commercial documents straight into the Badr system. The administration promises lighter clearance procedures but gives no estimate of time saved.
 
 </div>
 
@@ -894,7 +894,7 @@ Optional e-platform lets foreign suppliers send invoices straight into Badr from
 
 **[La Douane déploie une plateforme de référencement des fournisseurs étrangers](https://medias24.com/2026/12/30/la-douane-deploie-une-plateforme-de-referencement-des-fournisseurs-etrangers-1808978/)** — Médias24, 30 December 2026
 
-Circular 6801/312 of 29 December 2026 sets out foreign-supplier referencing under article 76 ter.
+Médias24 reported on 30 December 2026 on Morocco's new procedure for referencing foreign suppliers. Each supplier receives a unique identifier, which the importer enters on the customs declaration.
 
 </div>
 
@@ -1280,7 +1280,7 @@ Fès's provincial education directorate is moving to a digital platform to recor
 
 **[Digital : Le Maroc renforce la mise en œuvre du programme UM4.0](https://aujourdhui.ma/economie/digital-le-maroc-renforce-la-mise-en-oeuvre-du-programme-um4-0)** — Aujourd'hui Le Maroc, 31 December 2026
 
-Procedures manual to govern the EUR 120m AfDB-funded university programme's digital and infrastructure work.
+Morocco's higher education ministry has begun drafting an operations manual for the UM4.0 university programme, reported on 31 December 2026. The African Development Bank approved EUR 120 million for the programme in May 2024. Its digital work includes national platforms and data centres.
 
 </div>
 
@@ -1892,7 +1892,7 @@ Casa Transports chose a bid of about MAD 37.98 million to replace analogue video
 
 **[Marrakech Allocates MAD 150 Million to Install 927 Surveillance Cameras](https://www.moroccoworldnews.com/2026/12/353558/marrakech-allocates-mad-150-million-to-install-927-surveillance-cameras/)** — Morocco World News, 30 December 2026
 
-MAD 150 million agreement for 927 more public-space cameras in Greater Marrakech, 2027-2028.
+Marrakech's municipal council approved a MAD 150 million agreement on 23 December 2026 for 927 more public-space cameras in 2027 and 2028. The total would rise from 771 to 1,698. The project also includes a fibre network and a data centre.
 
 </div>
 

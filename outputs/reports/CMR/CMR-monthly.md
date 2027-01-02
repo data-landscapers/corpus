@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: CMR
 ledger_rows: 63
 not_held: 4
-record: c76e3e6d78c3
+record: c9e3a3347c76
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -640,7 +640,7 @@ The connectivity provider emnify reported degraded service on Orange's network i
 
 **[Cameroun : Paul Biya mise sur le développement du numérique et la diversification énergétique en 2027](https://www.digitalbusiness.africa/cameroun-paul-biya-mise-sur-le-developpement-du-numerique-et-la-diversification-energetique-en-2027/)** — Digital Business Africa, 1 January 2027
 
-12,000+ km of fibre, 362 rural broadband sites due Q1 2027, CFAF 50bn youth envelope with digital first.
+President Paul Biya's address of 31 December 2026 put digital development and power on Cameroon's 2027 agenda. Digital Business Africa reports more than 12,000 km of national fibre. It says 362 rural mobile broadband sites are due for connection in early 2027.
 
 </div>
 

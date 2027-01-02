@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: GHA
 ledger_rows: 144
 not_held: 9
-record: ba8b2d9d27ea
+record: d70fa9354068
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -144,7 +144,7 @@ Ghana's Government Statistician asked Parliament in December 2026 to pass the St
 
 **[General Guideline for Registration and Licensing of Virtual Asset Service Providers](https://www.bog.gov.gh/wp-content/uploads/2026/12/GENERAL-GUIDELINE-FOR-REGISTRATION-AND-LICENSING-2.pdf)** — Bank of Ghana and Securities and Exchange Commission, 31 December 2026
 
-Licence codes split crypto services between Bank of Ghana and SEC; 90 days to decide complete applications.
+Ghana's central bank and securities regulator published a licensing guideline for virtual asset service providers on 31 December 2026. It divides licence categories between them. They have 90 days to decide a complete application.
 
 </div>
 
@@ -158,7 +158,7 @@ Licence codes split crypto services between Bank of Ghana and SEC; 90 days to de
 
 **[General Guideline on Market Conduct for Virtual Asset Service Providers](https://www.bog.gov.gh/wp-content/uploads/2026/12/GENERAL-MARKET-CONDUCT-GUIDELINES-1.pdf)** — Bank of Ghana and Securities and Exchange Commission, 31 December 2026
 
-Crypto firms must insure against cyber loss, sign client agreements and wall off client data.
+Ghana's central bank and securities regulator issued market conduct rules for virtual asset service providers, dated December 2026. Firms must insure against cyber loss, sign agreements with clients and keep client data separate.
 
 </div>
 
@@ -172,7 +172,7 @@ Crypto firms must insure against cyber loss, sign client agreements and wall off
 
 **[General Guideline on Prudential Requirements for Virtual Asset Service Providers](https://www.bog.gov.gh/wp-content/uploads/2026/12/GENERAL-PRUDENTIAL-GUIDELINES.pdf)** — Bank of Ghana and Securities and Exchange Commission, 31 December 2026
 
-Capital, liquidity, custody and cyber rules for VASPs; 70% of client crypto in cold storage; effective on issue.
+A companion guideline of December 2026 sets capital, liquidity, custody and cyber requirements for virtual asset service providers in Ghana. Firms must hold 70% of clients' crypto assets in cold storage. The rules take effect on issue.
 
 </div>
 
@@ -2466,7 +2466,7 @@ Four community Wi-Fi poles have been installed in Kpembe, in Ghana's Savannah Re
 
 **[Did Ghana’s Urban–Rural Gap in Daily Internet Use Narrow Between 2022 and 2024?](https://doi.org/10.64391/ijssat.v2i4.001)** — International Journal of Social Science and Applied Technology, 31 December 2026
 
-Rural daily use 26.82% against 46.38% urban in 2024; narrowing since 2022 not statistically established.
+A paper published on 31 December 2026 finds that 26.82% of rural Ghanaian adults used the internet daily in 2024, against 46.38% of urban adults. The gap was smaller than in 2022, but the study could not establish that the change was statistically real. It draws on Afrobarometer surveys.
 
 </div>
 

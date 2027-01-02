@@ -1,11 +1,11 @@
 ---
 title: Burundi — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: BDI
 ledger_rows: 13
 not_held: 6
-record: 97ca35968356
+record: 73d221b56c89
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -284,7 +284,7 @@ The Association for the Development of Education in Africa has joined the Global
 
 **[UNICEF Burundi Flash Update #2: DR Congo new refugee influx into Burundi](https://www.unicef.org/media/187666/file/UNICEF-Burundi-Humanitarian-Flash-Update-No.2%28DR-Congo-New-Refugee-Influx-into-Burundi%29,22-December-2026.pdf)** — UNICEF Burundi, 22 December 2026
 
-5,977 people from DR Congo pre-registered in Burundi between 2 and 21 December 2026.
+UNICEF reported on 22 December 2026 that 5,977 people arriving from DR Congo had been pre-registered in Burundi since 2 December. Of them, 57% were children, according to UNHCR figures of 21 December. About 7,000 were expected by 26 December.
 
 </div>
 

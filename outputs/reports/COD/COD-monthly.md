@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: COD
 ledger_rows: 73
 not_held: 4
-record: 1c6f451611dc
+record: bb4f55c191c0
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -322,7 +322,7 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 
 **[DRC Digital Transformation Project (P180495): Implementation Status & Results Report, December 2026](https://documents1.worldbank.org/curated/en/099123026124524248/txt/P180495-61702bd9-3561-4ebe-8711-7e1768eaa00e.txt)** — World Bank, 30 December 2026
 
-USD 50m IDA cancellation being finalised; 12% of IDA and 7% of AFD money disbursed at 30 September 2026.
+The DR Congo government asked to cancel US$50 million of a US$400 million World Bank credit for digital transformation, the Bank reported on 30 December 2026. The restructuring was still being finalised. At 30 September 2026, about US$48.4 million of the credit and EUR 7 million of French co-financing had been disbursed.
 
 </div>
 
@@ -1198,7 +1198,7 @@ Summarised under [New investments](#new-investments).
 
 **[Marché public de fournitures relatif à “l’acquisition, livraison, installation et mise en service d’équipements informatiques et audiovisuels à Kinshasa”](https://www.enabel.be/fr/tenders/marche-public-de-fournitures-relatif-a-lacquisition-livraison-installation-et-mise-en-service-dequipements-informatiques-et-audiovisuels-a-kinshasa/)** — Enabel, 31 December 2026
 
-Open tender for IT and audiovisual gear for a Kinshasa public institution's digital campus, closes 11 Feb 2027.
+Enabel, the Belgian development agency, opened a tender for IT and audiovisual equipment for a public institution in Kinshasa. The equipment supports a planned digital campus. Bids close on 11 February 2027.
 
 </div>
 

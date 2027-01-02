@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: RWA
 ledger_rows: 77
 not_held: 7
-record: 4c6f2f8db2cd
+record: b1aaa7b26f09
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -58,7 +58,7 @@ record: 4c6f2f8db2cd
 
 **[Ikigo cya AI mu Rwanda, gahunda yo guhagarika 3G n’itegeko rigenga crypto: 2026 mu ikoranabuhanga](https://igihe.com/ikoranabuhanga/article/ikigo-cya-ai-mu-rwanda-gahunda-yo-guhagarika-3g-nitegeko-rigenga-crypto-2026-mu-ikoranabuhanga)** — IGIHE, 31 December 2026
 
-Rwanda's 2026 in technology: AI agency, 3G shutdown date, virtual-asset law, 13.7m photographed for digital ID.
+IGIHE's review of 2026 recalls Rwanda's new AI agency and virtual asset law. It also covers an end date for 3G and photographing for digital ID. The Mbaza platform had 1,953,261 citizen complaints by late December. It had resolved or decided 1,950,145.
 
 </div>
 
@@ -298,7 +298,7 @@ Summarised under [Standards](#standards).
 
 **[ICT Sector Statistics Report: Third Quarter of 2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Sectors/ICT/Statistics/Quarterly_publication/ICT_Sector_Statistics_Reports_as_Of_the_third_2026_.pdf)** — Rwanda Utilities Regulatory Authority, 31 December 2026
 
-15.1m mobile and 11.6m internet subscriptions at September 2026; first 5G count, 149,586.
+Rwanda had 15.1 million mobile subscriptions and 11.6 million internet subscriptions at 30 September 2026, according to RURA's quarterly report. Mobile internet subscriptions on 5G numbered 149,586.
 
 </div>
 
@@ -378,7 +378,7 @@ Rwanda will introduce new mobile money codes from 27 January 2027, when number p
 
 **[Rwanda : changer d’opérateur sans perdre son numéro, c’est pour le 27 janvier](https://www.koaci.com/article/2026/12/31/rwanda/technologie/rwanda-changer-doperateur-sans-perdre-son-numero-cest-pour-le-27-janvier_204307.html)** — KOACI, 31 December 2026
 
-Porting is free but the customer may pay for the new SIM card; in-person requests only.
+Rwanda's regulator RURA has set 27 January 2027 for the launch of mobile number portability, KOACI reported on 31 December 2026. Porting is free, although customers may pay for a new SIM card. Requests must be made in person with identification.
 
 </div>
 
@@ -818,7 +818,7 @@ Rwanda's Chamber of Deputies asked the trade ministry on 17 December 2026 for a 
 
 **[Nearly 3,900 of Rwanda’s 7,115 registered cooperatives are inactive but still on the register](https://www.investrwanda.com/news/rwanda-3900-inactive-cooperatives-official-register-parliament-rca)** — InvestRwanda.com, 1 January 2027
 
-About 3,215 of 7,115 registered cooperatives operating; committee wants one database.
+Only about 3,215 of Rwanda's 7,115 registered cooperatives are operating, a parliamentary committee found, as reported in December 2026. The committee called for a unified database and formal dissolution of inactive cooperatives.
 
 </div>
 
@@ -1342,7 +1342,7 @@ Summarised under [Geospatial data](#geospatial-data).
 
 **[AI yahesabu miti bilioni tano Tanzania](https://www.ippmedia.co.tz/nipashe/makala/read/akili-unde-yahesabu-miti-bilioni-tano-tanzania-2026-12-30-132727)** — Nipashe, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-Satellite machine learning counts about 5.25bn trees in Tanzania and Rwanda; over 51% outside forests.
+Researchers used machine learning on satellite images to count about 5.25 billion trees in Tanzania and Rwanda, Nipashe reported in December 2026. The study, published in October, found that over 51% stand outside recognised forests.
 
 </div>
 

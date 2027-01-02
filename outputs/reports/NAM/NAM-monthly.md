@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: NAM
 ledger_rows: 42
 not_held: 8
-record: 504d0eca51d7
+record: b237594133a5
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -548,7 +548,7 @@ The South African Reserve Bank announced an amendment lowering the item limit fo
 
 **[Bank of Namibia: Amendment (1) to PSDIR-10, CMA cross-border low-value EFT](https://www.bon.com.na/CMSTemplates/Bon/Files/bon.com.na/f6/f628ccc6-a0fc-49ff-b14d-2e62b89737b9.pdf)** — Bank of Namibia, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-CMA low-value EFT ceiling cut from N$5,000,000 to N$100,000 with effect from 4 December 2026.
+The Bank of Namibia amended its directive on cross-border payments within the Common Monetary Area on 4 December 2026. The ceiling for a low-value electronic transfer fell from N$5,000,000 to N$100,000, with immediate effect.
 
 </div>
 

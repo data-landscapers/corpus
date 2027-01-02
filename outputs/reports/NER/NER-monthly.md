@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: NER
 ledger_rows: 26
 not_held: 1
-record: 1a41f0bfd0ad
+record: 525ac373ed56
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -342,7 +342,7 @@ Niger's Treasury finished briefing its staff in all eight regions on the eTresor
 
 **[Envoyer de l’argent au Niger : frais et taux 2026](https://lesafriques.com/2026/12/envoyer-argent-niger-comparatif-frais-taux-2026/)** — Les Afriques, 31 December 2026
 
-Only Paysend documented as low-cost corridor from France; 4.53% of Niger mobile money accounts active (2024).
+A Les Afriques guide of 31 December 2026 found only one documented low-cost transfer service from France to Niger, Paysend. It cites BCEAO data showing that 4.53% of Niger's mobile money accounts were active in 2024.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: TCD
 ledger_rows: 38
 not_held: 18
-record: fcb4ab6fa262
+record: 9d1946568520
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -48,7 +48,7 @@ record: fcb4ab6fa262
 
 **[Loi n 016/AN-SENAT/2026 portant loi des Finances pour 2027](https://ecofinances.gouv.td/wp-content/uploads/2026/12/Decret-3563-PR-2026_LFI-2027-Tchad.pdf)** — Ministère des Finances, du Budget, de l'Économie, du Plan et de la Coopération Internationale (Tchad), 7 December 2026
 
-Chad's 2027 finance law: transfer tax repealed, digital-services VAT, AI VAT exemption and 75% customs abatement.
+Chad promulgated its 2027 finance law on 7 December 2026. It abolishes the tax on money transfers, rewrites VAT on digital services and platforms, and exempts AI infrastructure and software from VAT. From 1 January 2027, mobile operators also withhold 7% on resellers' commissions.
 
 </div>
 
@@ -56,7 +56,7 @@ Chad's 2027 finance law: transfer tax repealed, digital-services VAT, AI VAT exe
 
 **[Chad begins taxing foreign digital services at 3%](https://frontlineafrica.tv/chad-3-percent-tax-foreign-digital-services-january-2027/)** — Frontline Africa, 1 January 2027
 
-From 1 January 2027 non-resident digital firms owe 3% of pre-tax revenue from users in Chad, filed quarterly.
+From 1 January 2027, Chad taxes non-resident digital businesses at 3% of pre-tax revenue earned from users in the country. The levy comes under Article 44 of the 2027 finance law, promulgated on 7 December 2026. Companies must file electronic returns quarterly.
 
 </div>
 
@@ -306,7 +306,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Tchad : l'ADETIC déploie un pylône stratégique pour désenclaver l'Ennedi-Ouest](https://www.alwihdainfo.com/tchad-ladetic-deploie-un-pylone-strategique-pour-desenclaver-lennedi-ouest/)** — Alwihda Info, 31 December 2026
 
-Universal-service mast opened at Torbol, Ennedi-Ouest; Airtel urged to use it, Safitel to supply connectivity.
+Chad opened a universal service telecommunications mast at Torbol, Ennedi-Ouest, on 29 December 2026, built by the ICT development agency ADETIC. The minister urged operators including Airtel to use it, and Safitel is to provide connectivity.
 
 </div>
 

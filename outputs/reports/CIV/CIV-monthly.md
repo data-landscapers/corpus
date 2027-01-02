@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: CIV
 ledger_rows: 118
 not_held: 7
-record: b47ad322467e
+record: 14c8c0b8718a
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -58,7 +58,7 @@ record: b47ad322467e
 
 **[Annexe 4 : Documents de programmation pluriannuelle des dépenses et projets annuels de performance (DPPD-PAP) 2027-2029](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-4-DPPD-PAP-2027-2029-N.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
 
-Programme budgets 2027-2029; digital ministry shows five programmes, one supporting the cybersecurity agency.
+Côte d'Ivoire published programme budgets for 2027 to 2029 with the finance law of 21 December 2026. The digital ministry has five programmes, one of which supports the cybersecurity agency.
 
 </div>
 
@@ -74,7 +74,7 @@ Programme budgets 2027-2029; digital ministry shows five programmes, one support
 
 **[Annexe 1 : Annexe fiscale 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-1-Annexe-fiscale-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
 
-2027 tax measures: wider e-invoicing, new telecoms and mobile-money tax split, electronic-flow controls.
+Côte d'Ivoire's tax annex to the 2027 finance law, dated 21 December 2026, widens electronic invoicing. It also sets a new split of telecoms and mobile money taxes and adds controls on electronic flows.
 
 </div>
 
@@ -328,7 +328,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
 
-Côte d'Ivoire enacted its FY2027 budget, Loi de finances n° 2026-888 of 21 December 2026, 622 pp.
+Côte d'Ivoire enacted its 2027 state budget as finance law 2026-888 of 21 December 2026. The published text runs to 622 pages.
 
 </div>
 
@@ -356,7 +356,7 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 
 **[Annexe 9 : Situation économique et financière des sociétés du portefeuille de l'Etat, exercice 2025, et concours financiers de l'Etat 2024-2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-9-Situation-Economique-et-Financiere-des-Societes-du-Portefeuille-de-lEtat-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
 
-Côte d'Ivoire state-owned company report for 2025, annexed to the 2027 finance law, with State support 2024-2027.
+Côte d'Ivoire annexed a report on state portfolio companies to its 2027 finance law, dated 21 December 2026. It covers their economic and financial position in 2025 and State financial support from 2024 to 2027.
 
 </div>
 
@@ -364,7 +364,7 @@ Côte d'Ivoire state-owned company report for 2025, annexed to the 2027 finance 
 
 **[Loi n° 2026-886 du 21 décembre 2026 portant règlement du Budget de l'Etat pour l'année 2025](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Reglement-pour-lannee-2025.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
 
-Côte d'Ivoire settlement law n° 2026-886 closes the 2025 budget, ratifying supplementary credits and outturn.
+Côte d'Ivoire's settlement law 2026-886 of 21 December 2026 closes the 2025 budget. It ratifies supplementary credits and records the outturn.
 
 </div>
 
@@ -742,7 +742,7 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 
 **[Alerte cybersécurité : fraudes financières sur mobile, protégez vos comptes et vos téléphones](https://www.anssi.ci/actualites/alerte-cybersecurite-fraudes-financieres/)** — ANSSI Côte d’Ivoire (CI-CERT), 31 December 2026
 
-Fake agents, SMS links and Android malware that takes over phones; report to signalement.anssi.gouv.ci.
+Côte d'Ivoire's national computer emergency team warned on 31 December 2026 of fraud against mobile payment users. The methods include fake calls, fraudulent messages and malicious Android apps that can take remote control of phones.
 
 </div>
 
@@ -2018,7 +2018,7 @@ Côte d'Ivoire's rural land agency has opened a public geoportal at geoportail.a
 
 **[Le CNTIG dresse un bilan 2026 marqué par la transformation digitale et le rayonnement international](https://www.aip.ci/cote-divoire-aip-le-cntig-dresse-un-bilan-2026-marque-par-la-transformation-digitale-et-le-rayonnement-international/)** — Agence Ivoirienne de Presse, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a>
 
-2026 review: WALISE platform for Guinea, transport data system, drone training for finance controllers.
+Côte d'Ivoire's geographic information committee CNTIG reviewed its 2026 work on 30 December. It delivered the WALISÉ decision-support platform to Guinea's higher education ministry on 28 March. On 15 April it handed a statistics system to the national transport observatory.
 
 </div>
 

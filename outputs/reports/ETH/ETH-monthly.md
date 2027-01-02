@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: ETH
 ledger_rows: 73
 not_held: 4
-record: 6c04dae26c09
+record: e49522af2d6b
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -960,7 +960,7 @@ Addis Ababa's anti-corruption commission says 422 public services in the city ar
 
 **[Addis Ababa Begins Issuing Digital Driver’s Licenses](https://ethionegari.com/2026/12/31/addis-ababa-begins-issuing-digital-drivers-licenses/)** — Ethio Negari, 31 December 2026
 
-QR-coded cards verify holders against the authority's database; 20,000 received so far.
+Addis Ababa's licensing authority has begun issuing digital driving licences, Ethio Negari reported on 31 December 2026. Police can scan a QR code to check the holder against the authority's database. The authority has received 20,000 cards and issues them as old licences come up for renewal.
 
 </div>
 

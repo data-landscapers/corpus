@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: NGA
 ledger_rows: 226
 not_held: 7
-record: 8a09966207ff
+record: 1cc7e13ae090
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -146,7 +146,7 @@ Nigeria's NITDA proposed in December 2026 a permanent platform for heads of ICT 
 
 **[Supporting Nigeria's National Edtech Strategy - Completion Note](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099823112182634938)** — World Bank, 31 December 2026
 
-World Bank note on the EdTech Strategy: coordinating lead and first workplan funding still to be settled.
+A World Bank completion note dated 31 December 2026 reviews support for Nigeria's first National EdTech Strategy, launched on 17 November. It recommends that the two lead ministries name an interim coordinator and cost and fund a first workplan. The Strategy's indicative priority investment envelope is US$225 million.
 
 </div>
 
@@ -374,7 +374,7 @@ Nigeria's central bank will enforce its 1 January 2027 deadline for keeping paym
 
 **[CBN gives banks till September 2027 to move transaction data home](https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/)** — TechCabal, 31 December 2026
 
-Names circular PSS/DIR/PUB/CIR/001/005 of 31 December; data-centre visits of 22 December preceded extension.
+The Central Bank of Nigeria moved the deadline for storing payment transaction data in Nigeria from 1 January to 30 September 2027, by a circular of 31 December 2026. It will check compliance and apply sanctions from 1 October 2027. Officials had toured domestic data centres on 22 December.
 
 </div>
 
@@ -382,7 +382,7 @@ Names circular PSS/DIR/PUB/CIR/001/005 of 31 December; data-centre visits of 22 
 
 **[CBN Grants Conditional Extension of Data Localisation Deadline to September 30, 2027](https://www.cbn.gov.ng/Out/2026/CCD/CBN%20Press%20Release%20%28Data%20Localisation%29%20-%20Final.pdf)** — Central Bank of Nigeria, 31 December 2026
 
-CBN statement: localisation deadline moves to 30 September 2027; checks and sanctions from 1 October.
+The Central Bank of Nigeria announced on 31 December 2026 that the payment data localisation deadline moves from 1 January to 30 September 2027. The extension is conditional, and checks and sanctions start from 1 October.
 
 </div>
 
@@ -398,7 +398,7 @@ Nigeria's central bank moved its deadline for storing payment transaction data i
 
 **[Extension of Compliance Deadline for the Localization of Payment Transaction Data (PSS/DIR/PUB/CIR/001/005)](https://www.cbn.gov.ng/Out/2026/CCD/Extension%20of%20Compliance%20Deadline%20for%20the%20Localization%20of%20Payment%20Transaction%20Data.pdf)** — Central Bank of Nigeria, 31 December 2026
 
-Circular extends payment-data localisation to 30 September 2027 on eight conditions, including no new offshore hosting.
+A Central Bank of Nigeria circular of 31 December 2026 extends the deadline for localising payment transaction data to 30 September 2027. The extension carries eight conditions, including no new offshore hosting.
 
 </div>
 
@@ -2478,7 +2478,7 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 **[Nigeria Digital Government Outlook 2027](https://govtechafrica.com/reports/nigeria-digital-government-outlook-2027.pdf)** — Govtech Africa, 1 December 2026
 
-Outlook expects uneven 2027 gains; 329 federal websites average 43.8 of 100 in the BPSR assessment.
+Govtech Africa's December 2026 outlook expects Nigeria's digital government to make visible but uneven progress in 2027. It cites a Bureau of Public Service Reforms assessment that scored 329 federal websites at an average of 43.8 out of 100.
 
 </div>
 
@@ -2494,7 +2494,7 @@ Nigeria's 2026 scorecard of federal websites found 291 of 324 ministries and age
 
 **[Nigeria’s digital government: Websites expand, but accessibility and security remain challenges](https://sundiatapost.com/nigerias-digital-government-websites-expand-but-accessibility-and-security-remain-challenges/)** — SundiataPost, 30 December 2026
 
-Criterion averages out of 4: data protection 0.74, accessibility 0.70, security 2.38, availability 3.68.
+Nigeria's 2026 scorecard of 324 government websites gave a national average of 47.38 out of 100, SundiataPost reported on 30 December. Data protection and accessibility averaged below 1 out of 4. Only the Ministry of Defence reached the top category.
 
 </div>
 
@@ -2502,7 +2502,7 @@ Criterion averages out of 4: data protection 0.74, accessibility 0.70, security 
 
 **[329 FG Websites Score 43.8% in Digital Performance Assessment](https://guardian.ng/technology/329-fg-websites-score-43-8-in-digital-performance-assessment/)** — The Guardian Nigeria, 31 December 2026
 
-329 federal websites average 43.8%; usability, accessibility and visible data protection score 0.7 of 4.
+An assessment of 329 Nigerian federal government websites found an average performance score of 43.8%, reported on 31 December 2026. Usability, accessibility and visible data protection safeguards each averaged 0.7 on a scale of 0 to 4. The Bureau of Public Service Reforms concluded the assessment in November.
 
 </div>
 
@@ -2886,7 +2886,7 @@ Nigeria's customs service has unveiled a digital advance declaration system cove
 
 **[NCS launches platform to strengthen e-commerce oversight](https://punchng.com/ncs-launches-platform-to-strengthen-e-commerce-oversight/)** — The Punch, 30 December 2026
 
-SCADS identifies users by TIN, NIN or passport; postal service API integration logged 1,000-plus test declarations.
+The Nigeria Customs Service unveiled a system for advance declaration of e-commerce consignments, The Punch reported on 30 December 2026. The service calls it the Simplified Customs Advance Declaration System. It expects better risk checks and faster clearance of small parcels.
 
 </div>
 
@@ -3020,7 +3020,7 @@ The Gombe State Judiciary in Nigeria introduced an electronic affidavit platform
 
 **[AMAC Chairman Unveils AMAC Revenue Automation for 2027](https://von.gov.ng/amac-chairman-unveils-amac-revenue-automation-for-2027/)** — Voice of Nigeria, 1 January 2027
 
-Abuja Municipal Area Council says taxes, levies and permits will be paid only electronically from 2027.
+The chairman of Abuja Municipal Area Council announced that its revenue automation system takes full effect in 2027, reported on 1 January. Taxes, levies, rates and permits are to be paid only through approved electronic platforms.
 
 </div>
 
@@ -3626,7 +3626,7 @@ SBTS Group and the Digital Bridge Institute graduated the first two cohorts of a
 
 **[Galaxy Backbone, Apolitical, Train Civil Servants in AI Readiness](https://von.gov.ng/galaxy-backbone-apolitical-train-civil-servants-in-ai-readiness/)** — Voice of Nigeria, 31 December 2026
 
-Pilot reaches its target of 2,500 public officials trained in AI through the Government AI Campus.
+Galaxy Backbone and Apolitical have closed a pilot that met its target of training 2,500 Nigerian public officials in AI readiness, reported on 31 December 2026. The two are exploring an expansion in 2027.
 
 </div>
 

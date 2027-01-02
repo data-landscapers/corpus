@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: SSD
 ledger_rows: 26
 not_held: 9
-record: c9f54603cb53
+record: 3701d3d640be
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -264,7 +264,7 @@ Simprints won an OpenAI Foundation grant for three years of research on offline 
 
 **[Reinforcement of the Integrated IFMIS-RTGS System and Notice of Discontinuation of Physical Cheques (BoSS/MOFP/IFMIS-RTGS/2026/01)](https://boss.gov.ss/wp-content/uploads/2026/12/IFMIS-AND-RTGS.pdf)** — Bank of South Sudan, 3 December 2026
 
-Central bank stops accepting physical cheques for government payments from 2 January 2027; IFMIS-RTGS only.
+The Bank of South Sudan said on 3 December 2026 that it will stop accepting physical cheques for government payments from 2 January 2027. Such payments must go electronically through the linked financial management and real-time settlement systems.
 
 </div>
 
@@ -280,7 +280,7 @@ Addis Ababa Othow, governor of the Bank of South Sudan, told staff on 22 Decembe
 
 **[Minister Athian raises alarm over govt cheques issued without sufficient funds](https://eyeradio.org/minister-athian-raises-alarm-over-govt-cheques-issued-without-sufficient-funds/)** — Eye Radio, 30 December 2026
 
-Finance minister says cheques were issued without funds; IFMIS-RTGS link is to check balances first.
+South Sudan's caretaker finance minister said cheques had been issued without sufficient funds. He spoke on 29 December 2026. His ministry wants its financial management system linked to the central bank's settlement system. Funds would then be checked before issue.
 
 </div>
 

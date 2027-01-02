@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: GIN
 ledger_rows: 58
 not_held: 2
-record: f337a47c6b4a
+record: 161799d6b7ed
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -198,7 +198,7 @@ Benin and Guinea named civil registration and personal identification as priorit
 
 **[Communiqué du conseil des ministres du jeudi 31 décembre 2026: CM N°2026-51/SGG](https://malijet.com/conseil_des_ministres_du_mali/313513-communique-du-conseil-des-ministres-du-jeudi-31-decembre-20.html)** — Malijet, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
 
-Mali sought a standing Mali-Guinea framework on migration data; population directorate staffing plan adopted.
+Mali's Council of Ministers heard on 31 December 2026 that Mali had proposed a standing framework with Guinea for consultation on migration data. The proposal was made at a diaspora forum in Conakry from 16 to 18 December. The Council also adopted a staffing plan for the National Population Directorate.
 
 </div>
 
@@ -358,7 +358,7 @@ The African Development Bank approved USD 40.23 million in emergency budget supp
 
 **[Financement Guinée BAD : 42,5 millions de dollars pour l’énergie, les engrais et l’entrepreneuriat](https://zawaya24.com/fr/guinee-bad-accords-financement-42-millions/)** — Zawaya24, 31 December 2026
 
-Names the signatories; budget support backs TELEMO e-procurement, minister pitches Agrinema input tracking.
+Guinea and the African Development Bank signed two agreements worth about USD 42.5 million in Conakry on 29 December 2026. The budget support backs TELEMO, the electronic public procurement platform. The finance minister also presented Agrinema, which manages and tracks farm inputs.
 
 </div>
 
@@ -366,7 +366,7 @@ Names the signatories; budget support backs TELEMO e-procurement, minister pitch
 
 **[Guinée : la BAD engage 2,5 millions $ pour préparer un mécanisme de financement des entrepreneurs](https://www.agenceecofin.com/actualites-finance/3112-144753-guinee-la-bad-engage-2-5-millions-pour-preparer-un-mecanisme-de-financement-des-entrepreneurs)** — Agence Ecofin, 31 December 2026
 
-USD 42.5m signed 29 December: USD 40m budget support and USD 2.5m Wali Kira preparation; Agrinema presented.
+Of the USD 42.5 million Guinea signed with the African Development Bank on 29 December 2026, USD 40 million is budget support. The other USD 2.5 million prepares Wali Kira, a support and finance scheme for young and women entrepreneurs. The finance minister also presented Agrinema, the national farm input platform.
 
 </div>
 
@@ -480,7 +480,7 @@ Guinea's telecoms union FESATEL reported in December 2026 a signed protocol to r
 
 **[Évaluation de la performance 2026 du MCENI](https://mceni.gov.gn/evaluation-de-la-performance-2026-du-mceni/)** — Ministère de la Communication, de l’Économie numérique et de l’Innovation, 30 December 2026
 
-Prime Minister's 2027 priorities: operate the data centre, revive Guinée Télécoms and Areeba, extend connectivity.
+Guinea's Prime Minister set 2027 priorities for the digital ministry at its performance review on 30 December 2026. They include bringing the data centre into operation, reviving Guinée Télécoms and Areeba, and extending connectivity.
 
 </div>
 
@@ -548,7 +548,7 @@ Guinean officials closed a three-day workshop on 19 December 2026 to validate a 
 
 **[Pénurie de papier sécurisé à Conakry : la délivrance des extraits de naissance biométriques à l’arrêt dans plusieurs communes](https://www.africaguinee.com/penurie-de-papier-securise-a-conakry-la-delivrance-des-extraits-de-naissance-biometriques-a-larret-dans-plusieurs-communes/)** — Africaguinee.com, 31 December 2026
 
-Lambanyi and Sonfonia report 4-6 months without secure paper; GNF 150,000-200,000 demanded for a free document.
+Several Conakry communes could not issue biometric birth extracts on 30 December 2026 for lack of secure paper. Registry officers in Lambanyi and Sonfonia reported stoppages of four to six months. A resident said GNF 150,000 to 200,000 was being demanded for the document, which should be free.
 
 </div>
 
@@ -724,7 +724,7 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 
 **[Ministère de la santé : Khaité Sall annonce 92 % d’activités réalisées](https://www.visionguinee.info/ministere-de-la-sante-khaite-sall-annonce-92-dactivites-realisees-et-lexecution-de-100-des-decisions-du-president-doumbouya-et-du-premier-ministre/)** — VisionGuinee, 30 December 2026
 
-Online licence applications via Kayidi, health information system strengthened, digital medical record rolling out.
+Guinea's health ministry presented its 2026 results in December. It reported online processing of licence applications through the Kayidi platform, a stronger health information system and gradual roll-out of a digital medical record.
 
 </div>
 
@@ -738,7 +738,7 @@ Online licence applications via Kayidi, health information system strengthened, 
 
 **[Le CNTIG dresse un bilan 2026 marqué par la transformation digitale et le rayonnement international](https://www.aip.ci/cote-divoire-aip-le-cntig-dresse-un-bilan-2026-marque-par-la-transformation-digitale-et-le-rayonnement-international/)** — Agence Ivoirienne de Presse, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
-2026 review: WALISE platform for Guinea, transport data system, drone training for finance controllers.
+Côte d'Ivoire's geographic information committee CNTIG reviewed its 2026 work on 30 December. It delivered the WALISÉ decision-support platform to Guinea's higher education ministry on 28 March. On 15 April it handed a statistics system to the national transport observatory.
 
 </div>
 

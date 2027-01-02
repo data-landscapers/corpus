@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: BEN
 ledger_rows: 65
 not_held: 4
-record: b71517a64392
+record: a3e4e85de21b
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -288,7 +288,7 @@ Benin signed the United Nations Convention against Cybercrime on 28 December 202
 
 **[Rapport annuel de vulnérabilités et d’incidents 2026](https://www.asin.bj/doc/168/download)** — Agence des Systèmes d’Information et du Numérique (ASIN), 1 December 2026
 
-ASIN annual report on 2025: 456 vulnerabilities, 977 leaked passwords and 23 incidents in Benin.
+Benin's digital agency ASIN published its annual report on vulnerabilities and incidents in December 2026. Covering 2025, it records 456 vulnerabilities, 977 leaked passwords and 23 incidents.
 
 </div>
 
@@ -320,7 +320,7 @@ La Nation reviews Benin's digital year in 2026. It covers work on a digital stra
 
 **[Budget du citoyen, loi de finances, gestion 2027](https://budgetbenin.bj/wp-content/uploads/2026/12/Budget-citoyen-LFI-2027.pdf)** — Ministère de l'Économie et des Finances, chargé du Budget et de la Fonction publique (Bénin), 1 December 2026
 
-Citizens' guide to Benin's 2027 finance law: FCFA 4,757.029bn in resources and charges, up 14.7%.
+Benin's finance ministry published a citizens' guide to the 2027 finance law in December 2026. It puts resources and charges at FCFA 4,757.029 billion, an increase of 14.7%.
 
 </div>
 
@@ -540,7 +540,7 @@ Benin extended the electronic waybill to all national and international road fre
 
 **[Bénin : les corrections de données à l’ANIP prennent du retard](https://beninwebtv.bj/benin-anip-retards-correction-donnees-identification-decembre-2026/)** — Bénin Web TV, 30 December 2026
 
-Backlog tied partly to harmonising parents' forenames on birth records; agency update due by 31 January 2027.
+Benin's identification agency ANIP said on 30 December 2026 that requests to correct identity data were delayed. It is extending working hours and reinforcing teams, and will report again by 31 January 2027. One cause is the harmonising of parents' forenames on children's birth records.
 
 </div>
 
@@ -714,7 +714,7 @@ Benin plans to digitise fuel procurement for public administrations from 2027 to
 
 **[Bénin : la plateforme etudiants.bj centralisera désormais les demandes d’allocations universitaires dès 2026-2027](https://beninwebtv.bj/benin-la-plateforme-etudiants-bj-centralisera-desormais-les-demandes-dallocations-universitaires-des-2026-2027/)** — Bénin Web TV, 31 December 2026
 
-Allowance applications move to one portal with enrolment from 2026-2027; procedure and timetable not yet published.
+Benin's etudiants.bj platform is to handle university allowance applications alongside enrolment from the 2026-2027 academic year, Bénin Web TV reported on 31 December 2026. The procedure and timetable had not been published.
 
 </div>
 

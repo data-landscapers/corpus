@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: MOZ
 ledger_rows: 76
 not_held: 13
-record: e8e50ab243f5
+record: c244681a3b33
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -430,7 +430,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Proposta de Lei do Plano Económico e Social e Orçamento do Estado (PESOE) para 2027 — Fundamentação e articulado](https://www.mef.gov.mz/index.php/todas-publicacoes/instrumentos-de-gestao-economica-e-social/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2027/2565-lei-pesoe-2027/file)** — Ministério das Finanças, República de Moçambique, 1 December 2026
 
-Mozambique's PESOE 2027 bill text: statement of grounds and 17 articles, with approval and enactment dates left blank.
+Mozambique's finance ministry published the bill for the 2027 economic and social plan and state budget in December 2026. The text has a statement of grounds and 17 articles, with the approval and enactment dates left blank.
 
 </div>
 
@@ -438,7 +438,7 @@ Mozambique's PESOE 2027 bill text: statement of grounds and 17 articles, with ap
 
 **[Plano Económico e Social e Orçamento do Estado 2027 (Documento de Fundamentação, aprovado)](https://www.mef.gov.mz/index.php/todas-publicacoes/instrumentos-de-gestao-economica-e-social/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2027/2566-documento-de-fundamentacao-pesoe-2027-aprovado/file)** — Ministério das Finanças, República de Moçambique, 9 December 2026
 
-Mozambique PESOE 2027 supporting document: plan and budget by pillar, including a unique citizen digital identity.
+Mozambique's finance ministry published the approved supporting document for the 2027 plan and budget in December 2026. It sets out plans and spending by pillar, and includes a unique digital identity for citizens.
 
 </div>
 

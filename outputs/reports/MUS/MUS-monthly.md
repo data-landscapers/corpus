@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: MUS
 ledger_rows: 68
 not_held: 6
-record: 04cb2eefa396
+record: e9bcb50544b8
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -170,7 +170,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Communiqué: DPO Certification Programme and Revised Data Protection Fees](https://gisnews.govmu.org/GalleryFile/GetCommuniqueDocument?newsId=3488&communiquesFileName=Communique%CC%81%20-%20Training%20and%20Fees.pdf)** — Data Protection Office, Mauritius, 31 December 2026
 
-Fees Regulations 2026 raise registration to Rs 1,400-3,500 from 1 January 2027; DPO certification opens.
+Mauritius's Data Protection Office announced a certification programme for data protection officers on 31 December 2026. It also set out revised fees, with registration at Rs 1,400 to Rs 3,500 from 1 January 2027.
 
 </div>
 
@@ -178,7 +178,7 @@ Fees Regulations 2026 raise registration to Rs 1,400-3,500 from 1 January 2027; 
 
 **[Protection des données : Certification obligatoire des délégués et hausse des frais dès ce 1er janvier](https://ionnews.mu/protection-des-donnees-certification-obligatoire-des-delegues-et-hausse-des-frais-des-ce-1er-janvier/)** — ION News, 1 January 2027
 
-Certification course opens; fees Rs 1,400 to Rs 3,500 by staff size replace 2020 schedule from 1 January 2027.
+Two data protection regulations took effect in Mauritius on 1 January 2027. Controllers must appoint data protection officers certified by the Data Protection Office. Registration fees for controllers and processors are now Rs 1,400 to Rs 3,500, according to staff numbers.
 
 </div>
 

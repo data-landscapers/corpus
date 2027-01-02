@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: MLI
 ledger_rows: 46
 not_held: 1
-record: ade1253338d8
+record: 9f061e808973
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -146,7 +146,7 @@ Burkina Faso, Mali and Niger adopted 15 priorities at the Alliance of Sahel Stat
 
 **[Communiqué du conseil des ministres du jeudi 31 décembre 2026: CM N°2026-51/SGG](https://malijet.com/conseil_des_ministres_du_mali/313513-communique-du-conseil-des-ministres-du-jeudi-31-decembre-20.html)** — Malijet, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a>
 
-Mali sought a standing Mali-Guinea framework on migration data; population directorate staffing plan adopted.
+Mali's Council of Ministers heard on 31 December 2026 that Mali had proposed a standing framework with Guinea for consultation on migration data. The proposal was made at a diaspora forum in Conakry from 16 to 18 December. The Council also adopted a staffing plan for the National Population Directorate.
 
 </div>
 
@@ -242,7 +242,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Mali’s SMTD-SA achieves 102% of 2026 commercial targets](https://techreviewafrica.com/news/9098/malis-smtd-sa-achieves-102-of-2026-commercial-targets)** — Tech Review Africa, 31 December 2026
 
-State transmission company says it reached 102% of its 2026 commercial targets as of 30 December.
+Mali's state transmission and broadcasting company, SMTD-SA, reported that it had reached 102% of its 2026 commercial objectives by 30 December. The figure was presented to its board on 31 December 2026.
 
 </div>
 
@@ -750,7 +750,7 @@ Mali's Ministry of National Entrepreneurship, Employment and Vocational Training
 
 **[Protection des réfugiés : les acteurs sensibilisés pour une meilleure reconnaissance des documents identités](https://amap.ml/2026/12/19/protection-des-refugies-les-acteurs-sensibilises-pour-une-meilleure-reconnaissance-des-documents-identites/)** — AMAP, 18 December 2026
 
-Refugee ID card issuance launched nationwide February 2026; services and telcos briefed on accepting the documents.
+Mali's refugee commission and UNHCR briefed ministries, public services and telephone operators on 18 December 2026 about accepting refugees' official documents. The aim is to ease access to essential services. Issue of refugee identity cards had been launched nationwide in February 2026.
 
 </div>
 

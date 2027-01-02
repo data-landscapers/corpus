@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: COG
 ledger_rows: 31
 not_held: 6
-record: 2c52d907e9cb
+record: e69d499723cb
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -102,7 +102,7 @@ Congo's finance minister told the Senate that a platform to digitise local autho
 
 **[Décret n° 2026-448 du 23 décembre 2026 portant organisation du ministère de l'environnement, du bassin du Congo et du développement durable](https://developpement-durable.gouv.cg/wp-content/uploads/2026/12/Decret-n%C2%B02026-448-du-23-decembre-portant-organisation-du-MEBCDD.pdf)** — Présidence de la République du Congo, 23 December 2026
 
-Decree 2026-448 sets the structure of the environment ministry, including an information systems directorate.
+A Congolese decree of 23 December 2026 sets the structure of the environment ministry. It includes a directorate for information systems and places the National Environment Agency under the ministry's supervision.
 
 </div>
 
@@ -110,7 +110,7 @@ Decree 2026-448 sets the structure of the environment ministry, including an inf
 
 **[Décret n° 2026-451 du 23 décembre 2026 portant attributions et organisation de la direction générale du développement durable](https://developpement-durable.gouv.cg/wp-content/uploads/2026/12/Decret-n%C2%B02026-451-du-23-decembre-2026-portant-attributions-et-organisation-de-la-DGDD.pdf)** — Présidence de la République du Congo, 23 December 2026
 
-Directorate to set national sustainable development indicators, a monitoring system and periodic SDG reports.
+A Congolese decree of 23 December 2026 organises the directorate-general for sustainable development. It is to set national sustainable development indicators, run a monitoring system and report periodically on the Sustainable Development Goals.
 
 </div>
 
@@ -118,7 +118,7 @@ Directorate to set national sustainable development indicators, a monitoring sys
 
 **[Une réforme historique pour un Ministère d’avenir](https://developpement-durable.gouv.cg/2026/12/30/reforme-historique-ministere-environnement-2026/)** — Ministère de l'Environnement, du Bassin du Congo et du Développement durable (Congo), 30 December 2026
 
-Four decrees of 23 December 2026 add environmental-data and information-systems directorates.
+Congo reorganised its environment ministry through four decrees dated 23 December 2026. The changes add a directorate for mapping and environmental data in the National Environment Agency, and one for information systems in the ministry.
 
 </div>
 
@@ -378,7 +378,7 @@ Congo launched an online national register of movable securities on 22 December 
 
 **[Décret n° 2026-450 du 23 décembre 2026 portant attributions et organisation de la direction générale de l'environnement](https://developpement-durable.gouv.cg/wp-content/uploads/2026/12/Decret-n%C2%B02026-450-du-23-decembre-2026-portant-attributions-et-organisation-de-la-DGE.pdf)** — Présidence de la République du Congo, 23 December 2026
 
-Environment directorate must keep a register of classified installations and publish chemical-product information.
+A Congolese decree of 23 December 2026 defines the duties of the environment directorate-general. The directorate must keep a register of classified installations and publish information on chemical products.
 
 </div>
 

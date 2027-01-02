@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: UGA
 ledger_rows: 80
 not_held: 9
-record: f68a30b002e4
+record: 963e536aaf60
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -554,7 +554,7 @@ Uganda's communications regulator had Airtel Uganda suspend SIM registration ser
 
 **[Over 2 Million Taxpayers Transition from TIN to NIN Ahead of December 31 Deadline – URA](https://www.radiosapientia.com/2026/12/31/over-2-million-taxpayers-transition-from-tin-to-nin-ahead-of-december-31-deadline-ura/)** — Radio Sapientia, 30 December 2026
 
-Over 2 million taxpayers moved from TIN to NIN before 31 December 2026 deadline; about 25,000 verified.
+The Uganda Revenue Authority said in December 2026 that more than two million taxpayers had moved from a tax number to their National Identification Number. The deadline was 31 December 2026, with new login requirements from 1 January 2027.
 
 </div>
 
@@ -824,7 +824,7 @@ Uganda set 5 January 2027 as the deadline for replacing vehicle plates with digi
 
 **[Germany - 10013716 - Development of a National Minerals Database (TED 910253-2026, result)](https://ted.europa.eu/en/notice/-/detail/910253-2026)** — TED (buyer: GIZ), 30 December 2026
 
-EUR 1,061,716 contract to Speedy-Consulting & Vioxon, signed 18 December 2026, from 11 tenders.
+Germany's GIZ awarded a EUR 1,061,716 contract to Speedy-Consulting & Vioxon to develop Uganda's National Minerals Database. The contract was concluded on 18 December 2026, and the project is co-financed by the EU and Germany's development ministry.
 
 </div>
 
@@ -1350,7 +1350,7 @@ Summarised under [Digital divides](#digital-divides).
 
 **[UN Women Urges Girls to Embrace Technology Careers](https://nilepost.co.ug/news/397669/un-women-urges-girls-to-embrace-technology-careers)** — Nile Post, 1 January 2027
 
-Fourth AGCCI ICT hub in Uganda opens at Kyabenda Secondary School, Kamwenge, with 36 computers.
+UN Women has opened its fourth African Girls Can Code hub in Uganda, at Kyabenda Secondary School in Kamwenge District, reported on 1 January 2027. The hub has 36 desktop computers.
 
 </div>
 

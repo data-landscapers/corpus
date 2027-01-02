@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: LBY
 ledger_rows: 64
 not_held: 3
-record: 13cf3269de22
+record: 9b417c7f5a68
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -408,7 +408,7 @@ The head of Libya's Administrative Control Authority asked the House of Represen
 
 **[«أمن طرابلس» تضع أولويات العمل لعام 2027](https://www.eanlibya.com/%d8%a3%d9%85%d9%86-%d8%b7%d8%b1%d8%a7%d8%a8%d9%84%d8%b3-%d8%aa%d8%b6%d8%b9-%d8%a3%d9%88%d9%84%d9%88%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d9%84%d8%b9%d8%a7%d9%85-2027/)** — عين ليبيا, 1 January 2027
 
-Tripoli police stations to be linked to the Attorney-General's electronic case-report system.
+Tripoli's Security Directorate has reviewed plans to link police stations to the Attorney-General's electronic case report system, reported on 1 January 2027. It is also preparing an app for sending reports and distress calls. No completion date was given.
 
 </div>
 
@@ -1100,7 +1100,7 @@ Libya's Supreme Technical Committee of the National Information System held its 
 
 **[اللجنة الفنية العليا للنظام الوطني للمعلومات تعقد اجتماعها العاشر وتستعرض أدلة المؤشرات الوطنية](https://www.gia.gov.ly/2026/12/31/%d8%a7%d9%84%d9%84%d8%ac%d9%86%d8%a9-%d8%a7%d9%84%d9%81%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d9%84%d9%8a%d8%a7-%d9%84%d9%84%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d9%84-4/)** — General Information Authority (Libya), 31 December 2026
 
-Tenth committee meeting reviews Interior's 300-plus-indicator draft directory; telecoms sector due next.
+The technical committee of Libya's National Information System met for the tenth time on 30 December 2026. It reviewed a draft Interior Ministry directory of more than 300 indicators and a draft from the Prime Minister's Office. Neither has been approved yet, and the telecommunications sector is among those due next.
 
 </div>
 

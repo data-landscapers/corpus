@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: AGO
 ledger_rows: 54
 not_held: 6
-record: 8581982d80b6
+record: 89f50db9c222
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -622,7 +622,7 @@ Angola's tax administration had received about 184 million electronic invoices b
 
 **[AGT incentiva a adesão antecipada à facturação electrónica](https://www.giranoticias.com/economia/2026/12/33427-agt-incentiva-a-adesao-antecipada-a-facturacao-electronica.html)** — Gira Notícias, 30 December 2026
 
-10,000-14,000 taxpayers joining daily before 1 January 2027 mandate; over 500 certified invoicing programmes.
+Angola's tax administration urged taxpayers in December 2026 to join electronic invoicing before it became compulsory on 1 January 2027 for the general and simplified VAT regimes. It said 10,000 to 14,000 taxpayers were joining each day. Users can choose the agency's free tool or one of more than 500 certified programmes.
 
 </div>
 
@@ -630,7 +630,7 @@ Angola's tax administration had received about 184 million electronic invoices b
 
 **[Factura electrónica passa a ser obrigatória a partir de amanhã](https://www.rna.ao/pages/new.php?uid=243955)** — Rádio Nacional de Angola, 31 December 2026
 
-Tax official favours voluntary uptake, warns of coercive rollout and of heavy fines for non-compliance.
+Electronic invoicing becomes compulsory in Angola on 1 January 2027 for taxpayers in the general and simplified VAT regimes, national radio reported. A tax official favoured voluntary uptake and warned that breaches could bring heavy fines.
 
 </div>
 
@@ -708,7 +708,7 @@ Angola's interior minister said on 16 December 2026 that the migration service w
 
 **[ANTT ultrapassa 156 mil serviços atendidos e 127 mil documentos emitidos](https://www.fetrans.ao/artigo/antt-ultrapassa-156-mil-servicos-atendidos-e-127-mil-documentos-emitidos-digitalizacao-reforca-a-regulacao-dos-transportes-em-angola)** — FETRANS Notícias, 31 December 2026
 
-156,535 services and 127,433 documents on ANTT portal at 31 December 2026; digital services up from 20 to 44.
+Angola's land transport agency ANTT reported 156,535 services handled and 127,433 documents issued on its portal as updated on 31 December 2026. Its chairman said in December that digital services had risen from 20 to 44.
 
 </div>
 
@@ -732,7 +732,7 @@ Angola's interior minister said on 16 December 2026 that the migration service w
 
 **[2026 em retrospectiva: os acontecimentos que marcaram a tecnologia e a inovação em Angola](https://www.menosfios.com/2026-em-retrospectiva-os-acontecimentos-que-marcaram-a-tecnologia-e-a-inovacao-em-angola/)** — Menos Fios, 30 December 2026
 
-Year recap: USD 89m government cloud, ANGEO-1, free ANGOSAT-2 access for 6,400 Uíge students.
+Menos Fios reviewed Angola's technology year on 30 December 2026. Its highlights include a US$89 million government data centre and cloud, and a plan to use AI on more than a century of geological data. It also notes free ANGOSAT-2 access for 6,400 students in Uíge.
 
 </div>
 
@@ -800,7 +800,7 @@ Angola's space programme office, GGPEN, launched Observa+ Comercial on 15 Decemb
 
 **[Angola's first sign language translators are here. Who decides if they're right?](https://www.verangola.net/va/en/122026/Opinion/51201/Angola's-first-sign-language-translators-are-here-Who-decides-if-they're-right-The-opinion-of-Heather-Grizzle.htm)** — Ver Angola, 30 December 2026
 
-Opinion: Deaf community should validate machine-made Angolan Sign Language signs, with public rules and reversal.
+In a December 2026 opinion piece, Heather Grizzle asks who approves machine-produced signs in Angolan Sign Language. She proposes validation by Deaf signers from several provinces, under published rules, with a way to reverse an approval.
 
 </div>
 
@@ -814,7 +814,7 @@ Opinion: Deaf community should validate machine-made Angolan Sign Language signs
 
 **[Plano de Universalização do Bilhete de Identidade alcança no Huambo mais de 320 mil cidadãos em dois anos](https://huambo.gov.ao/web/noticias/plano-de-universalizacao-do-bilhete-de-identidade-alcanca-no-huambo-mais-de-320-mil-cidadaos-em-dois-anos)** — Governo Provincial do Huambo, 30 December 2026
 
-320,000 registered in two years; more than 500,000 adults still without an identity card.
+Huambo province in Angola registered more than 320,000 people for identity cards from November 2024 to late December 2026. A justice delegation coordinator said more than 500,000 adults still lack one. The target is to reach them by March.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: ZAF
 ledger_rows: 163
 not_held: 14
-record: aa181e6161ef
+record: 51aa75ad0019
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -896,7 +896,7 @@ At an Internet Governance Forum session, an ICASA councillor urged South Africa'
 
 **[Cell C has zero radio antennas but has the widest 5G coverage in South Africa](https://mybroadband.co.za/news/5g/680696-cell-c-has-zero-radio-antennas-but-has-the-widest-5g-coverage-in-south-africa.html)** — MyBroadband, 30 December 2026
 
-5G at over 7,500 MTN and Vodacom partner sites; 2027 plan targets cheaper devices and data.
+South Africa's Cell C offers 5G without running its own radio network, MyBroadband reported on 30 December 2026. It uses more than 7,500 MTN and Vodacom sites. It plans more affordable devices and data offers in 2027.
 
 </div>
 
@@ -910,7 +910,7 @@ At an Internet Governance Forum session, an ICASA councillor urged South Africa'
 
 **[South Africa’s fibre networks are growing up](https://mybroadband.co.za/news/fibre/678482-south-africas-fibre-networks-are-growing-up.html)** — MyBroadband, 31 December 2026
 
-MetroFibre: about 515,000 homes passed, connections up from 175,000 to 180,000; price rises due H1 2027.
+MetroFibre, South Africa's fifth-largest fibre network operator, told MyBroadband on 31 December 2026 that the market is maturing. Reliability and value are gaining weight over coverage. The company reports about 515,000 homes passed and expects price rises in the first half of 2027.
 
 </div>
 
@@ -924,7 +924,7 @@ MetroFibre: about 515,000 homes passed, connections up from 175,000 to 180,000; 
 
 **[Radar: MTN’s 3G switch-off target is today. Can your phone call on 4G?](https://www.satechnews.co.za/article/radar-mtn-3g-deadline-4g-volte-south-africa-31-december-2026)** — SA Tech News, 31 December 2026
 
-Target date reached with no confirmed final cutover; MTN page gives conflicting customer dates.
+MTN South Africa had set 31 December 2026 as its target for switching off 3G. SA Tech News found no confirmation that day that the last site was off air. The operator's guidance to customers also gives conflicting dates.
 
 </div>
 
@@ -1416,7 +1416,7 @@ A data breach on 24 December at South African booking platform NightsBridge coul
 
 **[Absa’s online stockbroking platform dead for days](https://www.moneyweb.co.za/news/companies-and-deals/absas-online-stockbroking-platform-still-dead/)** — Moneyweb, 30 December 2026
 
-First report: platform offline from 23 December; client says a bank official cited 'certain vulnerabilities'.
+Absa's online share trading platform had been offline since 23 December 2026, Moneyweb reported on 30 December. The bank had not explained the outage.
 
 </div>
 
@@ -1424,7 +1424,7 @@ First report: platform offline from 23 December; client says a bank official cit
 
 **[Absa says stockbroking outage not a response to cyberattack](https://techcentral.co.za/absa-stockbroking-outage-back-online/289946/)** — TechCentral, 31 December 2026
 
-Seven-day outage; Absa says no client data or holdings accessed and it has told authorities.
+Absa's online stockbroking platform was offline from 23 to 30 December 2026. The bank cited precautionary security measures, said no cyberattack prompted them and said no client data or holdings were accessed. It reported the downtime to authorities it did not name.
 
 </div>
 
@@ -1840,7 +1840,7 @@ African Bank restored PayShap on 29 December 2026 with temporary caps of R24,999
 
 **[Merger Alert: Tribunal conditionally approves Capitec's acquisition of payment services provider, Walletdoc](https://www.comptrib.co.za/info-library/press-room/Merger-Alert:-Tribunal-conditionally-approves-Capitec's-acquisition-of-payment-services-provider,-Walletdoc)** — Competition Tribunal of South Africa, 30 December 2026
 
-Tribunal approves Capitec's takeover of Walletdoc with conditions; the alert does not state them.
+South Africa's Competition Tribunal said on 30 December 2026 that it had conditionally approved Capitec's acquisition of the payment services provider Walletdoc. Its alert does not state the conditions.
 
 </div>
 
@@ -1848,7 +1848,7 @@ Tribunal approves Capitec's takeover of Walletdoc with conditions; the alert doe
 
 **[Tribunal approves Capitec's Walletdoc acquisition, with conditions](https://techcentral.co.za/capitec-walletdoc-competition-tribunal-approval/289936/)** — TechCentral, 31 December 2026
 
-Conditions unpublished; Commission had proposed open Capitec Pay access and equal treatment of PayShap.
+South Africa's Competition Tribunal has conditionally approved Capitec's purchase of payments firm Walletdoc, a deal worth up to R400 million. Its alert of 30 December 2026 did not state the conditions. In August, the Competition Commission had proposed open access to Capitec Pay and equal treatment of PayShap.
 
 </div>
 

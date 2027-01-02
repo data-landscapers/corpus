@@ -1,11 +1,11 @@
 ---
 title: Eswatini — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: SWZ
 ledger_rows: 27
 not_held: 2
-record: bb91ee186b6a
+record: bd9057ca7a98
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -456,7 +456,7 @@ Unicef and health ministry staff wrote that Eswatini has cut mother-to-child HIV
 
 **[SMART GIRLS LEAD CYBERSECURITY SCHOLARSHIP OPENS](https://eswatinipositivenews.online/smart-girls-lead-cybersecurity-scholarship-opens/)** — Eswatini Positive News, 1 January 2027
 
-25 funded cybersecurity certification scholarships for women aged 21-29; applications close 15 January 2027.
+Smart Africa and Norad are offering 25 funded cybersecurity certification scholarships to women aged 21 to 29 from member states, including Eswatini. Applications close on 15 January 2027.
 
 </div>
 
