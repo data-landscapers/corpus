@@ -55,3 +55,7 @@
 {"n": 297, "slug": "2026-12-27-bfa-gao-enrolement-identifiant-unique", "facts": [], "systems": [], "note": "Enrolment only; no authentication service mentioned."}
 {"n": 298, "slug": "2026-12-26-bfa-boulkiemde-1200-enroles-cib-aes", "facts": [], "systems": [], "note": "Card enrolment only; no authentication service stated."}
 {"n": 302, "slug": "2026-12-29-bfa-casem-83-percent-digital-workplan-2026", "facts": [], "systems": [], "note": "Identity enrolment is reported, with no authentication or e-signature service."}
+{"n": 311, "slug": "2024-10-02-xwa-ecowas-agrees-to-accelerate-implementation-of-enbic-regional-id-card-f", "facts": [], "systems": [], "note": "Only passports and absence from the ECOWAS forum; no authentication service."}
+{"n": 312, "slug": "2026-07-30-bfa-goulmou-1-400-cib-aes-au-profit-des-personnes-deplacees-internes-des-c", "facts": [], "systems": [], "note": "Biometric ID card enrolment only; no authentication service stated."}
+{"n": 313, "slug": "2026-06-06-bfa-houet-800-actes-de-naissance-et-700-cartes-didentites-pour-des-personn", "facts": [], "systems": [], "note": "Issue of ID cards; no service confirming identity electronically."}
+{"n": 314, "slug": "2024-09-16-mli-mali-niger-announce-common-biometric-passport-to-consolidate-ecowas-ex", "facts": [], "systems": [], "note": "The document is about passports, not an electronic identity check."}

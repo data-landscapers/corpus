@@ -6,13 +6,13 @@
       "stage": "4",
       "service": "inservice",
       "reach": "several",
-      "remote": "",
+      "remote": "wallet",
       "cap": "",
       "flags": "",
       "stage_sources": "DZA-006;DZA-002;DZA-010",
       "gaps": "No source found shows that half or more of the government's online services check the user through the national authentication service.",
-      "note": "Rebuild: the national digital identity is used on the national services portal, the WADHIFATI platform and the civil-status platforms (DZA-006, DZA-002, DZA-010); the first pass cited an agreement instead. No app or wallet is named.",
-      "as_at": "2026-10-22"
+      "note": "The national digital identity is used on the national services portal, the WADHIFATI platform and the civil-status platforms (DZA-006, DZA-002, DZA-010), and by December 2026 the portal, which holds users' documents in an electronic wallet, had integrated services of eighteen ministerial sectors (DZA-031, DZA-032). No share of government online services is given, so not 5.",
+      "as_at": "2027-01-02"
     }
   ]
 }

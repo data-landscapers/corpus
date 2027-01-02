@@ -14,3 +14,4 @@ TGO,BIOSECU-CRT,Togo,authentication,reuses the CNSS BIOSECU system built with LI
 TGO,Vérification d'identité (ANID),Togo,authentication,,ANID,,2026-11-10-tgo-politique-de-protection-des-donnees
 TGO,NIU,numéro d'identification unique,authentication,,ANID,national,2026-12-10-ner-anei-togo-eid-study-visit
 TGO,e-Id Togo,Togo,other,,ANID,,2026-12-14-tgo-identification-biometrique-keran
+TGO,e-ID,e-ID,authentication,,,,2026-12-31-tgo-protection-sociale-le-registre-social-des-personnes-et-des-menages-ent

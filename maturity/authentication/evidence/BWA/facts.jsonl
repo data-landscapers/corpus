@@ -42,3 +42,4 @@
 {"n": 219, "slug": "2026-12-28-bwa-jury-out-on-cabinet-ministers", "facts": [], "systems": [], "note": "No electronic identity check stated."}
 {"n": 222, "slug": "2025-03-01-bwa-sadc-regional-workshop-on-the-use-of-administrative-data-sources-for-m", "facts": [], "systems": [{"system": "Public Key Directory", "country_label": "Botswana", "class": "other", "platform": "ICAO PKD", "owner": "Ministry of Labour and Home Affairs", "tiers": ""}], "note": "Only a passport public key directory at border posts; no authentication service for people proving identity is stated."}
 {"n": 223, "slug": "2024-04-10-bwa-ministry-improves-cross-border-travel", "facts": [], "systems": [], "note": "ID cards used at border posts; no electronic authentication stated."}
+{"n": 228, "slug": "2025-06-27-bwa-rejected-asylum-seekers-not-forgotten", "facts": [], "systems": [], "note": "Nothing on an electronic authentication service."}

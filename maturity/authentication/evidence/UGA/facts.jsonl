@@ -122,3 +122,8 @@
 {"n": 644, "slug": "2026-12-29-uga-ucc-public-notice-airtel-sim-registration-suspension", "facts": [], "systems": [], "note": "The *197# check lists SIMs under a NIN; no service confirming who a person is is stated."}
 {"n": 645, "slug": "2026-12-30-uga-ucc-suspends-airtel-uganda-sim-card-registration-services", "facts": [], "systems": [], "note": "The *197# lookup of numbers registered to a NIN is not a service confirming who a person is."}
 {"n": 653, "slug": "2026-11-21-uga-only-7-of-deaths-registered-nira-decries-low-birth-and-death-registrat", "facts": [], "systems": [], "note": "No authentication service stated."}
+{"n": 661, "slug": "2026-12-30-uga-over-2-million-taxpayers-transition-from-tin-to-nin", "facts": [], "systems": [], "note": "New login requirements are mentioned; no authentication service checking identity is stated."}
+{"n": 662, "slug": "2026-12-18-giz-uga-2026-uganda-national-minerals-database", "facts": [], "systems": [], "note": "Minerals database contract; no authentication service mentioned."}
+{"n": 663, "slug": "2025-07-16-xaf-digital-public-infrastructure-in-east-africa-charting-a-policy-pathway", "facts": [], "systems": [], "note": "The excerpt gives no statement about authentication in Uganda."}
+{"n": 664, "slug": "2025-05-29-xaf-dpi-can-be-transformative-for-africa-s-digital-future-civil-society-ha", "facts": [], "systems": [], "note": "No authentication service stated."}
+{"n": 665, "slug": "2025-05-14-xaf-eac-hosts-leaders-forum-on-digital-public-infrastructure", "facts": [], "systems": [], "note": "Only ongoing work on digital ID is mentioned, with no authentication service."}

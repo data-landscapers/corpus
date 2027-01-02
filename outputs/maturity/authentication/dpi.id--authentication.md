@@ -1,6 +1,6 @@
 # Authentication: authentication
 
-*As at 2026-10-22.*
+*As at 2027-01-02.*
 
 ## The norm
 
