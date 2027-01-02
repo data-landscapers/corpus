@@ -5,6 +5,7 @@ AGO,INACOM portal AI chatbot,Angola,govai,INACOM portal and WhatsApp,INACOM,,202
 AGO,Portal SIMPLIFICA,Angola,govai,single window portal for public services,Instituto de Modernização Administrativa (IMA),,2026-10-29-ago-pti-ima-concurso-internacional-portal-simplifica
 AGO,Audimus,Assembleia Nacional,govai,VoiceInteraction speech recognition,Assembleia Nacional,,2025-11-19-ago-expansao-ia-banca-assembleia-nacional-ende
 AGO,"Tech Minas, Tech Ecologia, Tech Agro, Tech Gest",Angola,other,AI platforms on satellite and drone data,Gabinete de Gestão do Programa Espacial Nacional (GGPEN),,2026-04-30-ago-minttics-destaca-potencial-do-data-center-e-cloud-nacional-para-reforc
+AGO,AI analysis of geological data,Angola,govai,,,,2026-12-30-ago-2026-retrospectiva-tecnologia-inovacao
 BDI,Chatbot WhatsApp de l'OBR,Burundi,govai,WhatsApp,Office Burundais des Recettes,,2026-09-01-bdi-l-obr-lance-officiellement-son-chatbot-whatsapp-l-assistance-fiscale-e
 BEN,"Billet juridique (ASIN, advisory)",Benin,other,,ASIN,,2026-06-01-asin-benin-billet-juridique-ia-generative-agents-publics
 BEN,Seyna,Benin,govai,ANIP BJ app,ANIP,,2025-02-17-ben-anip-de-nouvelles-solutions-numeriques-pour-des-prestations-ameliorees
@@ -37,6 +38,7 @@ CIV,ADOPT IA,Cote d'Ivoire,other,,Ministry of Digital Transition and Technologic
 CIV,intelligence artificielle (DGI),CIV,other,,Direction générale des impôts,,2025-07-12-civ-les-recettes-fiscales-cote-d-ivoire-atteignent-2-511-7-milliards-fcfa
 CIV,ONECI artificial intelligence for identification,Côte d'Ivoire,govai,,ONECI,,2025-01-30-civ-ago-christian-kodia-comment-loneci-utilise-lintelligence-artificielle
 CIV,Laboratoire d'intelligence artificielle et de big data,Côte d'Ivoire,other,,Gouvernement de la République de Côte d'Ivoire,,2026-04-13-civ-aao-cote-divoire-acquisition-d-equipements-du-site-du-laboratoire-d-in
+CIV,STAD-OFT,Côte d'Ivoire,other,CNTIG,Observatoire de la fluidité des transports,,2026-12-30-civ-cntig-bilan-2026
 CMR,AIGLES,Cameroon,other,payroll and staff management software,Government of Cameroon,,2026-07-17-minfopra-cooperation-cameroun-maroc-ia-administration
 CMR,Caisse nationale de Prevoyance sociale (CNPS) AI solutions,Cameroun,govai,,CNPS,,2026-02-17-digitalbusiness-africa-minpostel-atelier-ia-administrations
 CMR,GOV-AI,Cameroon,govai,nGomna,CENADI,,2025-07-09-dgb-gov-ai-cenadi-intelligence-artificielle-gouvernementale
@@ -124,8 +126,10 @@ GHA,TraffiTech-GH,Ghana,other,,,,2026-12-09-gha-traffitech-road-crashes-november
 GHA,AI Collaborative: Health (AIC:H),Ghana,other,,"Emerson Collective, Google.org, Global Fund, Gates Foundation Exemplars with health ministries",,2026-12-09-gha-aic-h-40m-ai-for-health-in-africa
 GHA,Speak GA,Ghana,other,www.speakga.org,Codetrain Africa,,2026-12-21-gha-codetrain-speak-ga-ai-platform
 GHA,TrafficTech-GH,Ghana,other,,Ghana Police Service,,2026-12-23-gha-road-crashes-traffictech
+GHA,biometric border management system and e-gates,biometric-based border management system,govai,,,,2024-12-10-gha-ghana-unveils-biometric-border-management-system-e-gates-at-main-airpo
 GIN,AI price control for public procurement,Guinea,govai,,Government of Guinea,,2026-10-12-gin-guineejet-bah-oury-marches-publics-ia-routes
 GIN,NGAYNAAKO,Ministère de l'Élevage,other,,Ministère de l'Élevage,,2026-10-23-gin-ministere-de-lelevage-alpha-bacar-barry-presente-la-plateforme-ngaynaa
+GIN,WALISÉ,Guinea,other,CNTIG,Ministry of Higher Education and Scientific Research,,2026-12-30-civ-cntig-bilan-2026
 GMB,LocaleNLP Wolof/Mandinka voice pilot,The Gambia,govai,National e-Government iPortal,LocaleNLP,,2026-04-01-gmb-localenlp-sovereign-nlp-pilot
 GMB,AI-powered fact-checking and verification system,The Gambia,govai,WhatsApp line,"Ministry of Information, Media and Broadcasting Services",,2026-04-29-gmb-gna-moi-ai-fact-checking-system
 GMB,Rental Tax Compliance System (rTCS),Gambia,other,ML valuation model built by RippleNami,Ministry of Finance and Economic Affairs / Gambia Revenue Authority,,2026-05-01-gmb-dial-rental-tax-compliance-ml-case-study
@@ -199,6 +203,8 @@ MAR,Idarati,Morocco,govai,,Ministry of Digital Transition,,2026-12-23-mar-progra
 MAR,Official Gazette search engine,Morocco,govai,,Ministry of Digital Transition,,2026-12-23-mar-programme-national-metiers-ia
 MAR,Amane and Madar smart patrols,Morocco,govai,AI-equipped police vehicles,Direction Generale de la Surete Nationale,,2026-12-25-mar-agadir-smart-police-patrols
 MAR,AI risk analysis of import declarations,Morocco,other,customs information system,Administration of Customs and Indirect Taxes,,2026-12-26-mar-assabah-customs-ai-import-declarations
+MAR,sovereign platform for administrations,Morocco,other,,Government of Morocco,,2026-12-31-mar-loi-ia-qui-repondra-de-la-decision
+MAR,AI-assisted surveillance cameras with facial recognition and plate reading (Tangier New Year),MAR,other,,Security services,,2026-12-31-mar-tanger-nouvel-an-cameras-ia
 MDG,Logipenal,Madagascar,other,,Judicial authorities,,2026-06-08-wearetech-madagascar-digital-criminal-records-platform
 MDG,Customs AI for data analysis and risk,Madagascar,govai,,Madagascar Customs,,2025-08-22-mdg-newsmada-douane-univ-antananarivo-data-ai
 MDG,chatbot douanier,Madagascar,govai,,Direction générale des douanes,,2025-05-23-mdg-la-douane-malagasy-a-la-foire-internationale-de-madagascar-cap-sur-la
@@ -299,6 +305,7 @@ RWA,AI-Powered Commodity Classification System,Rwanda,govai,UMUCYO e-Procurement
 RWA,Mbaza Chatbot,RWA,other,,,,2024-02-01-rwa-digital-transformation-digital-economy-cluster
 RWA,Tunga Agricultural Chatbot,Rwanda,other,,,,2026-03-25-rwa-rwanda-s-tunga-ai-project-releases-open-source-kinyarwanda-ai-models-a
 RWA,Global AI Access Group AI search and analytical tools,RWA,govai,commercial service providers,Intellectual property office of Rwanda,,2026-12-14-tza-africa-ip-register-zanzibar-meeting
+RWA,Tunga,Rwanda,govai,,Ministry of Agriculture and Animal Resources,,2026-12-31-rwa-igihe-2026-technology-year-review
 SDN,Chatbot on admission.gov.sd,Sudan,govai,admission.gov.sd,Ministry of Higher Education and Scientific Research,,2026-09-25-sdn-soudan-un-assistant-automatise-pour-repondre-immediatement-aux-questio
 SDN,Baladna,Baladna platform,other,,Digital Transformation Authority,,2026-11-06-sdn-suna-digital-transformation-reconstruction-un-governance-summit
 SDN,Baldna,Sudan,other,,Ministry of Digital Transformation,,2026-11-11-sdn-digital-transformation-minister-itu-pp26

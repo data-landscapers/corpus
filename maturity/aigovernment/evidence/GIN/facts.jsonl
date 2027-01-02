@@ -75,3 +75,4 @@
 {"n": 198, "slug": "2024-12-21-gin-ntic-en-guinee-sdin-et-sdan-deux-importants-documents-valides", "facts": [], "systems": [], "note": "No government AI system is stated."}
 {"n": 199, "slug": "2026-12-29-gin-orange-hackathon-langues-locales-donnees-vocales", "facts": [], "systems": [], "note": "No government body's use of AI is stated."}
 {"n": 200, "slug": "2026-12-30-xaf-independent-aslm-diagnostic-systems-data", "facts": [], "systems": [], "note": "No government AI use stated."}
+{"n": 202, "slug": "2026-12-30-civ-cntig-bilan-2026", "facts": [], "systems": [{"system": "WALISÉ", "country_label": "Guinea", "class": "other", "platform": "CNTIG", "owner": "Ministry of Higher Education and Scientific Research", "tiers": ""}], "note": "WALISÉ is a decision-support information system; the document does not say it uses AI."}
