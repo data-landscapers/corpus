@@ -57,3 +57,7 @@
 {"n": 278, "slug": "2026-12-27-bfa-gao-enrolement-identifiant-unique", "facts": [], "systems": [], "note": "No count or share of people enrolled."}
 {"n": 279, "slug": "2026-12-26-bfa-boulkiemde-1200-enroles-cib-aes", "facts": [], "systems": [], "note": "A count of over 1,200 enrolled in one province; no national count or share."}
 {"n": 283, "slug": "2026-12-29-bfa-casem-83-percent-digital-workplan-2026", "facts": [], "systems": [{"system": "fID", "country_label": "système fID / Identifiant unique", "class": "idsystem", "platform": "", "owner": "", "tiers": ""}], "note": "Mass enrolment is launched but no count or share is given."}
+{"n": 291, "slug": "2024-10-02-xwa-ecowas-agrees-to-accelerate-implementation-of-enbic-regional-id-card-f", "facts": [], "systems": [], "note": "No count or share of people holding a national ID."}
+{"n": 292, "slug": "2026-07-30-bfa-goulmou-1-400-cib-aes-au-profit-des-personnes-deplacees-internes-des-c", "facts": [], "systems": [], "note": "1,400 displaced people enrolled in two communes; no national enrolment count or share."}
+{"n": 293, "slug": "2026-06-06-bfa-houet-800-actes-de-naissance-et-700-cartes-didentites-pour-des-personn", "facts": [], "systems": [], "note": "Only cards issued in one commune's operation; no count of the population enrolled."}
+{"n": 294, "slug": "2024-09-16-mli-mali-niger-announce-common-biometric-passport-to-consolidate-ecowas-ex", "facts": [], "systems": [], "note": "Nothing on national ID enrolment."}

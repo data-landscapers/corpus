@@ -198,3 +198,8 @@
 {"n": 910, "slug": "2026-12-29-nga-verification-costs-financial-inclusion", "facts": [], "systems": [], "note": "No enrolment count or share."}
 {"n": 911, "slug": "2026-12-28-nga-2026-in-review-digital-economy", "facts": [], "systems": [], "note": "No count or share of people holding a national ID is given."}
 {"n": 919, "slug": "2026-08-12-nga-only-40-of-births-registered-in-nigeria-npc", "facts": [], "systems": [], "note": "No national ID count is given and birth registration at about 40 per cent is not at the target."}
+{"n": 926, "slug": "2025-07-26-nga-nigeria-unveils-new-multi-purpose-digital-id-card-to-boost-access-to-s", "facts": [], "systems": [], "note": "No enrolment count stated."}
+{"n": 929, "slug": "2026-12-30-nga-customs-scads-e-commerce-platform", "facts": [], "systems": [], "note": "No count or share of people holding a national ID."}
+{"n": 930, "slug": "2026-11-05-nga-punch-26-education-initiatives-alausa", "facts": [], "systems": [], "note": "Only a sectoral learner number; no national ID enrolment figure."}
+{"n": 931, "slug": "2026-10-21-nga-for-nigeria-s-displaced-people-the-problem-isn-t-access-it-s-whether-m", "facts": [], "systems": [], "note": "No count or share of people holding a NIN."}
+{"n": 932, "slug": "2024-03-12-nga-joint-statement-urgent-call-to-the-nigerian-communications-commission", "facts": [{"sub_indicator": "coverage", "aspect": "share", "value": "third", "fact": "Rights groups state that as at 2023 only 102 million people, about half of Nigeria's population, had been issued National Identity Numbers.", "as_of": "2023", "date_precision": "year", "system": "National Identity Number (NIN)", "class": "idsystem"}], "systems": [], "note": ""}

@@ -116,3 +116,10 @@
 {"n": 534, "slug": "2026-12-31-ethiopia-ai-exhibition-abrehot-library", "facts": [], "systems": [], "note": "No count or share of people enrolled."}
 {"n": 535, "slug": "2026-12-29-stock-exchange-earns-nearly-11-times-more-from-bank-deposits-than-trading-f", "facts": [], "systems": [], "note": "No national ID figures."}
 {"n": 536, "slug": "2025-12-31-eth-digital-civil-and-family-registration-underpins-ethiopias-digital-tran", "facts": [], "systems": [], "note": "No national ID count or share is given."}
+{"n": 542, "slug": "2027-01-01-eth-authentication", "facts": [], "systems": [], "note": "No count or share of people enrolled."}
+{"n": 543, "slug": "2026-06-10-eth-access-to-the-fayda-national-id-a-gateway-to-visibility-dignity-and-du", "facts": [], "systems": [], "note": "The only figures are for one IDP settlement, not the population."}
+{"n": 544, "slug": "2026-05-18-eth-at-the-2026-id4africa-annual-general-meeting-held-in-abidjan-cote-divo", "facts": [], "systems": [], "note": "No count or share of people enrolled."}
+{"n": 545, "slug": "2025-06-13-eth-refugees-service-says-155000-refugees-hold-digital-id", "facts": [], "systems": [], "note": "155,000 is a count of refugees only, not of the population enrolled."}
+{"n": 546, "slug": "2025-02-27-eth-the-transformative-power-of-ethiopias-digital-id-unlocking-a-better-fu", "facts": [{"sub_indicator": "coverage", "aspect": "share", "value": "below", "fact": "The World Bank says over 12 million people had been registered for the Fayda digital ID as of February 2025, under a project aiming at 90 million, covering all legal residents.", "as_of": "2025-02", "date_precision": "month", "system": "Fayda", "class": "idsystem"}], "systems": [{"system": "Fayda", "country_label": "Ethiopia", "class": "idsystem", "platform": "", "owner": "National ID Program", "tiers": ""}], "note": ""}
+{"n": 548, "slug": "2027-01-01-eth-cybersecurity-data-sovereignty-digital-ethiopia-expert", "facts": [], "systems": [], "note": "No enrolment count or share."}
+{"n": 549, "slug": "2025-01-01-gates-reg-186-gudina-tumsa-foundation-to-engage-local", "facts": [], "systems": [], "note": "No ID enrolment figure stated."}

@@ -38,3 +38,4 @@
 {"n": 189, "slug": "2026-12-28-bwa-jury-out-on-cabinet-ministers", "facts": [], "systems": [], "note": "No enrolment count or share."}
 {"n": 191, "slug": "2025-03-01-bwa-sadc-regional-workshop-on-the-use-of-administrative-data-sources-for-m", "facts": [{"sub_indicator": "coverage", "aspect": "share", "value": "third", "fact": "Botswana's country presentation says the National Identity Register holds a cumulative 1,814,627 entries from 1988 to date, against a total population it gives as 2.4 million.", "as_of": "2025-03", "date_precision": "month", "system": "National Identity Register", "class": "idsystem"}], "systems": [], "note": ""}
 {"n": 192, "slug": "2024-04-10-bwa-ministry-improves-cross-border-travel", "facts": [], "systems": [], "note": "No national ID enrolment count or share."}
+{"n": 197, "slug": "2025-06-27-bwa-rejected-asylum-seekers-not-forgotten", "facts": [], "systems": [], "note": "Nothing on national ID enrolment."}
