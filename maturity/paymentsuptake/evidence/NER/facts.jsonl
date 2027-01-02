@@ -86,3 +86,6 @@
 {"n": 306, "slug": "2026-12-28-ner-etresorniger-dgtcp-sensibilisation", "facts": [], "systems": [], "note": "No account ownership survey figure."}
 {"n": 307, "slug": "2026-12-26-carte-didentite-biometrique-aes-la-police-du-niger-precise-la-validite", "facts": [], "systems": [], "note": "No account-ownership survey figure."}
 {"n": 309, "slug": "2026-12-29-xwa-sikafinance-mobile-money-uemoa-inclusion-financiere", "facts": [], "systems": [], "note": "Only a regional inclusion rate; no survey share for the country."}
+{"n": 313, "slug": "2026-12-31-ner-envoyer-argent-frais-taux-2026", "facts": [{"sub_indicator": "uptake", "aspect": "share", "value": "below", "fact": "Les Afriques, citing Global Findex, reports that 14.8% of adults in Niger held a bank or mobile money account in 2024.", "as_of": "2024", "date_precision": "year", "system": "Global Findex", "class": "survey"}], "systems": [], "note": ""}
+{"n": 314, "slug": "2024-09-16-mli-mali-niger-announce-common-biometric-passport-to-consolidate-ecowas-ex", "facts": [], "systems": [], "note": "No survey figure."}
+{"n": 315, "slug": "2025-06-30-xaf-africa-launches-first-pan-african-card-scheme-papsscard", "facts": [], "systems": [], "note": "No survey figure."}
