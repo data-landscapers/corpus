@@ -306,8 +306,8 @@ Civil society, media, academia and business gave input to the data protection bi
 
 The regulator consulted companies, civil society and consumer representatives on two draft rules in 2026; no source found says whether what they said was published.
 
-- The National Communications Authority of Somalia convened a national consultation meeting on its draft Cybersecurity Risk Management and Compliance Framework, with government institutions, private-sector stakeholders, the education sector, civil society and technical experts taking part, to gather input before finalisation ([source, 2026-04-25](https://nca.gov.so/national-communications-authority-holds-consultation-meeting-on-cybersecurity-risk-management-and-compliance-framework/)).
-- The National Communications Authority of Somalia held a one-day stakeholder consultation on 16 February 2026 on its draft Telecom Consumer Protection Regulation, with telecommunications operators, internet service providers, submarine cable operators and consumer representatives giving feedback ([source, 2026-02-16](https://nca.gov.so/nca-holds-consultation-on-telecom-consumer-protection-regulation/)).
+- The National Communications Authority of Somalia convened a national consultation meeting on its draft Cybersecurity Risk Management and Compliance Framework, with government institutions, private-sector stakeholders, the education sector, civil society and technical experts taking part, to gather input before finalisation ([source, 2026-04-25](https://web.archive.org/web/20260426193230/https://nca.gov.so/national-communications-authority-holds-consultation-meeting-on-cybersecurity-risk-management-and-compliance-framework/)).
+- The National Communications Authority of Somalia held a one-day stakeholder consultation on 16 February 2026 on its draft Telecom Consumer Protection Regulation, with telecommunications operators, internet service providers, submarine cable operators and consumer representatives giving feedback ([source, 2026-02-16](https://web.archive.org/web/20260221180104/https://nca.gov.so/nca-holds-consultation-on-telecom-consumer-protection-regulation/)).
 
 ### South Sudan: 2 Nascent
 
