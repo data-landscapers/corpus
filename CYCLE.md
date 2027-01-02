@@ -7,7 +7,7 @@ last_reviewed: 2026-10-03
 
 # The cycle — BUILD then RENDER in one run — runbook for Claude Code
 
-*(Run when the whole pipeline goes end to end: Job 1 builds `outputs/` from OSINT, Job 2 renders it into the site and deploys. OSINT is read-only throughout. **`documentation/cycle.md` is why each rule here is as it is**; this file is what to run.)*
+*(Run when the whole pipeline goes end to end: Job 1 builds `outputs/` from OSINT, Job 2 renders it into the site and deploys. **`documentation/cycle.md` is why each rule here is as it is**; this file is what to run.)*
 
 ## This file is a driver, not a third runbook
 
@@ -52,6 +52,7 @@ last_reviewed: 2026-10-03
 7a. **Run `inventory.py`, `lint-inventory.py` and `lint-concordance.py`** *(R166, R168, R183)*. Commit `corpus-manage/inventory/inventory-corpus.*` by path and push; a failure is a housekeeping job.
 7b. **Run `python scripts/cells-to-mark.py`** *(R213)*, idle but on Mondays. Restage each cell it prints as `WRONG`, `--kind ruling`. Commit `corpus-logs/claim-audit.csv` and the share's `cells-to-mark.md`.
 7c. **Missing sources** *(Bill, 2027-01-01)*: `python scripts/missing-sources.py fetch`; then `due`, and on `DUE` the monthly review in `documentation/missing-sources.md`. Commit `lookups/missing-sources.csv`. A failure is a log line.
+7d. **External datasets**: `python scripts/dataset-watch.py check`. Commit `lookups/dataset-watch.csv` and any job it registers. A failure is a log line.
 8. **Rebuild Research's search index, last and alone** *(Bill, 2026-10-29)* `C:\Research\handovers\index-build-for-corpus.md` is the procedure; `log-line.py --start index` first, log it as `log-line.py index`. Each failure is a new block to Bill *(message 102)*.
 9. **Then usage**: `weekly-spend.py --write` (idle until a week ends), then `usage.py end`; commit, push. A failure is a log line.
 
@@ -87,4 +88,4 @@ Both halves forbid stopping to ask; the cycle and **every agent it briefs** inhe
 
 ## Running the halves separately, and the boundary
 
-Each runbook stands alone exactly as written. Nothing in either half, or here, writes to OSINT — `CLAUDE.md` has the rule.
+Each runbook stands alone exactly as written.

@@ -2,7 +2,7 @@
 type: design-note
 reader: cc
 title: external-datasets.md — global databases as claims, not scores
-last_reviewed: 2026-12-08
+last_reviewed: 2027-01-02
 status: built for aftech, gtmi, unctad, odin, itu, spi, wdi, dpimap and unegov; maturity pass run 2026-11-11, dpimap's owed (CORPUS housekeeping 63)
 ---
 
@@ -41,6 +41,8 @@ A figure we want goes through `reference/measures.csv` like any other.
 - `reference/external/{source}/{edition}/`: `original.xlsx` as fetched and never rewritten, plus its `sha256`, `release`, `claims.csv` and `staging.csv`. `fetch` writes nothing if the bytes are unchanged.
 - `reference/external/claims.csv`: every source's latest edition together, which is what a study reads.
 - `lookups/external-items.csv`: question to study, with `fit` and `note`.
+
+**New releases are noticed nightly** *(Bill, 2027-01-02)*. `scripts/dataset-watch.py check` (`CYCLE.md` step 7d) reads each publisher's release mark against `lookups/dataset-watch.csv`, which also covers the OECD CRS and the sources of `reference/measures.csv`, and registers a housekeeping job for each change. The job ends with `taken`. A new source gets a row there when its adapter is built.
 
 ## 3. Mapping keeps an open mind
 
