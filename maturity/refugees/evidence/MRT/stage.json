@@ -9,10 +9,10 @@
       "counted": "counted",
       "cap": "",
       "flags": "",
-      "stage_sources": "MRT-001;MRT-005;MRT-010",
+      "stage_sources": "MRT-001;MRT-005;MRT-010;MRT-019",
       "gaps": "UNHCR's 2025 report gives 72.2% of adult refugees holding a National Identification Number. Whether that number counts as a national digital ID for the top stage is not yet settled.",
-      "note": "Registered refugees receive a national identification number, and UNHCR reports 72.2% of adults held one in 2025. The top stage is not yet set on that figure.",
-      "as_at": "2027-01-01"
+      "note": "UNHCR and the government both put adult refugees with a national identification number at about 72% in 2025. The top stage is not yet set on that figure.",
+      "as_at": "2027-01-02"
     }
   ]
 }

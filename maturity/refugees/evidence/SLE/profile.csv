@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-SLE,displaced,registration,coverage,documented,2024-10,SLE-001,,
-SLE,displaced,access,coverage,open,2024-10,SLE-002,,
+SLE,displaced,registration,coverage,documented,2024-10,SLE-001,SLE-003=underway;SLE-002=underway;SLE-004=none,
+SLE,displaced,access,coverage,,,,,nothing found
 SLE,displaced,counted,coverage,,,,,nothing found

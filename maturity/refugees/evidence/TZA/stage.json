@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "TZA-004",
-      "gaps": "No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID. Identity rules are reported to leave refugee women registering SIM cards through citizens.",
-      "note": "UNHCR and the government registered and verified refugees in 2025 and 2026. No source says they may register SIM cards or open accounts in practice, so the stage is not higher.",
-      "as_at": "2027-01-01"
+      "gaps": "No source since October 2023 shows that refugees hold a national identification number or may use SIM cards or accounts. NIDA says lawfully resident refugees are identified in its system, without naming a number.",
+      "note": "Stage 3: refugees are registered and verified. NIDA's statement that they are identified in the national system names no number or ID, so not 4.",
+      "as_at": "2027-01-02"
     }
   ]
 }

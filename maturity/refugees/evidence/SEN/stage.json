@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "2",
-      "registration": "underway",
+      "stage": "4",
+      "registration": "documented",
       "access": "open",
       "counted": "counted",
       "cap": "",
       "flags": "",
-      "stage_sources": "SEN-001",
-      "gaps": "No source found since October 2023 says how many refugees are registered or documented.",
-      "note": "A 2026 survey finds refugees with bank accounts and using mobile money. No source states how many refugees are registered or documented, so the stage stays at registration under way.",
-      "as_at": "2027-01-01"
+      "stage_sources": "SEN-012;SEN-007",
+      "gaps": "No source shows that half or more of adult refugees hold a registered SIM, an account or a digital ID. Malian and Burkinabe refugees in Bakel were reported without refugee cards in 2025.",
+      "note": "Stage 4: UNHCR had 11,898 people registered by June 2025, and a 2026 household survey finds 10.7% of refugees and asylum-seekers with a bank account, over one in ten. Half is not shown, so not 5.",
+      "as_at": "2027-01-02"
     }
   ]
 }

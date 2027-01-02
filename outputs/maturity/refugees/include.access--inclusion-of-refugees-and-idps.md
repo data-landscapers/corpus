@@ -21,11 +21,11 @@ The Kampala Convention asks for registers and documents for internally displaced
 | Stage | Countries |
 |---|---|
 | 5 Mature | 3 |
-| 4 Operating | 29 |
-| 3 Established | 13 |
-| 2 Nascent | 3 |
+| 4 Operating | 30 |
+| 3 Established | 15 |
+| 2 Nascent | 1 |
 | 1 Absent | 5 |
-| Unplaced | 1 |
+| Unplaced | 0 |
 | No evidence | 0 |
 
 ## Countries
@@ -176,11 +176,12 @@ Refugees open bank and mobile money accounts on refugee papers, and UNHCR report
 
 ### Mauritania: 4 Operating
 
-Registered refugees receive a national identification number, as of 2025; how many hold a SIM card or account now is not known.
+About 72% of adult refugees had a national identification number in 2025, UNHCR and the government say; SIM card holding is not known.
 
 - UNHCR states around 185,000 refugees were registered in the national population registry by December 2025 ([source, 2025-12](https://reliefweb.int/attachments/a6553726-0803-553f-8c28-d41f409e0d65/UNHCR%20Mauritania_Hodh%20Chargui%20Factsheet%20-%20January%202026%20%281%29.pdf)).
 - UNHCR states the number of refugees in the camp with access to financial products, including bank accounts, rose from 2,400 in 2022 to 5,600 in 2023 ([source, 2023](https://reliefweb.int/attachments/f7061047-915e-4e87-a705-a8682c49a725/Mauritania%20Factsheet%20-%20March%202024%20%281%29.pdf)).
 - UNHCR states that registered refugees in Mauritania receive a National Identification Number with ANRPTS, the national population registry agency ([source, 2025-12](https://reliefweb.int/attachments/a6553726-0803-553f-8c28-d41f409e0d65/UNHCR%20Mauritania_Hodh%20Chargui%20Factsheet%20-%20January%202026%20%281%29.pdf)).
+- The Human Rights Commissioner says more than 72% of adult refugees obtained a national identification number during 2025 ([source, 2025](https://www.meyadin.net/node/36430)).
 
 ### Morocco: 4 Operating
 
@@ -218,6 +219,13 @@ Over 206,000 refugees and displaced people were in the national identity databas
 - NIMC's director-general says over 206,000 refugees and internally displaced persons have been enrolled into the national identity database ([source, 2026-05-15](https://www.vanguardngr.com/2026/05/nimc-enrolls-206000-refugees-idps-32000-inmates/)).
 - NIMC's director-general says refugees and internally displaced persons have been enrolled into the national identity database so that no one is left behind ([source, 2026-05-15](https://www.vanguardngr.com/2026/05/nimc-enrolls-206000-refugees-idps-32000-inmates/)).
 - NIMC's director-general puts refugees and internally displaced persons enrolled in the national identity database at over 206,000 ([source, 2026-05-15](https://www.vanguardngr.com/2026/05/nimc-enrolls-206000-refugees-idps-32000-inmates/)).
+
+### Senegal: 4 Operating
+
+11,898 displaced and stateless people were registered by 2025, and 10.7% of refugees and asylum-seekers had a bank account in 2026.
+
+- UNHCR's quarterly update for its Senegal office gives 11,898 forcibly displaced and stateless people registered in Senegal as of 30 June 2025 ([source, 2025-06-30](https://reliefweb.int/attachments/2ff27245-e687-5f11-b07d-274a8184a5cd/1%20MCO%20Senegal%20Operational%20Update%20-%20April-June%202025.pdf)).
+- A 2026 UNHCR and ANSD household survey finds 10.7% of refugees and asylum-seekers with a bank account and 81.4% making mobile money transfers ([source, 2026](https://reliefweb.int/attachments/5545e817-0893-5398-9dfc-6b01a62263e9/Rapport%20enquete%20HCR%20ENSAE%201.pdf)).
 
 ### Somalia: 4 Operating
 
@@ -288,7 +296,7 @@ UNHCR listed 24 registered asylum-seekers and refugees in 2025; no source found 
 
 ### Egypt: 3 Established
 
-Over a million refugees were registered with UNHCR by 2025; a 2023 rule let refugees buy SIMs, and nothing later on access is known.
+Over a million refugees were registered with UNHCR by 2025; a 2023 rule let refugees buy SIMs, but banks reportedly demand valid residency.
 
 - UN Special Procedures experts state 1,098,311 refugees and asylum seekers were registered with UNHCR in Egypt by December 2025, including 834,201 Sudanese ([source, 2025-12](https://www.ohchr.org/en/press-releases/2026/03/egypt-un-experts-raise-alarm-over-violations-against-refugees-and-migrants)).
 - Radio Dabanga reports 691,000 Sudanese were registered with UNHCR as of April 2025, holders of the UNHCR Yellow Card as a temporary substitute for residency ([source, 2025-04](https://allafrica.com/stories/202602020025.html)).
@@ -305,6 +313,19 @@ UNHCR registered 119 refugees in 2024, though Eritrea has no legal framework for
 
 - The report says 14 people were registered as asylum-seekers in Gabon in 2024, eight of them recognised as refugees ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/cameroon_mco_arr_2024.pdf)).
 - UNHCR's Cameroon MCO 2024 results report says the Gabonese government issued 10 biometric passports to refugees in 2024, which it says gave them access to banking and telecommunications ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/cameroon_mco_arr_2024.pdf)).
+
+### Gambia: 3 Established
+
+The refugee commission issued 348 refugee identity cards in one settlement in 2025; refugees' use of SIM cards or accounts is not known.
+
+- UNHCR reports that in a five-day exercise in June 2025 the Gambia Commission for Refugees issued 126 refugee identity cards, reactivated 43 and registered 18 newborns in the Foni settlement ([source, 2025-06](https://reliefweb.int/attachments/2ff27245-e687-5f11-b07d-274a8184a5cd/1%20MCO%20Senegal%20Operational%20Update%20-%20April-June%202025.pdf)).
+- UNHCR reports that the Gambia Commission for Refugees issued 222 refugee identity cards in a five-day exercise in the Foni settlement in March 2025 ([source, 2025-03](https://reliefweb.int/attachments/09b2bc30-431a-5576-97dd-e81c73cc16e9/MCO%20Senegal%20Operational%20Update%20-%20Final.pdf)).
+
+### Guinea: 3 Established
+
+The refugee commission identified and registered 775 displaced people in 2025; their access to SIM cards, accounts or digital ID is not known.
+
+- UNHCR reports that Guinea's National Commission for the Integration and Monitoring of Refugees identified and registered 775 displaced people, 475 Burkinabes and 300 Malians ([source, 2025-03](https://reliefweb.int/attachments/09b2bc30-431a-5576-97dd-e81c73cc16e9/MCO%20Senegal%20Operational%20Update%20-%20Final.pdf)).
 
 ### Liberia: 3 Established
 
@@ -356,23 +377,11 @@ UNHCR renewed 560 refugee registration cards in 2026, though new registration wa
 
 - UNHCR says 7,812 refugees and asylum-seekers were registered with it as of 30 September 2025 and it renewed 560 registration cards in January 2026 ([source, 2026-01](https://data.unhcr.org/en/documents/download/121386)).
 
-### Gambia: 2 Nascent
+### Guinea-Bissau: 2 Nascent
 
-The government said in 2026 that refugee documentation had been strengthened; how many refugees hold documents was not found.
+The government's refugee coordinator has issued and renewed refugee cards since 2022, with limited capacity, as of 2024; no number is known.
 
-- The Minister of Interior said the Gambia Commission for Refugees has strengthened documentation systems so that refugees and asylum seekers hold valid identity and protection documents, in a country hosting more than 4,767 displaced people ([source, 2026-06-22](https://mansabanko.gm/minister-of-interior-reaffirms-gambias-commitment-to-refugee-protection-on-world-refugee-day-2026/)).
-
-### Guinea: 2 Nascent
-
-The refugee commission registers asylum seekers with UNHCR, as of 2026; how many hold documents is not known.
-
-- The CNISR Executive Secretary says the commission, under MATD, handles registration of asylum seekers with UNHCR ([source, 2026-07-23](https://matd.gov.gn/cnisr-discours-du-secretaire-executif-a-latelier-dappropriation/)).
-
-### Senegal: 2 Nascent
-
-Refugees file asylum claims and 10.7% held a bank account in 2026; how many are registered or hold documents is not known.
-
-- UNHCR Senegal states that on lodging an asylum application with the Commission Nationale d'Eligibilite in Dakar, the applicant receives a recepisse valid six months and renewable, which lets them move freely in Senegal pending the decision ([source, 2026-09-03](https://help.unhcr.org/senegal/fr/asile/)).
+- The US State Department reports that since UNHCR closed its office in 2022 the National Coordinator for the Assistance of Refugees and Displaced Persons has been responsible for issuing and renewing refugee cards, with limited capacity ([source, 2024](https://www.state.gov/wp-content/uploads/2025/07/624521_GUINEA-BISSAU-2024-HUMAN-RIGHTS-REPORT.pdf)).
 
 ### Cape Verde: 1 Absent
 
@@ -404,9 +413,3 @@ The government had no system for protecting refugees in 2024, so refugees are re
 Seychelles law did not provide for refugee status in 2024, so refugees are read as not registered.
 
 - The US State Department reports that in 2024 Seychelles law did not provide for granting asylum or refugee status and the government had no system for protecting refugees ([source, 2024](https://www.state.gov/wp-content/uploads/2025/07/624521_SEYCHELLES-2024-HUMAN-RIGHTS-REPORT.pdf)).
-
-### Guinea-Bissau: Unplaced
-
-Nothing found since 2023 names registration of refugees and displaced people, so no stage is set.
-
-Not established: Every row dates from 2017 or 2018, outside the three-year window; nothing since October 2023 says whether refugees are registered or can use digital services.

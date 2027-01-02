@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "2",
-      "registration": "underway",
+      "stage": "3",
+      "registration": "documented",
       "access": "",
       "counted": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GIN-001",
-      "gaps": "No source since October 2023 says refugees were registered or issued documents, with a number; the 2018 asylum law's refugee ID cards await an implementing decree.",
-      "note": "Stage 2: the CNISR registers asylum seekers with UNHCR. The refugee ID cards the 2018 law provides await a decree, and no number documented is held, so not 3.",
-      "as_at": "2027-01-01"
+      "stage_sources": "GIN-007",
+      "gaps": "No source since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID. Displaced Malians and Burkinabes were reported without identification documents in 2025.",
+      "note": "Stage 3: the CNISR identified and registered 775 displaced people in early 2025. Nothing says they may use SIM cards, accounts or digital ID, so not 4.",
+      "as_at": "2027-01-02"
     }
   ]
 }

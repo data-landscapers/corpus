@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-AGO,displaced,registration,coverage,documented,2026-04-30,AGO-001;AGO-005,AGO-002=none;AGO-004=underway;AGO-003=underway,
-AGO,displaced,access,coverage,,,,,nothing found
-AGO,displaced,counted,coverage,,,,,nothing found
+AGO,displaced,registration,coverage,documented,2026-07-31,AGO-001;AGO-005;AGO-006;AGO-009;AGO-010,AGO-002=none;AGO-004=underway;AGO-003=underway,
+AGO,displaced,access,coverage,open,2024,AGO-007,,
+AGO,displaced,counted,coverage,counted,2024,AGO-008,,

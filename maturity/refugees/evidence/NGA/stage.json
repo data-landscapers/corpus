@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-001;NGA-002;NGA-003",
-      "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
-      "note": "Over 206,000 refugees and displaced people were enrolled in the national identity database by May 2026. No country-wide figure shows half or more holding one, so the stage is not higher.",
-      "as_at": "2027-01-01"
+      "gaps": "A 2024 central bank diagnostic, reported by one source, found 82% of surveyed forcibly displaced people had opened a bank account; UNHCR's 2025 figures are under 7%. No second source shows half or more holding a SIM, account or ID.",
+      "note": "Stage 4: refugees and displaced people are enrolled in the national identity database and may open accounts. The one figure above half is a single report of a survey, so not 5.",
+      "as_at": "2027-01-02"
     }
   ]
 }

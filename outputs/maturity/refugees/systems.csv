@@ -2,6 +2,8 @@ iso3,system,country_label,class,platform,owner,tiers,sources
 AGO,proGres,Angola,displaced,UNHCR proGres database,UNHCR,"documentation, case management and planning",2026-04-30-unhcr-angola-estatisticas-mensais-da-populacao-refugiada-abril-2026
 AGO,General registration and allocation of identification documents,Angola,displaced,,Government of Angola,,2024-10-01-ago-intervention-by-the-angolan-delegation-at-the-75th-session-of-the-unhc
 AGO,refugee identity card,Angola,displaced,,Government of Angola (SME),,2025-07-01-ago-pathways-to-employment-angola-report
+AGO,UNHCR proGres database,AGO,displaced,proGres,UNHCR,,2026-07-01-ago-monthly-refugee-population-statistics-angola-july-2026
+AGO,comprovativo de registo,comprovativo de registo,displaced,,,,2025-06-20-ago-refugiados-do-lovua-temem-futuro-incerto-e-pedem-documentos
 BDI,Level-2 biometric registration,Burundi,displaced,,ONPRA and UNHCR Burundi,,2026-07-06-onpra-hcr-enregistrement-biometrique-refugies-congolais-busuma
 BDI,Merankabandi,Burundi,other,,"Government of Burundi, World Bank, WFP",,2025-09-22-sos-medias-burundi-fin-merankabandi-transferts-monetaires-refugies
 BDI,Unified Social Registry,Burundi,other,,Government of Burundi,,2026-05-01-worldbank-building-burundi-national-social-protection-systems
@@ -16,6 +18,9 @@ BEN,COSO registration and verification,Benin,displaced,,SP-CNRA with UNHCR,,2026
 BEN,National Registry of Physical Persons (RNPP),Benin,other,,ANIP,,2026-07-01-ben-fact-sheet-benin-january-june-2026
 BEN,RNPP (National Register of Natural Persons),Benin,displaced,WURI,ANIP,,2025-02-01-ben-benin-response-plan-report-gulf-of-guinea-joint-response-plan-2024
 BEN,proGres,Benin,displaced,proGres,UNHCR / SP-CNRA,,2026-10-06-ben-benin-statistiques-mensuelles-au-30-septembre-2026
+BEN,UNHCR proGres,BEN,displaced,registration database,UNHCR,,2025-10-06-ben-benin-statistiques-mensuelles-au-30-septembre-2025
+BEN,proGres,base ProGres,displaced,proGres,UNHCR,,2025-07-01-ben-apercu-de-la-situation-socioeconomique-des-refugies-et-demandeurs-d-as
+BEN,biometric registration of asylum seekers,BEN,displaced,biometric,Ministry of Interior and Public Security with UNHCR,,2024-06-01-ben-dans-un-elan-de-solidarite-internationale-le-benin-prend-03-mesures-en
 BFA,Registres d'etat civil numerises,Burkina Faso,other,,Ministere de l'Administration territoriale et de la Mobilite,30 communes,2026-02-02-contrat-objectifs-121000-actes-etat-civil-deplaces
 BFA,Registre Social Unique,Burkina Faso,other,,,,2026-07-15-worldbank-new-financing-economic-opportunities-social-protection
 BFA,IDP database,Burkina Faso,displaced,,,,2026-07-15-worldbank-new-financing-economic-opportunities-social-protection
@@ -37,11 +42,13 @@ CAF,UNHCR refugee registration,Central African Republic,displaced,,UNHCR with th
 CAF,UNHCR and CNR refugee registration,Central African Republic,displaced,biometric registration,UNHCR with National Commission for Refugees (CNR),,2024-12-01-caf-operational-update-central-african-republic-car-october-november-2024
 CAF,refugee identity card (CNR),Central African Republic,displaced,,"National Refugee Commission, Ministry of Interior",,2024-01-01-unlocking-economic-power-of-refugees-in-central-africa
 CAF,refugee identity card,Central African Republic,displaced,,CNR / Ministry of Interior,,2025-05-27-caf-annual-results-report-2024-central-african-republic
+CAF,biometric registration of Sudanese refugees,CAF,displaced,biometric,CNR with UNHCR,,2025-11-21-caf-centrafrique-une-mission-denregistrement-biometrique-appuie-la-protect
 CIV,national refugee database,Cote d'Ivoire,displaced,,DAARA with UNHCR,,2026-08-17-cote-divoire-unhcr-factsheet-january-june-2026
 CIV,DAARA registration,Cote d'Ivoire,displaced,,DAARA,,2025-02-01-gulf-of-guinea-jrp-2024-cote-divoire-report
 CIV,National Register of Physical Persons (RNPP),Cote d'Ivoire,other,,ONECI,,2025-02-01-gulf-of-guinea-jrp-2024-cote-divoire-report
 CIV,Registre National des Personnes Physiques (RNPP),Côte d'Ivoire,displaced,,ONECI,,2024-05-30-civ-id4africa-2024-le-dg-de-l-oneci-parle-de-l-inclusion-des-deplaces-de-f
 CIV,proGres,CIV,displaced,proGres,UNHCR,,2026-06-15-civ-cote-d-ivoire-statistiques-mensuelles-au-31-mai-2026
+CIV,UNHCR proGres,CIV,displaced,biometric registration database,UNHCR,,2025-05-30-civ-apercu-de-la-situation-socioeconomique-des-refugies-et-demandeurs-dasi
 CMR,PESOP IDP registration,Cameroon,displaced,,UNHCR,,2026-03-17-giz-pesop-idp-profiling-west-region
 CMR,National biometric ID card system,Cameroon,other,Augentic,DGSN,,2025-08-07-new-biometric-id-card-center-garoua-northern-cameroon-biometricupdate
 CMR,National biometric ID card system,Cameroon,other,Augentic,DGSN,,2025-08-04 Cameroon Launches Rapid Biometric ID Program in Far North to Address Displacement
@@ -50,6 +57,7 @@ CMR,biometric identification programme for refugees,Cameroon,displaced,,Governme
 CMR,Minawao digital kiosks,Cameroon,displaced,internet kiosks with Mobile Money,"UNHCR, JRS, IHS Cameroun",,2024-10-24-cmr-un-partenariat-pour-l-installation-de-kiosques-numeriques-au-camp-de-r
 CMR,biometric refugee identity cards,Cameroon,displaced,,DGSN with UNHCR,,2025-05-28-cmr-annual-results-report-2024-cameroon-mco
 CMR,national refugee identity cards,Cameroon,displaced,,DGSN,,2026-10-08-cmr-protection-factsheet-unhcr-cameroon-multi-country-office-mco-jan-aug-2
+CMR,Biometric registration of refugees,Cameroon,displaced,,Government of Cameroon with UNHCR,,2026-01-14-cmr-cameroon-and-unhcr-building-durable-solutions-through-partnership-soli
 COD,ONIP-CNR refugee identification protocol,RDC,displaced,,ONIP and CNR,,2024-11-20-onip-cnr-protocole-identification-refugies
 COD,Registre Social Unique (RSU),RDC,other,,MINAS,,2025-12-12-worldbank-icr-step-eastern-recovery-project
 COD,ONIP national identity card and general population file,RDC,other,,Office National d'Identification de la Population (ONIP),,2025-11-13-cod-acp-senat-delivrance-carte-identite
@@ -71,6 +79,8 @@ EGY,UNHCR Yellow Card,Egypt,displaced,,UNHCR,,2026-01-30-egy-sudan-experts-warn-
 EGY,UNHCR registration,Egypt,displaced,,UNHCR,,2026-03-06-egy-egypt-un-experts-raise-alarm-over-violations-against-refugees-and-migr
 EGY,"UNHCR biometric registration (blue card, yellow card)",Egypt,displaced,,UNHCR on behalf of the government,blue card 3 years; yellow card 18 months,2023-11-01-egy-contribution-form-ntra-egypt-refugees-itu-rdf-arb-2023
 EGY,UNHCR registration,Egypt,displaced,,UNHCR,,2026-11-11-egy-egypts-new-asylum-law-will-refugees-be-left-in-legal-limbo
+EGY,UNHCR refugee registration cards,EGY,displaced,,UNHCR,,2024-09-26-egy-sudanese-money-transfers-blocked-by-residency-and-bank-rules
+EGY,Refugee smart cards,Egypt,displaced,,Ministry of Interior,,2024-01-09-egy-government-says-refugees-get-smart-cards-for-banking
 ETH,Fayda,Ethiopia,displaced,national digital ID,National Identity Program (NIDP),,2026-07-16-fayda-refugee-inclusion-makatet-strategy-biometricupdate
 ETH,Fayda,Ethiopia,displaced,national digital ID,National Identity Program (NIDP),,2026-05-18 WB Ethiopia Digital ID for Inclusion and Services Project - implementation support mission aide-memoire
 ETH,Fayda,Ethiopia,displaced,national digital ID,National Identity Program (NIDP),,2026-05-18-ethiopia-digital-id-isr-seq5
@@ -85,6 +95,10 @@ ETH,Fayda,Ethiopia,displaced,MOSIP-based national ID,NIDP with RRS and UNHCR,,20
 ETH,Fayda,Ethiopia,displaced,national digital ID,NIDP with RRS and UNHCR,,2025-05-27-eth-annual-results-report-2024-ethiopia
 ETH,proGres / CashAssist,Ethiopia,displaced,UNHCR registration and cash system,UNHCR,,2025-05-27-eth-annual-results-report-2024-ethiopia
 ETH,Fayda National ID Registration Programme,Ethiopia,displaced,Fayda,,,2025-10-08-eth-somali-regional-state-launches-registration-programme-for-displaced-pe
+ETH,National ID programme digital ID,ETH,displaced,,,,2025-06-13-eth-refugees-service-says-155000-refugees-hold-digital-id
+ETH,Fayda National ID,Fayda ID,other,,,,2026-06-10-eth-access-to-the-fayda-national-id-a-gateway-to-visibility-dignity-and-du
+ETH,Fayda Digital ID,ETH,displaced,,National ID Program,,2026-05-18-eth-at-the-2026-id4africa-annual-general-meeting-held-in-abidjan-cote-divo
+ETH,Fayda ID,Ethiopia,other,,National ID Program,,2025-02-27-eth-the-transformative-power-of-ethiopias-digital-id-unlocking-a-better-fu
 GAB,Gabon asylum registration and RSD,Gabon,displaced,,Government of Gabon,,2025-05-28-cmr-annual-results-report-2024-cameroon-mco
 GHA,Registration of Refugees (NIA),Ghana,displaced,national ID card,National Identification Authority,,2026-01-25-nia-approved-fees-and-charges-2026
 GHA,Foreigner Identification Management System (FIMS),Ghana,other,,National Identification Authority,,2026-01-25-nia-approved-fees-and-charges-2026
@@ -98,21 +112,29 @@ GHA,Refugee Identity Card,Ghana,displaced,,Ghana Refugee Board,,2025-10-01-gha-s
 GHA,Ghana Card,Ghana,displaced,,National Identification Authority,,2025-04-01-gha-amahoro-rlrh-pathways-to-employment-ghana-report
 GHA,Ghana Refugee Board registration,Ghana,displaced,,Ghana Refugee Board with UNHCR,,2025-02-01-gha-ghana-response-plan-report-gulf-of-guinea-joint-response-plan-2024
 GHA,proGres,GHA,displaced,proGres,UNHCR,,2026-03-13-gha-ghana-monthly-statistics-as-of-28-february-2026
+GHA,Ghana Refugee Board registration exercise,Ghana,displaced,,Ghana Refugee Board,,2026-11-30-gha-grb-strengthens-protection-for-asylum-seekers-through-registration-exe
+GHA,UNHCR proGres,Ghana,displaced,proGres,UNHCR,,2026-11-16-gha-coastal-countries-ghana-monthly-statistics
+GHA,Ghana Card,GHA,displaced,,,,2026-10-12-gha-ghana-promotes-refugee-inclusion-in-national-development-grb-deputy-ex
+GHA,Biometric registration of refugees and asylum-seekers,Ghana,displaced,,UNHCR and the Government of Ghana,,2026-08-06-gha-ghana-fact-sheet-january-june-2026
 GIN,CNISR,Commission Nationale pour l'Integration et le Suivi des Refugies,displaced,,MATD,,2026-07-23-matd-cnisr-atelier-appropriation-institutionnelle
 GIN,RNPP (Registre National des Personnes Physiques) and NPI,Guinea,,,MATD,,2025-04-14-decrets-npi-rnpp-protection-donnees-personnelles
+GMB,Refugee ID cards,GMB,displaced,,Gambia Commission for Refugees,,2025-06-23-gmb-gambia-commemorates-world-refugee-day
 GNB,National naturalization process (CNRD with UNHCR),Guinea-Bissau,other,,CNRD,,2025-06-01-gnb-unhcr-guinea-bissau-country-page
+GNB,CNRD refugee cards,GNB,displaced,,National Coordinator for the Assistance of Refugees and Displaced Persons,,2025-08-12-gnb-guinea-bissau-2024-human-rights-report
 KEN,Refugee Identity Card,Kenya,displaced,,Department of Refugee Services,,2026-04-06-connecting-refugees-in-kenya-overcoming-policy-barriers-to-accessing-digital-services
 KEN,proGres v4,Kenya,displaced,,UNHCR,,2026-05-28-ken-project-profile-the-in-between-lives-of-the-double-registered
 KEN,refugee identity cards,Kenya,displaced,,Department of Refugee Services,national,2024-02-16-ken-refugees-given-30-days-to-collect-unclaimed-id-cards
 KEN,Shirika Plan,Kenya,other,,Government of Kenya,,2026-12-11-ken-joint-statement-kenya-united-states-bilateral-strategic-dialogue-bsd-iv
 KEN,Refugee Identity Card (new generation),Kenya,displaced,IPRS-linked,National Registration Bureau,,2026-03-01-from-access-to-integration-refugee-financial-inclusion-kenya
 KEN,digital refugee ID,Kenya,displaced,,Government of Kenya with UNHCR,,2025-12-01-ssd-regional-pledge-stocktaking-report-2024-2025-eastern-and-southern-afri
+KEN,proGres,Kenya,displaced,proGres,UNHCR,,2026-11-30-ken-kenya-statistics-package-registered-refugees-and-asylum-seekers-as-of
 LBR,National Identification Registry,Liberia,other,,National Identification Registry,,2026-06-24-liberia-lina-lrrrc-rebrands-to-ramco-expanded-mandate
 LBR,National Biometric Identification System (NBIS),Liberia,other,,National Identification Registry,,2026-03-04-liberia-lrrrc-nir-lis-mou-refugee-biometric-id
 LBR,National Identification Registry,Liberia,other,,NIR,,2026-02-27-lbr-the-government-of-liberia-launches-coordinated-biometric-id-framework
 LBR,biometric enrolment of integrated former Ivorian refugees,Liberia,displaced,,Liberia Refugee Repatriation and Resettlement Commission,,2026-06-29-lbr-liberia-begins-biometric-registration-for-ivorian-refugees
 LBR,Residence permits for former Ivorian refugees,Liberia,displaced,,Liberia Refugee Repatriation and Resettlement Commission,,2025-07-09-lbr-former-ivorian-refugees-get-residence-permits
 LBR,proGres,LBR,displaced,proGres,,,2026-01-11-lbr-amid-challenges-lrrrc-marks-2025-with-major-gains-in-refugee-protectio
+LBR,Resident Permits under Executive Order 144,LBR,displaced,,Liberia Immigration Service,,2025-06-13-lbr-lrrrc-begins-biometric-exercise-for-former-ivorian-refugees-for-reside
 LBY,e-Wallet for foreign residents and workers,Libya,other,e-wallet,Bank of Commerce and Development,,2026-03-16-bank-of-commerce-and-development-first-e-wallet-expat-residents-workers
 LBY,UNHCR individual registration and biometric enrolment,Libya,displaced,,UNHCR,,2026-06-01-lby-unhcr-annual-results-report-2025-libya
 LBY,Security Registration Card,Libya,displaced,,Security Registration Committee (eastern authorities),,2026-06-01-lby-unhcr-annual-results-report-2025-libya
@@ -123,6 +145,8 @@ LBY,Security Registration Card,Libya,displaced,,authorities in the East,,2026-03
 LBY,licensed payment companies' e-wallets (Circular 9 of 2026),Libya,,,Central Bank of Libya,,2026-03-11-cbl-allows-foreigners-ewallets-circular-alwasat
 LBY,displaced families databases,Libya,displaced,,Ministry of Social Affairs,,2025-09-28-lby-social-affairs-minister-grants-for-displaced-families
 LBY,central electronic system for recording displaced people and migrants,Libya,displaced,,Ministry of State for Illegal Migration Affairs,,2024-12-24-lby-ajdabiya-sudanese-displaced-census-team
+LBY,Security information registration system (Kufra),LBY,displaced,,Ministry of Interior (government appointed by parliament),,2024-05-12-lby-southeast-sudanese-displaced-registration-system
+LBY,Refugee card (بطاقة لاجئ),بطاقة لاجئ,displaced,,Kufra municipality,local,2024-02-12-lby-kufra-refugee-card-sudanese-displaced
 LSO,Refugee identity card and travel document issuance (Office of the Commissioner for Refugees),Lesotho,displaced,,Ministry of Home Affairs,,2026-08-22-lestimes-refugees-trapped-lesotho-id-freeze
 LSO,MOSIP-based national digital identity ecosystem,Lesotho,other,MOSIP,MICSTI,,2026-02-26-lesotho-micsti-unicef-digital-id-work-plan
 LSO,SIM registration for asylum seekers,Lesotho,displaced,,Lesotho Communications Authority,,2024-03-01-lso-report-on-the-communications-subscriber-identity-module-registration-a
@@ -142,6 +166,8 @@ MLI,CNCR and UNHCR biometric refugee registration,Mali,displaced,,Commission nat
 MLI,UNHCR biometric registration,Mali,displaced,,UNHCR with CNCR,,2025-04-01-mli-operational-update-january-march-2025-unhcr-mali
 MLI,UNHCR-CNCR refugee registration and certificates,Mali,displaced,,CNCR with UNHCR,,2024-04-01-mli-unhcr-mali-factsheet-april-2024
 MLI,refugee biometric registration,Mali,displaced,,CNCR and UNHCR,,2026-10-20-mli-operational-update-unhcr-mali-troisieme-trimestre-2026-juillet-aout-se
+MLI,refugee identity card,Mali,displaced,,Commission nationale chargée des réfugiés,,2026-12-18-mli-protection-des-refugies-les-acteurs-sensibilises-pour-une-meilleure-re
+MLI,Refugee biometric identity card,Mali,displaced,,State of Mali with UNHCR support,,2026-06-20-mli-journee-mondiale-du-refugie-a-gao-le-mali-a-entrepris-une-importante-o
 MOZ,CRVS,Mozambique,other,web-based with some USSD functions,National Directorate of Registries and Notaries,"68 conservatories, 156 hospital posts",2025-01-01-strengthening-civil-registration-mozambique-crvs
 MRT,Biometric Identity Management System,Mauritania,displaced,,UNHCR,,2026-01-01-unhcr-hodh-chargui-factsheet-mauritanie-2025-overview-registre-national
 MRT,National population registry (NIN),Mauritania,displaced,,ANRPTS,,2026-01-01-unhcr-hodh-chargui-factsheet-mauritanie-2025-overview-registre-national
@@ -152,9 +178,13 @@ MRT,EMIS,Mauritania,other,,Ministry of Education,,2024-03-01-unhcr-mauritania-fa
 MRT,Registre social,Mauritania,other,,Government of Mauritania,,2025-02-04-mrt-worldbank-saspp-country-work-mauritania
 MRT,Refugee card,refugee card,displaced,,,,2026-11-01-mrt-economic-inclusion-in-mauritania
 MRT,ProGres,Mauritania,displaced,ProGres,UNHCR,,2026-07-01-mrt-country-update-mauritania-july-2026
+MRT,national social registry,Mauritania,other,,,,2026-12-07-mrt-300000-refugees-national-id-numbers
+MRT,national identification number,Mauritania,other,,,,2026-12-07-mrt-300000-refugees-national-id-numbers
+MRT,Sedad,السداد,displaced,Sedad,Banque Mauritanienne de l'Investissement,,2025-05-08-mrt-bmi-unhcr-sedad-refugee-aid-agreement
 MUS,UNHCR remote registration of asylum-seekers,Mauritius,displaced,,UNHCR,,2025-05-28-unhcr-south-africa-mco-annual-results-report-2024
 MUS,UNHCR remote registration and attestation,Mauritius,displaced,telephone,UNHCR,,2025-06-28-mus-ile-maurice-les-demandeurs-d-asile-supplient-qu-on-leur-accorde-un-dro
 MUS,UNHCR mandate registration,Mauritius,displaced,,UNHCR,,2023-01-01-mus-2023-engagement-report
+MUS,UNHCR refugee certification,MUS,displaced,,UNHCR,,2025-02-25-mus-fuyant-les-violences-dans-leur-pays-une-famille-congolaise-obtient-las
 NAM,Cash-Based Interventions (MTC mobile money),Namibia,displaced,MTC Namibia mobile money,UNHCR with government of Namibia,Osire settlement,2025-02-01 Cash-Based Interventions provide a ray of hope for refugees in Namibia amid severe drought and funding shortages
 NAM,National Population Registration System (NPRS),Namibia,other,e-NPRS,"Ministry of Home Affairs, Immigration, Safety and Security",,2023-11-23-namibia-mhaiss-annual-report-2019-2020-ebirth-nprs
 NAM,African guest identity card,Namibia,displaced,,"Ministry of Home Affairs, Immigration, Safety and Security",,2026-03-16-nam-over-117-000-ids-issued-in-2025
@@ -182,6 +212,7 @@ RWA,Umupaka Trade,Rwanda,other,USSD and WhatsApp,IOM,,2026-12-08-rwa-iom-umupaka
 RWA,ProGres,Rwanda,displaced,ProGres,UNHCR,,2026-11-30-rwa-rwanda-population-dashboard-overview-of-refugees-and-asylum-seekers
 RWA,Connectivity for Refugees Initiative,Rwanda,other,,"MTN Rwanda, MINEMA, UNHCR",,2026-12-17-rwa-igihe-mahama-refugee-phones
 RWA,Connectivity for Refugees,Rwanda,displaced,,UNHCR and MTN Rwanda,,2026-12-17-rwa-unhcr-mtn-mahama-connectivity
+RWA,single digital ID,single digital ID,displaced,,National Identification Agency,,2026-03-18-rwa-what-to-know-about-digital-id-for-foreign-nationals
 SDN,Foreign Number system,Sudan,displaced,smart card,"Commission for Refugees, with UNHCR and Passports and Civil Registry Authority",refugees,2026-05-24-sudan-refugees-commission-foreign-number-system
 SDN,121 Platform,121 Platform,displaced,121 Platform with KoboToolbox registration,Sudanese Red Crescent Society,,2026-03-02-sudan-red-crescent-121-platform-cash
 SDN,Esaali (إيصالي) electronic collection system,Sudan,other,,,,2026-12-12-sdn-suna-white-nile-tax-office-digitisation
@@ -189,10 +220,12 @@ SDN,refugee registration system,Sudan,displaced,,Commission for Refugees,,2026-1
 SDN,refugee card,Sudan,displaced,,,,2024-09-12-sdn-cbos-refugee-card-banking-circular
 SDN,Displaced person card,Sudan,displaced,,Humanitarian Aid Commission,,2026-12-21-sdn-national-number-accepted-as-entry-document
 SDN,بطاقة نازح,SDN,displaced,,مفوضية العون الإنساني,,2026-12-31-sdn-cinq-priorites-2027-registre-social-bayan
+SDN,Smart refugee identity card with Foreign National ID Number (planned),Sudan,other,,Commission for Refugees,,2026-06-08-sdn-commissioner-for-refugees-announces-resumption-of-registration-and-sma
 SEN,Commission Nationale d'Eligibilite (CNE) asylum procedure,Senegal,displaced,paper form and recepisse,CNE,,2026-09-03-unhcr-senegal-demande-asile-procedure-cne
 SEN,Biometric refugee/stateless ID card and travel document,Senegal,displaced,,Ministry of Interior; CNGRA coordinates,,2025-11-08-sen-decret-relatif-aux-caracteristiques-a-la-duree-de-validite-et-aux-moda
 SEN,CNGRA refugee and stateless database,Senegal,displaced,,CNGRA,,2025-11-08-sen-decret-2025-1559-admission-statut-refugie-apatride
 SEN,Commission Nationale de Gestion des Réfugiés et des Apatrides (CNGRA),Senegal,displaced,,government,,2025-06-20-sen-journee-mondiale-des-refugies-la-raddho-appelle-a-une-solidarite-renfo
+SEN,proGres,Senegal,other,,UNHCR,,2025-03-31-gmb-multi-country-office-senegal-update-quarterly-january-march-2025
 SOM,Somali National ID system,Somalia,displaced,biometric digital ID,NIRA,,2026-06-25-nira-idp-national-id-registration-initiative
 SOM,Somali National ID system,Somalia,displaced,biometric digital ID,NIRA,,2026-01-13-baidoa-idp-legal-id-registration-pilot
 SOM,Somali National ID system,Somalia,displaced,biometric digital ID,NIRA,,2026-05-13-undp-somalia-digital-transformation-2025-highlights
@@ -221,17 +254,20 @@ TCD,SIGPTS / NNIR,Chad,displaced,,ANATS with CNARR and UNHCR,,2025-05-01-tcd-now
 TCD,National database / NNI enrolment of refugees,Chad,displaced,,"ANATS, CNARR, UNHCR",,2025-11-27-tcd-unhcr-chad-flash-info-journee-lancement-enrolement-biometrique-anats-h
 TCD,ANATS biometric refugee identity card with NNI,Chad,displaced,,ANATS / CNARR,,2026-12-04-tcd-atpe-premieres-cartes-biometriques-refugies
 TCD,National Identification Number (NNI) biometric ID card for refugees,TCD,displaced,SIGPTS,"Government of Chad, with UNHCR technical support",,2026-12-08-chad-issues-biometric-ids-with-national-identification-numbers-to-refugees
+TCD,Refugee enrolment and secure documents operation,TCD,displaced,,"Ministry of Public Security and Immigration with ANATS, CNARR and UNHCR",,2026-03-23-tcd-anats-lancement-de-lenrolement-des-refugies-pour-une-meilleure-inclusi
 TGO,ProGres V4,CNAR refugee database,displaced,UNHCR ProGres,CNAR,national,2025-12-11-cnar-togo-atelier-collecte-donnees-socio-economiques-personnes-deplacees-progres-v4
 TGO,ProGres V4,CNAR refugee database,displaced,UNHCR ProGres,CNAR,national,2025-08-09-cnar-togo-mission-delivrance-cartes-identite-refugie-savanes
 TGO,proGres v4,Togo,displaced,proGres v4,CNAR,,2024-05-23-tgo-operation-d-enregistrement-et-de-distribution-de-cartes-aux-demandeurs
 TGO,CNAR registration (Coordination Nationale d'Assistance aux Refugies),Togo,displaced,biometric verification,CNAR with UNHCR support,,2026-08-01-tgo-togo-fact-sheet-january-june-2026
 TGO,e-ID Togo (NIU),Togo,displaced,WURI,ANID,,2025-01-01-anid-togo-faq-e-id-wuri
 TGO,proGres,UNHCR proGres,displaced,,UNHCR,,2026-09-09-tgo-togo-statistiques-mensuelles-au-31-aout-2026
+TGO,Matrice de Suivi des Déplacements (DTM),"DTM, Round 2, Région des Savanes",displaced,IOM DTM,ANPC,,2026-05-20-tgo-anpc-evaluation-multi-sectorielle-des-lieux-a-travers-la-matrice-de-su
 TUN,UNHCR registration,Tunisia,displaced,,UNHCR,,2026-07-02-tun-tunisia-refugees-and-asylum-seekers-trapped-in-cycle-of-abuse-after-au
 TUN,UNHCR pre-registration and asylum seeker card,Tunisia,displaced,,UNHCR,,2024-12-23-tun-migration-in-tunisia-the-government-s-doublespeak
 TUN,UNHCR registration,Tunisia,displaced,,UNHCR,,2026-10-01-tun-operational-update-tunisia-october-2026
 TZA,PING (PRIMES Interoperability Gateway),Tanzania,other,UNHCR PRIMES and WFP SCOPE,UNHCR,,2024-09-01-tza-collaboration-gone-right-unhcr-and-wfp-take-data-sharing-to-the-next-l
 TZA,proGres v4,Tanzania,displaced,proGres v4,Government of Tanzania/UNHCR,,2026-07-01-tza-unhcr-tanzania-operational-update-july-2026
+TZA,National Person Identification System,TZA,displaced,,NIDA,,2025-10-23-tza-wananchi-wanufaika-na-fursa-zilizoko-nchini-kwa-kuwa-na-vitambulisho-v
 UGA,mobile and continuous registration,Uganda,displaced,,UNHCR,,2026-03-01-unhcr-uganda-factsheet-q1-2026
 UGA,Refugee Identity Cards,Uganda,displaced,,"Office of the Prime Minister, Department of Refugees",,2025-12-04-opm-refugee-management-page
 UGA,refugee identification documents and asylum seeker certificates,Uganda,displaced,,OPM and UNHCR,,2025-07-05-nira-refugees-national-ids-citizens-only
@@ -254,4 +290,5 @@ ZMB,Zambia Refugee and Host Communities Project (ZRHCP),Zambia,displaced,biometr
 ZMB,ZamPortal,Zambia,other,Government Service Bus,Smart Zambia Institute,,2025-12-11-zambia-znbc-online-passport-launch
 ZMB,Integrated National Registration Information System (INRIS),Zambia,other,biometric ID,,,2025-10-01-digital-id-kenya-zambia-summary
 ZMB,Government refugee registration (Office of the Commissioner for Refugees),Zambia,displaced,,"Commissioner for Refugees, Ministry of Home Affairs",,2024-09-01-zmb-unhcr-zambia-factsheet-september-2024
+ZMB,MTN Zambia SIM registration,ZMB,displaced,SIM registration at MTN outlets,MTN Zambia,,2024-12-17-zmb-new-sim-registration
 ZWE,proGres,Zimbabwe,displaced,proGres,UNHCR,,2025-05-28-zwe-annual-results-report-2024-zimbabwe

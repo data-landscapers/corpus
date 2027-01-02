@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-EGY,displaced,registration,coverage,documented,2026-12-10,EGY-001;EGY-003;EGY-004;EGY-006;EGY-010,EGY-007=underway;EGY-008=underway;EGY-009=none;EGY-002=underway,
-EGY,displaced,access,coverage,open,2023-10-17,EGY-005,,nothing dated since 2023-12-16
+EGY,displaced,registration,coverage,documented,2026-12-10,EGY-001;EGY-003;EGY-004;EGY-006;EGY-010;EGY-011,EGY-007=underway;EGY-008=underway;EGY-009=none;EGY-002=underway;EGY-012=underway,
+EGY,displaced,access,coverage,open,2024-01-09,EGY-005;EGY-013,,
 EGY,displaced,counted,coverage,,,,,nothing found
