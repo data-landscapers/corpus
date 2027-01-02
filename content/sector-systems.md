@@ -154,3 +154,30 @@ Systems that record land and the rights to it, or that support, count, trace or 
 **Scanned land records** count only once staff register or search for land in the system that holds them.
 
 **States and provinces.** Where a state or region controls its own land, as in Nigeria and Ethiopia, its land system has its own row.
+
+## Public finance
+
+Systems that plan, raise, spend, pay, account for or audit government money: the treasury, tax and customs. Banking and payment systems, social security, cash transfers, business registers and mining licences are left out.
+
+| Type | What it covers |
+|---|---|
+| Budget preparation | Drafting the budget and multi-year spending plans |
+| Financial management (IFMIS) | Spending the budget, paying bills, keeping the accounts and reporting on them |
+| Public investment and projects | Choosing and tracking public projects |
+| Debt and aid management | Government loans, grants and aid |
+| Payroll and civil service | Pay, staff records, staff checks and pensions of public servants |
+| Public procurement | Tenders, suppliers and contracts |
+| State assets and enterprises | State property, vehicles and companies |
+| Audit and inspection | The working systems of audit offices and inspectors |
+| Tax administration | Registering taxpayers, tax returns, assessment and payment |
+| E-invoicing and fiscal devices | Electronic invoices, fiscal tills and electronic tax stamps |
+| Customs | Declarations, duty, checks and goods in transit |
+| Trade single window and cargo tracking | One place to apply for trade permits, and electronic tracking of cargo |
+| Government receipts and payments | Shared platforms for paying fees and fines to government |
+| Local government finance and revenue | Councils' accounts, property tax, rates, market fees and permits |
+
+**What is an IFMIS?** An integrated financial management information system, or IFMIS, is the main system a government uses to spend and account for its budget. It often has parts for budgeting, payroll, procurement or debt. Those parts are not listed separately. A system with its own name that runs beside the IFMIS is.
+
+**Shared software.** Many countries run customs on ASYCUDA, and record their debt in DMFAS or Meridian. Each country's use is a row, and the software is named under *Product*.
+
+**States and counties.** Where a state or county has its own budget and taxes, as in Nigeria and Kenya, its system has its own row.

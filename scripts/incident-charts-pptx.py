@@ -355,7 +355,7 @@ FUNDERS = [
     ("Gavi", r"^Gavi"),
     ("European Union", r"European Union|^ECHO$"),
     ("UN agencies", r"UNHCR|UN Refugee|Organi[sz]ation for Migration|^IOM$|UNICEF|UNFPA|UNDP|^WHO$|World Health Organization|United Nations|^UN |^FAO$|World Food Programme|^IFAD$|^IAEA$"),
-    ("Other governments", r"Enabel|KOICA|Korea|Japan|JICA|GIZ|BMZ|Sida|Belgium|Netherlands|Canada|^UK |Swiss|AECID|"
+    ("Other governments", r"Enabel|^KfW|^LuxDev|^Belgian |of Indonesia|KOICA|Korea|Japan|JICA|GIZ|BMZ|Sida|Belgium|Netherlands|Canada|^UK |Swiss|AECID|"
                           r"Germany|German |Ireland|Norway|Denmark|Government of France|French Development|Portugal|Camões|Italian|Hungarian|"
                           r"United Kingdom|Brussels|Switzerland|Government of Pakistan|Emirates|Sweden|Finland|Luxembourg|of China|Export-Import Bank|Spain|Jersey|T[uü]rki?y?e|fran[cç]aise de d|Expertise France|TaiwanICDF|Exim Bank of India"),
     ("Global Partnership for Education", r"Global Partnership for Education|^GPE"),
@@ -386,7 +386,7 @@ def dhis2(src, seen, fair, LEVEL):
     bars(s, 0.6, 2.5, 12.1, min(0.5, 4.0 / len(every)), [(t, [len(jobs[t]), len(pil[t] - jobs[t])]) for t in every], [RED, SHADES[1]], 3.6, 14)
 
 
-SECTORS = [("health", "Health"), ("education", "Education"), ("identity", "Identity"), ("agriculture", "Agriculture and land")]
+SECTORS = [("health", "Health"), ("education", "Education"), ("identity", "Identity"), ("agriculture", "Agriculture and land"), ("finance", "Public finance")]
 
 
 def sectors():
@@ -404,7 +404,8 @@ def sectors():
     # by the average of the sectors that record it, so a function of one sector is not pushed down for being alone
     order = sorted(kinds, key=lambda f: (-sum(n(f, k) for k in kinds[f]) / len(kinds[f]), f))
     def ends(f):
-        k = [x for x in cols if x[0] in kinds[f]]
+        # finance running payments is what it is for, so that cell is no finding
+        k = [x for x in cols if x[0] in kinds[f] and (f, x[0]) != ("Payments and finance", "finance")]
         return max(k, key=lambda x: n(f, x[0])), min(k, key=lambda x: n(f, x[0]))
     gap = max((f for f in order if len(kinds[f]) > 1), key=lambda f: n(f, ends(f)[0][0]) - n(f, ends(f)[1][0]))
     (h, hl), (e, el) = ends(gap)
@@ -616,9 +617,9 @@ def finance(src):
     INV = "E-invoicing and fiscal devices"
     at = {k: 0 if has(k, INV, *RUN) else 1 if has(k, INV, "Pilot", "Planned") else 2 for k in by_country}
     n = collections.Counter(at.values())
-    grouped(src, "Where the tax office can see sales as they are made",
-            f"{n[0]} of {len(by_country)} countries have electronic invoices, fiscal tills or electronic tax stamps in use or rolling out. {n[1]} more have a pilot or a plan.",
-            f"{seen} Most of these systems send each invoice or receipt to the tax office. In many countries only some businesses must use them so far. {fair}",
+    grouped(src, "Electronic invoices, tills and tax stamps",
+            f"{n[0]} of {len(by_country)} countries use at least one of them to check tax, or are rolling one out. {n[1]} more have a pilot or a plan.",
+            f"{seen} Invoices and tills report sales to the tax office; electronic stamps mark taxed goods such as drinks and tobacco. Many apply to some businesses only. {fair}",
             [("In use or rolling out", "0F3D66"), ("Pilot or planned", SKY), ("None found", "A8A79E")], at)
 
     def custom(k):
@@ -650,7 +651,7 @@ def systems(src, seen, fewest, sector):
     order = sorted(kinds, key=lambda k: (-sum(kinds[k].values()), k))
     plan = max(order, key=lambda k: kinds[k]["Planned"])
     frame(s, f"What {sector} systems do, and which are in use",
-          f"{len(live)} of {N} systems are in use or rolling out. The most still only planned are for {low(plan)}: "
+          f"{len(live):,} of {N:,} systems are in use or rolling out. The most still only planned are for {low(plan)}: "
           f"{kinds[plan]['Planned']} of {sum(kinds[plan].values())}.",
           f"{seen} A system that does two jobs is counted in both. In use and rolling out need evidence from 2020 or later. "
           "Unconfirmed: it once ran, and nothing since 2020 shows that it still does.", src)
@@ -700,7 +701,7 @@ def systems(src, seen, fewest, sector):
            if len(where[top[0]]) == len(where[top[1]]) else
            f"{top[0]} is in use or rolling out in {len(where[top[0]])} of {places} countries. "
            f"The next most widespread, {top[1]}, is in {len(where[top[1]])}."),
-          f"{seen} Products in {"four" if fewest == 4 else "two"} or more countries. A source names the product for {named} of the {len(live)} systems "
+          f"{seen} Products in {"four" if fewest == 4 else "two"} or more countries. A source names the product for {named:,} of the {len(live):,} systems "
           "in use or rolling out; the rest are custom built or not known.", src)
     def lic(p): return 0 if free.get(p) == "Open source" else 1
     legend(s, 0.6, 1.9, [("Open source", RED), ("Other licence, or not known", "A8A79E")])
@@ -722,7 +723,7 @@ def systems(src, seen, fewest, sector):
     frame(s, f"Who has paid for {sector} systems",
           f"{order[0]}{'’' if order[0].endswith('s') else ''} money is behind {sysn[order[0]]} of the {len(paid)} systems whose funder is known. "
           f"The country’s own state is named for {sysn[own]}.",
-          f"{seen} Systems in use or rolling out. No funder was found for {len(live) - len(paid)} of {len(live)}. Donors tend to publish what they pay for, "
+          f"{seen} Systems in use or rolling out. No funder was found for {len(live) - len(paid):,} of {len(live):,}. Donors tend to publish what they pay for, "
           "so state money is probably undercounted. A system with several funders counts for each; some of the funding has ended.", src)
     text(s, 3.6, 1.95, 3, 0.3, "Systems", 12, color=FAINT, bold=True)
     text(s, 11.3, 1.95, 1.4, 0.3, "Countries", 12, color=FAINT, bold=True, align=RIGHT)

@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sector systems: charts — Data Landscapers</title>
-<meta name="description" content="Charts of the information systems that run public health, education, identity, and agriculture and land in 54 African countries: what they do, which are in use, the software they share and who pays.">
-<meta name="source-digest" content="465015c15ce3e32b">
+<meta name="description" content="Charts of the information systems that run public health, education, identity, agriculture and land, and public finance in 54 African countries: what they do, which are in use, the software they share and who pays.">
+<meta name="source-digest" content="d15a229e9571ac7b">
 <link rel="canonical" href="https://corpus.data-landscapers.io/datasets/sector-systems/charts/">
 <link rel="stylesheet" href="../../../assets/css/main.css?v=c7777c77">
 <link rel="stylesheet" href="../../../assets/css/corpus.css?v=592d7d90">
@@ -141,8 +141,8 @@
     </div>
     <div class="info-pop" id="info-sector-systems" popover>
 <button type="button" class="info-pop__close" popovertarget="info-sector-systems" popovertargetaction="hide" aria-label="Close">&times;</button>
-<p>Public services run on information systems: software that counts cases and pupils, keeps records, orders medicines, registers exam candidates, issues identity cards, records who holds land, pays out farm subsidies, manages staff and pays claims and grants. This table lists them by name, one row per system in each country. It says what each does, whether it is in use, and who is behind it. It covers health, education, identity and civil registration, and agriculture and land. Other sectors will follow, each once all 54 countries are done.</p>
-<p>It covers national systems, and others that a public programme relies on across several sites. The software of a single hospital, school or university is left out. So are vaccination registries, blood banks, telemedicine, learning platforms and online teaching, tax numbers, criminal records, business licences, mining and forestry registers, building permits, property tax and weather forecasting.</p>
+<p>Public services run on information systems: software that counts cases and pupils, keeps records, orders medicines, registers exam candidates, issues identity cards, records who holds land, pays out farm subsidies, collects taxes and customs duty, manages staff and pays claims and grants. This table lists them by name, one row per system in each country. It says what each does, whether it is in use, and who is behind it. It covers health, education, identity and civil registration, agriculture and land, and public finance. Other sectors will follow, each once all 54 countries are done.</p>
+<p>It covers national systems, and others that a public programme relies on across several sites. The software of a single hospital, school or university is left out. So are vaccination registries, blood banks, telemedicine, learning platforms and online teaching, criminal records, business licences, mining and forestry registers, building permits, bank and payment systems, social security and weather forecasting.</p>
 <p><strong>What a system does.</strong> <code>function</code> says it in terms all sectors share, such as workforce or supplies, so they can be compared. <code>system_type</code> says it in the sector's own terms. Some types are easily confused:</p>
 <ul>
 <li><strong>Routine health statistics</strong> are the totals each facility reports. <strong>Patient records</strong> follow one person.</li>
@@ -155,6 +155,8 @@
 <li><strong>Land registration</strong> records who has the right to a piece of land. The <strong>cadastre</strong> records where it is. One system that does both is listed under both.</li>
 <li><strong>Farmer registry</strong> is a register that outlasts one project and serves more than one programme. A single project’s list of beneficiaries is left out.</li>
 <li><strong>Crop and food security monitoring</strong> needs a public body that issues something from it regularly. Research maps and satellite trials are left out.</li>
+<li><strong>Financial management (IFMIS)</strong> is the main system a government uses to spend and account for its budget. Its parts for budgeting, payroll, procurement or debt get no row of their own; a separately named system beside it does.</li>
+<li><strong>Customs</strong> clears goods and collects duty. A <strong>trade single window</strong> is the one place where traders apply for permits. Passenger border control is under identity.</li>
 </ul>
 <p><strong>Many systems called an EMIS are only a yearly school census.</strong> We list a system as an education management information system only if sources show two things, whatever its name:</p>
 <ul>
@@ -164,7 +166,7 @@
 <p>A system that fails is listed by what it does, usually as an <strong>annual education census</strong>.</p>
 <p><strong>Whether it is in use.</strong> "In use" and "Rolling out" need evidence from 2020 or later that the system works with real data. "Pilot" is a trial, however many sites it has. "Planned" includes systems ordered or launched without proof of use. "Unconfirmed" means it once ran and nothing since 2020 shows that it still does. "Discontinued" needs a source saying that it stopped.</p>
 <p><strong>Who is behind it.</strong> The owner has the stated right to the system, and the manager runs it day to day. The supplier provides the software, the implementer installs it and trains staff, and the funder pays. We fill each only where a source says so. A ministry that uses a system is not assumed to own it. The product is the software underneath: many systems with local names are built on the same one, such as DHIS2.</p>
-<p><strong>A blank means we found no source, not "no".</strong> A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a service is. State funding is probably undercounted, because donors tend to publish what they pay for. Who can reach a patient's record has been collected for health only, the number of people registered for identity and farmers only, and the number of titles, parcels, animals or vessels for agriculture and land only. In Nigeria and other countries where states or regions run land, each one’s system has its own row.</p>
+<p><strong>A blank means we found no source, not "no".</strong> A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a service is. State funding is probably undercounted, because donors tend to publish what they pay for. Who can reach a patient's record has been collected for health only, the number of people registered for identity, farmers, taxpayers and public staff only, and the number of things registered, such as titles, animals, invoices or contracts, for agriculture and land and public finance only. In Nigeria and other countries where states or regions run land, each one’s system has its own row.</p>
 <p>Confidence says how well the row is supported. High needs two independent sources, one of them from 2024 or later. Low means one source, or only the supplier's word.</p>
 <p>Click a row to see the full record and its sources. The Charts button opens charts of each sector, and goes straight to a sector's own when the table is filtered to it.</p>
 </div>
@@ -179,9 +181,11 @@
     <a href="#identity">Identity</a>
     <span class="article-toc__sep" aria-hidden="true">&middot;</span>
     <a href="#agriculture">Agriculture and land</a>
+    <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+    <a href="#finance">Public finance</a>
     </nav>
 
-    <div class="byline">24 charts &nbsp;·&nbsp; data to 1 January 2027</div>
+    <div class="byline">30 charts &nbsp;·&nbsp; data to 2 January 2027</div>
 
     <div class="fs-intro">
 <p>Charts of the <a href="../">sector systems table</a>, redrawn whenever it changes. They count the systems our sources name, not every system there is, and some countries publish far more than others. Each image keeps its address, so a link to one always shows the latest data, and its footer gives the date. Reuse them freely under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, crediting Data Landscapers.</p>
@@ -194,7 +198,7 @@
     <h2 class="section-heading" id="all">All sectors</h2>
     <div class="fs-grid">
       <figure id="sectors">
-        <a href="sectors.png"><img src="sectors.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="What each sector has running. The widest difference is in supplies: in use or rolling out in 49 countries for health and 8 for education."></a>
+        <a href="sectors.png"><img src="sectors.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="What each sector has running. Number of countries with a system in use or rolling out. The widest difference is in supplies: 49 for health, 8 for education."></a>
         <figcaption><span>What each sector has running</span><a class="dl" href="sectors.png" download>&darr; PNG</a></figcaption>
       </figure>
     </div>
@@ -202,23 +206,23 @@
     <h2 class="section-heading" id="health">Health</h2>
     <div class="fs-grid">
       <figure id="types-and-status">
-        <a href="types-and-status.png"><img src="types-and-status.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="What health systems do, and which are in use. 657 of 926 systems are in use or rolling out. The most still only planned are for patient records: 26 of 116."></a>
+        <a href="types-and-status.png"><img src="types-and-status.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="What health systems do, and which are in use. 657 of 926 systems are in use or rolling out. The most still only planned are for patient records: 26 of 116."></a>
         <figcaption><span>What health systems do, and which are in use</span><a class="dl" href="types-and-status.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="country-by-type">
-        <a href="country-by-type.png"><img src="country-by-type.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="Which kinds of health system each country has. Most widespread: routine health statistics, in use or rolling out in 52 of 54 countries. Least: facility registry, in 24."></a>
+        <a href="country-by-type.png"><img src="country-by-type.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="Which kinds of health system each country has. Most widespread: routine health statistics, in use or rolling out in 52 of 54 countries. Least: facility registry, in 24."></a>
         <figcaption><span>Which kinds of health system each country has</span><a class="dl" href="country-by-type.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="products">
-        <a href="products.png"><img src="products.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="The health software many countries share. DHIS2 is in use or rolling out in 53 of 54 countries. The next most widespread, VigiFlow, is in 16."></a>
+        <a href="products.png"><img src="products.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="The health software many countries share. DHIS2 is in use or rolling out in 53 of 54 countries. The next most widespread, VigiFlow, is in 16."></a>
         <figcaption><span>The health software many countries share</span><a class="dl" href="products.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="dhis2">
-        <a href="dhis2.png"><img src="dhis2.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="What countries use DHIS2 for. Free software from the University of Oslo, built to compile routine statistics. 43 countries use it for something else."></a>
+        <a href="dhis2.png"><img src="dhis2.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="What countries use DHIS2 for. Free software from the University of Oslo, built to compile routine statistics. 43 countries use it for something else."></a>
         <figcaption><span>What countries use DHIS2 for</span><a class="dl" href="dhis2.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="funders">
-        <a href="funders.png"><img src="funders.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="Who has paid for health systems. US government money is behind 128 of the 260 systems whose funder is known. The country’s own state is named for 26."></a>
+        <a href="funders.png"><img src="funders.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="Who has paid for health systems. US government money is behind 128 of the 260 systems whose funder is known. The country’s own state is named for 26."></a>
         <figcaption><span>Who has paid for health systems</span><a class="dl" href="funders.png" download>&darr; PNG</a></figcaption>
       </figure>
     </div>
@@ -226,27 +230,27 @@
     <h2 class="section-heading" id="education">Education</h2>
     <div class="fs-grid">
       <figure id="education-emis">
-        <a href="education-emis.png"><img src="education-emis.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="Which countries have a working EMIS. 26 of 54 countries have one in use or rolling out. In 27 we found only a yearly school census, often called an EMIS."></a>
+        <a href="education-emis.png"><img src="education-emis.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="Which countries have a working EMIS. 26 of 54 countries have one in use or rolling out. In 27 we found only a yearly school census, often called an EMIS."></a>
         <figcaption><span>Which countries have a working EMIS</span><a class="dl" href="education-emis.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="education-data-held">
-        <a href="education-data-held.png"><img src="education-data-held.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="What a working EMIS holds. 17 of 36 systems are shown holding all four kinds of data. The least common is learning outcomes: 24."></a>
+        <a href="education-data-held.png"><img src="education-data-held.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="What a working EMIS holds. 17 of 36 systems are shown holding all four kinds of data. The least common is learning outcomes: 24."></a>
         <figcaption><span>What a working EMIS holds</span><a class="dl" href="education-data-held.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="education-types-and-status">
-        <a href="education-types-and-status.png"><img src="education-types-and-status.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="What education systems do, and which are in use. 398 of 525 systems are in use or rolling out. The most still only planned are for learner and school records: 18 of 82."></a>
+        <a href="education-types-and-status.png"><img src="education-types-and-status.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="What education systems do, and which are in use. 398 of 525 systems are in use or rolling out. The most still only planned are for learner and school records: 18 of 82."></a>
         <figcaption><span>What education systems do, and which are in use</span><a class="dl" href="education-types-and-status.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="education-country-by-type">
-        <a href="education-country-by-type.png"><img src="education-country-by-type.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="Which kinds of education system each country has. Most widespread: annual education census, in use or rolling out in 52 of 54 countries. Least: school supplies and meals, in 8."></a>
+        <a href="education-country-by-type.png"><img src="education-country-by-type.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="Which kinds of education system each country has. Most widespread: annual education census, in use or rolling out in 52 of 54 countries. Least: school supplies and meals, in 8."></a>
         <figcaption><span>Which kinds of education system each country has</span><a class="dl" href="education-country-by-type.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="education-products">
-        <a href="education-products.png"><img src="education-products.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="The education software many countries share. StatEduc is in use or rolling out in 9 of 54 countries. The next most widespread, DHIS2, is in 8."></a>
+        <a href="education-products.png"><img src="education-products.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="The education software many countries share. StatEduc is in use or rolling out in 9 of 54 countries. The next most widespread, DHIS2, is in 8."></a>
         <figcaption><span>The education software many countries share</span><a class="dl" href="education-products.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="education-funders">
-        <a href="education-funders.png"><img src="education-funders.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="Who has paid for education systems. World Bank money is behind 40 of the 88 systems whose funder is known. The country’s own state is named for 3."></a>
+        <a href="education-funders.png"><img src="education-funders.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="Who has paid for education systems. World Bank money is behind 40 of the 88 systems whose funder is known. The country’s own state is named for 3."></a>
         <figcaption><span>Who has paid for education systems</span><a class="dl" href="education-funders.png" download>&darr; PNG</a></figcaption>
       </figure>
     </div>
@@ -254,27 +258,27 @@
     <h2 class="section-heading" id="identity">Identity</h2>
     <div class="fs-grid">
       <figure id="identity-checks">
-        <a href="identity-checks.png"><img src="identity-checks.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="Where others can check a person’s identity. 52 of 54 countries have a national ID system in use or rolling out. In 33, banks, agencies or websites can check identity through a running service."></a>
+        <a href="identity-checks.png"><img src="identity-checks.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="Where others can check a person’s identity. 52 of 54 countries have a national ID system in use or rolling out. In 33, banks, agencies or websites can check identity through a running service."></a>
         <figcaption><span>Where others can check a person’s identity</span><a class="dl" href="identity-checks.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="identity-suppliers">
-        <a href="identity-suppliers.png"><img src="identity-suppliers.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="The companies behind identity systems. IDEMIA supplies systems in use or rolling out in 8 countries, more than any other company we found."></a>
+        <a href="identity-suppliers.png"><img src="identity-suppliers.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="The companies behind identity systems. IDEMIA supplies systems in use or rolling out in 8 countries, more than any other company we found."></a>
         <figcaption><span>The companies behind identity systems</span><a class="dl" href="identity-suppliers.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="identity-types-and-status">
-        <a href="identity-types-and-status.png"><img src="identity-types-and-status.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="What identity systems do, and which are in use. 558 of 726 systems are in use or rolling out. The most still only planned are for authentication and digital ID: 28 of 83."></a>
+        <a href="identity-types-and-status.png"><img src="identity-types-and-status.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="What identity systems do, and which are in use. 558 of 726 systems are in use or rolling out. The most still only planned are for authentication and digital ID: 28 of 83."></a>
         <figcaption><span>What identity systems do, and which are in use</span><a class="dl" href="identity-types-and-status.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="identity-country-by-type">
-        <a href="identity-country-by-type.png"><img src="identity-country-by-type.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="Which kinds of identity system each country has. Most widespread: passports and travel documents, in use or rolling out in 54 of 54 countries. Least: biometric matching, in 1."></a>
+        <a href="identity-country-by-type.png"><img src="identity-country-by-type.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="Which kinds of identity system each country has. Most widespread: passports and travel documents, in use or rolling out in 54 of 54 countries. Least: biometric matching, in 1."></a>
         <figcaption><span>Which kinds of identity system each country has</span><a class="dl" href="identity-country-by-type.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="identity-products">
-        <a href="identity-products.png"><img src="identity-products.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="The identity software many countries share. proGres is in use or rolling out in 44 of 54 countries. The next most widespread, MIDAS, is in 24."></a>
+        <a href="identity-products.png"><img src="identity-products.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="The identity software many countries share. proGres is in use or rolling out in 44 of 54 countries. The next most widespread, MIDAS, is in 24."></a>
         <figcaption><span>The identity software many countries share</span><a class="dl" href="identity-products.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="identity-funders">
-        <a href="identity-funders.png"><img src="identity-funders.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="Who has paid for identity systems. Other governments’ money is behind 28 of the 107 systems whose funder is known. The country’s own state is named for 28."></a>
+        <a href="identity-funders.png"><img src="identity-funders.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="Who has paid for identity systems. Other governments’ money is behind 28 of the 107 systems whose funder is known. The country’s own state is named for 28."></a>
         <figcaption><span>Who has paid for identity systems</span><a class="dl" href="identity-funders.png" download>&darr; PNG</a></figcaption>
       </figure>
     </div>
@@ -282,28 +286,56 @@
     <h2 class="section-heading" id="agriculture">Agriculture and land</h2>
     <div class="fs-grid">
       <figure id="agriculture-registers">
-        <a href="agriculture-registers.png"><img src="agriculture-registers.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="Where land and farmers are on a computer register. 40 of 54 countries have a land registration system in use or rolling out, 28 a farmer register, and 24 both."></a>
+        <a href="agriculture-registers.png"><img src="agriculture-registers.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="Where land and farmers are on a computer register. 40 of 54 countries have a land registration system in use or rolling out, 28 a farmer register, and 24 both."></a>
         <figcaption><span>Where land and farmers are on a computer register</span><a class="dl" href="agriculture-registers.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="agriculture-farmers">
-        <a href="agriculture-farmers.png"><img src="agriculture-farmers.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="How many farmers are registered. Kenya’s register is the largest with a published figure: 8.9 million farmers."></a>
+        <a href="agriculture-farmers.png"><img src="agriculture-farmers.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="How many farmers are registered. Kenya’s register is the largest with a published figure: 8.9 million farmers."></a>
         <figcaption><span>How many farmers are registered</span><a class="dl" href="agriculture-farmers.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="agriculture-types-and-status">
-        <a href="agriculture-types-and-status.png"><img src="agriculture-types-and-status.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="What agriculture systems do, and which are in use. 533 of 809 systems are in use or rolling out. The most still only planned are for land registration: 32 of 138."></a>
+        <a href="agriculture-types-and-status.png"><img src="agriculture-types-and-status.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="What agriculture systems do, and which are in use. 533 of 809 systems are in use or rolling out. The most still only planned are for land registration: 32 of 138."></a>
         <figcaption><span>What agriculture systems do, and which are in use</span><a class="dl" href="agriculture-types-and-status.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="agriculture-country-by-type">
-        <a href="agriculture-country-by-type.png"><img src="agriculture-country-by-type.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="Which kinds of agriculture system each country has. Most widespread: land registration, in use or rolling out in 40 of 54 countries. Least: irrigation, in 7."></a>
+        <a href="agriculture-country-by-type.png"><img src="agriculture-country-by-type.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="Which kinds of agriculture system each country has. Most widespread: land registration, in use or rolling out in 40 of 54 countries. Least: irrigation, in 7."></a>
         <figcaption><span>Which kinds of agriculture system each country has</span><a class="dl" href="agriculture-country-by-type.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="agriculture-products">
-        <a href="agriculture-products.png"><img src="agriculture-products.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="The agriculture software many countries share. EMA-i and GeNS are each in use or rolling out in 11 of 54 countries."></a>
+        <a href="agriculture-products.png"><img src="agriculture-products.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="The agriculture software many countries share. EMA-i and GeNS are each in use or rolling out in 11 of 54 countries."></a>
         <figcaption><span>The agriculture software many countries share</span><a class="dl" href="agriculture-products.png" download>&darr; PNG</a></figcaption>
       </figure>
       <figure id="agriculture-funders">
-        <a href="agriculture-funders.png"><img src="agriculture-funders.png?v=465015c15ce3e32b" width="1960" height="1103" loading="lazy" alt="Who has paid for agriculture systems. World Bank money is behind 55 of the 147 systems whose funder is known. The country’s own state is named for 8."></a>
+        <a href="agriculture-funders.png"><img src="agriculture-funders.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="Who has paid for agriculture systems. World Bank money is behind 55 of the 147 systems whose funder is known. The country’s own state is named for 8."></a>
         <figcaption><span>Who has paid for agriculture systems</span><a class="dl" href="agriculture-funders.png" download>&darr; PNG</a></figcaption>
+      </figure>
+    </div>
+
+    <h2 class="section-heading" id="finance">Public finance</h2>
+    <div class="fs-grid">
+      <figure id="finance-e-invoicing">
+        <a href="finance-e-invoicing.png"><img src="finance-e-invoicing.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="Electronic invoices, tills and tax stamps. 33 of 54 countries use at least one of them to check tax, or are rolling one out. 12 more have a pilot or a plan."></a>
+        <figcaption><span>Electronic invoices, tills and tax stamps</span><a class="dl" href="finance-e-invoicing.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="finance-customs">
+        <a href="finance-customs.png"><img src="finance-customs.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="What customs runs on. 36 of 54 countries run customs on ASYCUDA, software from the United Nations trade body, UNCTAD. 18 use something else."></a>
+        <figcaption><span>What customs runs on</span><a class="dl" href="finance-customs.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="finance-types-and-status">
+        <a href="finance-types-and-status.png"><img src="finance-types-and-status.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="What finance systems do, and which are in use. 1,043 of 1,454 systems are in use or rolling out. The most still only planned are for payroll and civil service: 37 of 189."></a>
+        <figcaption><span>What finance systems do, and which are in use</span><a class="dl" href="finance-types-and-status.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="finance-country-by-type">
+        <a href="finance-country-by-type.png"><img src="finance-country-by-type.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="Which kinds of finance system each country has. Most widespread: customs, in use or rolling out in 54 of 54 countries. Least: state assets and enterprises, in 27."></a>
+        <figcaption><span>Which kinds of finance system each country has</span><a class="dl" href="finance-country-by-type.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="finance-products">
+        <a href="finance-products.png"><img src="finance-products.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="The finance software many countries share. ASYCUDA World is in use or rolling out in 36 of 54 countries. The next most widespread, DMFAS, is in 27."></a>
+        <figcaption><span>The finance software many countries share</span><a class="dl" href="finance-products.png" download>&darr; PNG</a></figcaption>
+      </figure>
+      <figure id="finance-funders">
+        <a href="finance-funders.png"><img src="finance-funders.png?v=d15a229e9571ac7b" width="1960" height="1103" loading="lazy" alt="Who has paid for finance systems. World Bank money is behind 62 of the 165 systems whose funder is known. The country’s own state is named for 19."></a>
+        <figcaption><span>Who has paid for finance systems</span><a class="dl" href="finance-funders.png" download>&darr; PNG</a></figcaption>
       </figure>
     </div>
 

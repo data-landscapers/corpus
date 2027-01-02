@@ -1,3 +1,8 @@
+## 2 January 2027
+
+- [Sector systems](/datasets/sector-systems/) now covers public finance: 1,454 systems in the 54 countries, from budgets, payroll and procurement to tax and customs. Six new [charts](/datasets/sector-systems/charts/#finance) show what customs runs on, where invoices and tills are electronic, and who pays.
+- The [chart comparing sectors](/datasets/sector-systems/charts/) is now a grid, in place of bars that grew harder to read with each sector. Each square gives the number of countries with a system running.
+
 ## 1 January 2027
 
 - [Sector systems](/datasets/sector-systems/) now covers agriculture and land: 809 systems in the 54 countries, from land registers and farmer registers to fishing vessel tracking and plant health certificates. Six new [charts](/datasets/sector-systems/charts/#agriculture) show where land and farmers are on a computer register, how many farmers each register holds, and who pays.

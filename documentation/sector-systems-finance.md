@@ -3,7 +3,7 @@ type: design-note
 reader: cc
 title: sector-systems-finance.md — the system types for public finance
 last_reviewed: 2027-01-02
-status: design — being collected, 2 January 2027
+status: published in the Sector systems table, 2 January 2027
 ---
 
 # Sector systems: public finance types
@@ -99,3 +99,19 @@ Six maturity studies name systems: `customs` (54 countries), `taxadmin` (53), `r
 - **Build**: add `finance` to `system-types.csv`, the piece brief, `system-pieces.py` (its own word pattern, any record class) and the metadata values.
 - **Pilot three countries**, one English, one French, one Portuguese or Arabic speaking: does each of the four thin types find a system? One that finds none in all three is folded: debt and public investment into `Financial management (IFMIS)`, assets and audit dropped.
 - **Cost**: health ran at about US$3.20 a country at list price. Expect more here, with more types and far more held evidence.
+
+## What was found
+
+Collected and read a second time on 2 January 2027: 1,454 systems, 1,043 in use or rolling out. In use or rolling out: customs in 54 countries, an IFMIS in 53, payroll and tax in 52 each, debt in 51, procurement and single windows in 44 each, audit in 29, state assets in 27. Nigeria has 86 rows, most of them one state's. Of the 1,043, a source names the manager for 470, the supplier for 252, the product for 182 and the funder for 165; the World Bank is the funder named most.
+
+**All fourteen types stay.** The fold test passed: debt, public investment, state assets and audit each had systems in the four test countries.
+
+**No audit system was found in 13 countries**, most of them French-speaking, after a search of their own. Customs runs on ASYCUDA in two thirds of countries.
+
+**What second readers took out.** Most often a manager inferred from a launch, a law or a user. Then a start year taken from a launch or contract, a publication date given as latest evidence, and high confidence resting on one source. Several systems called running were only launched or planned.
+
+**What the held records added.** Haiku's pieces could fill 956 blank cells; 121 offers a second reader had already struck were dropped first. Six readers opened the records for the rest and 351 cells were filled. Filling before the join, from the final lists, kept struck values out.
+
+**Left as it stands.** `In use` needs evidence from 2020, so a few Sudanese systems last seen before the war read `In use`, and their comments say so.
+
+`prep/sector-systems-finance/` holds the briefs, each country's evidence, the readers' verdicts and the scripts.

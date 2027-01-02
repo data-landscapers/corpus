@@ -19,7 +19,7 @@ import argparse, collections, csv, json, pathlib, re, sys
 import datasets_lib as D
 
 NAME = "sector-systems"
-PUBLISHED = ("health", "education", "identity", "agriculture")     # the sectors the master holds
+PUBLISHED = ("health", "education", "identity", "agriculture", "finance")     # the sectors the master holds
 LOOK = D.ROOT / "lookups"
 REQUIRED = ["country", "sector", "system_name", "system_type", "status", "latest_evidence", "confidence",
             "source_urls", "last_checked"]

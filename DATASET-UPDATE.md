@@ -62,6 +62,8 @@ python scripts/system-pieces.py --sector identity --nightly
 python scripts/system-pieces.py --sector identity --offers
 python scripts/system-pieces.py --sector agriculture --nightly
 python scripts/system-pieces.py --sector agriculture --offers
+python scripts/system-pieces.py --sector finance --nightly
+python scripts/system-pieces.py --sector finance --offers
 ```
 
-For each offer, open the record and set `reader` in `pieces-{sector}.csv` to `confirmed` or `refused`; then `--join`, with `--sector` for education, identity or agriculture. Commit the folder and the log; the build renders the page.
+For each offer, open the record and set `reader` in `pieces-{sector}.csv` to `confirmed` or `refused`; then `--join`, with `--sector` for education, identity, agriculture or finance. Commit the folder and the log; the build renders the page.

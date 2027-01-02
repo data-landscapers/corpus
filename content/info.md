@@ -173,9 +173,9 @@ Click a row to see the full record and its sources. The Charts button opens a ma
 
 ## Sector systems
 
-Public services run on information systems: software that counts cases and pupils, keeps records, orders medicines, registers exam candidates, issues identity cards, records who holds land, pays out farm subsidies, manages staff and pays claims and grants. This table lists them by name, one row per system in each country. It says what each does, whether it is in use, and who is behind it. It covers health, education, identity and civil registration, and agriculture and land. Other sectors will follow, each once all 54 countries are done.
+Public services run on information systems: software that counts cases and pupils, keeps records, orders medicines, registers exam candidates, issues identity cards, records who holds land, pays out farm subsidies, collects taxes and customs duty, manages staff and pays claims and grants. This table lists them by name, one row per system in each country. It says what each does, whether it is in use, and who is behind it. It covers health, education, identity and civil registration, agriculture and land, and public finance. Other sectors will follow, each once all 54 countries are done.
 
-It covers national systems, and others that a public programme relies on across several sites. The software of a single hospital, school or university is left out. So are vaccination registries, blood banks, telemedicine, learning platforms and online teaching, tax numbers, criminal records, business licences, mining and forestry registers, building permits, property tax and weather forecasting.
+It covers national systems, and others that a public programme relies on across several sites. The software of a single hospital, school or university is left out. So are vaccination registries, blood banks, telemedicine, learning platforms and online teaching, criminal records, business licences, mining and forestry registers, building permits, bank and payment systems, social security and weather forecasting.
 
 **What a system does.** `function` says it in terms all sectors share, such as workforce or supplies, so they can be compared. `system_type` says it in the sector's own terms. Some types are easily confused:
 
@@ -189,6 +189,8 @@ It covers national systems, and others that a public programme relies on across 
 - **Land registration** records who has the right to a piece of land. The **cadastre** records where it is. One system that does both is listed under both.
 - **Farmer registry** is a register that outlasts one project and serves more than one programme. A single project’s list of beneficiaries is left out.
 - **Crop and food security monitoring** needs a public body that issues something from it regularly. Research maps and satellite trials are left out.
+- **Financial management (IFMIS)** is the main system a government uses to spend and account for its budget. Its parts for budgeting, payroll, procurement or debt get no row of their own; a separately named system beside it does.
+- **Customs** clears goods and collects duty. A **trade single window** is the one place where traders apply for permits. Passenger border control is under identity.
 
 **Many systems called an EMIS are only a yearly school census.** We list a system as an education management information system only if sources show two things, whatever its name:
 
@@ -201,7 +203,7 @@ A system that fails is listed by what it does, usually as an **annual education 
 
 **Who is behind it.** The owner has the stated right to the system, and the manager runs it day to day. The supplier provides the software, the implementer installs it and trains staff, and the funder pays. We fill each only where a source says so. A ministry that uses a system is not assumed to own it. The product is the software underneath: many systems with local names are built on the same one, such as DHIS2.
 
-**A blank means we found no source, not "no".** A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a service is. State funding is probably undercounted, because donors tend to publish what they pay for. Who can reach a patient's record has been collected for health only, the number of people registered for identity and farmers only, and the number of titles, parcels, animals or vessels for agriculture and land only. In Nigeria and other countries where states or regions run land, each one’s system has its own row.
+**A blank means we found no source, not "no".** A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a service is. State funding is probably undercounted, because donors tend to publish what they pay for. Who can reach a patient's record has been collected for health only, the number of people registered for identity, farmers, taxpayers and public staff only, and the number of things registered, such as titles, animals, invoices or contracts, for agriculture and land and public finance only. In Nigeria and other countries where states or regions run land, each one’s system has its own row.
 
 Confidence says how well the row is supported. High needs two independent sources, one of them from 2024 or later. Low means one source, or only the supplier's word.
 
