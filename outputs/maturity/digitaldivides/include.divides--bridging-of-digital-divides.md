@@ -100,7 +100,7 @@ A rural connectivity programme had connected a stated number of sites or people 
 
 ### Ghana: 3 Established
 
-A rural connectivity programme had connected a stated number of sites or people by 2026; rural and urban use is not measured.
+Rural network sites carried traffic in 2026; a 2024 survey gives daily internet use, 27% rural against 46% urban, not total use.
 
 - The minister said about 1,400 Rural Telephony Project sites are carrying traffic, with another 300 complete awaiting connection and about 300 under construction towards a target of 2,016 sites ([source, 2026-09-05](https://www.myjoyonline.com/govt-to-upgrade-all-rural-telephony-networks-to-4g-capability-sam-george/)).
 - The NPP says 1,961 rural telephony sites had been constructed by the January 2025 handover, while alleging many are now non-operational ([source, 2025-01](https://www.citinewsroom.com/2026/09/npp-gives-communications-ministry-30-days-to-disclose-rural-telephony-status/)).
