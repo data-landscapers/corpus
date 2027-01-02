@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: XCA
-ledger_rows: 18
+ledger_rows: 22
 not_held: 0
-record: fb988890476d
+record: 61972129e0b1
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -18,6 +18,8 @@ record: fb988890476d
 <a href="#instruments-and-harmonisation">Instruments and harmonisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#shared-systems-and-infrastructure">Shared systems and infrastructure</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 </nav>
 
 ## Institutions and mandates
@@ -34,9 +36,25 @@ record: fb988890476d
 
 <div class="bulletin-item" markdown="1">
 
+**[Malabo abre el camino para eliminar las fronteras telefónicas en África Central](https://www.guineaecuatorialpress.com/noticias/malabo_abre_el_camino_para_eliminar_las_fronteras_telefonicas_en_africa_central)** — Oficina de Información y Prensa de Guinea Ecuatorial, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNQ/GNQ-monthly.html" title="GNQ">Eq. Guinea</a>
+
+A three-day CEMAC and ARTAC regional workshop opened in Malabo on 30 November 2026. It is to draft a 24-month roadmap for borderless roaming, aligning CEMAC rules with the Smart Africa OneAfrica Network.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Fin des surtaxes d’itinérance : le Gabon donne l’exemple à ses voisins](https://actu241ga.com/fin-des-surtaxes-ditinerance-le-gabon-donne-lexemple-a-ses-voisins/)** — Actu241, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
 Subscribers of the four main mobile operators in Gabon and Cameroon have paid local rates across the border since 10 November 2026. Actu241 reports the change. Regional regulators had counted only two of 213 planned operator links across the Central African economic community in April 2024.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Marché numérique unique : la CEMAC passe à la vitesse supérieure](https://journalintegration.net/marche-numerique-unique-la-cemac-passe-a-la-vitesse-superieure/)** — Journal Intégration, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNQ/GNQ-monthly.html" title="GNQ">Eq. Guinea</a>
+
+CEMAC telecom regulators and others met in Malabo from 30 November to 2 December 2026. The subjects were cheaper roaming and a single digital market. They drafted a roadmap for applying the community's 2020 roaming regulation.
 
 </div>
 
@@ -148,6 +166,14 @@ The Central African Republic is moving its open data portal to a newer version u
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[ICASEES : clôture de l’atelier ODP 2.0, l’Equipe Noyau Technique charge et publie ses premières données](https://icasees.org/actualites/450-icasees-cloture-atelier-odp2-equipe-noyau-chargement-publication)** — ICASEES, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
+
+The Central African Republic's statistics institute closed a training workshop on 11 December 2026 for its open data platform team. Participants each prepared a dataset, loaded it to the national portal and took it through to publication. The African Development Bank supplies the platform.
+
+</div>
+
 </div>
 
 ### AI
@@ -196,6 +222,8 @@ Six Central African states adopted a declaration on AI in higher education in De
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -264,7 +292,59 @@ Central Africa's banking commission, COBAC, warned supervised institutions in a 
 
 </div>
 
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central Africa Credit Information Bureau (CICA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La sede del BEAC acoge la inauguración oficial de la Oficina de Información Crediticia de Guinea Ecuatorial](https://www.guineaecuatorialpress.com/noticias/la_sede_del_beac_acoge_la_inauguracion_oficial_de_la_oficina_de_informacion_crediticia_de_guinea_ecuatorial)** — Oficina de Informacion y Prensa de Guinea Ecuatorial, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNQ/GNQ-monthly.html" title="GNQ">Eq. Guinea</a>
+
+Equatorial Guinea opened a Credit Information Office, run by Creditinfo Central Africa, at a ceremony at the BEAC offices in Malabo. BEAC authorised the operator for the CEMAC zone on 25 November 2025. Banks and finance officials attended.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CEMAC interoperable instant payment system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[At close of SAFINUM 2026: BEAC Governor unveils plans for CEMAC-wide instant payments](https://www.theguardianpostcameroon.com/post/8239/en/homeat-close-of-safinum-2026-beac-governor-unveils-plans-for-cemac-wide)** — The Guardian Post (Cameroon), 3 December 2026
+
+Yvon Sana Bangui, governor of the Bank of Central African States, spoke in Yaounde on 28 November 2026. He said the bank aims for an instant payment system across the six CEMAC countries in 2027. He spoke at the close of the SAFINUM 2026 digital finance exhibition. He cited a common payment QR code launched on 29 July. He also cited the SYSTAC 2 clearing system, launched on 3 August.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[El Gobernador de BEAC participa en el Diamond Jubilee Governors Fórum](https://www.guineaecuatorialpress.com/noticias/el_gobernador_de_beac_participa_en_el_diamond_jubilee_governors_forum)** — Oficina de Información y Prensa de Guinea Ecuatorial, 4 December 2026
+
+Yvon Sana Bangui, governor of the Bank of Central African States (BEAC), took part in the Bank of Uganda's Diamond Jubilee Governors' Forum. It was held in Kampala on 3 December 2026 for the bank's 60th anniversary. BEAC's instant-payment module is not yet in production. BEAC restated its opposition to taxes on mobile money.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Taxation of mobile money in the CEMAC zone</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[El Gobernador de BEAC participa en el Diamond Jubilee Governors Fórum](https://www.guineaecuatorialpress.com/noticias/el_gobernador_de_beac_participa_en_el_diamond_jubilee_governors_forum)** — Oficina de Información y Prensa de Guinea Ecuatorial, 4 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -379,6 +459,28 @@ The Central African economic community gathered experts in Douala from 14 to 18 
 **[Expert indépendant en architecture des données et bases de données](https://cm.jobiglo.com/emploi-expert-independant-en-architecture-des-donnees-et-bases-de-donnees-j-6b28a192277c938c70026d3c)** — Jobiglo, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
 Expertise France is recruiting a data architect for 28 days to support a Central African observatory as it becomes a regional transport observatory. The consultant will be based in Cameroon.
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#new-investments">New investments</a>
+</nav>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central Africa Regional Digital Integration Program (CARDIP, World Bank)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inclusion numérique : la Centrafrique mise sur des centres numériques communautaires](https://www.agenceecofin.com/actualites-numerique/2412-144683-inclusion-numerique-la-centrafrique-mise-sur-des-centres-numeriques-communautaires)** — Agence Ecofin, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
+
+President Touadéra announced on 22 December 2026 that the Central African Republic plans community digital centres from 2027. They fall under a World Bank-backed regional programme. The national component, put at US$14.5 million, also extends fibre.
 
 </div>
 

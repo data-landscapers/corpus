@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Dec 2026 – Jan 2027
-compiled: 2027-01-01
-period: 2026-12-01 to 2027-01-01
+compiled: 2027-01-02
+period: 2026-12-01 to 2027-01-02
 place: GNQ
 ledger_rows: 16
 not_held: 6
-record: 912786157a9d
+record: c68dcb755f1a
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -222,7 +222,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[La sede del BEAC acoge la inauguración oficial de la Oficina de Información Crediticia de Guinea Ecuatorial](https://www.guineaecuatorialpress.com/noticias/la_sede_del_beac_acoge_la_inauguracion_oficial_de_la_oficina_de_informacion_crediticia_de_guinea_ecuatorial)** — Oficina de Informacion y Prensa de Guinea Ecuatorial, 16 December 2026
 
-Equatorial Guinea opened a Credit Information Office, run by Creditinfo Central Africa, at a ceremony at the BEAC headquarters in Malabo. BEAC authorised the operator for the CEMAC zone on 25 November 2025. Banks and finance officials attended.
+Equatorial Guinea opened a Credit Information Office, run by Creditinfo Central Africa, at a ceremony at the BEAC offices in Malabo. BEAC authorised the operator for the CEMAC zone on 25 November 2025. Banks and finance officials attended.
 
 </div>
 

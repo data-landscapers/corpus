@@ -4,7 +4,7 @@ compiled: 2027-01-02
 period: 2026-12-01 to 2027-01-02
 subject: dpi.exchange
 places: DZA; AGO; BEN; CMR; CPV; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 3d9b60856ffc
+record: 4492caa7280f
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -455,7 +455,7 @@ Egypt's investment authority and Egypt Post have signed a protocol to move offic
 
 **[La sede del BEAC acoge la inauguración oficial de la Oficina de Información Crediticia de Guinea Ecuatorial](https://www.guineaecuatorialpress.com/noticias/la_sede_del_beac_acoge_la_inauguracion_oficial_de_la_oficina_de_informacion_crediticia_de_guinea_ecuatorial)** — Oficina de Informacion y Prensa de Guinea Ecuatorial, 16 December 2026
 
-Equatorial Guinea opened a Credit Information Office, run by Creditinfo Central Africa, at a ceremony at the BEAC headquarters in Malabo. BEAC authorised the operator for the CEMAC zone on 25 November 2025. Banks and finance officials attended.
+Equatorial Guinea opened a Credit Information Office, run by Creditinfo Central Africa, at a ceremony at the BEAC offices in Malabo. BEAC authorised the operator for the CEMAC zone on 25 November 2025. Banks and finance officials attended.
 
 </div>
 
