@@ -422,7 +422,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[The AI Economy: 7 Opportunities African Businesses Cannot Afford To Ignore In 2027](https://techtrends.africa/the-ai-economy/)** — TechTrends Africa, 1 January 2027 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-A TechTrends Africa column of 1 January 2027 sets out seven AI opportunities for African businesses. Tony Ajah runs from customer service to data centre support. He cites a survey of nearly 4,400 firms in French-speaking Africa. It found 32% using AI. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
+A TechTrends Africa column of 1 January 2027 sets out seven AI opportunities for African businesses. The opportunities run from customer service to data centre support. He cites a survey of nearly 4,400 firms in French-speaking Africa. It found 32% using AI. <span class="bulletin-item__also">*Also under [ICT Industry](#ict-industry).*</span>
 
 </div>
 
