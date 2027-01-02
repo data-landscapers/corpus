@@ -26,3 +26,5 @@ SEN,008,census,taken,revalued: results:preliminary,"gives figures from the censu
 MOZ,005,census,taken,revalued: results:preliminary,"gives figures from the census as its results, which answers question 3 as CIV, TZA and ZWE rows do (rebuild review 2026-12-30)"
 MLI,013,census,taken,revalued: results:preliminary,"gives figures from the census as its results, which answers question 3 as CIV, TZA and ZWE rows do (rebuild review 2026-12-30)"
 RWA,001,survey,published,redated: 2025-12-17,"the signed NISR press release is dated 17 December 2025; 6 January 2026 is the date of the web page that carries it, which is the held source"
+CAF,019,results,preliminary,removed,the page does not call the results preliminary or final; CAF-011 holds the same presentation (stage 4c 2027-01-01)
+SLE,041,census,taken,removed,preliminary results are said to be expected in March 2027 and enumeration runs to January 2027: no count is stated as complete

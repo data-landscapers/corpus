@@ -37,6 +37,7 @@ BDI,Core Welfare Indicator Questionnaire Survey (CWIQ) 2014,CWIQ 2014,survey,,,,
 BDI,Population census 2008,Census 2008,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
 BDI,recensement general de la population,RGPH 2024,census,,,,2026-03-04-bdi-moderniser-l-identite-le-grand-retard-burundais
 BDI,"Recensement Général de la Population, de l'Habitat, de l'Agriculture et de l'Elevage",RGPHAE 2024,census,CAPI,Government of Burundi,,2024-08-22-bdi-un-grand-pas-vers-le-numerique-pour-le-denombrement-principal-au-burun
+BDI,RGPHAE 2024,RGPHAE 2024,census,,INSBU,,2026-12-22-bdi-insbu-rgphae-2024-resultats-definitifs-page
 BEN,Recensement National de l'Agriculture (RNA),RNA Benin,other,,FAO/Benin,,2026-08-31-iati-xm-dac-41301-762022-benin-agricultural-census
 BEN,EHCVM,EHCVM 2021-2022,survey,,INStaD,national,2026-01-22-instad-bj-ehcvm2-indicateurs
 BEN,RGPH4,RGPH4 2013,census,,INSAE,national,2015-06-01-instad-bj-rgph4-resultats-definitifs
@@ -106,6 +107,9 @@ CAF,RGPH-4,RGPH-4 2026,census,,ICASEES,,2026-02-07-caf-icasees-mission-de-revue-
 CAF,EHCVM2,EHCVM2 2026,census,,ICASEES,,2026-02-07-caf-icasees-mission-de-revue-de-la-banque-mondiale-a-bangui
 CAF,Recensement Général de la Population et de l'Habitation,RGPH-4 2025-2026,census,,ICASEES,,2026-04-24-caf-icasees-point-de-presse-triomphal-sur-le-succes-du-rgph-4-et-le-lancem
 CAF,RGPH-4,RGPH-4 2025,census,,ICASEES,,2025-08-01-caf-rgph-4-3e-reunion-du-comite-technique-intersectoriel-vers-une-meilleur
+CAF,RGPH-4,RGPH-4 2026,census,,ICASEES,,2026-12-30-caf-icasees-retraite-boali-bilan-2026
+CAF,EHCVM2,"EHCVM2, two waves",survey,,ICASEES,,2026-12-30-caf-icasees-retraite-boali-bilan-2026
+CAF,Quatrième Recensement Général de la Population et de l'Habitation,RGPH-4,census,icasees.org,ICASEES,,2027-01-01-caf-icasees-org-fait-peau-neuve
 CIV,MICS 2026,MICS 2026,survey,,ANStat with UNICEF,,2026-05-11-cote-divoire-mics-2026-phase-nationale-collecte-anstat-unicef
 CIV,MICS 2026,MICS 2026,survey,,ANStat with UNICEF,,2026-05-11-unicef-civ-2026-mics-2026-equipment
 CIV,RGEE-CI,RGEE-CI 2025,other,,ANStat,,2025-06-07-recensement-general-entreprises-etablissements-rgee-ci
@@ -430,6 +434,8 @@ MDG,RGPH-4,RGPH-4,census,"CAPI tablets, real-time quality-control dashboard",INS
 MDG,INSTAT microdata platform,RGPH-3; EPM 2021-2022,census,https://microdata.instat.mg,INSTAT Madagascar,,2025-08-06-mdg-presentation-de-la-plateforme-de-partage-des-microdonnees-issues-du-rg
 MDG,Recensement général de la population,Recensement de la population 2028,census,,INSTAT,,2026-12-29-madagascar-recensement-2028-cartographie-numerique
 MDG,Recensement Général de la Population et de l'Habitation,RGPH-4 (2028),census,,INSTAT,,2026-11-05-mdg-rgph-4-l-instat-et-l-unfpa-renforcent-la-concertation-autour-de-la-mob
+MDG,Recensement général de la population et de l'habitation,RGPH-3,census,microdata.instat.mg,INSTAT,,2026-12-31-mdg-microdonnees-statistiques-instat
+MDG,Enquête permanente auprès des ménages,EPM 2021-2022,survey,microdata.instat.mg,INSTAT,,2026-12-31-mdg-microdonnees-statistiques-instat
 MLI,RGPH-5 2022,RGPH-5 2022,census,,INSTAT,,2026-08-10-mali-instat-microdata-catalogue
 MLI,MICS-ELIM 2010,MICS-ELIM 2009-2010,survey,NADA,INSTAT,,2026-08-10-mali-instat-microdata-catalogue
 MLI,RGPH-5 2022,RGPH-5 2022,census,,INSTAT,,2026-02-18-instat-mali-session-ordinaire-conseil-national-statistique
@@ -587,6 +593,7 @@ RWA,NISR Data Catalog,Rwanda Labour Force Survey 2025,census,microdatabk.statist
 RWA,Demographic and Health Survey 2019-2020,Rwanda,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 RWA,Integrated household survey (IHS) 2016/17,Rwanda,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 RWA,Population and housing census,2022 census,census,,,,2026-12-21-cipesa-how-persons-with-disabilities-in-rwanda-are-claiming-their-place
+RWA,Rwanda Demographic and Health Survey,RDHS 2025,survey,,NISR,,2025-12-17-rwa-nisr-press-release-seventh-rdhs-2025
 SDN,School censuses under EMIS,EMIS school census,other,,Ministries of Education,federal;state,2012-09-01-sudan-nsds-2012-2016
 SDN,Population census 2008,Census 2008,census,,,,2026-01-29 How to build trust alongside Sudan's digital identity system
 SDN,Welfare Monitoring Survey Round IV 2025 (SWMS R4),SWMS R4 2025,other,mobile phone survey,World Bank,national,2025-11-11-sudan-welfare-monitoring-survey-round-iv-2025
@@ -650,6 +657,7 @@ SLE,Population and Housing Census,Population and Housing Census,census,,Statisti
 SLE,Census 2026,Census 2026,census,,Statistics Sierra Leone,,2026-12-24-sle-census-881-uncounted-residents
 SLE,Population and Housing Census,PHC 2026,census,census tablets,Statistics Sierra Leone,,2026-12-29-sle-frontline-census-resumes
 SLE,Decennial Population and Housing Census,PHC (planned 2026),census,,Statistics Sierra Leone,,2025-03-14-sle-stats-sl-concludes-advisory-and-technical-committee-meetings-on-the-de
+SLE,2026 national census,national census 2026,census,,,,2027-01-01-sle-bio-new-year-address-cybercrime-fraud
 SOM,MICS-7,MICS-7 2026,survey,,"SNBS with World Bank, UNICEF, WHO",,2026-03-26-snbs-mics-7-launch
 SOM,Somali Population and Housing Census (SPHC),SPHC,census,,SNBS,,2025-09-21-somalia-population-housing-census-programme
 SOM,Somalia Demographic and Health Survey,DHS 2020,survey,,,,2026-03-02-somali-women-financial-inclusion-digital-divide-study
