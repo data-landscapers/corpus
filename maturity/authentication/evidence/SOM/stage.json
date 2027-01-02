@@ -12,7 +12,7 @@
       "stage_sources": "SOM-008;SOM-011;SOM-017",
       "gaps": "No source found shows that half or more of the government's online services check the user through the national authentication service.",
       "note": "Rebuild: the eAqoonsi app carries the national ID as a legally valid digital credential, obtained remotely (SOM-008, SOM-011), and over 100 services use the national ID system (SOM-017). Top rung. On the stage 5 standard (R210) this is 4: 25 integrated services (UNDP, May 2026), but no share of online government services.",
-      "as_at": "2026-12-31"
+      "as_at": "2027-01-02"
     }
   ]
 }

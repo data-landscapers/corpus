@@ -12,7 +12,7 @@
       "stage_sources": "MDG-003;MDG-002;MDG-001",
       "gaps": "No source says a certificate or online check confirms a person's identity: the PKI-MG certificates in use sign messages between institutions' servers on RAHAKA, and the trust authority was still inviting signature providers in November 2026.",
       "note": "Messages on the national interoperability platform are signed with PKI-MG certificates, which confirms systems rather than people. No service for proving a person's identity is shown in use, so the cell stays at 2.",
-      "as_at": "2026-12-27"
+      "as_at": "2027-01-02"
     }
   ]
 }

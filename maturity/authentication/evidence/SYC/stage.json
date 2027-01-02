@@ -12,7 +12,7 @@
       "stage_sources": "SYC-004;SYC-002;SYC-017",
       "gaps": "No source found shows that half or more of the government's online services check the user through the national authentication service.",
       "note": "Kept at 4 (housekeeping 281): the 2025 GovTech survey's yes to remote authentication (I-26.1) points to SeyID, which a 2024 report says lets people prove who they are online (SYC-015). No source gives how many use it, and stage 5 needs evidence of volume, so SeyID sign-in across government e-services (SYC-004, SYC-002) holds 4.",
-      "as_at": "2026-12-18"
+      "as_at": "2027-01-02"
     }
   ]
 }

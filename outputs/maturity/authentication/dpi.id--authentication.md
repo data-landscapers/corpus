@@ -13,7 +13,7 @@ The African Union's interoperability framework and the AfCFTA Digital Trade Prot
 | 1 Absent | A source from the past three years says no digital authentication service exists; credentials are checked by eye. |
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
-| 4 Across services | Yes to 3 |
+| 4 Across services | The state-accepted service is relied on by bodies of different kinds, or for several government services. Banks and lenders checking IDs are one use. |
 | 5 Mature | Half or more of the government's online services check the user through the national authentication service. *(R210)* |
 
 ## Countries by stage
@@ -21,8 +21,8 @@ The African Union's interoperability framework and the AfCFTA Digital Trade Prot
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 28 |
-| 3 Established | 8 |
+| 4 Operating | 29 |
+| 3 Established | 7 |
 | 2 Nascent | 12 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
@@ -168,6 +168,13 @@ Authentication was used across services in 2026; no source found reports remote 
 - Vital Strategies says Rwanda's digital system connects with hospitals, government agencies and businesses and supports access to around 200 essential services ([source, 2026-08-13](https://www.biometricupdate.com/202608/birth-registration-emerges-as-foundation-for-digital-public-infrastructure)).
 - Vital Strategies says Rwanda's digitised birth registration integrated with the national ID system has led to real-time identity verification across previously siloed sectors ([source, 2026-08-13](https://www.biometricupdate.com/202608/birth-registration-emerges-as-foundation-for-digital-public-infrastructure)).
 
+### Senegal: 4 Operating
+
+In 2026 the e-Sénégal app signed users in on their national ID number for several government procedures.
+
+- ARCOP says the APPEL e-procurement platform, inaugurated on 14 October 2025, combines strong authentication, data encryption and electronic signature and timestamping ([source, 2025-10-14](https://arcop.sn/2025/10/17/appel-le-clic-de-la-transparence-le-senegal-entre-dans-lere-numerique-de-la-commande-publique/)).
+- The e-Sénégal single-window app, launched 24 March 2026 and built by SENUM SA, gives access through authentication on the NIN carried on the biometric identity card, with judicial-record, nationality-certificate and similar procedures live at launch ([source, 2026-03-24](https://www.ndarinfo.com/Comment-obtenir-ses-documents-administratifs-en-ligne-avec-la-nouvelle-appli-e-Senegal_a43744.html)).
+
 ### Seychelles: 4 Operating
 
 The national digital ID app served government e-services in 2025; no figure has been found for how many people use it online.
@@ -288,13 +295,6 @@ An authentication service was in use in 2026; no source found reports use across
 - Namibia's Chief Registrar reports that the home affairs and social protection ministries integrated the National Population Registration System with the social protection system, which verifies beneficiaries' existence and live status against the population register and eliminated ghost beneficiaries ([source, 2026-07-18](https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-interoperability-namibia.pdf)).
 - Namibia launched its national public key infrastructure under the DigiNam initiative in August 2026, per Home Affairs Minister Lucia Iipumbu ([source, 2026-08](https://www.biometricupdate.com/202610/namibia-mps-press-government-on-security-access-and-reach-of-planned-digital-id)).
 - The government told the World Bank's GovTech survey (2025 round, questions I-26 to I-26.2) that Namibia has a digital ID based on the unique national ID that enables remote authentication for online services and is actively used in online services and government systems, rating its functionality basic, and linked an NBC news article on the new electronic ID card; the round's year stands for as_of ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
-
-### Senegal: 3 Established
-
-An authentication service was in use in 2026; no source found reports use across services.
-
-- The e-Sénégal single-window app, launched 24 March 2026 and built by SENUM SA, gives access through authentication on the NIN carried on the biometric identity card, with judicial-record, nationality-certificate and similar procedures live at launch ([source, 2026-03-24](https://www.ndarinfo.com/Comment-obtenir-ses-documents-administratifs-en-ligne-avec-la-nouvelle-appli-e-Senegal_a43744.html)).
-- ARCOP says the APPEL e-procurement platform, inaugurated on 14 October 2025, combines strong authentication, data encryption and electronic signature and timestamping ([source, 2025-10-14](https://arcop.sn/2025/10/17/appel-le-clic-de-la-transparence-le-senegal-entre-dans-lere-numerique-de-la-commande-publique/)).
 
 ### Zimbabwe: 3 Established
 

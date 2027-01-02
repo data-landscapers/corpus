@@ -12,7 +12,7 @@
       "stage_sources": "ZMB-019;ZMB-016;ZMB-001",
       "gaps": "No source found shows that half or more of the government's online services check the user through the national authentication service.",
       "note": "The government's mobile app, with over 50,000 downloads, signs people in without a password and signs documents across public services, according to its listing and the government's digital agency. It is not shown being used to prove identity to others, so the cell stops at 4.",
-      "as_at": "2026-12-27"
+      "as_at": "2027-01-02"
     }
   ]
 }

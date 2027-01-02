@@ -12,7 +12,7 @@
       "stage_sources": "NGA-006;NGA-037;NGA-003",
       "gaps": "No source found shows that half or more of the government's online services check the user through the national authentication service.",
       "note": "Rebuild, raised from 4: individuals use the NINAuth app to prove their identity for SIM, passport, tax and financial transactions (NGA-006, NGA-037), which the first pass did not read as remote proof. The same rail serves telecoms, tax, banking and immigration (NGA-003). On the stage 5 standard (R210) this is 4: No count of online government services using NINAuth.",
-      "as_at": "2026-12-31"
+      "as_at": "2027-01-02"
     }
   ]
 }

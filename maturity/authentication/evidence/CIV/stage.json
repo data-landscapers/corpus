@@ -12,7 +12,7 @@
       "stage_sources": "CIV-005;CIV-004;CIV-010;CIV-011;CIV-028",
       "gaps": "No source found shows that half or more of the government's online services check the user through the national authentication service.",
       "note": "ONECI's own launch notice for MyONECI+ and the CI Identité listing with CI Connect show state-run identity apps, but nothing shows their use for proof of identity at any volume, so the cell is held at 4 rather than 5.",
-      "as_at": "2026-12-27"
+      "as_at": "2027-01-02"
     }
   ]
 }

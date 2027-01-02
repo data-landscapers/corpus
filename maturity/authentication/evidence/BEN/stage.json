@@ -12,7 +12,7 @@
       "stage_sources": "BEN-010;BEN-006;BEN-039",
       "gaps": "No source found shows that half or more of the government's online services check the user through the national authentication service.",
       "note": "Kept at 4 (housekeeping 281): the government told the 2025 GovTech survey (I-26.1) that its digital ID enables remote authentication, linking the ID card page, and names no credential. The remote methods on file are login with the NPI and an SMS code (BEN-035) and single-service apps (BEN-026), which are use across services, not a mobile ID or wallet, so the survey adds a source at 4.",
-      "as_at": "2026-12-18"
+      "as_at": "2027-01-02"
     }
   ]
 }

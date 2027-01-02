@@ -12,7 +12,7 @@
       "stage_sources": "GAB-003;GAB-004;GAB-009",
       "gaps": "No source found since October 2023 says an authentication service is in use; the 2024 Thales contract upgrades the key infrastructure for ID card certificates without saying certificates are being used to authenticate anyone.",
       "note": "The national infrastructure agency signed in March 2024 to upgrade the key infrastructure behind the electronic ID card and passport. That is work under way, not a service shown in use.",
-      "as_at": "2026-12-27"
+      "as_at": "2027-01-02"
     }
   ]
 }

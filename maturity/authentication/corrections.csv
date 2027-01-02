@@ -60,3 +60,4 @@ DJI,015,service,inservice,revalued: underway,"the supplier says Mobile ID is sti
 DJI,003,reach,several,removed,"the supplier says Mobile ID is still in a pilot phase before national rollout, and no source names a service or body using it"
 DJI,008,reach,several,removed,"the supplier says Mobile ID is still in a pilot phase before national rollout, and no source names a service or body using it"
 DJI,013,reach,several,removed,"the supplier says Mobile ID is still in a pilot phase before national rollout, and no source names a service or body using it"
+SEN,001,service,inservice,revalued: reach:several,"Rebuild 2027-01-02, rung 4 rewritten: one state app authenticating users for the procedures of several government services is use across services"

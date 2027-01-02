@@ -12,7 +12,7 @@
       "stage_sources": "AGO-004;AGO-007",
       "gaps": "No source found shows authentication used across services or channels: the Interior Ministry's ID checks (AGO-004) serve passport issuance. How many people use the AngolaID wallet is not known.",
       "note": "Reassessed 2026-11-13 under ruling 114: the ID database check for passport issuance (AGO-004) and the state-certified AngolaID platform (AGO-007) answer question 2. No row shows authentication across services or channels, so question 3 fails and the wallet (AGO-008) cannot lift the cell past 3.",
-      "as_at": "2026-11-13"
+      "as_at": "2027-01-02"
     }
   ]
 }

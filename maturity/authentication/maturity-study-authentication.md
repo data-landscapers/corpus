@@ -2,7 +2,7 @@
 type: task
 reader: cc
 title: maturity-study-authentication.md — services that confirm online who a person is, in four questions
-last_reviewed: 2026-10-23
+last_reviewed: 2027-01-02
 status: first pass run 2026-10-16; staged, written and on the soft-launch map; waits for Bill's acceptance
 ---
 
@@ -30,8 +30,8 @@ Asked in order. Each is answered with a date and a link.
 |---|---|---|
 | 1 | Is an authentication service under way? | A source from the last three years says an authentication, e-signature or PKI service is authorised, contracted or piloted |
 | 2 | Is one in service? | A source from the last three years says one is in use: a certification authority operating, or an online check of the ID for one system |
-| 3 | Do several services or channels use it? | A source from the last three years says authentication is used across services or channels: licensed trust service providers, a verification service used by several bodies, mobile ID |
-| 4 | Can people prove who they are remotely with a digital ID? | A source from the last three years says a mobile ID app, digital ID wallet or signed digital credential is in service for people to prove their identity online, and a source gives a figure for its users, downloads, sign-ups or checks |
+| 3 | Do several bodies or services rely on it? | A source from the last three years shows it relied on beyond one use: by bodies of different kinds, for several government services through one login, mobile ID or e-signature, or through licensed trust service providers serving clients. One body's own checks are one use, as are banks and lenders checking IDs; a licence, a launch or a statement of purpose is not use |
+| 4 | Can people prove who they are remotely with a digital ID? *(recorded; sets no rung since R210)* | A source from the last three years says a mobile ID app, digital ID wallet or signed digital credential is in service for people to prove their identity online, and a source gives a figure for its users, downloads, sign-ups or checks |
 
 ## 3. The ladders
 
@@ -42,13 +42,12 @@ Asked in order. Each is answered with a date and a link.
 | 1 Absent | A source from the past three years says no digital authentication service exists; credentials are checked by eye. |
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
-| 4 Across services | Yes to 3 |
+| 4 Across services | The state-accepted service is relied on by bodies of different kinds, or for several government services. Banks and lenders checking IDs are one use. |
 | 5 Mature | Half or more of the government's online services check the user through the national authentication service. *(R210)* |
 
-**Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. **State acceptance applies to every rung** *(Bill, 2026-10-23)*: an authentication service, e-signature, mobile ID or digital wallet counts toward a rung only where the state accepts it, by recognising it in law, running it or having it run for a state body, or accepting it for access to state services. A private or vendor app the authorities do not recognise counts for nothing. `study.json` holds this as three aspects: `service` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `reach` (`several`) for 3 and `remote` (`wallet`) for 4.
+**Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. **State acceptance applies to every rung** *(Bill, 2026-10-23)*: an authentication service, e-signature, mobile ID or digital wallet counts toward a rung only where the state accepts it, by recognising it in law, running it or having it run for a state body, or accepting it for access to state services. A private or vendor app the authorities do not recognise counts for nothing. `study.json` holds this as three aspects: `service` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `reach` (`several`) for 3 and `remote` (`wallet`) for 4. **Rung 4 was rewritten on 2027-01-02** (R185): it asks who relies on the service, so a mobile ID app or wallet counts only once several services or bodies are shown using it.
 
-- **An app in service is not volume** *(Bill, 2026-12-31, message 233; his rule of 2026-12-14)*: question 4 needs a figure for use. Djibouti, Egypt, Ghana, Mauritania, Mauritius and Sudan, with an app in service and no figure, fall 5→4; Seychelles stays at 4.
-- **Banks checking IDs against the register are one service** *(Bill, 2026-11-09, message 111)*: several banks and lenders are not several bodies for rung 4. Lesotho and Eswatini stay at 3.
+- **Banks checking IDs against the register are one service** *(Bill, 2026-11-09, message 111)*: several banks and lenders are not several bodies for rung 4.
 
 ## 4. The norm
 

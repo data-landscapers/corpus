@@ -12,7 +12,7 @@
       "stage_sources": "MOZ-027;MOZ-029;MOZ-028;MOZ-032;MOZ-033",
       "gaps": "No source found shows that half or more of the government's online services check the user through the national authentication service.",
       "note": "Stage 4c: the certification system and e-signature service were officially launched on 22 December 2026 with more than 41 bodies joined (MOZ-032, MOZ-033), beside INTIC's count of more than 42 using them (MOZ-027). Kept at 4 on the rung as worded: the certificates sign documents, and the mobile digital ID was still in procurement (MOZ-001).",
-      "as_at": "2026-12-24"
+      "as_at": "2027-01-02"
     }
   ]
 }
