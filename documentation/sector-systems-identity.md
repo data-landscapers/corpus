@@ -8,7 +8,7 @@ status: 726 rows in all 54 countries, in the one published table since 1 January
 
 # Sector systems: identity and civil registration types
 
-Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. These systems sit with interior, transport, telecoms and electoral bodies.<!-- internal --> The table below is in `lookups/system-types.csv`.<!-- /internal -->
+Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. These systems sit with interior, transport, telecoms and electoral bodies. The table below is in `lookups/system-types.csv`.
 
 **What belongs**: a public system whose main job is to record who a person is, prove it, or issue a document that depends on it.
 
@@ -89,12 +89,10 @@ Distinct countries and names in 13 maturity studies, sorted by words in the name
 
 Biometric matching is left out: nearly all the names matched were ID cards. No study has asked about the last four, so they need web searching in every country. The evidence store holds 6,587 records filed under digital identity; by title or summary about 186 mention passports, 161 borders, 38 visas and permits, 38 driving licences and 62 vehicle registration.
 
-<!-- internal -->
 **The nightly reader needs a different feed.** ID records are filed under `dpi.id`, not `dpi.mis`: of 985 that mention national ID, 12 carry `dpi.mis`. `system-pieces.py --sector identity` takes every `dpi.id` record, and any other whose title or summary is about the sector: 8,170 on 1 January 2027, US$1.61 of Haiku.
-<!-- /internal -->
 
 ## What was found
 
-Collected and read a second time on 1 January 2027: 726 systems, 558 in use or rolling out. In use or rolling out: passports in all 54 countries, national ID in 52 (not Burundi or DR Congo), civil registration in 47, a service by which others can check identity in 34, a population register in 18. Biometric matching has two rows, both South African: elsewhere matching sits inside another system. Supplier is named for 210 of the 558, funder for 107.<!-- internal --> The 577 offers from held records were then each opened: 136 confirmed in full or part, 441 refused, 113 cells filled. Most refused: a start year that is a law, contract or later version; a count for one region, phase or bank channel; the supplier or manager repeated as implementer; the system’s own name as its product. Before joining, read the row’s `comments`: one offer contradicted them.<!-- /internal -->
+Collected and read a second time on 1 January 2027: 726 systems, 558 in use or rolling out. In use or rolling out: passports in all 54 countries, national ID in 52 (not Burundi or DR Congo), civil registration in 47, a service by which others can check identity in 34, a population register in 18. Biometric matching has two rows, both South African: elsewhere matching sits inside another system. Supplier is named for 210 of the 558, funder for 107. The 577 offers from held records were then each opened: 136 confirmed in full or part, 441 refused, 113 cells filled. Most refused: a start year that is a law, contract or later version; a count for one region, phase or bank channel; the supplier or manager repeated as implementer; the system’s own name as its product. Before joining, read the row’s `comments`: one offer contradicted them.
 
-Second readers most often removed a manager or owner inferred from a launch or a law, a contract year given as a start year, and a publication date given as latest evidence.<!-- internal --> A next sector’s brief should name all three. Agents must work in their own folders: several overwrote each other’s scripts in a shared one.<!-- /internal -->
+Second readers most often removed a manager or owner inferred from a launch or a law, a contract year given as a start year, and a publication date given as latest evidence. A next sector’s brief should name all three. Agents must work in their own folders: several overwrote each other’s scripts in a shared one.

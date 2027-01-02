@@ -302,52 +302,6 @@ def convert(md_path: Path, text: str | None = None) -> str:
         extensions=["tables", "attr_list", "sane_lists", "toc", "nl2br"]))
 
 
-# The sector systems page draws its sections from the working notes themselves, so they cannot
-# disagree (Bill, 2027-01-01). Order and headings are here; a note not listed follows under its
-# own file name, so a new sector's note reaches the page without an edit.
-NOTES = re.compile(r"<!-- notes: (\S+) -->")
-NOTE_HEADS = {"sector-systems": "Rules for every sector", "sector-systems-health": "Health",
-              "sector-systems-education": "Education",
-              "sector-systems-identity": "Identity and civil registration",
-              "sector-systems-agriculture": "Agriculture and land"}
-# "*(Bill, 2026-12-31)*", "*(R236)*": who ruled and under which register line, which no reader can follow up
-# Working detail a note keeps and the page does not: paths, scripts, models, costs (Bill, 2027-01-01)
-INTERNAL = re.compile(r"<!-- internal -->.*?<!-- /internal -->", re.S)
-RULING = re.compile(r"[ \t]*\*\((?:Bill|R\d+)\b[^)]*\)\*[ \t]*")
-
-
-def note_sections(text: str) -> str:
-    """Each note as a `##` section: front matter and title off, its status line first, its own
-    headings one level down with the section in their ids, and a note's file name made a link."""
-    def draw(m: re.Match) -> str:
-        found = {p.stem: p for p in sorted(CORPUS.glob(m.group(1)))}
-        order = [s for s in NOTE_HEADS if s in found] + [s for s in found if s not in NOTE_HEADS]
-        heads = {s: NOTE_HEADS.get(s) or s.removeprefix("sector-systems-").replace("-", " ").capitalize()
-                 for s in order}
-        out = []
-        for stem in order:
-            _, front, body = found[stem].read_text(encoding="utf-8").split("---\n", 2)
-            status = re.search(r"^status:\s*(.+)$", front, re.M)
-            body = re.sub(r"\A\s*# .*\n", "", body)
-            body = INTERNAL.sub("", body)
-            if "internal -->" in body:      # an unmatched marker would publish what it was meant to hide
-                raise SystemExit(f"methodology.py: {stem}.md has an internal marker without its pair")
-            body = re.sub(r"\n{3,}", "\n\n", body)
-            body = RULING.sub(" ", body)
-            body = re.sub(r" +([.,;:])", r"\1", re.sub(r"(?<=\S) +$", "", body, flags=re.M))
-            body = re.sub(r"^ +(?=[A-Z*`])", "", body, flags=re.M)
-            body = re.sub(r"^ {3}(?=- )", "    ", body, flags=re.M)     # Python-Markdown nests at four spaces
-            at = slug(heads[stem])
-            body = re.sub(r"^(#{2,5}) (.+?)[ \t]*$",
-                          lambda h: f"#{h[1]} {h[2]} {{#{at}-{slug(h[2])}}}", body, flags=re.M)
-            for other in order:
-                body = body.replace(f"`{other}.md`", f"[{heads[other]}](#{slug(heads[other])})")
-            line = f"*Status: {status[1].strip()}.*\n\n" if status else ""
-            out.append(f"## {heads[stem]}\n\n{line}{body.strip()}\n")
-        return "\n".join(out)
-    return NOTES.sub(draw, text)
-
-
 def slug(heading: str) -> str:
     """The id the `toc` extension assigns — kept in step by test, not by import."""
     return re.sub(r"[^\w\s-]", "", heading.lower()).strip().replace(" ", "-")
@@ -389,7 +343,7 @@ def see_also(here: str) -> str:
 
 def contents_strip(md_path: Path) -> str:
     """This page's own `##` sections, as anchors."""
-    h2s = [ln[3:].strip() for ln in note_sections(md_path.read_text(encoding="utf-8")).splitlines()
+    h2s = [ln[3:].strip() for ln in md_path.read_text(encoding="utf-8").splitlines()
            if ln.startswith("## ")]
     return toc_bar([(f"#{slug(h)}", h) for h in h2s], "Sections of this page")
 
@@ -452,8 +406,8 @@ PAGES = [
     dict(source="sector-systems.md", slug="sector-systems", h1="Sector systems",
          title="Methodology — sector systems", nav="Sector Systems",
          strip=True, body="", tables=False,
-         description=("The rules behind the Sector systems dataset: what counts as a system, "
-                      "the system types for each sector, and how status is decided.")),
+         description=("How to read the Sector systems dataset: what counts as a system, "
+                      "what each type and status means, and where the information comes from.")),
 ]
 
 
@@ -461,7 +415,7 @@ def build(md_path: Path, out_dir: Path, *, h1: str, title: str, description: str
           canonical: str, depth: int, bars: str = "", body_class: str = "",
           tables: bool = False, stats: bool = False) -> int:
     out_dir.mkdir(parents=True, exist_ok=True)
-    text = note_sections(indicators_lib.fill_counts(md_path.read_text(encoding="utf-8")))
+    text = indicators_lib.fill_counts(md_path.read_text(encoding="utf-8"))
     if tables:
         text = lookup_tables(text, out_dir)
     if stats:
@@ -478,7 +432,7 @@ def build(md_path: Path, out_dir: Path, *, h1: str, title: str, description: str
         styles=styles(depth, "methodology.css"), ga=ga(),
         bars=indent(bars), script=script("report-head.js", depth),
         body=indent(convert(md_path, text)),
-        source=(NOTES.search(md_path.read_text(encoding="utf-8")) or [0, md_path.relative_to(CORPUS).as_posix()])[1],
+        source=md_path.relative_to(CORPUS).as_posix(),
         built=date.today().isoformat(),
     )), encoding="utf-8")
     return len(md_path.read_text(encoding="utf-8").split())

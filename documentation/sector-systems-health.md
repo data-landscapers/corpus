@@ -8,7 +8,7 @@ status: 926 rows in all 54 countries; published 31 December 2026, in the one sec
 
 # Sector systems: health types
 
-Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. <!-- internal -->The table below is in `lookups/system-types.csv`, and health was the first sector collected.<!-- /internal -->
+Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. The table below is in `lookups/system-types.csv`, and health was the first sector collected.
 
 **What belongs**: a public system whose main job is to manage health services: counting what they do, keeping their records, or running their staff, supplies, laboratories, regulation and insurance.
 
@@ -29,7 +29,7 @@ Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and coll
 | Health insurance and claims | Payments and finance | Membership, claims and payment | Billing inside one hospital |
 | Disease programme case management | Individual records | Named patients followed by one programme, such as HIV or tuberculosis | Programme totals |
 
-**Twelve types.** <!-- internal -->`who_code` in the lookup maps each to the World Health Organization's classification of digital health interventions, second edition. The mapping is ours.<!-- /internal -->
+**Twelve types.** `who_code` in the lookup maps each to the World Health Organization's classification of digital health interventions, second edition. The mapping is ours.
 
 ## The tests
 
@@ -59,9 +59,7 @@ Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and coll
 - **`data_held`**: Service counts; Case reports; Clinical records; Stock; Staff; Facilities; Insurance members; Payments; Licences.
 - **`update_frequency`** and **`record_level`** are shared with the other sectors. At least one of these last four is filled for 729 of the 926 rows; a blank means the sources we hold do not say.
 
-<!-- internal -->
 **The four shared fields, 1 January 2027**: read from the rows' held sources only, 1,238 cells in 729 rows. Eight Sonnet readers, about 2.1M tokens, and one second reader who refused 20 of 1,261 quotes. Quotes are in `prep/sector-systems/{ISO3}-shared-evidence.csv`, the brief in `BRIEF-3.md` there.
-<!-- /internal -->
 
 ## What was found
 

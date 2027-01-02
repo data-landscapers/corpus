@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Methodology — sector systems — Data Landscapers</title>
-<meta name="description" content="The rules behind the Sector systems dataset: what counts as a system, the system types for each sector, and how status is decided.">
+<meta name="description" content="How to read the Sector systems dataset: what counts as a system, what each type and status means, and where the information comes from.">
 <link rel="canonical" href="https://corpus.data-landscapers.io/methodology/sector-systems/">
 <link rel="stylesheet" href="../../assets/css/main.css?v=c7777c77">
 <link rel="stylesheet" href="../../assets/css/corpus.css?v=592d7d90">
@@ -154,7 +154,17 @@
       <a href="../../datasets/metadata/">Table Metadata</a>
       </nav>
       <nav class="article-toc" aria-label="Sections of this page">
-      <a href="#rules-for-every-sector">Rules for every sector</a>
+      <a href="#what-is-listed">What is listed</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#how-systems-are-classified">How systems are classified</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#what-the-status-means">What the status means</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#who-is-behind-a-system">Who is behind a system</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#gaps-and-doubts">Gaps and doubts</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#where-the-information-comes-from">Where the information comes from</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
       <a href="#health">Health</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -167,827 +177,351 @@
     </div>
 
     <article class="article-body">
-      <p>This page gives the rules behind the <a href="../../datasets/sector-systems/">Sector systems</a> dataset: what counts as a system, how each is classified, how its status is decided and how a country is collected. The first section applies to every sector; the others add each sector's system types and tests. They are our own working notes, without the detail of how the work is run.</p>
-      <h2 id="rules-for-every-sector">Rules for every sector</h2>
-      <p><em>Status: health, education, identity and agriculture published in one table since 1 January 2027, at /datasets/sector-systems/.</em></p>
-      <p><strong>Question it answers:</strong> which management information systems run public sectors in Africa, where is each in use, and who owns, supplies, runs and pays for them? Health, education, identity, and agriculture and land; other sectors follow in the same structure.</p>
-      <p><strong>One sector at a time, published only when all 54 countries are collected</strong>.</p>
-      <h3 id="rules-for-every-sector-one-table">One table</h3>
-      <p>One master, one page and one charts page for every published sector, with a <code>sector</code> column.</p>
+      <p>Governments run public services with the help of information systems: software that counts patients, registers births, records who owns land or pays out a scholarship. The <a href="../../datasets/sector-systems/">Sector systems</a> dataset lists these systems country by country, and says what each does, whether it is in use, and who is behind it. This page explains how to read it.</p>
+      <h2 id="what-is-listed">What is listed</h2>
+      <p>Each row is one system in one country. To be listed, a system must be run by a public body, or be one that a public programme relies on in several places. Software that a single private hospital, school or company bought for itself is left out.</p>
       <ul>
-      <li><strong>No column belongs to one sector.</strong> Only the values may differ by sector, as in <code>service_level</code> and <code>data_held</code>.</li>
-      <li><strong>Not yet collected is not blank.</strong> A field nobody has looked for in a sector says so in its definition. Record reach is health's only.</li>
-      <li><strong><code>function</code></strong> is what a system does in terms every sector shares. It follows from <code>system_type</code>.</li>
-      <li><strong><code>last_updated</code>, <code>update_reason</code>, <code>revision_details</code></strong> are read from the change log at publication.</li>
-      <li><strong>One system, one row</strong>, even where two sectors use it: it goes to the sector it serves.</li>
+      <li><strong>A system is not a product.</strong> The same software can do different jobs. DHIS2, for example, may collect health statistics in one system and track disease outbreaks in another. If the two have separate names and jobs, they are two rows.</li>
+      <li><strong>A system is not a project.</strong> A donor project may pay for a system, but the row is the system. The project is mentioned with the funder.</li>
+      <li><strong>A system is not a document.</strong> An ID card or a land title is not a row; the system that issues it is.</li>
+      <li><strong>Each system appears once</strong>, under the sector it mainly serves, even if others use it too.</li>
       </ul>
-      <h3 id="rules-for-every-sector-rows">Rows</h3>
-      <ul>
-      <li>One row per named system in a country, classified by what it does there, not by product. DHIS2 doing routine statistics and a separately named DHIS2 surveillance system are two rows; one platform with modules is one row, unless a module has its own name and a different programme runs it.</li>
-      <li>National or public-sector systems, or ones a public programme relies on across several facilities. A single private hospital's own software is out, and so is a commercial product sold to facilities one by one, unless a public body chose it for several.</li>
-      <li>Blank means no source found, never "no". A missing row does not mean the country has no such system.</li>
-      <li>What each sector leaves out is in its own section.</li>
-      </ul>
-      <h3 id="rules-for-every-sector-status">Status</h3>
-      <ul>
-      <li><strong>In use</strong> and <strong>Rolling out</strong> need evidence from 2020 or later that the system is working with real data. An order to begin is still <strong>Planned</strong>.</li>
-      <li><strong>Pilot</strong>: a trial, whatever the number of sites.</li>
-      <li><strong>Unconfirmed</strong>: it once ran, but nothing since 2020 shows it running.</li>
-      <li><strong>Discontinued</strong>: a source says it stopped. Silence is not evidence.</li>
-      <li>Country counts are In use plus Rolling out, with pilots beside them. A country counts for every type a row lists, so a second type goes in only at the same status.</li>
-      </ul>
-      <p><code>latest_evidence</code> is the date the facts refer to. A strategy published in 2022 using 2020 data is 2020.</p>
-      <p><code>sites_connected</code> counts sites on the system itself, not a wider programme it belongs to.</p>
-      <h3 id="rules-for-every-sector-owner">Owner</h3>
-      <p>Only where a source names the owner, as a "system owner" column does. Governing, funding, using or launching a system, or a copyright line, is not owning it.</p>
-      <h3 id="rules-for-every-sector-products">Products</h3>
-      <p>A lookup, not a dataset: a product joins it when a second country uses it, is corrected when a source contradicts it, and is not checked on a schedule. Its developer, country and licence are copied into each row by script.</p>
-      <h3 id="rules-for-every-sector-collecting-a-country">Collecting a country</h3>
-      <ol>
-      <li>All types together: one strategy or audit often covers several. Search the catalogue by function and by local system name, in the country's languages, then the web.</li>
-      <li>Best sources, in order: audits and contracts; ministry strategies and budgets; funder project papers; press; supplier pages.</li>
-      <li>For each system, search again for its successor, supplier, funder and latest news.</li>
-      <li>Read the record before using it, not only the matching passage. A claim goes in only if a cited source says it.</li>
-      <li>Never infer the owner from the user, nor the supplier from the product's developer.</li>
-      <li>Keep a checklist of every type: what was searched, what was found or not.</li>
-      <li>Every quote taken as evidence is tested against its source by a script. A second reader opens the pages the script cannot, and settles whether the words support the claim.</li>
-      </ol>
-      <h3 id="rules-for-every-sector-pieces">Pieces</h3>
-      <p>A <strong>piece</strong> is one system named in one held record, with whatever else that record says of it. A model finds them, and a script tests each quote against the record. A piece joins a row by country and name, and fills only blank cells, once the record has been opened again and the piece confirmed.</p>
-      <h3 id="rules-for-every-sector-public-registers">Public registers</h3>
-      <p>We checked what public registers of systems say, by country. <strong>They add little.</strong> DHIS2's list names 47 of the 54 and OpenMRS's 35, without saying which system or sector. OpenMRS's list of version 3 sites names four national systems. DPI Map covers identity, payments and data exchange only. OpenMRS's Atlas needs a login, and WHO's Digital Health Atlas did not answer.</p>
-      <h3 id="rules-for-every-sector-a-new-row-from-pieces">A new row from pieces</h3>
-      <p>Pieces do not make a row by themselves. Whoever collects the country groups its pieces by system, reads the records, and writes the row under the rules above. <strong>A partial row is allowed</strong>: name, country, type, status and one source, the rest blank.</p>
-      <h2 id="health">Health</h2>
-      <p><em>Status: 926 rows in all 54 countries; published 31 December 2026, in the one sector systems table since 1 January 2027.</em></p>
-      <p>Extends <a href="#rules-for-every-sector">Rules for every sector</a>, whose rules on rows, status, owner, pieces and collecting stand.</p>
-      <p><strong>What belongs</strong>: a public system whose main job is to manage health services: counting what they do, keeping their records, or running their staff, supplies, laboratories, regulation and insurance.</p>
-      <h3 id="health-the-types">The types</h3>
+      <h2 id="how-systems-are-classified">How systems are classified</h2>
+      <p>Every system has a <strong>type</strong>, which says what it does in the terms of its own sector, such as <em>Patient records</em> or <em>Land registration</em>. The types are listed by sector below. A system doing two jobs can have two types.</p>
+      <p>Every system also has a <strong>function</strong>, which uses the same words for all sectors, such as <em>Statistics</em>, <em>Registers</em> or <em>Payments and finance</em>. Use it to compare one sector with another.</p>
+      <p>We classify a system by what the evidence shows it doing, whatever its name or its supplier says.</p>
+      <h2 id="what-the-status-means">What the status means</h2>
       <table>
       <thead>
       <tr>
-      <th>system_type</th>
-      <th>function</th>
-      <th>Includes</th>
-      <th>Excludes</th>
+      <th>Status</th>
+      <th>Meaning</th>
       </tr>
       </thead>
       <tbody>
       <tr>
-      <td>Routine health statistics</td>
-      <td>Statistics</td>
-      <td>Totals reported by facilities and compiled nationally</td>
-      <td>Records of individual patients</td>
+      <td>Planned</td>
+      <td>Announced, ordered or being built, but not yet shown working with real data</td>
       </tr>
       <tr>
-      <td>Patient records</td>
-      <td>Individual records</td>
-      <td>The clinical record of an individual patient</td>
-      <td>Systems whose main job is running a hospital</td>
+      <td>Pilot</td>
+      <td>On trial, however many places are taking part</td>
       </tr>
       <tr>
-      <td>Hospital administration</td>
-      <td>Administration</td>
-      <td>Admissions, beds, billing, appointments, stock inside a hospital</td>
-      <td>National supply chain</td>
+      <td>Rolling out</td>
+      <td>Working with real data, and still being extended to more places</td>
       </tr>
       <tr>
-      <td>Community health</td>
-      <td>Service delivery</td>
-      <td>Tools used by community health workers, and the reporting from them</td>
-      <td>Facility reporting</td>
+      <td>In use</td>
+      <td>Working with real data</td>
       </tr>
       <tr>
-      <td>Disease surveillance</td>
-      <td>Surveillance and alerts</td>
-      <td>Case and outbreak alerts and notifications</td>
-      <td>Routine monthly totals</td>
+      <td>Unconfirmed</td>
+      <td>It ran once, but we found nothing from 2020 or later showing that it still does</td>
       </tr>
       <tr>
-      <td>Health workforce</td>
-      <td>Workforce</td>
-      <td>Registers, posting, training or payroll of health staff</td>
-      <td>General civil service payroll</td>
-      </tr>
-      <tr>
-      <td>Supply chain and logistics</td>
-      <td>Supplies</td>
-      <td>Ordering, stock and delivery of medicines between levels</td>
-      <td>Stock inside one hospital</td>
-      </tr>
-      <tr>
-      <td>Medicines regulation</td>
-      <td>Regulation and inspection</td>
-      <td>Product registration, licensing, inspection, safety reports</td>
-      <td>Supply chain</td>
-      </tr>
-      <tr>
-      <td>Laboratory</td>
-      <td>Service delivery</td>
-      <td>Samples, tests and results</td>
-      <td>Laboratories outside health</td>
-      </tr>
-      <tr>
-      <td>Facility registry</td>
-      <td>Registers</td>
-      <td>A maintained official list of facilities with unique codes</td>
-      <td>A PDF list</td>
-      </tr>
-      <tr>
-      <td>Health insurance and claims</td>
-      <td>Payments and finance</td>
-      <td>Membership, claims and payment</td>
-      <td>Billing inside one hospital</td>
-      </tr>
-      <tr>
-      <td>Disease programme case management</td>
-      <td>Individual records</td>
-      <td>Named patients followed by one programme, such as HIV or tuberculosis</td>
-      <td>Programme totals</td>
+      <td>Discontinued</td>
+      <td>A source says it has stopped</td>
       </tr>
       </tbody>
       </table>
-      <p><strong>Twelve types.</strong></p>
-      <h3 id="health-the-tests">The tests</h3>
-      <p><strong>By what it does, not by product.</strong> DHIS2 is software, not a type. It usually runs routine statistics, and the same software can run surveillance, logistics or case management. Each separately named system built on it is a row, typed by its own job.</p>
-      <p><strong>Patient records or hospital administration.</strong> Many hospital systems do both.</p>
-      <ol>
-      <li>Clinical record is the main job: <code>Patient records</code>.</li>
-      <li>Running the hospital is the main job: <code>Hospital administration</code>.</li>
-      <li>Both, and other facilities can open the records in practice: <code>Patient records|Hospital administration</code>.</li>
-      <li>Both, but records stay inside each hospital: <code>Hospital administration</code>, and <code>description</code> says it holds patient records.</li>
-      </ol>
-      <p><strong>Patient records or one programme's patients.</strong> A system that follows named patients for one disease is <code>Disease programme case management</code>, however many facilities use it.</p>
-      <p><strong>Statistics or surveillance.</strong> Totals sent in on a monthly timetable are <code>Routine health statistics</code>. Alerts and notifications of cases or outbreaks as they arise are <code>Disease surveillance</code>.</p>
-      <h3 id="health-out">Out</h3>
+      <p><em>Rolling out</em> and <em>In use</em> both need evidence from 2020 or later. When we count the countries that have a type of system, we count these two together and show pilots separately.</p>
+      <p><strong>Latest evidence</strong> is the date the facts refer to, which can be earlier than the date they were published. A 2022 report using 2020 figures is dated 2020.</p>
+      <h2 id="who-is-behind-a-system">Who is behind a system</h2>
+      <p>These columns are filled only where a source says so. We do not guess one from another.</p>
       <ul>
-      <li>Births and deaths notification: in identity, under civil registration.</li>
-      <li>Immunisation registries, health information exchanges, blood banks and equipment maintenance.</li>
-      <li>Telemedicine and other tools that deliver care: they are not management systems.</li>
+      <li><strong>Owner</strong>: has the legal or stated right to the system. Using it, paying for it or launching it is not owning it.</li>
+      <li><strong>Manager</strong>: runs it from day to day.</li>
+      <li><strong>Supplier</strong>: was contracted to provide or build it.</li>
+      <li><strong>Developer</strong>: makes the software product it is built on, and may have had no part in the country's system.</li>
+      <li><strong>Implementer</strong>: installs it and trains the people who use it.</li>
+      <li><strong>Funder</strong>: pays for it.</li>
       </ul>
-      <h3 id="health-columns">Columns</h3>
-      <ul>
-      <li><strong><code>record_reach</code></strong>, where a patient's record can be opened, is collected for patient records only: One facility; Same network or programme; Any connected facility; Nationwide. It needs a source saying records are shared in practice; plans do not count.</li>
-      <li><strong><code>service_level</code></strong>: Community; Clinic; Hospital.</li>
-      <li><strong><code>data_held</code></strong>: Service counts; Case reports; Clinical records; Stock; Staff; Facilities; Insurance members; Payments; Licences.</li>
-      <li><strong><code>update_frequency</code></strong> and <strong><code>record_level</code></strong> are shared with the other sectors. At least one of these last four is filled for 729 of the 926 rows; a blank means the sources we hold do not say.</li>
-      </ul>
-      <h3 id="health-what-was-found">What was found</h3>
-      <p>Collected by 31 December 2026: 926 systems, 657 of them in use or rolling out.</p>
+      <h2 id="gaps-and-doubts">Gaps and doubts</h2>
+      <p><strong>A blank means we found no source.</strong> It does not mean "no". In the same way, if a country has no row for a type of system, we did not find one; it may still exist.</p>
+      <p><strong>Confidence</strong> says how well each row is supported. <em>High</em> means at least two independent sources, one of them recent. <em>Low</em> means a single source, or only the supplier's word. <em>Medium</em> is anything between. Doubts and conflicting figures are explained in the row's comments.</p>
+      <h2 id="where-the-information-comes-from">Where the information comes from</h2>
+      <p>We search our own <a href="../../catalogue/">catalogue</a> and the web for every type of system in every country, in the languages used there. We prefer audits and contracts, then government strategies and budgets, funders' project papers, the press, and last of all suppliers' own pages.</p>
+      <p>Every row lists its sources, so you can check it. Quotations taken as evidence are tested against the source, and a second reader checks that they support what the row says. Much of this work is done by AI models under written rules; <a href="../quality-assurance/">Quality assurance</a> explains the checks.</p>
+      <h2 id="health">Health</h2>
+      <p>Systems whose main job is managing health services. Tools that deliver care, such as telemedicine, are left out. Notification of births and deaths is under identity.</p>
       <table>
       <thead>
       <tr>
       <th>Type</th>
-      <th>Countries with one in use or rolling out</th>
+      <th>What it covers</th>
       </tr>
       </thead>
       <tbody>
       <tr>
       <td>Routine health statistics</td>
-      <td>52</td>
-      </tr>
-      <tr>
-      <td>Supply chain and logistics</td>
-      <td>49</td>
-      </tr>
-      <tr>
-      <td>Disease surveillance</td>
-      <td>45</td>
-      </tr>
-      <tr>
-      <td>Medicines regulation</td>
-      <td>36</td>
+      <td>Regular totals reported by clinics and hospitals and added up nationally</td>
       </tr>
       <tr>
       <td>Patient records</td>
-      <td>36</td>
-      </tr>
-      <tr>
-      <td>Disease programme case management</td>
-      <td>36</td>
-      </tr>
-      <tr>
-      <td>Laboratory</td>
-      <td>34</td>
-      </tr>
-      <tr>
-      <td>Health workforce</td>
-      <td>33</td>
-      </tr>
-      <tr>
-      <td>Health insurance and claims</td>
-      <td>32</td>
-      </tr>
-      <tr>
-      <td>Community health</td>
-      <td>26</td>
+      <td>The medical records of individual patients</td>
       </tr>
       <tr>
       <td>Hospital administration</td>
-      <td>26</td>
+      <td>Admissions, beds, appointments, billing and stock inside a hospital</td>
+      </tr>
+      <tr>
+      <td>Community health</td>
+      <td>Tools used by community health workers, and their reports</td>
+      </tr>
+      <tr>
+      <td>Disease surveillance</td>
+      <td>Alerts and notifications of cases and outbreaks as they happen</td>
+      </tr>
+      <tr>
+      <td>Health workforce</td>
+      <td>Registers, posting, training and pay of health staff</td>
+      </tr>
+      <tr>
+      <td>Supply chain and logistics</td>
+      <td>Ordering, storing and delivering medicines and supplies</td>
+      </tr>
+      <tr>
+      <td>Medicines regulation</td>
+      <td>Approving and licensing medicines, inspections and safety reports</td>
+      </tr>
+      <tr>
+      <td>Laboratory</td>
+      <td>Samples, tests and results</td>
       </tr>
       <tr>
       <td>Facility registry</td>
-      <td>24</td>
+      <td>The official list of health facilities, each with its own code</td>
+      </tr>
+      <tr>
+      <td>Health insurance and claims</td>
+      <td>Membership, claims and payments</td>
+      </tr>
+      <tr>
+      <td>Disease programme case management</td>
+      <td>Named patients followed by one programme, such as HIV or tuberculosis</td>
       </tr>
       </tbody>
       </table>
-      <ul>
-      <li><strong>DHIS2 is nearly everywhere</strong>: 53 of the 54 countries have at least one system in use or rolling out that is built on it.</li>
-      <li><strong>Sharing of patient records is rarely shown.</strong> Of 66 patient record systems in use or rolling out, a source says how far records can be opened for nine.</li>
-      <li><strong>Who is behind a system is often unstated.</strong> Of the 657, a source names a funder for 260, a supplier for 125 and an owner for 31.</li>
-      </ul>
+      <p><strong>Patient records or hospital administration?</strong> Many hospital systems do both. We list one as both only where other facilities can open the patient's record. If records stay inside each hospital, it is <em>Hospital administration</em>.</p>
       <h2 id="education">Education</h2>
-      <p><em>Status: published 31 December 2026; in the one sector systems table since 1 January 2027.</em></p>
-      <p>Extends <a href="#rules-for-every-sector">Rules for every sector</a>, whose rules on rows, status, owner, pieces and collecting stand. This note settles what is different about education.</p>
-      <h3 id="education-an-emis-is-not-a-census">An EMIS is not a census</h3>
-      <p><strong>Many systems called an EMIS are an annual school census</strong>. The type records what a system does, never what it is called.</p>
-      <p>A system is <code>Education management (EMIS)</code> only if a source shows both:</p>
-      <ol>
-      <li><strong>Regular</strong>: schools, or offices on their behalf, update it during the school year as routine, at least once a term.</li>
-      <li><strong>Broad</strong>: it holds at least two of these four:<ul>
-      <li>administration: enrolment, staff, buildings, money</li>
-      <li>attendance, of pupils or teachers</li>
-      <li>learning outcomes: marks, assessments, examination results</li>
-      <li>pupil movement: transfers, repetition, dropping out</li>
-      </ul>
-      </li>
-      </ol>
-      <p>Anything else is typed by what it does: a yearly count is <code>Annual education census</code>, a pupil register or attendance tool standing alone is <code>Learner and school records</code>.</p>
-      <ul>
-      <li><strong>Not evidence of regular updating</strong>: the name, being online, dashboards that are read daily, tablets for the census, or a claim of "real-time data" about a system not yet running.</li>
-      <li><strong>What shows regular updating without the word "termly"</strong>: a ministry's standing instruction to schools to update a running system during the year (say in <code>comments</code> that it is the requirement, and any source on compliance), or schools recording admissions, transfers, attendance or marks in it as they happen.</li>
-      <li><strong>What it was built for does not matter, meals apart</strong>: Cameroon's SchoolMap, built to take fees, passes. A school meals tool counts pupils to plan food and stays <code>School supplies and meals</code>.</li>
-      <li><strong>Two counts a year of enrolment alone are a census.</strong> So is a termly return of enrolment alone; <code>update_frequency</code> records the difference.</li>
-      <li><strong>An EMIS that also carries the census</strong> takes both types, EMIS first.</li>
-      <li><strong>In doubt, census.</strong> Where a running system is called an EMIS and no source shows how often it is updated, it is <code>Annual education census</code> if it produces the yearbook, with <code>confidence</code> Low and the gap stated in <code>comments</code>. If it produces no yearbook and holds named pupils, it is <code>Learner and school records</code>.</li>
-      <li><strong>A planned system</strong> is typed by what its contract or project paper says it will hold and how often. Where no source says, a planned system called an EMIS keeps that type at <code>confidence</code> Low, with the gap in <code>comments</code>: planned systems are in no country count. The census it is to replace keeps its own row.</li>
-      </ul>
-      <h3 id="education-the-types">The types</h3>
+      <p>Systems that manage schools, colleges and universities. Learning platforms, online teaching and library systems are left out.</p>
       <table>
       <thead>
       <tr>
-      <th>system_type</th>
-      <th>Includes</th>
-      <th>Excludes</th>
+      <th>Type</th>
+      <th>What it covers</th>
       </tr>
       </thead>
       <tbody>
       <tr>
       <td>Annual education census</td>
-      <td>A yearly count of schools, pupils and staff, and the statistics compiled from it, whatever it is called. StatEduc is usually this</td>
-      <td>Anything updated through the year that passes the EMIS test</td>
+      <td>A yearly count of schools, pupils and staff, and the statistics made from it</td>
       </tr>
       <tr>
       <td>Education management (EMIS)</td>
-      <td>Regular and broad, by the test above, at any level of education</td>
-      <td>A census called an EMIS; one school's own software</td>
+      <td>A system updated through the school year and covering several sides of school life</td>
       </tr>
       <tr>
       <td>Learner and school records</td>
-      <td>A separately named system that does part of an EMIS's work and fails its test: a register giving pupils permanent numbers, an attendance tool, software a public body chose for many schools to run themselves, tracking of graduates</td>
-      <td>The same functions inside an EMIS, which get no row; a product sold to schools one by one</td>
+      <td>A separate register of pupils, attendance tool or school administration system that does only part of an EMIS's work</td>
       </tr>
       <tr>
       <td>Examinations and assessment</td>
-      <td>Candidate registration, marking, results, national learning assessments</td>
-      <td>A page that only displays results</td>
+      <td>Registering candidates, marking, results and national learning assessments</td>
       </tr>
       <tr>
       <td>Admissions and placement</td>
       <td>Applying for and allocating places in schools, colleges and universities</td>
-      <td>One university's own admissions</td>
       </tr>
       <tr>
       <td>Teacher management</td>
-      <td>Registration, posting, training or payroll of teachers</td>
-      <td>General civil service payroll</td>
+      <td>Registration, posting, training and pay of teachers</td>
       </tr>
       <tr>
       <td>Student finance</td>
-      <td>Scholarships, bursaries, loans, grants paid by pupil numbers, and school fees paid through a public platform</td>
-      <td>General treasury systems</td>
+      <td>Scholarships, loans, grants and school fees paid through a public platform</td>
       </tr>
       <tr>
       <td>Qualifications and certificates</td>
-      <td>Registers of qualifications; checking a certificate is genuine</td>
-      <td>Examination results before a certificate is issued</td>
+      <td>Registers of qualifications, and checks that a certificate is genuine</td>
       </tr>
       <tr>
       <td>School registry and mapping</td>
-      <td>Maintained official list of schools with codes or map positions; tracking of school buildings and their construction</td>
-      <td>A PDF list; a one-off survey</td>
+      <td>The official list of schools, with codes or map positions, and tracking of school buildings</td>
       </tr>
       <tr>
       <td>Inspection and licensing</td>
-      <td>Inspection, quality checks, registering and licensing schools</td>
-      <td>Teacher licensing: Teacher management</td>
+      <td>Inspecting, registering and licensing schools</td>
       </tr>
       <tr>
       <td>School supplies and meals</td>
-      <td>Textbooks, equipment, school feeding</td>
-      <td>One donor's own stock system</td>
+      <td>Textbooks, equipment and school feeding</td>
       </tr>
       </tbody>
       </table>
-      <p><strong>Eleven types, against twelve in health.</strong> Learner registers, school administration and attendance were three types in the first draft. They are regular features of an EMIS, so inside one they are recorded in <code>data_held</code> and <code>record_level</code>, not as rows or second types. The one type kept for them is for countries where such a system stands alone, as a pupil number can without any EMIS behind it. If it later grows to pass the test, its type changes to EMIS.</p>
-      <p><strong>Out</strong>: learning platforms and digital content, online teaching, library systems, research data portals, dashboards that only display another system's data, exchanges between systems, national ID, and paper systems.</p>
-      <p><strong>Higher and technical education are levels, not types.</strong> A higher education management system passes or fails the same test as a school one, and an annual university count is a census. <code>education_level</code> tells them apart.</p>
-      <h3 id="education-four-columns-that-are-evidence-for-the-type">Four columns that are evidence for the type</h3>
-      <p>Collected for education first; shared by every sector since the tables joined. Each is evidence for the type, so a reader can apply a stricter or looser test than ours.</p>
-      <table>
-      <thead>
-      <tr>
-      <th>Column</th>
-      <th>Values</th>
-      </tr>
-      </thead>
-      <tbody>
-      <tr>
-      <td>service_level</td>
-      <td>Pre-primary; Primary; Secondary; Technical and vocational; Higher</td>
-      </tr>
-      <tr>
-      <td>update_frequency</td>
-      <td>Once a year; Twice a year; Each term or quarter; Monthly or more often</td>
-      </tr>
-      <tr>
-      <td>data_held</td>
-      <td>Administration; Attendance; Learning outcomes; Pupil movement</td>
-      </tr>
-      <tr>
-      <td>record_level</td>
-      <td>Site totals; Named individuals</td>
-      </tr>
-      </tbody>
-      </table>
-      <p>A check then enforces the test: a running system typed EMIS needs <code>update_frequency</code> of Each term or quarter, or more often, and two values in <code>data_held</code>, each with a quote in the evidence file. <code>record_reach</code> stays for patient records only.</p>
-      <h3 id="education-what-was-found">What was found</h3>
-      <p><strong>26 countries have an EMIS in use or rolling out; in 27 only a census was found, often one called an EMIS.</strong> Kenya has neither: it keeps a register of pupils. Of the 26, 13 cover most or all of the schools the system is meant for.</p>
-      <ul>
-      <li><strong>Closest calls</strong>: Eswatini (termly returns are shown, what they contain is not), South Sudan's SAMS (no sign of reports arriving after March 2026), Tunisia's Madrassati (few primary schools upload absences) and Tanzania's PReM (a pupil register that also holds results). Each row's <code>comments</code> give the doubt.</li>
-      <li><strong>State systems</strong>: Nigeria's EMIS rows are states'; the federal system is a census.</li>
-      <li><strong>StatEduc is a census product</strong>: it is in nine countries, and none of them passes on the strength of it.</li>
-      </ul>
-      <h3 id="education-what-this-leaves-alone">What this leaves alone</h3>
-      <p>The maturity assessment's education indicator places a country at stage 3 when the census is run through the ministry's information system. That ladder stands: it already separates a census (3) from learner records (4). The dataset will show which stage 3 countries have only a census.</p>
-      <h2 id="identity-and-civil-registration">Identity and civil registration</h2>
-      <p><em>Status: 726 rows in all 54 countries, in the one published table since 1 January 2027.</em></p>
-      <p>Extends <a href="#rules-for-every-sector">Rules for every sector</a>, whose rules on rows, status, owner, pieces and collecting stand. These systems sit with interior, transport, telecoms and electoral bodies.</p>
-      <p><strong>What belongs</strong>: a public system whose main job is to record who a person is, prove it, or issue a document that depends on it.</p>
-      <h3 id="identity-and-civil-registration-the-types">The types</h3>
-      <table>
-      <thead>
-      <tr>
-      <th>system_type</th>
-      <th>function</th>
-      <th>Includes</th>
-      <th>Excludes</th>
-      </tr>
-      </thead>
-      <tbody>
-      <tr>
-      <td>Civil registration</td>
-      <td>Registers</td>
-      <td>Births, deaths, marriages, divorces; notification of births and deaths from health facilities; digitised registers and certificates</td>
-      <td>Health statistics on births and deaths</td>
-      </tr>
-      <tr>
-      <td>Population register</td>
-      <td>Individual records</td>
-      <td>One record for each resident of any age, kept current from births, deaths and moves</td>
-      <td>A register of adult card holders; a census; a social registry</td>
-      </tr>
-      <tr>
-      <td>National ID</td>
-      <td>Individual records</td>
-      <td>Enrolment, unique number, the ID database, card production and issue; residents' ID from the same system</td>
-      <td>A sector's own number</td>
-      </tr>
-      <tr>
-      <td>Biometric matching</td>
-      <td>Identity checks</td>
-      <td>A separately named fingerprint, face or iris matching system that serves more than one register or agency</td>
-      <td>Matching inside one system; police fingerprint systems</td>
-      </tr>
-      <tr>
-      <td>Authentication and digital ID</td>
-      <td>Identity checks</td>
-      <td>Online or offline identity checks for other bodies, eKYC, single sign-on, mobile ID, ID wallets</td>
-      <td>A service portal's own login; a bank's or start-up's product</td>
-      </tr>
-      <tr>
-      <td>Electronic signatures and certificates</td>
-      <td>Identity checks</td>
-      <td>National public key infrastructure, certification authorities, public signature services</td>
-      <td>Website certificates; the signing feature of one system</td>
-      </tr>
-      <tr>
-      <td>Passports and travel documents</td>
-      <td>Service delivery</td>
-      <td>Passport application, production and issue; consular cards; refugee travel documents</td>
-      <td>Checking passports at a border</td>
-      </tr>
-      <tr>
-      <td>Visas and residence permits</td>
-      <td>Service delivery</td>
-      <td>E-visas, travel authorisations, residence and work permits, foreigners' ID</td>
-      <td>Citizens' ID</td>
-      </tr>
-      <tr>
-      <td>Border control</td>
-      <td>Regulation and inspection</td>
-      <td>Entry and exit records, watch lists, e-gates, advance passenger data</td>
-      <td>Customs and cargo</td>
-      </tr>
-      <tr>
-      <td>Refugee and asylum registration</td>
-      <td>Individual records</td>
-      <td>Registration, status and ID of refugees, asylum seekers and stateless people, by a state or UNHCR</td>
-      <td>Aid distribution; lists of displaced people held for aid alone</td>
-      </tr>
-      <tr>
-      <td>Voter registration</td>
-      <td>Individual records</td>
-      <td>The electoral register, its biometric enrolment, and voter checks at polling stations</td>
-      <td>Vote counting and results</td>
-      </tr>
-      <tr>
-      <td>Driving licences and vehicles</td>
-      <td>Service delivery</td>
-      <td>Driving licences, vehicle registration, number plates</td>
-      <td>Traffic fines, road tolls and vehicle tax standing alone</td>
-      </tr>
-      <tr>
-      <td>SIM and bank customer registration</td>
-      <td>Individual records</td>
-      <td>A national or industry-wide register tying SIM cards or bank accounts to identified people</td>
-      <td>One operator's or bank's own customer records</td>
-      </tr>
-      </tbody>
-      </table>
-      <p><strong>Thirteen types.</strong> <code>Identity checks</code> is a new shared function: proving that a person is who they claim to be. <code>Registers</code> widens from sites and qualifications to take civil registration.</p>
-      <h3 id="identity-and-civil-registration-the-tests">The tests</h3>
-      <p><strong>Biometrics is a feature before it is a type.</strong> Most ID, passport and voter systems match fingerprints. Inside one of them it is <code>Biometrics</code> in <code>data_held</code>, not a row or a second type, as learner registers are inside an EMIS. Only a matching system that stands apart and serves several is <code>Biometric matching</code>.</p>
-      <p><strong>National ID or population register.</strong> Typed by what it does, never by its name.</p>
+      <p><strong>When is an EMIS an EMIS?</strong> Many systems called an education management information system, or EMIS, are really a school census held once a year. We use the type <em>Education management (EMIS)</em> only where sources show both of these:</p>
       <ol>
-      <li>It records people of all ages, children included.</li>
-      <li>It is updated from births and deaths as routine.</li>
+      <li>It is updated during the school year, at least once a term.</li>
+      <li>It holds at least two of these: administration (enrolment, staff, buildings, money); attendance; learning outcomes, such as marks and examination results; and pupils' movement, such as transfers and dropping out.</li>
       </ol>
-      <p>Both: <code>Population register</code>. Otherwise <code>National ID</code>. A single system that passes both and issues the ID takes <code>National ID|Population register</code>. In doubt, <code>National ID</code>, with <code>confidence</code> Low and the gap in <code>comments</code>.</p>
-      <p><strong>"Digital ID" names three things.</strong> A chip card or an enrolment database is <code>National ID</code>; a means of proving identity to another body is <code>Authentication and digital ID</code>; an app that shows a picture of the card is neither, and goes in the card system's <code>description</code>.</p>
-      <p><strong>A card is not a system.</strong> The row is the system that issues it; the card's name goes in <code>other_names</code>. One system issuing both ID cards and passports is one row with both types.</p>
-      <p><strong>Two systems or one.</strong> Civil registration and ID run by one agency are two rows unless a source says they share one system. A link between them is not a merger.</p>
-      <h3 id="identity-and-civil-registration-out">Out</h3>
-      <ul>
-      <li>Tax numbers, social registries, pupil numbers, health insurance membership, payroll biometrics: each belongs to its own sector.</li>
-      <li>Business registers and business, trade or professional licences: a business sector later. Health's and education's are already in theirs.</li>
-      <li>Criminal records, police fingerprint systems, firearms licences, prisoner records: a justice and policing sector later.</li>
-      <li>Land and address registers, data exchange platforms, general service portals.</li>
-      <li>Private identity companies' products, unless a public body runs its service on one.</li>
-      </ul>
-      <h3 id="identity-and-civil-registration-columns">Columns</h3>
-      <p>No new column is needed for the types. Values added:</p>
-      <ul>
-      <li><strong><code>service_level</code></strong>: Local office; Health facility; National office; Abroad. Where people are registered or served.</li>
-      <li><strong><code>data_held</code></strong>: Personal details; Biometrics; Vital events; Documents issued; Crossings; Identity checks; Vehicles.</li>
-      <li><strong><code>record_level</code></strong>: Named individuals, nearly always.</li>
-      <li><strong><code>update_frequency</code></strong>: worth having for voter registers, which are often revised once an election; the present values lack <code>Less than once a year</code>.</li>
-      </ul>
-      <p><strong>One shared pair added: <code>people_registered</code> and <code>people_date</code>.</strong> The fact readers will want is how many people a register holds, and <code>sites_connected</code> cannot say it. It suits learner registers and health insurance too, so it belongs to no one sector.</p>
-      <h3 id="identity-and-civil-registration-what-is-already-held">What is already held</h3>
-      <p>Distinct countries and names in 13 maturity studies, sorted by words in the name. Names repeat under different spellings and some are laws or cards, so these show where evidence is, not how many systems exist.</p>
+      <p>If a running system does not meet both, we classify it by what it does, usually as a census. A planned system is classified by what its plans say it will do.</p>
+      <h2 id="identity-and-civil-registration">Identity and civil registration</h2>
+      <p>Systems that record who a person is, prove it, or issue a document that depends on it. Tax numbers, pupil numbers and insurance membership belong to their own sectors. Police and criminal records are left out.</p>
       <table>
       <thead>
       <tr>
       <th>Type</th>
-      <th>Countries</th>
-      <th>Names</th>
+      <th>What it covers</th>
       </tr>
       </thead>
       <tbody>
       <tr>
-      <td>National ID</td>
-      <td>54</td>
-      <td>642</td>
-      </tr>
-      <tr>
       <td>Civil registration</td>
-      <td>51</td>
-      <td>315</td>
-      </tr>
-      <tr>
-      <td>Voter registration</td>
-      <td>48</td>
-      <td>179</td>
-      </tr>
-      <tr>
-      <td>Authentication and digital ID</td>
-      <td>48</td>
-      <td>428</td>
-      </tr>
-      <tr>
-      <td>Refugee and asylum registration</td>
-      <td>38</td>
-      <td>91</td>
-      </tr>
-      <tr>
-      <td>Electronic signatures and certificates</td>
-      <td>33</td>
-      <td>132</td>
-      </tr>
-      <tr>
-      <td>SIM and bank customer registration</td>
-      <td>31</td>
-      <td>83</td>
+      <td>Births, deaths, marriages and divorces</td>
       </tr>
       <tr>
       <td>Population register</td>
-      <td>23</td>
-      <td>99</td>
+      <td>One record for every resident of any age, kept up to date from births and deaths</td>
+      </tr>
+      <tr>
+      <td>National ID</td>
+      <td>Enrolling people, giving them a number and issuing ID cards</td>
+      </tr>
+      <tr>
+      <td>Biometric matching</td>
+      <td>A separate system matching fingerprints, faces or irises for several registers or agencies</td>
+      </tr>
+      <tr>
+      <td>Authentication and digital ID</td>
+      <td>Ways for other organisations to check who someone is, including mobile ID and single sign-on</td>
+      </tr>
+      <tr>
+      <td>Electronic signatures and certificates</td>
+      <td>National services that let people sign documents electronically</td>
       </tr>
       <tr>
       <td>Passports and travel documents</td>
-      <td>16</td>
-      <td>26</td>
+      <td>Applying for, producing and issuing passports and other travel documents</td>
       </tr>
       <tr>
       <td>Visas and residence permits</td>
-      <td>10</td>
-      <td>15</td>
+      <td>Electronic visas, residence and work permits, and ID for foreigners</td>
       </tr>
       <tr>
       <td>Border control</td>
-      <td>9</td>
-      <td>19</td>
+      <td>Records of entry and exit, watch lists, electronic gates and advance passenger data</td>
+      </tr>
+      <tr>
+      <td>Refugee and asylum registration</td>
+      <td>Registration, status and ID of refugees, asylum seekers and stateless people</td>
+      </tr>
+      <tr>
+      <td>Voter registration</td>
+      <td>The electoral register, and checks on voters at polling stations</td>
       </tr>
       <tr>
       <td>Driving licences and vehicles</td>
-      <td>4</td>
-      <td>4</td>
+      <td>Driving licences, vehicle registration and number plates</td>
+      </tr>
+      <tr>
+      <td>SIM and bank customer registration</td>
+      <td>National or industry-wide registers linking SIM cards or bank accounts to identified people</td>
       </tr>
       </tbody>
       </table>
-      <p>Biometric matching is left out: nearly all the names matched were ID cards. No study has asked about the last four, so they need web searching in every country. The evidence store holds 6,587 records filed under digital identity; by title or summary about 186 mention passports, 161 borders, 38 visas and permits, 38 driving licences and 62 vehicle registration.</p>
-      <h3 id="identity-and-civil-registration-what-was-found">What was found</h3>
-      <p>Collected and read a second time on 1 January 2027: 726 systems, 558 in use or rolling out. In use or rolling out: passports in all 54 countries, national ID in 52 (not Burundi or DR Congo), civil registration in 47, a service by which others can check identity in 34, a population register in 18. Biometric matching has two rows, both South African: elsewhere matching sits inside another system. Supplier is named for 210 of the 558, funder for 107.</p>
-      <p>Second readers most often removed a manager or owner inferred from a launch or a law, a contract year given as a start year, and a publication date given as latest evidence.</p>
+      <p><strong>National ID or population register?</strong> A population register includes children and is routinely updated from births and deaths. If a source does not show both, we use <em>National ID</em>.</p>
+      <p><strong>What about biometrics?</strong> Most ID, passport and voter systems match fingerprints or faces. We record that under the data the system holds. <em>Biometric matching</em> is only for a separate system that serves several others.</p>
       <h2 id="agriculture-and-land">Agriculture and land</h2>
-      <p><em>Status: 809 rows in all 54 countries, in the one published table since 1 January 2027.</em></p>
-      <p>Extends <a href="#rules-for-every-sector">Rules for every sector</a>, whose rules on rows, status, owner, pieces and collecting stand. It takes in fisheries and irrigation.</p>
-      <p><strong>What belongs</strong>: a public system whose main job is to record land and the rights to it, or to support, count, trace or regulate farming, livestock and fishing.</p>
-      <p><strong>One sector, not two.</strong> One ministry often holds both, and farmer registers increasingly carry plots. <code>system_type</code> keeps them apart.</p>
-      <h3 id="agriculture-and-land-the-types">The types</h3>
+      <p>Systems that record land and the rights to it, or that support, count, trace or regulate farming, livestock and fishing. Forestry, mining, building permits and property tax are left out. So are private farming apps, unless a public body runs its service on one.</p>
       <table>
       <thead>
       <tr>
-      <th>system_type</th>
-      <th>function</th>
-      <th>Includes</th>
-      <th>Excludes</th>
+      <th>Type</th>
+      <th>What it covers</th>
       </tr>
       </thead>
       <tbody>
       <tr>
       <td>Land registration</td>
-      <td>Registers</td>
-      <td>Titles, deeds, leases, customary and occupancy certificates, mortgages on land; urban and rural</td>
-      <td>A mass titling campaign with no system behind it</td>
+      <td>Who holds the rights to land: titles, deeds, leases and customary certificates</td>
       </tr>
       <tr>
       <td>Cadastre and parcel mapping</td>
-      <td>Registers</td>
-      <td>Parcel boundaries, parcel numbers, survey plans</td>
-      <td>Mining cadastres; general base maps and geoportals</td>
+      <td>Where each piece of land is: boundaries, parcel numbers and survey plans</td>
       </tr>
       <tr>
       <td>State land and allocation</td>
-      <td>Administration</td>
-      <td>Applying for, allocating and leasing public land; ground rent</td>
-      <td>Property tax</td>
+      <td>Applying for, allocating and leasing public land</td>
       </tr>
       <tr>
       <td>Land use and soil</td>
-      <td>Statistics</td>
-      <td>Maintained national land use plans, soil and land cover information</td>
-      <td>Building permits; a one-off map</td>
+      <td>National land use plans, and soil and land cover information</td>
       </tr>
       <tr>
       <td>Farmer registry</td>
-      <td>Individual records</td>
-      <td>Farmers, holdings, herders and producer groups; farmer cards</td>
-      <td>One project's list of beneficiaries; a census</td>
+      <td>Lasting registers of farmers, farms, herders and producer groups</td>
       </tr>
       <tr>
       <td>Input subsidies and distribution</td>
-      <td>Supplies</td>
-      <td>Electronic vouchers, subsidised seed and fertiliser, state machinery hire</td>
-      <td>General cash transfers</td>
+      <td>Vouchers, subsidised seed and fertiliser, and state machinery hire</td>
       </tr>
       <tr>
       <td>Agricultural statistics</td>
-      <td>Statistics</td>
-      <td>Routine production and food stock reporting, maintained agricultural databases</td>
-      <td>A census or survey as an event</td>
+      <td>Regular reporting of production and food stocks</td>
       </tr>
       <tr>
       <td>Markets and warehouse receipts</td>
-      <td>Service delivery</td>
-      <td>Price information, commodity exchanges, warehouse receipts run or chosen by a public body</td>
-      <td>Private marketplaces</td>
+      <td>Prices, commodity exchanges, and receipts for crops held in store</td>
       </tr>
       <tr>
       <td>Crop and food security monitoring</td>
-      <td>Surveillance and alerts</td>
-      <td>Crop condition, drought, pest, locust and food security alerts</td>
-      <td>A global product nobody in government is shown to use; general weather forecasting</td>
+      <td>Warnings of drought, pests, crop failure and food shortage</td>
       </tr>
       <tr>
       <td>Animal health</td>
-      <td>Surveillance and alerts</td>
-      <td>Disease reports, veterinary laboratories, vaccination</td>
-      <td>One Health platforms run by health, already in that sector</td>
+      <td>Disease reports, veterinary laboratories and vaccination</td>
       </tr>
       <tr>
       <td>Livestock identification</td>
-      <td>Registers</td>
-      <td>Tags, brands, animal passports, movement permits</td>
-      <td>A private herd tool</td>
+      <td>Tags, brands, animal passports and movement permits</td>
       </tr>
       <tr>
       <td>Produce traceability</td>
-      <td>Regulation and inspection</td>
-      <td>Tracing cocoa, coffee, cotton, food and the like from plot to export, including for the EU deforestation rule</td>
-      <td>One exporter's own system; timber</td>
+      <td>Following products such as cocoa, coffee and cotton from farm to export</td>
       </tr>
       <tr>
       <td>Plant health and farm inputs control</td>
-      <td>Regulation and inspection</td>
-      <td>Plant health certificates (ePhyto), seed certification, pesticide and fertiliser licensing, licensing of crop traders and exporters by an agricultural regulator</td>
-      <td>A trade single window that only passes the certificate on</td>
+      <td>Plant health certificates, and control of seed, pesticides and fertiliser</td>
       </tr>
       <tr>
       <td>Extension and advice</td>
-      <td>Service delivery</td>
-      <td>Advice to farmers and tools for extension officers, run or chosen by a public body</td>
-      <td>Start-ups' and NGOs' own apps</td>
+      <td>Advice to farmers, and tools for the officers who give it</td>
       </tr>
       <tr>
       <td>Farm credit and insurance</td>
-      <td>Payments and finance</td>
-      <td>Public credit and insurance schemes' own systems</td>
-      <td>A bank's or insurer's product</td>
+      <td>Public credit and insurance schemes for farmers</td>
       </tr>
       <tr>
       <td>Fisheries</td>
-      <td>Regulation and inspection</td>
-      <td>Vessel registers and licences, vessel monitoring, catch and landing records</td>
-      <td>Ship registers in general</td>
+      <td>Fishing vessels, licences, vessel tracking and catches</td>
       </tr>
       <tr>
       <td>Irrigation</td>
-      <td>Administration</td>
-      <td>Scheme management, water allocation and water users' fees</td>
-      <td>Water supply; national hydrology</td>
+      <td>Managing irrigation schemes, sharing out water and collecting users' fees</td>
       </tr>
       </tbody>
       </table>
-      <p><strong>Seventeen types</strong>, against thirteen for identity: land has four. No new shared function is needed.</p>
-      <h3 id="agriculture-and-land-the-tests">The tests</h3>
-      <p><strong>An agricultural MIS is not a type.</strong> KIAMIS, ZIAMIS and NAMIS are named as management information systems and do two or three of these jobs. Type each by what a source shows in use: usually <code>Farmer registry|Input subsidies and distribution</code>. Same lesson as the EMIS. A system called an MIS that only compiles figures is <code>Agricultural statistics</code>.</p>
-      <p><strong>Registry or list.</strong> A farmer registry is meant to last beyond one season or project and to serve more than one programme. Otherwise it is a list inside the project's own system: no row, or <code>Input subsidies and distribution</code> if the project runs the public subsidy.</p>
-      <p><strong>Registration or cadastre.</strong> Registration holds who has the right; the cadastre holds where the parcel is. One system doing both is one row, <code>Land registration|Cadastre and parcel mapping</code>, and a source must show both in use. Two agencies with two systems are two rows, linked or not.</p>
-      <p><strong>Scanning is not a system.</strong> Digitised paper is a row only if staff register or search land in the result. A scanning project under way is <code>Planned</code> or <code>Rolling out</code>, by the usual status rule.</p>
-      <p><strong>A project is not a system.</strong> Land and agriculture come as large donor projects. The row is the system the project pays for; the project goes in <code>funder</code> and <code>comments</code>.</p>
-      <p><strong>Satellite work.</strong> Research maps, prototypes and training workshops are out. A monitoring system needs a ministry or agency shown to be issuing something from it regularly.</p>
-      <p><strong>States and provinces.</strong> Where land is a state power, a state's system is a row: Nigeria's states above all, and Ethiopia's regions. One row for each named state system with a source, with the state in <code>system_name</code>. A city's own land system is a row only where the city is the land authority.</p>
-      <p><strong>One product in many countries.</strong> FAO, AU-IBAR, and the plant health secretariat (IPPC) supply the same tools to many: ARIS, IDEA, the generic ePhyto system. Each national use is a row, <code>product</code> carries the tool, and being on a supplier's list shows registration, not use.</p>
-      <h3 id="agriculture-and-land-out">Out</h3>
-      <ul>
-      <li><strong>Forestry and timber</strong>: a later environment sector.</li>
-      <li><strong>Mining cadastres</strong>: a mining sector later.</li>
-      <li><strong>Building permits, property tax, addresses, water supply</strong>: housing, tax and local government later.</li>
-      <li><strong>National spatial data platforms and geoportals</strong>: general infrastructure, not a sector's.</li>
-      <li><strong>Private agritech</strong>, unless a public body runs its service on it.</li>
-      </ul>
-      <h3 id="agriculture-and-land-columns">Columns</h3>
-      <p>No column belongs to one sector, so these are values added and one shared set.</p>
-      <ul>
-      <li><strong><code>service_level</code></strong>: Farm or community; Local office; National office; Border or port; Market or warehouse.</li>
-      <li><strong><code>data_held</code></strong>: Land rights; Parcels; Farmers; Animals; Vessels; Crops and production; Inputs; Prices; Disease and pest reports; Certificates and licences; Payments.</li>
-      <li><strong><code>record_level</code></strong> gains <code>Individual items</code>: parcels, animals, vessels. Identity's vehicle registers fit it too.</li>
-      <li><strong><code>people_registered</code></strong>: farmers, for farmer registries. Never a count of parcels.</li>
-      <li><strong>One shared set added: <code>items_registered</code>, <code>items_unit</code>, <code>items_date</code>.</strong> How many titles, parcels, animals or vessels a system holds is the fact readers will want, and no present column can say it. It suits vehicles and school or clinic registers later, so it belongs to no one sector.</li>
-      </ul>
-      <h3 id="agriculture-and-land-what-was-found">What was found</h3>
-      <p>Collected and read a second time on 1 January 2027: 809 systems, 533 in use or rolling out. In use or rolling out: land registration in 40 countries, fisheries in 38, prices and markets in 34, a cadastre in 32, a farmer register in 28, irrigation in 7. Nigeria has 64 rows, most of them one state's land system. Supplier is named for 106 of the 533, funder for 147, and the World Bank is the funder named most.</p>
-      <p><strong>A farm project hides its system.</strong> The funder's papers name the project, and the system under it often has no name of its own. Where a source named a project as the payer, we looked up who finances the project.</p>
-      <p><strong>Least found</strong>: farm credit and insurance, produce traceability and irrigation. Each may be run by a bank, an exporter or a scheme that publishes little.</p>
-      <p>Second readers most often removed a manager inferred from a launch, a training or a partner's support, a publication date given as latest evidence, and high confidence resting on one source. They also lowered systems from in use to planned where a source showed only a launch.</p>
-      <h3 id="agriculture-and-land-what-was-held-before-collecting">What was held before collecting</h3>
-      <p>Counted on 1 January 2027 by words in the title and summary of the records we hold, kept only where the text also suggests a system. The word lists are rough, so these show where evidence is, not how many systems exist.</p>
-      <table>
-      <thead>
-      <tr>
-      <th>Type</th>
-      <th>Records</th>
-      <th>Countries</th>
-      </tr>
-      </thead>
-      <tbody>
-      <tr>
-      <td>Land registration, and cadastre</td>
-      <td>564</td>
-      <td>54</td>
-      </tr>
-      <tr>
-      <td>Livestock and animal health</td>
-      <td>48</td>
-      <td>26</td>
-      </tr>
-      <tr>
-      <td>Crop and food security monitoring</td>
-      <td>46</td>
-      <td>30</td>
-      </tr>
-      <tr>
-      <td>Farmer registry</td>
-      <td>41</td>
-      <td>25</td>
-      </tr>
-      <tr>
-      <td>Fisheries</td>
-      <td>38</td>
-      <td>21</td>
-      </tr>
-      <tr>
-      <td>State land and allocation</td>
-      <td>35</td>
-      <td>23</td>
-      </tr>
-      <tr>
-      <td>Input subsidies and distribution</td>
-      <td>26</td>
-      <td>15</td>
-      </tr>
-      <tr>
-      <td>Agricultural statistics</td>
-      <td>23</td>
-      <td>15</td>
-      </tr>
-      <tr>
-      <td>Irrigation</td>
-      <td>21</td>
-      <td>9</td>
-      </tr>
-      <tr>
-      <td>Extension and advice</td>
-      <td>16</td>
-      <td>11</td>
-      </tr>
-      <tr>
-      <td>Produce traceability</td>
-      <td>14</td>
-      <td>8</td>
-      </tr>
-      <tr>
-      <td>Markets and warehouse receipts</td>
-      <td>12</td>
-      <td>9</td>
-      </tr>
-      <tr>
-      <td>Plant health and farm inputs control</td>
-      <td>12</td>
-      <td>9</td>
-      </tr>
-      <tr>
-      <td>Farm credit and insurance</td>
-      <td>11</td>
-      <td>11</td>
-      </tr>
-      <tr>
-      <td>Land use and soil</td>
-      <td>11</td>
-      <td>9</td>
-      </tr>
-      </tbody>
-      </table>
-      <p>862 records in all. <strong>Land is two thirds of it.</strong> Two maturity studies on land also hold 335 system names across all 54 countries, with repeats, and some are mining or permit systems. The study of satellite data in farming holds 362 names, mostly satellites and research products that fail the test above.</p>
-      <p><strong>No study had asked about farmers, subsidies, livestock, fisheries or plant health</strong>, so every country was searched on the web for each.</p>
-      <h3 id="agriculture-and-land-outside-lists-used-as-leads">Outside lists used as leads</h3>
-      <p>Found by search on 1 January 2027; none read in full.</p>
-      <ul>
-      <li><strong>ePhyto</strong>: the IPPC publishes who is exchanging certificates. Its updates name Angola, Somalia and Ethiopia as live, and Liberia, Sierra Leone, Botswana, Malawi, Mauritius, Namibia and Zimbabwe as preparing (September 2026).</li>
-      <li><strong>Land</strong>: World Bank working paper 11100 (April 2025), a survey of registries with 25 African answers. It finds five African countries with a digital registry of national scope.</li>
-      <li><strong>Farming</strong>: FAO and ITU, <em>Status of digital agriculture in 47 sub-Saharan African countries</em> (2022); FAO on farmer registries in North Africa (2025).</li>
-      </ul>
+      <p><strong>Farmer registry or list?</strong> A registry is meant to outlast a single season or project and to serve more than one programme. One project's list of the people it helps is not a registry.</p>
+      <p><strong>Scanned land records</strong> count only once staff register or search for land in the system that holds them.</p>
+      <p><strong>States and provinces.</strong> Where a state or region controls its own land, as in Nigeria and Ethiopia, its land system has its own row.</p>
     </article>
 
     <div class="colophon">
       <strong>About this page</strong>
       <dl>
         <dt>Built</dt><dd class="mono">2027-01-02</dd>
-        <dt>Source</dt><dd><code>documentation/sector-systems*.md</code> &mdash; the page is that file, converted</dd>
+        <dt>Source</dt><dd><code>content/sector-systems.md</code> &mdash; the page is that file, converted</dd>
         <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></dd>
       </dl>
     </div>

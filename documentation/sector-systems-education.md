@@ -8,7 +8,7 @@ status: published 31 December 2026; in the one sector systems table since 1 Janu
 
 # Sector systems: education types
 
-Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. This note settles what is different about education.<!-- internal --> Its rows sit in the one master with health's (`sector-systems.md` → *One table*).<!-- /internal -->
+Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. This note settles what is different about education. Its rows sit in the one master with health's (`sector-systems.md` → *One table*).
 
 ## An EMIS is not a census
 
@@ -51,7 +51,7 @@ Anything else is typed by what it does: a yearly count is `Annual education cens
 
 **Eleven types, against twelve in health.** Learner registers, school administration and attendance were three types in the first draft. They are regular features of an EMIS *(Bill, 2026-12-31)*, so inside one they are recorded in `data_held` and `record_level`, not as rows or second types. The one type kept for them is for countries where such a system stands alone, as a pupil number can without any EMIS behind it. If it later grows to pass the test, its type changes to EMIS.
 
-**Out**: learning platforms and digital content, online teaching, library systems, research data portals, dashboards that only display another system's data, exchanges between systems<!-- internal --> (the `educationexchange` study)<!-- /internal -->, national ID, and paper systems.
+**Out**: learning platforms and digital content, online teaching, library systems, research data portals, dashboards that only display another system's data, exchanges between systems (the `educationexchange` study), national ID, and paper systems.
 
 **Higher and technical education are levels, not types.** A higher education management system passes or fails the same test as a school one, and an annual university count is a census. `education_level` tells them apart.
 
@@ -76,12 +76,10 @@ A check then enforces the test: a running system typed EMIS needs `update_freque
 - **State systems**: Nigeria's EMIS rows are states'; the federal system is a census.
 - **StatEduc is a census product**: it is in nine countries, and none of them passes on the strength of it.
 
-<!-- internal -->
 ## Keeping it up
 
 `system-pieces.py --sector education --nightly` reads new `dpi.mis` records about education, as for health (`DATASET-UPDATE.md` → *Sector systems*). It offers pieces and fills nothing until a session confirms them. Country drafts, evidence quotes and second readers' verdicts are in `prep/sector-systems-education/`, which is not in git.
-<!-- /internal -->
 
 ## What this leaves alone
 
-The maturity assessment's education indicator<!-- internal --> (`educationmis`)<!-- /internal --> places a country at stage 3 when the census is run through the ministry's information system. That ladder stands: it already separates a census (3) from learner records (4). The dataset will show which stage 3 countries have only a census.
+The maturity assessment's education indicator (`educationmis`) places a country at stage 3 when the census is run through the ministry's information system. That ladder stands: it already separates a census (3) from learner records (4). The dataset will show which stage 3 countries have only a census.

@@ -8,7 +8,7 @@ status: 809 rows in all 54 countries, in the one published table since 1 January
 
 # Sector systems: agriculture and land types
 
-Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. It takes in fisheries and irrigation.<!-- internal --> Sector value: `agriculture`, label "Agriculture and land". It spans two spending sectors in `lookups/finance-sectors.csv`: `agriculture` (04.2) and the lands part of `housing` (06).<!-- /internal -->
+Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. It takes in fisheries and irrigation. Sector value: `agriculture`, label "Agriculture and land". It spans two spending sectors in `lookups/finance-sectors.csv`: `agriculture` (04.2) and the lands part of `housing` (06).
 
 **What belongs**: a public system whose main job is to record land and the rights to it, or to support, count, trace or regulate farming, livestock and fishing.
 
@@ -72,7 +72,7 @@ No column belongs to one sector, so these are values added and one shared set.
 - **`data_held`**: Land rights; Parcels; Farmers; Animals; Vessels; Crops and production; Inputs; Prices; Disease and pest reports; Certificates and licences; Payments.
 - **`record_level`** gains `Individual items`: parcels, animals, vessels. Identity's vehicle registers fit it too.
 - **`people_registered`**: farmers, for farmer registries. Never a count of parcels.
-- **One shared set added: `items_registered`, `items_unit`, `items_date`.** How many titles, parcels, animals or vessels a system holds is the fact readers will want, and no present column can say it. It suits vehicles and school or clinic registers later, so it belongs to no one sector.<!-- internal --> The page shows it in the row's detail, so page weight is little affected.<!-- /internal -->
+- **One shared set added: `items_registered`, `items_unit`, `items_date`.** How many titles, parcels, animals or vessels a system holds is the fact readers will want, and no present column can say it. It suits vehicles and school or clinic registers later, so it belongs to no one sector. The page shows it in the row's detail, so page weight is little affected.
 
 ## What was found
 
@@ -82,9 +82,9 @@ Collected and read a second time on 1 January 2027: 809 systems, 533 in use or r
 
 **Least found**: farm credit and insurance, produce traceability and irrigation. Each may be run by a bank, an exporter or a scheme that publishes little.
 
-Second readers most often removed a manager inferred from a launch, a training or a partner's support, a publication date given as latest evidence, and high confidence resting on one source. They also lowered systems from in use to planned where a source showed only a launch.<!-- internal --> A training workshop in ARIS, EMA-i or GeNS is not use of it: several rows fell on that. The 206 offers from held records were then each opened: 83 confirmed in full or part, 123 refused, 87 cells filled. Five accepted values had already been struck by a second reader, and were refused: compare offers with the verdicts before joining.
+Second readers most often removed a manager inferred from a launch, a training or a partner's support, a publication date given as latest evidence, and high confidence resting on one source. They also lowered systems from in use to planned where a source showed only a launch. A training workshop in ARIS, EMA-i or GeNS is not use of it: several rows fell on that. The 206 offers from held records were then each opened: 83 confirmed in full or part, 123 refused, 87 cells filled. Five accepted values had already been struck by a second reader, and were refused: compare offers with the verdicts before joining.
 
-`prep/sector-systems-agriculture/` holds the briefs, each country's evidence and both readers' verdicts. Windows treats `missed.md` and `MISSED.md` as one file: one overwrote the other.<!-- /internal -->
+`prep/sector-systems-agriculture/` holds the briefs, each country's evidence and both readers' verdicts. Windows treats `missed.md` and `MISSED.md` as one file: one overwrote the other.
 
 ## What was held before collecting
 
@@ -108,13 +108,11 @@ Counted on 1 January 2027 by words in the title and summary of the records we ho
 | Farm credit and insurance | 11 | 11 |
 | Land use and soil | 11 | 9 |
 
-862 records in all. **Land is two thirds of it.** Two maturity studies on land<!-- internal --> (`landregister`, `landadmin`)<!-- /internal --> also hold 335 system names across all 54 countries, with repeats, and some are mining or permit systems. The study of satellite data in farming<!-- internal --> (`agrisatellite`)<!-- /internal --> holds 362 names, mostly satellites and research products that fail the test above.
+862 records in all. **Land is two thirds of it.** Two maturity studies on land (`landregister`, `landadmin`) also hold 335 system names across all 54 countries, with repeats, and some are mining or permit systems. The study of satellite data in farming (`agrisatellite`) holds 362 names, mostly satellites and research products that fail the test above.
 
 **No study had asked about farmers, subsidies, livestock, fisheries or plant health**, so every country was searched on the web for each.
 
-<!-- internal -->
 **The nightly reader has its own feed.** Only 142 of the 862 carry `dpi.mis`; land is filed under `dpi.registry`. `system-pieces.py --sector agriculture` takes any record whose title or summary is about the sector, whatever its class.
-<!-- /internal -->
 
 ## Outside lists used as leads
 
