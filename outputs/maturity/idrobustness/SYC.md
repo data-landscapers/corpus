@@ -8,6 +8,6 @@
 
 **Security certified or audited.** No source found since October 2023 reports a certification, audit or assurance level for the system. The nearest fact: [in 2024 the card was free on first issue for Seychellois and cost SCR300 for expatriates](<https://www.ics.gov.sc/faq/civil-services/id-section>).
 
-***Also on file***. [SeyID virtual ID](<https://www.ics.gov.sc/civil-status/national-identity-card>); [SEYID](<https://www.ics.gov.sc/about/media-centre/publications/public-announcement>).
+***Also on file***. [SeyID virtual ID](<https://web.archive.org/web/20260104141138/https://www.ics.gov.sc/civil-status/national-identity-card>); [SEYID](<https://www.ics.gov.sc/about/media-centre/publications/public-announcement>).
 
 ***Not found***. No source found since October 2023 says the system checks people by biometrics.

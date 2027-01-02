@@ -27,3 +27,5 @@ NER,carte nationale d'identité,Niger,idsystem,,,,2026-02-07-ner-lutte-contre-la
 NER,Alliance of Sahel States biometric identity initiative,Niger,idsystem,,,,2026-12-15-xwa-ecowas-biometric-id-travel-2027
 NER,Biometric identity card,Carte biométrique,idsystem,,,,2026-12-14-civ-cedeao-fin-passeport-cartes-enbic
 NER,CNIB-AES,Niger,idsystem,,Police Nationale,,2026-12-26-carte-didentite-biometrique-aes-la-police-du-niger-precise-la-validite
+NER,AES common biometric passport,NER,other,biometric passport,Confederation of Sahel States,,2025-01-27 Sahel states under military rule unveil common biometric passport Jan. 29
+NER,shared biometric passport,AES biometric passport,other,,,,2024-09-16-mli-mali-niger-announce-common-biometric-passport-to-consolidate-ecowas-ex

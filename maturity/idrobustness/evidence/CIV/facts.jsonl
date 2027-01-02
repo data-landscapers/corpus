@@ -94,3 +94,5 @@
 {"n": 402, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No national ID system stated."}
 {"n": 404, "slug": "2024-02-26-civ-cote-divoire-la-creation-dentreprises-en-hausse-de-6-grace-au-digital", "facts": [], "systems": [], "note": "Nothing on a national ID system."}
 {"n": 407, "slug": "2026-12-31-sle-ncra-ecowas-id-passport-free-travel", "facts": [], "systems": [], "note": "Named only as covered by the travel arrangement."}
+{"n": 414, "slug": "2026-12-31-civ-ouattara-discours-identifiant-unique-2027", "facts": [], "systems": [{"system": "identifiant unique des personnes physiques et des entreprises", "country_label": "Côte d'Ivoire", "class": "idsystem", "platform": "", "owner": "", "tiers": ""}], "note": "The President's address announces further modernisation in 2027 using the unique identifier, without saying it is in service or being built."}
+{"n": 415, "slug": "2025-05-30-civ-apercu-de-la-situation-socioeconomique-des-refugies-et-demandeurs-dasi", "facts": [], "systems": [], "note": "Refugee biometric registration only; the national identity system is not mentioned."}
