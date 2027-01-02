@@ -23,9 +23,9 @@ The African Union's Protocol on Social Protection asks states for a social regis
 | 5 Mature | 2 |
 | 4 Operating | 18 |
 | 3 Established | 11 |
-| 2 Nascent | 15 |
+| 2 Nascent | 16 |
 | 1 Absent | 1 |
-| Unplaced | 2 |
+| Unplaced | 1 |
 | No evidence | 5 |
 
 ## Countries
@@ -165,10 +165,11 @@ Two or more programmes used the social registry in 2023; no source found reports
 
 ### Togo: 4 Operating
 
-The social registry took in national ID numbers automatically in 2026; which programmes draw on it, and how they pay, is not known.
+The registry linked to the national ID began a three-prefecture enrolment pilot in December 2026; which programmes draw on it is not known.
 
 - The World Bank says the e-ID system is fully interoperable with the RSPM, enabling automatic ingestion of unique identification numbers ([source, 2026-03](https://documents1.worldbank.org/curated/en/099032526174532318/pdf/P169594-5fd6786a-2b45-425b-95b6-0e79d792a6fb.pdf)).
 - The World Bank says Togo has operationalised a dynamic social registry (RSPM) that its e-ID feeds ([source, 2026-03](https://documents1.worldbank.org/curated/en/099032526174532318/pdf/P169594-5fd6786a-2b45-425b-95b6-0e79d792a6fb.pdf)).
+- Togo First reports that the pilot of the social registry of persons and households began on 13 December 2026 in three Kara prefectures, to enrol at least 1,000 households over three months before national extension ([source, 2026-12-13](https://www.togofirst.com/fr/services-publics/3112-21069-protection-sociale-le-registre-social-des-personnes-et-des-menages-entre-dans-sa-phase-pilote)).
 
 ### Benin: 3 Established
 
@@ -318,6 +319,12 @@ A social registry was under way in 2026; none in service is on record.
 
 - SUNA reports that the ministers of human resources and social welfare and of digital transformation discussed the level of progress in creating the unified social registry system, meant to improve targeting of poor and vulnerable groups ([source, 2026-04-19](https://www.suna.sd/posts/lkaaa-ozary-yaazz-althol-alrkmy-oaslah-alkhdm-almdny-nho-dol-mossat-hdyth)).
 
+### Tunisia: 2 Nascent
+
+The World Bank approved funding in March 2026 for an integrated beneficiary registry; it is not known to be in service.
+
+- The World Bank approved on 27 March 2026 a US$5 million performance condition for the Ministry of Social Affairs to institutionalise by decree an integrated beneficiary registry covering AMEN Social and other social programmes ([source, 2026-03-27](https://documents1.worldbank.org/curated/en/099031026105517065/pdf/BOSIB-4b996e72-5f8f-4efa-a0b6-e58471608bd1.pdf)).
+
 ### Uganda: 2 Nascent
 
 A social registry was under way in 2025; none in service is on record.
@@ -349,12 +356,6 @@ In 2025 the government said there was no unified social registry; whether one is
 A 2022 report names a beneficiary register checked against the population register; nothing since November 2023 shows it now, so no stage is set.
 
 Not established: Nothing found since November 2023 says whether a social registry is under way or in service; the rows held date from 2022.
-
-### Tunisia: Unplaced
-
-A 2021 study names a household database covering 13% of people; nothing since November 2023 says what it is now, so no stage is set.
-
-Not established: Nothing found since November 2023 says whether a social registry is under way or in service; the rows held date from 2021.
 
 ### Algeria: No evidence
 

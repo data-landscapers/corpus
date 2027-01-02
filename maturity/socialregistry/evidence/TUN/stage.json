@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "social",
-      "stage": "unplaced",
-      "registry": "",
+      "stage": "2",
+      "registry": "underway",
       "programmes": "",
       "linked": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since November 2023 says whether a social registry is under way or in service; the rows held date from 2021.",
-      "note": "Rebuild: the one row is from 2021 (TUN-001), older than three years, and nothing later says what the AMEN database is now. Unplaced.",
-      "as_at": "2026-11-13"
+      "stage_sources": "TUN-002",
+      "gaps": "No source found says the integrated beneficiary registry is in service, which programmes use it, or that it is linked to the national ID.",
+      "note": "In March 2026 the World Bank approved funding conditional on setting up an integrated beneficiary registry by decree, so work is under way: stage 2, not in service.",
+      "as_at": "2027-01-02"
     }
   ]
 }

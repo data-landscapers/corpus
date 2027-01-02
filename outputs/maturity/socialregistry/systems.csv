@@ -67,12 +67,14 @@ COM,Registre social unique (RSU),Comoros,social,,PFSS-RRC,,2026-09-23-com-progra
 COM,Registre social unique (RSU),Comoros,social,,"Projet Mayendeleyo (PFSS-RRC), Ministry of Health and Social Protection",,2026-12-24-com-registre-social-unique-ngazidja
 COM,Registre social unique (RSU),Comoros,social,"KoBoToolbox, ODK Collect",,,2026-12-29-com-registre-social-unique-enqueteurs-anjouan
 COM,Registre social unique,COM,social,KoBoToolbox and ODK Collect for data collection,,,2026-12-30-com-rsu-anjouan-6187-menages
+COM,National social registry,national social registry,social,,,,2026-12-31-com-social-registry-27625-households
 CPV,Cadastro Social Unico,Cadastro Social Unico,social,,Government of Cabo Verde,,2026-09-10-cpv-governo-onu-alinhamento-cadastro-social-unico
 CPV,Cadastro Social Unico (CSU),Cabo Verde,social,,Governo de Cabo Verde,municipal CSU services,2026-06-17-cabo-verde-apelo-registo-csu-zonas-climaticamente-vulneraveis
 CPV,Cadastro Social Único (CSU),Cabo Verde,social,,"Ministry of Family, Inclusion and Social Development",,2024-02-20-cpv-governo-csu-mecanismo-reclamacoes-16-programas
 CPV,Cadastro Social Único,Cabo Verde,social,,"Ministry of Family, Inclusion and Social Development",,2025-02-21-cpv-dia-da-justica-social-ministerio-da-familia-inclusao-e-desenvolvimento
 CPV,Cadastro Social Único,Cabo Verde,social,,"Ministério da Família, Inclusão, Desenvolvimento Social e Trabalho",,2026-12-29-cpv-incidente-informatico-cadastro-social-unico
 CPV,Cadastro Social Único,Cadastro Social Único,social,,"Ministério da Família, Inclusão e Desenvolvimento Social",,2026-12-30-cpv-rtp-cadastro-social-unico-cnpd-investigating
+CPV,Cadastro Social Unico (CSU),Cadastro Social Único,social,,"Ministry of Family, Inclusion, Social Development and Labour",,2026-12-30-cpv-cadastro-social-suspenso-incidente-ciberseguranca
 DJI,Social Registry,Djibouti,social,,Ministry of Social Affairs and Solidarities (MASS),,2025-02-21-worldbank-pad-djibouti-integrated-community-resilience-project
 DJI,Social Registry,Djibouti,social,,Ministry of Social Affairs and Solidarities (MASS),,2025-03-14-wb-dji-007-djibouti-integrated-community-resilience-project
 DJI,Registre national des personnes physiques,DJI,other,,Direction générale de la Population et de la Famille,,2026-07-23-lanation-carte-nationale-identite-biometrique
@@ -153,6 +155,7 @@ MDG,Registre Social Unique (RSU) / e-Fokontany,Madagascar,social,,PREA,,2026-02-
 MDG,Registre Social Unique (MIS RSU),Madagascar,social,national platform managing the RSU data lifecycle,Ministere de la Population et des Solidarites,,2026-10-15-mdg-recrutement-d-un-cabinet-pour-la-conception-le-developpement-et-l-acco
 MDG,Registre Social Unique (RSU),Madagascar,social,,Ministère de la Population et des Solidarités,,2026-01-17-mdg-madagascar-registre-social-unique-pres-de-deux-millions-de-menages-ins
 MDG,Registre social unique (RSU),Madagascar,social,,Ministère de la Population et des Solidarités,,2026-12-31-mdg-registre-social-unique-ciblage-pauvrete
+MDG,Registre Social Unique (RSU),Madagascar,social,,Ministère de la Population et des Solidarités,,2027-01-01-mdg-mps-registre-social-unique-situation
 MLI,Registre Social Unifie (RSU),Mali,social,,,,2026-02-01-wfp-mali-country-brief-february-2026
 MLI,Registre Social Unifie (RSU),Mali,social,,,,2025-11-10-mali-campagne-enrolement-registre-social-unifie
 MLI,Registre Social Unifie (RSU),Mali,social,,,,2024-11-01-worldbank-saspp-mali
@@ -180,6 +183,7 @@ MRT,Registre social,Mauritania,social,,,,2026-11-13-mauritanie-691-millions-d-eu
 MRT,social registry,Mauritania,social,,,,2026-11-27-mrt-digital-zakat-platform-khidmati
 MRT,Taazour social registry,MRT,social,,Délégation générale à la solidarité nationale et à la lutte contre l'exclusion (Taazour),,2025-11-28-mrt-les-ministres-de-la-sante-et-de-la-transformation-numerique-supervisen
 MRT,Registre social,registre social,social,,Taazour,,2026-12-30-mrt-taazour-journees-information-registre-social
+MRT,national social registry,Mauritania,social,,,,2026-12-07-mrt-300000-refugees-national-id-numbers
 MUS,Social Register of Mauritius,Mauritius,social,,,,2026-01-01-csg-income-allowance-faq
 MUS,Social Register of Mauritius,Social Register of Mauritius,social,,,,2025-01-01-mus-independence-allowance
 MUS,Social Register of Mauritius (SRM) System,Mauritius,social,,"Ministry of Social Integration, Social Security and National Solidarity",,2024-11-01-mus-cib-list-of-operational-systems
@@ -280,8 +284,10 @@ TGO,Social Register of Individuals and Households (RSPM),Togo,social,,Agence Nat
 TGO,Central National Biometric Identification Database,Togo,other,,Agence Nationale d'Identification (ANID),,2025-01-01-anid-togo-presentation-missions
 TGO,RSPM,Togo,social,,,,2025-04-07-tgo-id4africa-rsia-inter-administration-data-exchange
 TGO,Registre social des personnes et des ménages (RSPM),Togo,social,,ANID,,2026-11-10-tgo-politique-de-protection-des-donnees
+TGO,Registre social des personnes et des ménages (RSPM),Registre social des personnes et des ménages (RSPM),social,,,,2026-12-31-tgo-protection-sociale-le-registre-social-des-personnes-et-des-menages-ent
 TUN,Registre national de l'identifiant de santé,Tunisia,other,,,,2026-08-15-tunisia-conseil-ministeriel-restreint-interoperabilite-tunisienumerique
 TUN,AMEN Social database,Tunisia,social,,Ministry of Social Affairs,,2021-01-01-tun-cres-identification-menages-pauvres-ciblage
+TUN,integrated beneficiary registry,integrated beneficiary registry,social,,Ministry of Social Affairs,,2026-03-27-wb-tun-p176352-pbc8-tunisia-amen-social-registry-and-data-exchange
 TZA,Unified Registry of Beneficiaries (URB),Tanzania,social,"internet and mobile applications, open API",TASAF,,2022-08-19-tza-nrd-unified-registry-of-beneficiaries
 TZA,Jamii Wezeshi,Tanzania,other,digital platform,"Ministry of Community Development, Gender, Women and Special Groups",,2026-10-29-tza-digital-driver-identification-in-tanzania
 TZA,JamiiWezesha and Jamii Jumuishi,"JamiiWezesha, Jamii Jumuishi",other,,"Ministry of Community Development, Gender, Women and Special Groups",,2026-12-28-tza-jamiiwezesha-jamii-jumuishi-social-welfare

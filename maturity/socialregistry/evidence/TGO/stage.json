@@ -9,10 +9,10 @@
       "linked": "linked",
       "cap": "",
       "flags": "",
-      "stage_sources": "TGO-004;TGO-003",
-      "gaps": "No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.",
-      "note": "Rebuild: the e-ID is fully interoperable with the RSPM, which takes in ID numbers (TGO-004, March 2026), a link, so 4 on the study's ladder; the shared counter reads 3. No payment fact, so not 5.",
-      "as_at": "2026-11-13"
+      "stage_sources": "TGO-004;TGO-003;TGO-006",
+      "gaps": "No source found shows that the registry holds half or more of the households living in poverty. An enrolment pilot in three prefectures began in December 2026, before national extension.",
+      "note": "The e-ID is fully interoperable with the registry (March 2026), a link, so 4 on the study's ladder. A pilot enrolment began on 13 December 2026. No payment fact, so not 5.",
+      "as_at": "2027-01-02"
     }
   ]
 }
