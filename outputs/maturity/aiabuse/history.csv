@@ -25,10 +25,10 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-10-21,NAM,tech.ai--control-of-ai-abuse,fact,1,1,NAM-001,"Stage 4c: a draft AI Bill and CRAN's AI guidelines are reported as being drafted, neither published; restaged from every row held."
 2026-10-22,BDI,tech.ai--control-of-ai-abuse,fact,2,3,BDI-003,Burundi's data protection law of 10 March 2026 requires notice of AI use in automated decisions; a rule on AI harms is in force
 2026-10-23,GHA,tech.ai--control-of-ai-abuse,fact,3,3,GHA-002,"Housekeeping 32: the held fact of the Cyber Security Authority's 2025 deepfake takedowns ruled out, the platforms decide them and none is dated; stage 3 held"
-2026-11-09,EGY,tech.ai--control-of-ai-abuse,ladder,4,2,EGY-005;EGY-001,"Each step of the ladder must be met to progress: 4 to 2."
-2026-11-09,MOZ,tech.ai--control-of-ai-abuse,ladder,4,1,MOZ-002,"Each step of the ladder must be met to progress: 4 to 1."
-2026-11-09,SDN,tech.ai--control-of-ai-abuse,ladder,4,2,SDN-001,"Each step of the ladder must be met to progress: 4 to 2."
-2026-11-09,TCD,tech.ai--control-of-ai-abuse,ladder,4,1,TCD-002,"Each step of the ladder must be met to progress: 4 to 1."
+2026-11-09,EGY,tech.ai--control-of-ai-abuse,ladder,4,2,EGY-005;EGY-001,Each step of the ladder must be met to progress: 4 to 2.
+2026-11-09,MOZ,tech.ai--control-of-ai-abuse,ladder,4,1,MOZ-002,Each step of the ladder must be met to progress: 4 to 1.
+2026-11-09,SDN,tech.ai--control-of-ai-abuse,ladder,4,2,SDN-001,Each step of the ladder must be met to progress: 4 to 2.
+2026-11-09,TCD,tech.ai--control-of-ai-abuse,ladder,4,1,TCD-002,Each step of the ladder must be met to progress: 4 to 1.
 2026-11-11,EGY,tech.ai--control-of-ai-abuse,ladder,2,4,EGY-011;EGY-003,"Restaged under message 114 (housekeeping 57): the November 2025 PDPL executive regulations bind AI training not to harm data subjects, a rule in force; with the January 2026 AI council decree, 2 to 4."
 2026-11-12,RWA,tech.ai--control-of-ai-abuse,fact,no evidence,unplaced,,"Op-ed (November 2026): no binding AI obligation, principles only, but a National AI Agency was approved in June 2026; the stage 1 absence is not shown, so unplaced."
 2026-11-24,AGO,tech.ai--control-of-ai-abuse,review,4,4,AGO-004,Rebuild 2026-11-24: first-pass cell read afresh against the ladder and its neighbours; stage held.
@@ -86,3 +86,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-23,DZA,tech.ai--control-of-ai-abuse,fact,2,2,DZA-001,"The chair of the national commission for AI in health said AI use in health will be subject to data protection law. No rule in force on a harm from AI was shown, so the stage is unchanged."
 2026-12-28,TCD,tech.ai--control-of-ai-abuse,fact,2,2,TCD-003;TCD-004,"Chad's telecommunications minister said in December 2026 that a 2026 ordinance gave the computer security agency the task of regulating AI. No rule in force on a harm from AI has been found, so the stage stays."
 2026-12-31,GIN,tech.ai--control-of-ai-abuse,ruling,3,1,GIN-003,Bans on AI content that each cover one election campaign are not a rule in force; in October 2025 the ministry said Guinea has no legal framework on AI.
+2027-01-02,SEN,tech.ai--control-of-ai-abuse,fact,3,4,SEN-002;SEN-007;SEN-008;SEN-004,"Law 2026-09 of 10 April 2026 creates the National Media Regulatory Council, whose law covers AI-generated content: an authority is now designated. No enforcement decision is held."

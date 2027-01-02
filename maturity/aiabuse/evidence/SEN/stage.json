@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "aiharm",
-      "stage": "3",
+      "stage": "4",
       "rule": "inforce",
-      "authority": "",
+      "authority": "designated",
       "enforced": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SEN-002",
-      "gaps": "No source found since October 2023 says a body is designated with a mandate over AI. The CNRM bill, adopted on 3 March 2026 with a remit over AI-generated content, is not shown promulgated.",
-      "note": "The data protection commission says AI-made voice or image copies without a legal basis are unlawful processing under Law 2008-12, a rule in force that meets question 2. The CNRM would oversee AI-generated content, but no promulgation is found, so no authority is designated yet.",
-      "as_at": "2026-11-25"
+      "stage_sources": "SEN-002;SEN-007;SEN-008;SEN-004",
+      "gaps": "No source found since October 2023 gives an enforcement, audit, penalty or redress decision about a harm from AI.",
+      "note": "Law 2026-09 of 10 April 2026 creates the National Media Regulatory Council with AI-generated content in its scope, so an authority is designated. No enforcement decision protecting people from an AI harm is held, so not 5.",
+      "as_at": "2027-01-02"
     }
   ]
 }

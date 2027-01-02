@@ -21,8 +21,8 @@ The Continental AI Strategy asks for risk-based regulation, an independent overs
 | Stage | Countries |
 |---|---|
 | 5 Mature | 0 |
-| 4 Operating | 5 |
-| 3 Established | 14 |
+| 4 Operating | 6 |
+| 3 Established | 13 |
 | 2 Nascent | 13 |
 | 1 Absent | 11 |
 | Unplaced | 1 |
@@ -63,6 +63,15 @@ Financial rules in force since 2021 make the Financial Services Commission super
 A body was designated with a mandate over AI in 2025; enforcement is not on record.
 
 - The article states the Nigeria Data Protection Commission issued the GAID and applies the NDPA and GAID provisions on automated decisions and AI ([source, 2025](https://theliberalist.org/nigeria-needs-no-ai-law-it-already-has-one/)).
+
+### Senegal: 4 Operating
+
+A 2026 law puts AI-generated content within the media regulator's scope; no enforcement decision about an AI harm is known.
+
+- Senegal's Commission de protection des donnees personnelles (CDP) condemns AI-generated manipulated content and deep fakes and says their authors are exposed to sanctions provided by law ([source, 2025-10-07](https://www.seneweb.com/fr/news/Technologie/usage-abusif-de-lia-la-cdp-appelle-a-la-vigilance-face-aux-risques-sur-les-donnees-personnelles_n_470342.html)).
+- The Ministry of Communication cites Law No. 2026-09 of 10 April 2026, which creates the National Media Regulatory Council and notably covers AI-generated content (SocialNetLink) ([source, 2026-04-10](https://www.socialnetlink.org/2026/12/31/senegal-2026-digital-review-e-senegal-4g-coverage/)).
+- Law No. 2026-09 of 10 April 2026 creates the National Media Regulatory Council (CNRM), whose law notably covers AI-generated content, as cited by the Ministry of Communication (SocialNetLink) ([source, 2026-04-10](https://www.socialnetlink.org/2026/12/31/senegal-2026-digital-review-e-senegal-4g-coverage/)).
+- La Tribune Afrique reports that the National Assembly adopted bill 04/2026 creating the CNRM on 3 March 2026, which charges it with overseeing transparency of AI-generated content; no promulgation or entry into force is stated ([source, 2026-03-03](https://www.latribune.fr/article/afrique/90548685848743/tik-tok-meta-netflix-le-senegal-officialise-la-regulation-des-plateformes-numeriques)).
 
 ### Benin: 3 Established
 
@@ -119,12 +128,6 @@ A 2026 law and broadcast decision address AI election content; no body designate
 Niger's 2022 data protection law applies to AI, a jurist said in 2025; a designated authority is not on record.
 
 - Jurist Abdou Malam Garba told Le Sahel that Niger has no AI-specific framework but Law 2022-59 of 16 December 2022 on personal data applies to AI and obliges AI developers and service providers operating in Niger to declare to the HAPDP ([source, 2025-09-19](https://www.lesahel.org/lintelligence-artificielle-un-outil-benefique-avec-diverses-contraintes/)).
-
-### Senegal: 3 Established
-
-A rule addressing a harm from AI was in force in 2025; a designated authority is not on record.
-
-- Senegal's Commission de protection des donnees personnelles (CDP) condemns AI-generated manipulated content and deep fakes and says their authors are exposed to sanctions provided by law ([source, 2025-10-07](https://www.seneweb.com/fr/news/Technologie/usage-abusif-de-lia-la-cdp-appelle-a-la-vigilance-face-aux-risques-sur-les-donnees-personnelles_n_470342.html)).
 
 ### South Africa: 3 Established
 
