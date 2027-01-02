@@ -83,20 +83,20 @@ CAF,land-registry,found,partial,1,caf-2026-92-9209204230000xxxx01,,rows,,
 CAF,social-registry,absent,,,,,hand,"FY2024 to FY2026: the SIM_ba volumes print every section to imputation (5,350 lines in 2025, 5,548 in 2026) and were read by caption, service and nature on 2026-09-22. The social protection and safety-nets directorates print supplies and fuel, and no registry line.",2026-10-02
 CAF,population-register,absent,,,,,hand,"FY2024 to FY2026: the SIM_ba volumes print every section to imputation (5,350 lines in 2025, 5,548 in 2026) and were read by caption, service and nature on 2026-09-22. No line names a population register.",2026-10-02
 CAF,data-exchange,found,whole,1,caf-2026-30-3002804230000xxxx04,,rows,,
-CIV,statistics,found,whole,44,civ-2024-229-78042100594,Institut national de la statistique (INS),rows,,
-CIV,civil-registration-id,found,whole,31,civ-2024-226-78021000515,Office national de l'état civil et de l'identification (ONECI),rows,,
+CIV,statistics,found,whole,70,civ-2024-229-78042100594,Institut national de la statistique (INS),rows,,
+CIV,civil-registration-id,found,whole,40,civ-2024-226-78021000515,Office national de l'état civil et de l'identification (ONECI),rows,,
 CIV,communications-regulator,absent,,,,Autorité de régulation des télécommunications/TIC (ARTCI),hand,"keyword scan of the finance laws for 2024, 2025 and 2026, read at the sitting of 2026-09-24: no section or activity names the telecommunications regulator (ARTCI), which is funded from its own fees; it appears only in the performance report's glossary",2026-10-02
-CIV,ict-ministry-egov,found,whole,167,civ-2024-336-78046000618,Portail du gouvernement (parent zone),rows,,
-CIV,cybersecurity,found,whole,74,civ-2024-226-90021000003,,rows,,
+CIV,ict-ministry-egov,found,whole,243,civ-2024-336-78046000618,Portail du gouvernement (parent zone),rows,,
+CIV,cybersecurity,found,whole,104,civ-2024-226-90021000003,,rows,,
 CIV,data-protection,absent,,,,ARTCI - Autorité de protection des données personnelles,hand,"keyword scan of the finance laws for 2024, 2025 and 2026, read at the sitting of 2026-09-24: no activity names personal-data protection; the CNDP hits are the public debt committee",2026-10-02
-CIV,revenue-systems,found,whole,53,civ-2024-322-78011201821,Direction générale des impôts (DGI),rows,,
-CIV,treasury-fmis,found,whole,12,civ-2024-322-78011201788,Ministère de l'Économie et des Finances,rows,,
-CIV,procurement,found,whole,15,civ-2024-322-78010200302,Autorité de régulation de la commande publique (ARCOP),rows,,
+CIV,revenue-systems,found,whole,74,civ-2024-322-78011201821,Direction générale des impôts (DGI),rows,,
+CIV,treasury-fmis,found,whole,16,civ-2024-322-78011201788,Ministère de l'Économie et des Finances,rows,,
+CIV,procurement,found,whole,20,civ-2024-322-78010200302,Autorité de régulation de la commande publique (ARCOP),rows,,
 CIV,electoral-register,found,partial,3,civ-2024-110-13971,Commission électorale indépendante (CEI),rows,,
 CIV,land-registry,absent,,,,Agence foncière rurale (AFOR),hand,"keyword scan of the finance laws for 2024, 2025 and 2026, read at the sitting of 2026-09-24: action 2208505, Cadastre et gestion de la propriété foncière, funds the cadastre's regional offices in about forty small activities and none names a land information system; not held, on the ruling that a land registry with no digital system named is not a row",2026-10-02
-CIV,social-registry,found,whole,5,civ-2024-369-90103000005,,rows,,
+CIV,social-registry,found,whole,6,civ-2024-369-90103000005,,rows,,
 CIV,population-register,absent,,,,,hand,"keyword scan of the finance laws for 2024, 2025 and 2026, read at the sitting of 2026-09-24: no activity names a population register",2026-10-02
-CIV,data-exchange,found,whole,12,civ-2024-323-78016002230,,rows,,
+CIV,data-exchange,found,whole,16,civ-2024-323-78016002230,,rows,,
 CMR,statistics,found,whole,2,cmr-2024-22-022-01-p36,Institut national de la statistique,rows,,
 CMR,civil-registration-id,found,whole,3,cmr-2024-27-100-04-p48,Bureau national de l'état civil,rows,,
 CMR,communications-regulator,found,whole,4,cmr-2024-taxes-affectees-art,Agence de régulation des télécommunications,rows,,

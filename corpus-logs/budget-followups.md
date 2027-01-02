@@ -29,24 +29,3 @@ One line per country, worst first, written on 2026-10-02 from checks A to C of t
 ## Queued by the budget poll
 
 One BUDGET-EXTRACT sitting a line (R106). `budget-watch.py followups` writes them; delete a line in the commit that settles it.
-- **BEN FY2027** — statement as-stated already held — read it for a revision: [[2026-12-01-ben-budget-citoyen-lfi-2027-companion]] (queued 2027-01-01).
-- **CIV FY2025** — board-budget appropriated already held — read it for a revision: [[2026-12-21-civ-annexe-9-sef-2025-companion]] (queued 2027-01-01).
-- **CIV FY2025** — audited-accounts adds audited: [[2026-12-21-civ-loi-de-reglement-2025-companion]] (queued 2027-01-01).
-- **CIV FY2026** — budget-estimates proposed or appropriated already held — read it for a revision: [[2026-12-21-civ-annexe-11-sdmt-2026-2030-companion]] (queued 2027-01-01).
-- **CIV FY2027** — appropriation-act adds appropriated: [[2026-12-21-civ-annexe-1-annexe-fiscale-2027-companion]] (queued 2027-01-01).
-- **CIV FY2027** — budget-estimates adds proposed or appropriated: [[2026-12-21-civ-annexe-10-budgets-des-representations-2027-companion]] (queued 2027-01-01).
-- **CIV FY2027** — budget-estimates adds proposed or appropriated: [[2026-12-21-civ-annexe-13-drb-2027-2029-companion]] (queued 2027-01-01).
-- **CIV FY2027** — budget-estimates adds proposed or appropriated: [[2026-12-21-civ-annexe-14-coges-2027-companion]] (queued 2027-01-01).
-- **CIV FY2027** — budget-estimates adds proposed or appropriated: [[2026-12-21-civ-annexe-15-declaration-budgetaire-sensible-companion]] (queued 2027-01-01).
-- **CIV FY2027** — budget-estimates adds proposed or appropriated: [[2026-12-21-civ-annexe-2-ref-2027-companion]] (queued 2027-01-01).
-- **CIV FY2027** — mtef adds proposed: [[2026-12-21-civ-annexe-3-dpbep-2027-2029-companion]] (queued 2027-01-01).
-- **CIV FY2027** — budget-estimates adds proposed or appropriated: [[2026-12-21-civ-annexe-4-dppd-pap-2027-2029-companion]] (queued 2027-01-01).
-- **CIV FY2027** — budget-estimates adds proposed or appropriated: [[2026-12-21-civ-annexe-5-catalogue-des-mesures-nouvelles-companion]] (queued 2027-01-01).
-- **CIV FY2027** — board-budget adds appropriated: [[2026-12-21-civ-annexe-6-budgets-des-epn-2027-companion]] (queued 2027-01-01).
-- **CIV FY2027** — budget-estimates adds proposed or appropriated: [[2026-12-21-civ-annexe-7-dotations-des-institutions-2027-companion]] (queued 2027-01-01).
-- **CIV FY2027** — budget-estimates adds proposed or appropriated: [[2026-12-21-civ-annexe-8-concours-financiers-aux-collectivites-companion]] (queued 2027-01-01).
-- **CIV FY2027** — appropriation-act adds appropriated: [[2026-12-21-civ-loi-de-finances-2027-companion]] (queued 2027-01-01).
-- **DJI FY2027** — appropriation-act adds appropriated: [[2026-12-31-dji-loi-de-finances-2027-n267]] (queued 2027-01-01).
-- **DZA FY2027** — appropriation-act adds appropriated: [[2026-12-30-dza-journal-officiel-n-91-loi-n-26-15-portant-loi-de-finances-pour-2027-companion]] (queued 2027-01-01).
-- **MOZ FY2027** — budget-estimates adds proposed or appropriated: [[2026-12-01-moz-lei-pesoe-2027-orcamento-do-estado-companion]] (queued 2027-01-01).
-- **MOZ FY2027** — budget-estimates adds proposed or appropriated: [[2026-12-09-moz-documento-de-fundamentacao-pesoe-2027-aprovado-companion]] (queued 2027-01-01).
