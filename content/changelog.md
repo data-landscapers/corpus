@@ -1,5 +1,6 @@
 ## 2 January 2027
 
+- In the [finance tables](/finance/), links to the OECD's Creditor Reporting System now open its table view. Readers see the figures behind each deal laid out more clearly.
 - [Sector systems](/datasets/sector-systems/) now covers public finance: 1,454 systems in the 54 countries, from budgets, payroll and procurement to tax and customs. Six new [charts](/datasets/sector-systems/charts/#finance) show what customs runs on, where invoices and tills are electronic, and who pays.
 - The [chart comparing sectors](/datasets/sector-systems/charts/) is now a grid, in place of bars that grew harder to read with each sector. Each square gives the number of countries with a system running.
 

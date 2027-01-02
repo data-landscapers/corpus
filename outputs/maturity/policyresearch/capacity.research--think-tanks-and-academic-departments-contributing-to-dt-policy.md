@@ -154,7 +154,7 @@ A local institution published research on digital policy in 2024; a part in a po
 A Senegalese university research group published a report on data access rules in 2024; a part in a policy process is not known.
 
 - The Universite numerique Cheikh Hamidou Kane says its Max Planck Research Partner Group published a report, available on SSRN, on Senegal's regulatory framework for data access and sharing in agriculture and financial services ([source, 2024-03-08](https://preprodsite.unchk.sn/le-rapport-de-la-conference-atelier-2022-du-max-planck-research-partner-group-de-lun-chk-disponible/)).
-- IDRC funds the Dakar-based AI Living Lab, which does scientific work on responsible AI, with Universite numerique Cheikh Hamidou Kane as the channel ([source, 2024-09-05](https://data-explorer.oecd.org/vis?lc=en&df[ds]=DcdDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD&dq=CAN.SEN.1000.._T._T.C.Q._T..&pd=2024%2C2024&to[TIME_PERIOD]=false)).
+- IDRC funds the Dakar-based AI Living Lab, which does scientific work on responsible AI, with Universite numerique Cheikh Hamidou Kane as the channel ([source, 2024-09-05](https://data-explorer.oecd.org/vis?lc=en&df[ds]=DcdDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD&dq=CAN.SEN.1000.._T._T.C.Q._T..&pd=2024%2C2024&to[TIME_PERIOD]=false&vw=tb)).
 
 ### Sierra Leone: 3 Established
 
