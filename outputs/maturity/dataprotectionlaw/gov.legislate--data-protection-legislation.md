@@ -346,7 +346,7 @@ The 2023 Digital Code, in force, covers personal data; a data protection officer
 
 Djibouti's Digital Code, in force since July 2025, sets its data protection rules; no decision under them is known.
 
-- Djibouti's Journal Officiel carries law 019/AN/23 adopting the Digital Code, promulgated by the President on 6 July 2025 and posted on 18 September 2025 ([source, 2025-07-06](https://www.journalofficiel.dj/texte-juridique/loi-n019-an-23-9eme-l-portant-code-numerique/)).
+- Djibouti's Journal Officiel carries law 019/AN/23 adopting the Digital Code, promulgated by the President on 6 July 2025 and posted on 18 September 2025 ([source, 2025-07-06](https://web.archive.org/web/20251010150403/https://www.journalofficiel.dj/texte-juridique/loi-n019-an-23-9eme-l-portant-code-numerique/)).
 - The state news agency ADI reports the first judicial proceeding under the Digital Code, which it says was promulgated on 6 July 2025 and came into force in July 2025; the case is a cybercrime arrest, not a data protection matter ([source, 2025-09-24](https://www.adi.dj/article/13486)).
 
 ### Equatorial Guinea: 3 Established

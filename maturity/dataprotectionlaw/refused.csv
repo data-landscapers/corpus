@@ -23,6 +23,8 @@ GHA,466,2026-12-16-gha-journalist-data-protection-complaint-meta,general,standin
 GHA,480,2026-12-21-gha-data-protection-commission-128-growth-registrations,general,authority,constituted,2026-12-21,Data Protection Commission,GHA-091,unrecovered,2026-12-21
 GHA,491,2026-12-23-gha-speeding-ticket-hospital-door,general,standing,in-force,2026-12-23,"Data Protection Act, 2012 (Act 843)",GHA-083,system,2026-12-25
 GHA,496,2026-12-27-gha-constitution-review-article-18-digital-privacy,general,standing,in-force,2026-12-27,"Data Protection Act, 2012 (Act 843)",GHA-083,system,2026-12-28
+GHA,511,2024-07-02-gha-dpas-just-digital-transformations-director-facilitates-dynamic-validat,general,authority,constituted,2024-06-28,Data Protection Commission,GHA-091,unrecovered,2027-01-02
+GHA,512,2024-06-01-gha-csa-develops-framework-to-guide-online-behaviour,general,standing,in-force,2024-06,"Data Protection Act, 2012 (Act 843)",GHA-083,system,2027-01-02
 KEN,365,2024-05-09-ken-digital-identity-id-roll-out-on-course-ps,general,application,activity,2024-05-09,Office of the Data Protection Commissioner,,"ruled: classed `authority`, not `general` (housekeeping 29); restates application `activity`, held as KEN-003",2026-10-23
 KEN,365,2024-05-09-ken-digital-identity-id-roll-out-on-course-ps,general,authority,constituted,2024-05-09,Office of the Data Protection Commissioner,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as KEN-001",2026-10-23
 KEN,534,2026-11-16-kictanet-whatsapp-usernames-privacy-kenya,general,standing,in-force,2026-11-16,"Data Protection Act, 2019",KEN-054,system,2026-11-21
@@ -55,6 +57,7 @@ KEN,813,2026-12-26-privacy-violation-what-you-post-online-this-festive-season,ge
 KEN,813,2026-12-26-privacy-violation-what-you-post-online-this-festive-season,general,standing,in-force,2026-12-26,Data Protection Act (2019),KEN-054,system,2026-12-27
 KEN,819,2026-12-29-kenya-us-health-framework-duale-appeal-submissions,general,authority,constituted,2026-12-29,Office of the Data Protection Commissioner,KEN-086,system,2026-12-29
 KEN,831,2026-12-31-ken-cctv-national-id-facial-recognition-critique,general,standing,in-force,2026-12-31,Data Protection Act 2019,KEN-104,system,2027-01-01
+KEN,843,2024-05-22-ken-shaping-kenyas-ai-future-unesco-contributes-to-national-ai-strategy-fo,general,standing,in-force,2024-05,Data Protection Act 2019,KEN-104,system,2027-01-02
 LBR,142,2026-11-02-lbr-concerns-mount-over-nir-us-52m-biometric-id-concession-jeopardizing-jo,general,standing,enacted,2026-03,Personal Data Protection and Privacy Act,LBR-139,source,2026-11-08
 MAR,139,2026-07-28-mar-morocco-s-answer-on-ai-election-content-the-prohibition-is-the-rule-th,general,application,activity,2026-07-28,CNDP communique on AI and personal data,,"ruled: classed `authority`, not `general` (housekeeping 29); restates application `activity`, held as MAR-006",2026-10-23
 MAR,139,2026-07-28-mar-morocco-s-answer-on-ai-election-content-the-prohibition-is-the-rule-th,general,authority,constituted,2026-07-28,CNDP,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as MAR-005",2026-10-23
@@ -149,6 +152,11 @@ NGA,805,2026-12-30-nga-faan-vpass-mandatory-biometric-verification,general,stand
 NGA,806,2026-12-29-nga-ai-cyberattacks-banks-fintechs-losses,general,authority,constituted,2026-12-29,Nigeria Data Protection Commission,NGA-120,system,2026-12-31
 NGA,807,2026-12-29-nga-data-black-market-identity-theft,general,authority,constituted,2026-12-29,Nigeria Data Protection Commission,NGA-120,system,2026-12-31
 NGA,812,2026-12-31-nga-atcon-data-localisation-2026-assessment,general,standing,in-force,2026-12-31,Nigeria Data Protection Act 2023,NGA-142,unrecovered,2027-01-01
+NGA,824,2026-12-31-nga-data-localisation-closing-argument,general,authority,constituted,2026-12-31,Nigeria Data Protection Commission,NGA-120,system,2027-01-02
+NGA,824,2026-12-31-nga-data-localisation-closing-argument,general,standing,in-force,2026-12-31,Nigeria Data Protection Act,NGA-117,system,2027-01-02
+NGA,827,2026-12-30-nga-mda-website-scorecard-2026,general,standing,in-force,2026-12-30,Nigeria Data Protection Act,NGA-117,system,2027-01-02
+NGA,828,2024-12-03-xaf-cybersecurity-risks-in-healthcare-addressing-africas-digital-health-vu,general,standing,in-force,2024-12-03,"Nigeria Data Protection Act (NDPA), 2023",NGA-142,unrecovered,2027-01-02
+NGA,829,2024-03-12-nga-joint-statement-urgent-call-to-the-nigerian-communications-commission,general,standing,in-force,2023,Nigerian Data Protection Act,NGA-142,unrecovered,2027-01-02
 SEN,332,2026-11-30-sen-cdp-senegal-atelier-plan-strategique-2026-2028,general,authority,constituted,2026-11-30,CDP,SEN-030,system,2026-12-02
 SOM,215,2026-12-26-somalia-begins-licensing-companies-holding-personal-data,general,authority,constituted,2026-12-26,Data Protection Authority,SOM-028,system,2026-12-27
 SOM,216,2026-12-26-somalia-dpa-first-private-sector-registration-dalkom,general,authority,constituted,2026-12-26,Data Protection Authority,SOM-028,system,2026-12-27
@@ -163,6 +171,7 @@ TGO,258,2026-12-15-tat-civil-l-ipdcp-soumet-son-guide-pratique-de-protection-des
 TGO,259,2026-12-15-togo-la-cndh-forme-les-journalistes-et-d-fenseurs-des-droits-de-l-homme-la-s-cur,general,authority,constituted,2026-12-15,Instance de protection des données à caractère personnel,TGO-053,unrecovered,2026-12-17
 TGO,260,2026-12-17-tgo-lipdcp-en-mission-dechanges-aupres-de-lapdp-du-mali,general,authority,constituted,2026-12-17,Instance de Protection des Données à Caractère Personnel (IPDCP),TGO-053,unrecovered,2026-12-19
 TGO,272,2026-12-27-tgo-ipdcp-campagne-aneho-agbodrafo,general,authority,constituted,2026-12-27,Instance de Protection des Données à Caractère Personnel (IPDCP),TGO-053,unrecovered,2026-12-28
+TGO,283,2026-12-31-tgo-protection-sociale-le-registre-social-des-personnes-et-des-menages-ent,general,standing,in-force,2026-12-31,législation togolaise relative à la protection des données à caractère personnel,TGO-056,unrecovered,2027-01-02
 TUN,120,2026-10-07-tun-gdpr-tunisian-law-and-ai-obligations-in-2026,general,authority,constituted,2026-10-07,INPDP,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as TUN-014",2026-10-23
 TZA,173,2026-07-20-tza-the-use-of-artificial-intelligence-ai-in-tanzania-what-entities-need-t,general,regulations,issued,2026-07-20,"Personal Data Collection and Processing Regulations, GN 449C of 2023",,"ruled: classed `regulation`, not `general` (housekeeping 29); restates regulations `issued`, held as TZA-022",2026-10-23
 TZA,367,2026-12-28-tza-q-a-28-december-2026,general,authority,constituted,2026-12-28,Personal Data Protection Commission,TZA-063,system,2026-12-31
