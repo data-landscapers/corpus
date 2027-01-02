@@ -20,9 +20,9 @@ The African Charter on Statistics (2009) and SHaSA 2 ask each country to produce
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 27 |
+| 5 Mature | 28 |
 | 4 Operating | 9 |
-| 3 Established | 7 |
+| 3 Established | 6 |
 | 2 Nascent | 9 |
 | 1 Absent | 1 |
 | Unplaced | 1 |
@@ -133,6 +133,14 @@ The 2026 census's preliminary results came out in December 2026, and a 2024 labo
 - The Bureau of Statistics released preliminary results of the 2026 census, counting 2,094,164 people, and says the figures may be adjusted when final results are published ([source, 2026-12-17](https://lestimes.com/?p=92244)).
 - Lesotho's Bureau of Statistics published preliminary 2026 census results putting the population at 2,094,164, up 85,363 since 2016, which may change slightly in the final results ([source, 2026-12](https://lesothotribune.co.ls/lesotho-census-results-maseru-grows-south-empties/)).
 - The Bureau of Statistics Lesotho page lists the Labour Force Survey 2024 Indicators as its latest release ([source, 2025-04](https://www.bos.gov.ls/publications.htm)).
+
+### Madagascar: 5 Mature
+
+The RGPH-3 was counted in 2018 and its microdata are open online; MICS-7 2025 survey results are out.
+
+- The document states the third general population and housing census (RGPH-3) was held in 2018 ([source, 2018](http://mail.mfb.gov.mg/page_personnalisee/index/news/1673)).
+- Midi Madagasikara reports that INSTAT's platform microdata.instat.mg, presented in August 2025, gives access to anonymised microdata released from the third General Population and Housing Census (RGPH-3) ([source, 2025-08](https://fr.allafrica.com/stories/202612310370.html)).
+- INSTAT, with UNICEF support, published results of the MICS-7 2025 national household survey (19,785 households, representative sample, fieldwork late December 2024 to May 2025) on its site; the document gives 28 February 2026 as its date ([source, 2026-02-28](https://instat.mg/p/enquete-par-grappes-a-indicateurs-multiples-mics-7-2025)).
 
 ### Malawi: 5 Mature
 
@@ -367,13 +375,6 @@ A census was counted in 2017 and the next is set for 2028; no release of 2017 re
 
 - The World Bank's WDI lists 2017 as the latest population census for Egypt ([source, 2017](https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators)).
 - The World Bank's SPI lists population censuses for Egypt in 1996, 2006 and 2017 within its scoring window; the latest year is used ([source, 2017](https://github.com/worldbank/SPI)).
-
-### Madagascar: 3 Established
-
-The RGPH-3 2018 was counted in 2018; no results of it are known to be out.
-
-- The document states the third general population and housing census (RGPH-3) was held in 2018 ([source, 2018](http://mail.mfb.gov.mg/page_personnalisee/index/news/1673)).
-- The document states RGPH-3 was carried out in 2018 ([source, 2018](https://www.instat.mg/p/presentation-du-document-de-projet-prodoc-du-rgph-4)).
 
 ### Benin: 2 Nascent
 

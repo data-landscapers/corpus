@@ -1,17 +1,18 @@
 {
- "iso3": "MDG",
- "cells": [
-  {
-   "sub_indicator": "census",
-   "stage": "3",
-   "census": "taken",
-   "results": "",
-   "survey": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MDG-001;MDG-003",
-   "gaps": "No source found reports preliminary or final results of the census published.",
-   "note": "Counted from the four questions by study-ladder-censuses.py."
-  }
- ]
+  "iso3": "MDG",
+  "cells": [
+    {
+      "sub_indicator": "census",
+      "stage": "5",
+      "census": "taken",
+      "results": "final",
+      "survey": "published",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MDG-001;MDG-012;MDG-005",
+      "gaps": "",
+      "note": "Counted from the four questions: census taken in 2018, microdata released (August 2025 platform), MICS-7 2025 results published. Second drafter agrees on 5.",
+      "as_at": "2027-01-02"
+    }
+  ]
 }
