@@ -386,8 +386,7 @@ def dhis2(src, seen, fair, LEVEL):
     bars(s, 0.6, 2.5, 12.1, min(0.5, 4.0 / len(every)), [(t, [len(jobs[t]), len(pil[t] - jobs[t])]) for t in every], [RED, SHADES[1]], 3.6, 14)
 
 
-SECTORS = [("health", "Health", RED), ("education", "Education", BLUE), ("identity", "Identity", AMBER),
-           ("agriculture", "Agriculture and land", "5E7F3A")]
+SECTORS = [("health", "Health"), ("education", "Education"), ("identity", "Identity"), ("agriculture", "Agriculture and land")]
 
 
 def sectors():
@@ -401,34 +400,43 @@ def sectors():
             kinds[f].add(r["sector"])
             if r["status"] in ("In use", "Rolling out"): held[f, r["sector"]].add(r["country"])
     def n(f, k): return len(held[f, k])
-    order = sorted(kinds, key=lambda f: (-sum(n(f, k) for k, _, _ in SECTORS), f))
-    both = [f for f in order if len(kinds[f]) > 1]
-    def ends(f):                                                # among the sectors that record the function at all
-        k = [x for x in SECTORS if x[0] in kinds[f]]
+    cols = [(k, lbl) for k, lbl in SECTORS if any(k in v for v in kinds.values())]
+    # by the average of the sectors that record it, so a function of one sector is not pushed down for being alone
+    order = sorted(kinds, key=lambda f: (-sum(n(f, k) for k in kinds[f]) / len(kinds[f]), f))
+    def ends(f):
+        k = [x for x in cols if x[0] in kinds[f]]
         return max(k, key=lambda x: n(f, x[0])), min(k, key=lambda x: n(f, x[0]))
-    gap = max(both, key=lambda f: n(f, ends(f)[0][0]) - n(f, ends(f)[1][0]))
-    (h, hl, _), (e, el, _) = ends(gap)
+    gap = max((f for f in order if len(kinds[f]) > 1), key=lambda f: n(f, ends(f)[0][0]) - n(f, ends(f)[1][0]))
+    (h, hl), (e, el) = ends(gap)
     frame(s, "What each sector has running",
-          f"The widest difference is in {low(gap)}: in use or rolling out in {n(gap, h)} countries for {low(hl)} and {n(gap, e)} for {low(el)}.",
-          f"Public systems recorded to {TODAY.day} {TODAY:%B %Y}. A gap means no source was found, not that there is no system. "
-          "No bar: not a type we record for that sector. Administration is running hospitals, or an EMIS. Registers are official lists: of sites, of qualifications, of births and deaths, of land. "
-          "Service delivery is work of the sector’s own, such as laboratory tests, examinations, passports or advice to farmers.", src)
-    legend(s, 0.6, 1.85, [(lbl, c) for _, lbl, c in SECTORS])
-    head(s, 11.7, 1.9, "Countries", 1.1)
-    y, x, rh = 2.3, 3.6, 4.2 / len(order)
-    bh = rh * 0.8 / len(SECTORS)
+          f"Number of countries with a system in use or rolling out. The widest difference is in {low(gap)}: {n(gap, h)} for {low(hl)}, {n(gap, e)} for {low(el)}.",
+          f"Public systems recorded to {TODAY.day} {TODAY:%B %Y}, of 54 countries. A gap means no source was found, not that there is no system. "
+          "Administration is running hospitals, schools, state land or budgets. Registers are official lists: of sites, qualifications, births, land, state property. "
+          "Service delivery is work of the sector’s own, such as laboratory tests, examinations, passports, advice to farmers or trade permits.", src)
+    # a grid, sectors across: a new sector is one more column, where grouped bars grew a bar in every row
+    EDGES = [(0, 13), (14, 27), (28, 40), (41, 54)]
+    def shade(v): return SHADES[next(i for i, (_, hi) in enumerate(EDGES) if v <= hi)]
+    x = 0.6
+    text(s, x, 1.72, 1.1, 0.3, "Countries", 12, color=FAINT, bold=True)
+    for i, (lo, hi) in enumerate(EDGES):
+        swatch(s, x + 1.1 + i * 1.05, 1.76, SHADES[i], 0.18)
+        text(s, x + 1.36 + i * 1.05, 1.71, 0.8, 0.3, f"{lo}–{hi}", 12, color=INK2)
+    text(s, x + 5.5, 1.71, 5, 0.3, "–  not a job we record for that sector", 12, color=INK2)
+    y, gx, rh = 2.72, 3.6, 3.78 / len(order)
+    cw = min(1.8, 9.1 / len(cols))
+    for j, (k, lbl) in enumerate(cols):
+        text(s, gx + j * cw + 0.04, y - 0.58, cw - 0.08, 0.52, lbl, 13 if cw > 1.2 else 11, bold=True, align=CENTRE, anchor=MSO_ANCHOR.BOTTOM)
     for i, f in enumerate(order):
-        text(s, 0.6, y + i * rh, x - 0.72, rh, f, 14, align=RIGHT, anchor=MID)
-        mine = [z for z in SECTORS if z[0] in kinds[f]]   # a sector with no such type gets no bar
-        for j, (k, lbl, c) in enumerate(mine):
-            yy = y + i * rh + (rh - bh * len(mine)) / 2 + j * bh
-            w = 8.3 * n(f, k) / 54
-            if w: box(s, x, yy, w, bh, c, line=PAPER)
-            text(s, x + w + 0.08, yy, 0.6, bh, str(n(f, k)), 9, color=INK2, bold=True, anchor=MID)
-    for key, _, _ in SECTORS:
+        yy = y + i * rh
+        text(s, 0.6, yy, gx - 0.75, rh, f, 14, align=RIGHT, anchor=MID)
+        for j, (k, _) in enumerate(cols):
+            v = n(f, k) if k in kinds[f] else None
+            if v is not None: box(s, gx + j * cw, yy, cw, rh, shade(v), line=PAPER)
+            text(s, gx + j * cw, yy, cw, rh, "–" if v is None else str(v), 13, color=FAINT if v is None else ink(shade(v)), bold=v is not None, align=CENTRE, anchor=MID)
+    for key, _ in cols:
         rows = [r for r in every if r["sector"] == key]
         N, by_country = len(rows), collections.Counter(r["country"] for r in rows)
-        {"health": health, "education": education, "identity": identity, "agriculture": agriculture}[key](src)
+        {"health": health, "education": education, "identity": identity, "agriculture": agriculture, "finance": finance}[key](src)
 
 
 def health(src):
@@ -580,6 +588,50 @@ def agriculture(src):
         box(s, 3.75, y + rh * 0.14, max(w, 0.02), rh * 0.72, RED, line=PAPER)
         text(s, 3.83 + w, y, 1.6, rh, size(v), 13, color=INK2, bold=True, anchor=MID)
     systems(src, seen, 2, "agriculture")
+
+
+def grouped(src, title, sub, note, groups, at):
+    """A map in groups of countries, with their names beside it: groups = [(label, colour)], at = {country: index}."""
+    s = slide()
+    n = collections.Counter(at.values())
+    frame(s, title, sub, note, src)
+    africa(s, lambda k: groups[at[k]][1] if k in at else None, 0.6, 1.85, 4.6)
+    y = 1.95
+    for i, (lbl, c) in enumerate(groups):
+        names = ", ".join(sorted(NAME[k] for k in at if at[k] == i))
+        if not names: continue
+        swatch(s, 6.0, y + 0.05, c, 0.22)
+        text(s, 6.4, y, 5.6, 0.32, lbl, 15, bold=True)
+        text(s, 11.9, y, 0.8, 0.32, str(n[i]), 15, bold=True, align=RIGHT)
+        lines = -(-len(names) // 82)
+        text(s, 6.4, y + 0.32, 5.9, 0.2 * lines + 0.1, names, 12, color=INK2)
+        y += 0.62 + 0.2 * lines
+
+
+def finance(src):
+    seen = f"Public finance systems recorded to {TODAY.day} {TODAY:%B %Y}."
+    RUN, fair = ("In use", "Rolling out"), "A gap means no source was found, not that there is no system."
+    def has(k, t, *st): return [r for r in rows if r["country"] == k and t in vals(r, "system_type") and r["status"] in st]
+
+    INV = "E-invoicing and fiscal devices"
+    at = {k: 0 if has(k, INV, *RUN) else 1 if has(k, INV, "Pilot", "Planned") else 2 for k in by_country}
+    n = collections.Counter(at.values())
+    grouped(src, "Where the tax office can see sales as they are made",
+            f"{n[0]} of {len(by_country)} countries have electronic invoices, fiscal tills or electronic tax stamps in use or rolling out. {n[1]} more have a pilot or a plan.",
+            f"{seen} Most of these systems send each invoice or receipt to the tax office. In many countries only some businesses must use them so far. {fair}",
+            [("In use or rolling out", "0F3D66"), ("Pilot or planned", SKY), ("None found", "A8A79E")], at)
+
+    def custom(k):
+        run = has(k, "Customs", *RUN)
+        if any("ASYCUDA" in p for r in run for p in vals(r, "product")): return 0
+        return 1 if run else 2
+    at = {k: custom(k) for k in by_country}
+    n = collections.Counter(at.values())
+    grouped(src, "What customs runs on",
+            f"{n[0]} of {len(by_country)} countries run customs on ASYCUDA, software from the United Nations trade body, UNCTAD. {n[1]} use something else.",
+            f"{seen} Systems in use or rolling out. Some countries run ASYCUDA under a name of their own, and some run a second system beside it. {fair}",
+            [("ASYCUDA, in any version", "0F3D66"), ("Another system", AMBER), ("None found running", "A8A79E")], at)
+    systems(src, seen, 2, "finance")
 
 
 def systems(src, seen, fewest, sector):
