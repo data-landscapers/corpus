@@ -397,7 +397,7 @@ Seychelles cut its digital budget by 8.9 per cent for 2026 and its universal ser
 
 ### South Sudan: 2 Nascent
 
-The 2025/26 budget gives 291,958,444,904 South Sudanese pounds to digital lines; no source found says whether it rose, and what was spent,.
+The 2025/26 budget gives 291,958,444,904 South Sudanese pounds to digital lines; no source found says whether it rose, and what was spent.
 
 - Budget tables: the budget for FY 2025/26 gives 291,958,444,904 SSP to 15 digital line(s). Dated by the budget document ([source, 2025-11-01](https://mofp.gov.ss/wp-content/uploads/2026/01/Budget-Books_Draft-5_Inner.pdf)).
 
