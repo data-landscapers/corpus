@@ -519,6 +519,7 @@ DZA,dossier electronique du malade,Oran university hospital electronic patient r
 DZA,dossier médical électronique,Algeria,emr,,Ministry of Health,,2026-12-13-dza-dossier-medical-electronique-evaluation
 DZA,حملي DZ,Hamli DZ pregnancy app with digital medical file,tracker,,Ministry of Health,,2026-12-27-dza-national-pregnancy-record-hamli-dz-app
 DZA,Electronic medical record (DME),Algeria,emr,,Ministry of Health,,2026-12-27-dza-transfert-electronique-patients-dme
+DZA,dossier médical électronique,Algeria,emr,,Ministry of Health,,2026-12-30-dza-centres-de-donnees-souverains-transformation-numerique
 EGY,Egypt Smart Healthcare Platform,Egypt Smart Healthcare Platform,emr,,Ministry of Health and Population (proposed; discussed with MTS and Inspur),Proposed only: to connect health facilities through a unified network; no tiers stated,2026-09-14-egy-dailynews-unified-platform-patient-records
 EGY,Hospital EMRs,EMR,emr,,,314 hospitals (reports of 2024-2026),2026-03-31 Africa we have a data problem
 EGY,Electronic medical information system at Alexandria primary health care units,,emr,,,Primary health care units in Alexandria (2014),2026-03-31 Africa we have a data problem
@@ -725,6 +726,8 @@ GIN,Telemedecine Donka,Unite de telemedecine de l'hopital de Donka (projet Inde/
 GIN,Telemedecine Faranah,"Plateforme de telemedecine de l'hopital regional de Faranah (GIZ/PASA2, VSAT)",enabling,,,"Faranah regional hospital; installed, not operational",2021-01-01-strategie-nationale-sante-numerique-2021-2025-guinee
 GIN,eLMIS,Guinea,single-function,,"Ministry of Health (SMSI, DNPM)",,2024-03-01-gin-guinean-computer-scientists-trained-to-manage-health-logistics-system
 GIN,PASSGUI central patient register,Guinea,emr,,Enabel with Ministry of Health,T1;T2,2026-07-31-gin-n-zerekore-le-projet-de-digitalisation-de-l-hopital-regional-entre-dan
+GIN,National health information system,GIN,hmis,,Ministry of Health and Public Hygiene,,2026-12-30-gin-sante-bilan-2026-kayidi-dossier-medical-numerique
+GIN,Digital medical record,GIN,emr,,Ministry of Health and Public Hygiene,,2026-12-30-gin-sante-bilan-2026-kayidi-dossier-medical-numerique
 GMB,DHIS2,HMIS/DHIS2,hmis,DHIS2,,data entered at district or regional level from clinics' paper,2026-03-31 Africa we have a data problem
 GMB,Smart Paper Technology (SPT),Smart Paper Technology,tracker,"Smart Paper Technology, synchronised to DHIS2",,scaled nationally for the Expanded Programme on Immunization; piloted in urban facilities such as Bundung Maternal and Child Hospital,2026-03-31 Africa we have a data problem
 GMB,TB e-Tracker,TB e-Tracker,tracker,,,limited pilots in some rural sites,2026-03-31 Africa we have a data problem
