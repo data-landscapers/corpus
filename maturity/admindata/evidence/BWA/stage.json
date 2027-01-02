@@ -5,14 +5,14 @@
       "sub_indicator": "admin",
       "stage": "3",
       "use": "published",
-      "source": "civil-registration",
+      "source": "civil-registration;education;other",
       "series": "",
       "cap": "",
       "flags": "",
       "stage_sources": "BWA-001",
       "gaps": "No source found shows statistics from one administrative source published twice in the last three years.",
-      "note": "The Vital Statistics Report 2024, of August 2026, is drawn from civil registration and sets stage 3. The yearbook's preface of November 2023, with figures for 2020, is not shown inside the three years back from 27 November 2026, so no source is shown twice and not 4.",
-      "as_at": "2026-11-27"
+      "note": "The Vital Statistics Report 2024, of August 2026, is drawn from civil registration and sets stage 3. The March 2025 presentation names migration statistics from permit and school records but dates no second edition of one source, so not 4.",
+      "as_at": "2027-01-02"
     }
   ]
 }
