@@ -52,6 +52,7 @@ CPV,Cadastro Social Único (CSU),Cabo Verde,other,,Government of Cabo Verde,,202
 CPV,Base de Dados do sistema de pensões do regime não contributivo,Cabo Verde,socialmis,,Centro Nacional de Prestações Sociais (CNPS),Pensão Social,2025-02-03-cpv-bo-decreto-lei-3-2025-rede-seguranca-csu
 CPV,Sistema Integrado da Providência Social,Cabo Verde,socialmis,,Instituto Nacional de Previdência Social,,2025-12-18-worldbank-govtech-dataset-dec2025
 CPV,Cadastro Social Único,Cabo Verde,other,,"Ministério da Família, Inclusão, Desenvolvimento Social e Trabalho",,2026-12-29-cpv-incidente-informatico-cadastro-social-unico
+CPV,Cadastro Social Unico (CSU),Cadastro Social Único,other,,"Ministry of Family, Inclusion, Social Development and Labour",,2026-12-30-cpv-cadastro-social-suspenso-incidente-ciberseguranca
 DJI,Social Registry,Djibouti,other,,Ministry of Social Affairs and Solidarities,,2025-03-14-wb-dji-007-djibouti-integrated-community-resilience-project
 DJI,CNSS - Caisse Nationale de Sécurité Sociale,Djibouti,socialmis,,CNSS,,2025-12-18-worldbank-govtech-dataset-dec2025
 DZA,SIGAS / SIGMA,Algeria,,,CNAS,,2025-12-18-worldbank-govtech-dataset-dec2025
@@ -72,6 +73,7 @@ EGY,Takaful and Karama central database,Egypt,socialmis,tablet and computer case
 ETH,PSNP management information system (MIS),ETH,socialmis,,Ministry of Agriculture,federal to woreda,2025-10-20-ethiopia-seasn-restructuring-paper
 ETH,Integrated National Social Security Administration System,Ethiopia,socialmis,,Public Sector Social Security Agency,,2025-12-18-worldbank-govtech-dataset-dec2025
 ETH,Productive Safety Net Programme Phase 5 (PSNP5),Ethiopia,other,,Ministry of Agriculture,,2024-11-01-eth-joint-review-and-implementation-support-jris-mission-newsletter-novemb
+ETH,OpenG2P,Ethiopia,other,OpenG2P,,,2025-02-27-eth-the-transformative-power-of-ethiopias-digital-id-unlocking-a-better-fu
 GAB,INIVAE,Gabon,socialmis,,CPPF,,2025-12-18-worldbank-govtech-dataset-dec2025
 GHA,GISPIS,Ghana,socialmis,ESB then microservices (planned),"Ministry of Gender, Children and Social Protection",,2026-08-29-ghana-gispis-tor-integrated-social-protection-information-system
 GHA,GNHR,Ghana,other,,"Ministry of Gender, Children and Social Protection",,2026-08-29-ghana-gispis-tor-integrated-social-protection-information-system
@@ -206,10 +208,12 @@ TCD,Registre social unifié,Chad,other,,,,2026-04-03-wb-tcd-pfsap-adaptive-socia
 TCD,121 Platform,Chad,other,121 Platform,Netherlands Red Cross (510),,2026-10-26-tcd-a-week-can-change-everything-a-new-collaboration-for-cash-assistance-i
 TGO,NOVISSI,Togo,other,USSD,,,2023-09-18-tgo-weforum-lawson-novissi-social-information-system
 TGO,GERONTIC,Togo,socialmis,,Caisse de Retraites du Togo,,2025-12-18-worldbank-govtech-dataset-dec2025
+TGO,Registre social des personnes et des ménages (RSPM),Registre social des personnes et des ménages (RSPM),other,,,,2026-12-31-tgo-protection-sociale-le-registre-social-des-personnes-et-des-menages-ent
 TUN,AMEN social registry,Tunisia,other,,Ministry of Social Affairs,,2024-11-14 Tunisians Share How their Life Changed Through the AMEN Program
 TUN,AMEN management information system,Tunisia,socialmis,,Ministry of Social Affairs,,2024-04-26-worldbank-tunisie-amen-protection-sociale-teri
 TUN,AMEN social registry,Tunisia,other,,Ministry of Social Affairs,,2024-04-26-worldbank-tunisie-amen-protection-sociale-teri
 TUN,Systeme de paiement des cotisations,Tunisia,socialmis,,Caisse Nationale de Sécurité Sociale,,2025-12-18-worldbank-govtech-dataset-dec2025
+TUN,AMEN Social MIS,AMEN Social MIS,socialmis,,Ministry of Social Affairs,,2026-03-27-wb-tun-p176352-pbc8-tunisia-amen-social-registry-and-data-exchange
 TZA,social registry,Tanzania,other,,TASAF,,2026-03-31-world-bank-tza-2026-pssn-iii-social-safety-net
 TZA,TASAF MIS,Tanzania,socialmis,"TASAF Registry, GePG",TASAF,,2026-03-01-tza-tasaf-pssn-iii-payment-handbook
 TZA,Members Portal,Tanzania,socialmis,,Public Service Social Security Fund (PSSSF),,2025-12-18-worldbank-govtech-dataset-dec2025
