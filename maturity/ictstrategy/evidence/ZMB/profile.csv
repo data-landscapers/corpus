@@ -1,8 +1,8 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-ZMB,sector,governance,qualifier,body:mandated;finance:not-stated,2023-10-11,ZMB-008;ZMB-009,,
-ZMB,sector,standing,coverage,adopted,2025-12,ZMB-001;ZMB-002;ZMB-003;ZMB-004;ZMB-005;ZMB-011,ZMB-012=drafting;ZMB-010=drafting,
-ZMB,sector,text,coverage,public,2023-10-11,ZMB-006,,
-ZMB,sector,period,coverage,open,2023-10-11,ZMB-007,,
-ZMB,sector,plan,coverage,actions,2024-09,ZMB-014,,
-ZMB,sector,reporting,coverage,,,,,nothing held
-ZMB,sector,last12,qualifier,,,,,nothing held
+ZMB,sector,governance,qualifier,body:mandated;finance:not-stated,2023-10-11,ZMB-008;ZMB-009,ZMB-022=body:mandated;ZMB-023=finance:not-stated,nothing dated since 2024-01-02
+ZMB,sector,standing,coverage,adopted,2025-12,ZMB-001;ZMB-002;ZMB-003;ZMB-004;ZMB-005;ZMB-011;ZMB-015;ZMB-016;ZMB-017;ZMB-018;ZMB-019;ZMB-025,ZMB-012=drafting;ZMB-026=drafting;ZMB-010=drafting;ZMB-024=drafting,
+ZMB,sector,text,coverage,public,2023-10-11,ZMB-006;ZMB-020,,nothing dated since 2024-01-02
+ZMB,sector,period,coverage,open,2023-10-11,ZMB-007;ZMB-021,,nothing dated since 2024-01-02
+ZMB,sector,plan,coverage,actions,2024-09,ZMB-014;ZMB-027,,
+ZMB,sector,reporting,coverage,,,,,nothing found
+ZMB,sector,last12,qualifier,,,,,nothing found
