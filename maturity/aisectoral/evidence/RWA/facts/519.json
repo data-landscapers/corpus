@@ -1,0 +1,31 @@
+{
+ "slug": "2026-12-31-rwa-igihe-2026-technology-year-review",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Tunga",
+   "country_label": "Rwanda",
+   "class": "other",
+   "platform": "",
+   "owner": "Ministry of Agriculture and Animal Resources",
+   "tiers": ""
+  },
+  {
+   "system": "RAISE (Rori)",
+   "country_label": "Rwanda",
+   "class": "other",
+   "platform": "",
+   "owner": "",
+   "tiers": ""
+  },
+  {
+   "system": "Horizon 1000",
+   "country_label": "Rwanda",
+   "class": "other",
+   "platform": "OpenAI",
+   "owner": "Gates Foundation and OpenAI",
+   "tiers": ""
+  }
+ ],
+ "note": "Tunga answers the public's questions and RAISE is a learning tool; Horizon 1000 and AI exam marking are only plans."
+}

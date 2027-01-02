@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-30-ago-2026-retrospectiva-tecnologia-inovacao",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Data Center e Cloud do Governo, Camama",
+   "country_label": "Angola",
+   "class": "other",
+   "platform": "",
+   "owner": "Government of Angola",
+   "tiers": ""
+  }
+ ],
+ "note": "The government data centre is designed to hold state data; neither renting to others nor actual hosting of government systems is stated."
+}

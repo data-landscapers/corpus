@@ -1,0 +1,23 @@
+{
+ "slug": "2027-01-01-tun-int-2026-telecom-market-fibre-fwa",
+ "facts": [],
+ "systems": [
+  {
+   "system": "INT household fixed internet penetration",
+   "country_label": "54.2% of households, 2026",
+   "class": "other",
+   "platform": "",
+   "owner": "Instance nationale des telecommunications",
+   "tiers": ""
+  },
+  {
+   "system": "INT mobile data penetration",
+   "country_label": "89.6% per inhabitant, 2026 (subscriptions)",
+   "class": "other",
+   "platform": "",
+   "owner": "Instance nationale des telecommunications",
+   "tiers": ""
+  }
+ ],
+ "note": "Only household and subscription penetration figures; no share of people using the internet."
+}

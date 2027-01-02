@@ -1,0 +1,15 @@
+{
+ "slug": "2027-01-01-tun-int-2026-telecom-market-fibre-fwa",
+ "facts": [],
+ "systems": [
+  {
+   "system": "INT mobile telephony penetration",
+   "country_label": "123.6% per inhabitant, 2026 (subscriptions)",
+   "class": "other",
+   "platform": "",
+   "owner": "Instance nationale des telecommunications",
+   "tiers": ""
+  }
+ ],
+ "note": "Only a subscription-based penetration rate; no share of people who own a mobile phone."
+}

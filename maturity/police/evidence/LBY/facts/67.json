@@ -1,0 +1,23 @@
+{
+ "slug": "2027-01-01-lby-tripoli-security-directorate-2027-digital-priorities",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Attorney General's electronic case report system (منظومة المحاضر الإلكترونية)",
+   "country_label": "منظومة المحاضر الإلكترونية",
+   "class": "exchange",
+   "platform": "",
+   "owner": "Office of the Attorney General",
+   "tiers": ""
+  },
+  {
+   "system": "Amn - photograph and send app",
+   "country_label": "أمن – صور وابعث",
+   "class": "public",
+   "platform": "",
+   "owner": "Tripoli Security Directorate",
+   "tiers": ""
+  }
+ ],
+ "note": "Linking Tripoli's stations to the prosecutor's system is a referral link still in progress; no station record system is stated in service."
+}

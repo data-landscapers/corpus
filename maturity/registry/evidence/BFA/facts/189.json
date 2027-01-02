@@ -1,0 +1,15 @@
+{
+ "slug": "2026-06-06-bfa-houet-800-actes-de-naissance-et-700-cartes-didentites-pour-des-personn",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Special operation issuing birth certificates and CNIB",
+   "country_label": "BFA",
+   "class": "outreach",
+   "platform": "",
+   "owner": "Ministère de l'Administration territoriale et de la Mobilité (DGMEC)",
+   "tiers": "commune"
+  }
+ ],
+ "note": "A one-off documentation campaign; nothing on offices entering births or deaths digitally."
+}
