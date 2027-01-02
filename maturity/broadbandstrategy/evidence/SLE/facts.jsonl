@@ -23,3 +23,5 @@
 {"n": 42, "slug": "2026-12-15-orange-djoliba-capacite-terrestre", "facts": [], "systems": [], "note": "An operator's network extension; no national broadband plan stated."}
 {"n": 44, "slug": "2026-10-01-2026-iiag-scorecard-sierra-leone", "facts": [], "systems": [], "note": "Index scores only; no broadband plan stated."}
 {"n": 45, "slug": "2024-08-14-sle-key-highlights-by-the-minister-from-the-press-conference", "facts": [{"sub_indicator": "plan", "aspect": "standing", "value": "adopted", "fact": "The Ministry of Communication, Technology and Innovation reports that it launched the National Broadband Strategy to increase internet penetration.", "as_of": "2024-08-14", "date_precision": "day", "system": "National Broadband Strategy", "class": "plan"}], "systems": [], "note": ""}
+{"n": 46, "slug": "2026-06-03-sierra-leone-michcom-ix-peeringdb-exchange-record", "facts": [], "systems": [], "note": "An exchange point registry record with no broadband plan."}
+{"n": 47, "slug": "2026-01-01-sle-country-report-for-sierra-leone", "facts": [], "systems": [], "note": "No broadband plan is mentioned."}
